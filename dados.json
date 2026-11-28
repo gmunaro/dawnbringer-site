@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28 02:37:21",
+  "generatedAt": "2026-11-28 14:15:02",
   "sources": {
     "social": {
       "ok": true,
@@ -32,18 +32,18 @@
   },
   "social": {
     "totals": {
-      "posts": 19,
-      "views": 4800,
-      "likes": 61,
-      "reposts": 26,
-      "replies": 6,
-      "humans": 4
+      "posts": 21,
+      "views": 5152,
+      "likes": 76,
+      "reposts": 33,
+      "replies": 9,
+      "humans": 9
     },
     "byNetwork": [
       {
         "network": "youtube",
-        "posts": 18,
-        "views": 3825,
+        "posts": 20,
+        "views": 4029,
         "likes": 8,
         "reposts": 0,
         "replies": 0,
@@ -51,8 +51,8 @@
       },
       {
         "network": "instagram",
-        "posts": 12,
-        "views": 929,
+        "posts": 14,
+        "views": 1047,
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -60,8 +60,8 @@
       },
       {
         "network": "threads",
-        "posts": 14,
-        "views": 42,
+        "posts": 16,
+        "views": 72,
         "likes": 0,
         "reposts": 0,
         "replies": 2,
@@ -69,7 +69,7 @@
       },
       {
         "network": "facebook",
-        "posts": 18,
+        "posts": 20,
         "views": 4,
         "likes": 0,
         "reposts": 0,
@@ -78,16 +78,25 @@
       },
       {
         "network": "bluesky",
-        "posts": 19,
+        "posts": 21,
         "views": 0,
-        "likes": 48,
-        "reposts": 24,
+        "likes": 59,
+        "reposts": 30,
+        "replies": 4,
+        "humans": 4
+      },
+      {
+        "network": "mastodon",
+        "posts": 21,
+        "views": 0,
+        "likes": 5,
+        "reposts": 1,
         "replies": 3,
-        "humans": 2
+        "humans": 4
       },
       {
         "network": "praisetc",
-        "posts": 19,
+        "posts": 21,
         "views": 0,
         "likes": 4,
         "reposts": 2,
@@ -95,17 +104,8 @@
         "humans": 0
       },
       {
-        "network": "mastodon",
-        "posts": 19,
-        "views": 0,
-        "likes": 1,
-        "reposts": 0,
-        "replies": 1,
-        "humans": 1
-      },
-      {
         "network": "discord",
-        "posts": 19,
+        "posts": 21,
         "views": 0,
         "likes": 0,
         "reposts": 0,
@@ -114,7 +114,7 @@
       },
       {
         "network": "x",
-        "posts": 5,
+        "posts": 7,
         "views": 0,
         "likes": 0,
         "reposts": 0,
@@ -123,7 +123,7 @@
       },
       {
         "network": "tiktok",
-        "posts": 6,
+        "posts": 8,
         "views": 0,
         "likes": 0,
         "reposts": 0,
@@ -135,20 +135,20 @@
       {
         "network": "bluesky",
         "account": "@dawnbringergame.bsky.social",
-        "followers": 10,
-        "posts": 12
+        "followers": 11,
+        "posts": 14
       },
       {
         "network": "mastodon",
         "account": "@dawnbringergame (mastodon.gamedev.place)",
         "followers": 0,
-        "posts": 9
+        "posts": 12
       },
       {
         "network": "praisetc",
         "account": "@praisetc.bsky.social",
         "followers": 4,
-        "posts": 6
+        "posts": 8
       }
     ],
     "daily": [
@@ -330,7 +330,7 @@
       },
       {
         "d": "2026-11-21",
-        "views": 1232,
+        "views": 1234,
         "likes": 12,
         "reposts": 3,
         "humans": 1,
@@ -346,7 +346,7 @@
       },
       {
         "d": "2026-11-23",
-        "views": 737,
+        "views": 736,
         "likes": 5,
         "reposts": 3,
         "humans": 0,
@@ -354,7 +354,7 @@
       },
       {
         "d": "2026-11-24",
-        "views": 95,
+        "views": 96,
         "likes": 5,
         "reposts": 3,
         "humans": 0,
@@ -362,7 +362,7 @@
       },
       {
         "d": "2026-11-25",
-        "views": 245,
+        "views": 249,
         "likes": 5,
         "reposts": 3,
         "humans": 1,
@@ -370,48 +370,141 @@
       },
       {
         "d": "2026-11-26",
-        "views": 657,
-        "likes": 9,
+        "views": 662,
+        "likes": 10,
         "reposts": 3,
-        "humans": 2,
+        "humans": 5,
         "posts": 1
       },
       {
         "d": "2026-11-27",
-        "views": 0,
-        "likes": 0,
-        "reposts": 0,
+        "views": 292,
+        "likes": 5,
+        "reposts": 3,
         "humans": 0,
-        "posts": 0
+        "posts": 1
       },
       {
         "d": "2026-11-28",
-        "views": 0,
-        "likes": 0,
-        "reposts": 0,
-        "humans": 0,
-        "posts": 0
+        "views": 49,
+        "likes": 9,
+        "reposts": 4,
+        "humans": 2,
+        "posts": 1
       }
     ],
     "posts": [
       {
-        "date": "2026-11-26",
-        "item": "1397-arvore",
+        "date": "2026-11-28",
+        "item": "1281-mapa",
         "formato": 5,
-        "assunto": "A árvore de skills: 26 nós só somavam atributo e comprar um não mudava nada visível na luta; a 0.8 trocou por 8 skills ativas com recarga e 18 nós que mudam uma regra, e um teste barra nó só de atributo",
-        "views": 657,
+        "assunto": "O mapa: os quatro efeitos do mapa de exploração (poeira, faísca, moeda e carta) ainda eram tiras de pixel art; na 0.8 foram redesenhados em SVG, e das 16 correções tiradas das críticas de um júri cego só 7 passaram na votação",
+        "views": 49,
         "likes": 9,
-        "reposts": 3,
-        "replies": 4,
+        "reposts": 4,
+        "replies": 2,
         "humans": 2,
         "networks": {
           "bluesky": {
             "views": null,
-            "likes": 7,
+            "likes": 6,
             "reposts": 3,
-            "replies": 2,
+            "replies": 1,
             "humans": 1,
-            "link": "https://bsky.app/profile/dawnbringergame.bsky.social/post/3n37rgsqv4w2i"
+            "link": "https://bsky.app/profile/dawnbringergame.bsky.social/post/3n3esllqacp2u"
+          },
+          "mastodon": {
+            "views": null,
+            "likes": 3,
+            "reposts": 1,
+            "replies": 1,
+            "humans": 1,
+            "link": "https://mastodon.gamedev.place/@dawnbringergame/117694297097754035"
+          },
+          "threads": {
+            "views": 9,
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://www.threads.com/@dawnbringergame/post/DgSXG_FEcDT"
+          },
+          "instagram": {
+            "views": 0,
+            "likes": 0,
+            "reposts": null,
+            "replies": 0,
+            "humans": null,
+            "link": "https://www.instagram.com/reel/DgSXIGNA8MA/"
+          },
+          "tiktok": {
+            "views": null,
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": "https://www.tiktok.com/@dawnbringer_game/video/7713213631537696007"
+          },
+          "facebook": {
+            "views": 0,
+            "likes": 0,
+            "reposts": null,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://www.facebook.com/1362473893625258/videos/2496889551131126"
+          },
+          "youtube": {
+            "views": 40,
+            "likes": 0,
+            "reposts": null,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://youtube.com/shorts/U91Vy6fbTaA"
+          },
+          "discord": {
+            "views": null,
+            "likes": 0,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": null
+          },
+          "praisetc": {
+            "views": null,
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://bsky.app/profile/praisetc.bsky.social/post/3n3esp64vya2q"
+          },
+          "x": {
+            "views": null,
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": "https://x.com/dawnbringergame/status/2126670497857298484"
+          }
+        }
+      },
+      {
+        "date": "2026-11-27",
+        "item": "1263-armadura",
+        "formato": 5,
+        "assunto": "A armadura: a armadura do herói funcionava como Shield e absorvia dano até acabar; na 0.8 ela é Def e corta cada golpe, e a regra mudou só para o herói porque 9 inimigos e chefes usam os mesmos itens",
+        "views": 292,
+        "likes": 5,
+        "reposts": 3,
+        "replies": 0,
+        "humans": 0,
+        "networks": {
+          "bluesky": {
+            "views": null,
+            "likes": 5,
+            "reposts": 3,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://bsky.app/profile/dawnbringergame.bsky.social/post/3n3dpydz4o62v"
           },
           "mastodon": {
             "views": null,
@@ -419,6 +512,99 @@
             "reposts": 0,
             "replies": 0,
             "humans": 0,
+            "link": "https://mastodon.gamedev.place/@dawnbringergame/117691862500605153"
+          },
+          "threads": {
+            "views": 21,
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://www.threads.com/@dawnbringergame/post/DgRQQMHDYHM"
+          },
+          "instagram": {
+            "views": 118,
+            "likes": 0,
+            "reposts": null,
+            "replies": 0,
+            "humans": null,
+            "link": "https://www.instagram.com/reel/DgRQSPgME7D/"
+          },
+          "tiktok": {
+            "views": null,
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": "https://www.tiktok.com/@dawnbringer_game/video/7713054142515711252"
+          },
+          "facebook": {
+            "views": 0,
+            "likes": 0,
+            "reposts": null,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://www.facebook.com/1362473893625258/videos/1890324308640768"
+          },
+          "youtube": {
+            "views": 153,
+            "likes": 0,
+            "reposts": null,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://youtube.com/shorts/T3jduDnXsmw"
+          },
+          "discord": {
+            "views": null,
+            "likes": 0,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": null
+          },
+          "praisetc": {
+            "views": null,
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://bsky.app/profile/praisetc.bsky.social/post/3n3dq43gdpe2r"
+          },
+          "x": {
+            "views": null,
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": "https://x.com/dawnbringergame/status/2126514492972646697"
+          }
+        }
+      },
+      {
+        "date": "2026-11-26",
+        "item": "1397-arvore",
+        "formato": 5,
+        "assunto": "A árvore de skills: 26 nós só somavam atributo e comprar um não mudava nada visível na luta; a 0.8 trocou por 8 skills ativas com recarga e 18 nós que mudam uma regra, e um teste barra nó só de atributo",
+        "views": 662,
+        "likes": 10,
+        "reposts": 3,
+        "replies": 5,
+        "humans": 5,
+        "networks": {
+          "bluesky": {
+            "views": null,
+            "likes": 7,
+            "reposts": 3,
+            "replies": 2,
+            "humans": 2,
+            "link": "https://bsky.app/profile/dawnbringergame.bsky.social/post/3n37rgsqv4w2i"
+          },
+          "mastodon": {
+            "views": null,
+            "likes": 1,
+            "reposts": 0,
+            "replies": 1,
+            "humans": 2,
             "link": "https://mastodon.gamedev.place/@dawnbringergame/117682957308375456"
           },
           "threads": {
@@ -454,7 +640,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/2553276948494031"
           },
           "youtube": {
-            "views": 488,
+            "views": 493,
             "likes": 2,
             "reposts": null,
             "replies": 0,
@@ -492,7 +678,7 @@
         "item": "1389-pecas",
         "formato": 5,
         "assunto": "Peças de arte: no tamanho de jogo, vários desenhos novos de inimigos e equipamentos sumiam no fundo escuro; a 0.8 redesenhou 32, e cada redesenho só entrou vencendo o antigo num voto cego",
-        "views": 245,
+        "views": 249,
         "likes": 5,
         "reposts": 3,
         "replies": 1,
@@ -547,7 +733,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/1129227076621869"
           },
           "youtube": {
-            "views": 150,
+            "views": 154,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -585,7 +771,7 @@
         "item": "1444-casa",
         "formato": 5,
         "assunto": "A Casa: a tela antes de cada run tinha 109 palavras em inglês; a 0.8 deixou 55 e trocou as listas de nomes de itens por um pote de vidro com uma conta por item",
-        "views": 95,
+        "views": 96,
         "likes": 5,
         "reposts": 3,
         "replies": 0,
@@ -632,7 +818,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/1661122268836037"
           },
           "youtube": {
-            "views": 74,
+            "views": 75,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -662,7 +848,7 @@
         "item": "1426-shuffle",
         "formato": 5,
         "assunto": "Som: dez tipos de criatura lutavam mudos; a 0.8 deu 30 gritos novos e um arrastar abafado para quem avança, em vez de reusar o passo do herói",
-        "views": 737,
+        "views": 736,
         "likes": 5,
         "reposts": 3,
         "replies": 0,
@@ -709,7 +895,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/2286266845277999"
           },
           "youtube": {
-            "views": 648,
+            "views": 647,
             "likes": 1,
             "reposts": null,
             "replies": 0,
@@ -848,7 +1034,7 @@
         "item": "1387-tonico",
         "formato": 5,
         "assunto": "Semana 1: em vez de construir um restaurante de cura, a 0.8 baixou os inimigos da semana 1 para 90% e deu um Tônico de Sangue no começo de toda run",
-        "views": 1232,
+        "views": 1234,
         "likes": 12,
         "reposts": 3,
         "replies": 1,
@@ -887,7 +1073,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/2250745895785147"
           },
           "youtube": {
-            "views": 1102,
+            "views": 1104,
             "likes": 2,
             "reposts": null,
             "replies": 0,
@@ -1836,6 +2022,16 @@
     ],
     "interactions": [
       {
+        "date": "2026-11-28",
+        "network": "mastodon",
+        "type": "reply",
+        "author": "@PowerSpikeStudio",
+        "system": "nos da arvore",
+        "tone": "positivo",
+        "summary": "Diz que escolheria em toda run um no que muda como a luta funciona, em vez de so somar numero.",
+        "link": "https://mastodon.gamedev.place/@PowerSpikeStudio/117693779050117715"
+      },
+      {
         "date": "2026-11-27",
         "network": "mastodon",
         "type": "reply",
@@ -1947,10 +2143,10 @@
       }
     ],
     "format5": {
-      "posts": 6,
-      "views": 4209,
-      "medianViews": 488,
-      "humans": 4
+      "posts": 8,
+      "views": 4561,
+      "medianViews": 154,
+      "humans": 9
     }
   },
   "pulse": {
@@ -1958,7 +2154,7 @@
       "humanPageviews": 15,
       "humanClicks": 3,
       "humanGo": 0,
-      "botEvents": 0,
+      "botEvents": 2,
       "last7dHuman": 18,
       "last30dHuman": 18
     },
@@ -2171,7 +2367,7 @@
         "pageviews": 8,
         "clicks": 3,
         "go": 0,
-        "bots": 0
+        "bots": 2
       }
     ],
     "topTargets": [
@@ -2270,6 +2466,10 @@
       {
         "device": "mobile",
         "n": 7
+      },
+      {
+        "device": "bot",
+        "n": 2
       }
     ],
     "langs": [
@@ -2381,7 +2581,7 @@
         },
         {
           "track": "alpha",
-          "release": "0.8.0 (8)"
+          "release": "0.8.1 (9)"
         },
         {
           "track": "internal",
