@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29 07:31:21",
+  "generatedAt": "2026-11-29 14:15:02",
   "sources": {
     "social": {
       "ok": true,
@@ -32,27 +32,27 @@
   },
   "social": {
     "totals": {
-      "posts": 21,
-      "views": 5152,
-      "likes": 76,
-      "reposts": 33,
+      "posts": 22,
+      "views": 5538,
+      "likes": 86,
+      "reposts": 36,
       "replies": 9,
       "humans": 9
     },
     "byNetwork": [
       {
         "network": "youtube",
-        "posts": 20,
-        "views": 4029,
-        "likes": 8,
+        "posts": 21,
+        "views": 4291,
+        "likes": 10,
         "reposts": 0,
         "replies": 0,
         "humans": 0
       },
       {
         "network": "instagram",
-        "posts": 14,
-        "views": 1047,
+        "posts": 15,
+        "views": 1161,
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -60,8 +60,8 @@
       },
       {
         "network": "threads",
-        "posts": 16,
-        "views": 72,
+        "posts": 17,
+        "views": 82,
         "likes": 0,
         "reposts": 0,
         "replies": 2,
@@ -69,7 +69,7 @@
       },
       {
         "network": "facebook",
-        "posts": 20,
+        "posts": 21,
         "views": 4,
         "likes": 0,
         "reposts": 0,
@@ -78,25 +78,25 @@
       },
       {
         "network": "bluesky",
-        "posts": 21,
+        "posts": 22,
         "views": 0,
-        "likes": 59,
-        "reposts": 30,
+        "likes": 63,
+        "reposts": 33,
         "replies": 4,
         "humans": 4
       },
       {
         "network": "mastodon",
-        "posts": 21,
+        "posts": 22,
         "views": 0,
-        "likes": 5,
+        "likes": 9,
         "reposts": 1,
         "replies": 3,
         "humans": 4
       },
       {
         "network": "praisetc",
-        "posts": 21,
+        "posts": 22,
         "views": 0,
         "likes": 4,
         "reposts": 2,
@@ -105,7 +105,7 @@
       },
       {
         "network": "discord",
-        "posts": 21,
+        "posts": 22,
         "views": 0,
         "likes": 0,
         "reposts": 0,
@@ -114,7 +114,7 @@
       },
       {
         "network": "x",
-        "posts": 7,
+        "posts": 8,
         "views": 0,
         "likes": 0,
         "reposts": 0,
@@ -123,7 +123,7 @@
       },
       {
         "network": "tiktok",
-        "posts": 8,
+        "posts": 9,
         "views": 0,
         "likes": 0,
         "reposts": 0,
@@ -136,19 +136,19 @@
         "network": "bluesky",
         "account": "@dawnbringergame.bsky.social",
         "followers": 11,
-        "posts": 16
+        "posts": 17
       },
       {
         "network": "mastodon",
         "account": "@dawnbringergame (mastodon.gamedev.place)",
         "followers": 0,
-        "posts": 13
+        "posts": 14
       },
       {
         "network": "praisetc",
         "account": "@praisetc.bsky.social",
         "followers": 4,
-        "posts": 8
+        "posts": 9
       }
     ],
     "daily": [
@@ -322,7 +322,7 @@
       },
       {
         "d": "2026-11-21",
-        "views": 1234,
+        "views": 1237,
         "likes": 12,
         "reposts": 3,
         "humans": 1,
@@ -346,7 +346,7 @@
       },
       {
         "d": "2026-11-24",
-        "views": 96,
+        "views": 97,
         "likes": 5,
         "reposts": 3,
         "humans": 0,
@@ -354,7 +354,7 @@
       },
       {
         "d": "2026-11-25",
-        "views": 249,
+        "views": 252,
         "likes": 5,
         "reposts": 3,
         "humans": 1,
@@ -362,7 +362,7 @@
       },
       {
         "d": "2026-11-26",
-        "views": 662,
+        "views": 665,
         "likes": 10,
         "reposts": 3,
         "humans": 5,
@@ -370,37 +370,130 @@
       },
       {
         "d": "2026-11-27",
-        "views": 292,
-        "likes": 5,
+        "views": 295,
+        "likes": 6,
         "reposts": 3,
         "humans": 0,
         "posts": 1
       },
       {
         "d": "2026-11-28",
-        "views": 49,
-        "likes": 9,
+        "views": 382,
+        "likes": 14,
         "reposts": 4,
         "humans": 2,
         "posts": 1
       },
       {
         "d": "2026-11-29",
-        "views": 0,
-        "likes": 0,
-        "reposts": 0,
+        "views": 40,
+        "likes": 4,
+        "reposts": 3,
         "humans": 0,
-        "posts": 0
+        "posts": 1
       }
     ],
     "posts": [
+      {
+        "date": "2026-11-29",
+        "item": "1431-npcs",
+        "formato": 5,
+        "assunto": "As vozes dos NPCs: depois da reescrita da história na 0.7 nenhuma fala de NPC tinha voz (92 com áudio de texto antigo, 110 sem áudio e as 37 do botão Falar nunca gravadas); na 0.8, 328 falas foram gravadas com o texto atual, na voz de cada NPC, sem reaproveitar gravação de texto antigo",
+        "views": 40,
+        "likes": 4,
+        "reposts": 3,
+        "replies": 0,
+        "humans": 0,
+        "networks": {
+          "bluesky": {
+            "views": null,
+            "likes": 4,
+            "reposts": 3,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://bsky.app/profile/dawnbringergame.bsky.social/post/3n3hcvsjkrm2b"
+          },
+          "mastodon": {
+            "views": null,
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://mastodon.gamedev.place/@dawnbringergame/117699949013700602"
+          },
+          "instagram": {
+            "views": 2,
+            "likes": 0,
+            "reposts": null,
+            "replies": 0,
+            "humans": null,
+            "link": "https://www.instagram.com/reel/DgU7oBSseay/"
+          },
+          "tiktok": {
+            "views": null,
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": "https://www.tiktok.com/@dawnbringer_game/video/7713584080637398290"
+          },
+          "facebook": {
+            "views": 0,
+            "likes": 0,
+            "reposts": null,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://www.facebook.com/1362473893625258/videos/2341024736470407"
+          },
+          "youtube": {
+            "views": 37,
+            "likes": 0,
+            "reposts": null,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://youtube.com/shorts/9fyHigf1N7c"
+          },
+          "discord": {
+            "views": null,
+            "likes": 0,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": null
+          },
+          "praisetc": {
+            "views": null,
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://bsky.app/profile/praisetc.bsky.social/post/3n3hczgre222i"
+          },
+          "x": {
+            "views": null,
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": "https://x.com/dawnbringergame/status/2127031911214362731"
+          },
+          "threads": {
+            "views": 1,
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://www.threads.com/@dawnbringergame/post/DgU-IXhG8ne"
+          }
+        }
+      },
       {
         "date": "2026-11-28",
         "item": "1281-mapa",
         "formato": 5,
         "assunto": "O mapa: os quatro efeitos do mapa de exploração (poeira, faísca, moeda e carta) ainda eram tiras de pixel art; na 0.8 foram redesenhados em SVG, e das 16 correções tiradas das críticas de um júri cego só 7 passaram na votação",
-        "views": 49,
-        "likes": 9,
+        "views": 382,
+        "likes": 14,
         "reposts": 4,
         "replies": 2,
         "humans": 2,
@@ -415,14 +508,14 @@
           },
           "mastodon": {
             "views": null,
-            "likes": 3,
+            "likes": 6,
             "reposts": 1,
             "replies": 1,
             "humans": 1,
             "link": "https://mastodon.gamedev.place/@dawnbringergame/117694297097754035"
           },
           "threads": {
-            "views": 9,
+            "views": 15,
             "likes": 0,
             "reposts": 0,
             "replies": 0,
@@ -430,7 +523,7 @@
             "link": "https://www.threads.com/@dawnbringergame/post/DgSXG_FEcDT"
           },
           "instagram": {
-            "views": 0,
+            "views": 112,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -454,8 +547,8 @@
             "link": "https://www.facebook.com/1362473893625258/videos/2496889551131126"
           },
           "youtube": {
-            "views": 40,
-            "likes": 0,
+            "views": 255,
+            "likes": 2,
             "reposts": null,
             "replies": 0,
             "humans": 0,
@@ -492,8 +585,8 @@
         "item": "1263-armadura",
         "formato": 5,
         "assunto": "A armadura: a armadura do herói funcionava como Shield e absorvia dano até acabar; na 0.8 ela é Def e corta cada golpe, e a regra mudou só para o herói porque 9 inimigos e chefes usam os mesmos itens",
-        "views": 292,
-        "likes": 5,
+        "views": 295,
+        "likes": 6,
         "reposts": 3,
         "replies": 0,
         "humans": 0,
@@ -508,7 +601,7 @@
           },
           "mastodon": {
             "views": null,
-            "likes": 0,
+            "likes": 1,
             "reposts": 0,
             "replies": 0,
             "humans": 0,
@@ -547,7 +640,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/1890324308640768"
           },
           "youtube": {
-            "views": 153,
+            "views": 156,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -585,7 +678,7 @@
         "item": "1397-arvore",
         "formato": 5,
         "assunto": "A árvore de skills: 26 nós só somavam atributo e comprar um não mudava nada visível na luta; a 0.8 trocou por 8 skills ativas com recarga e 18 nós que mudam uma regra, e um teste barra nó só de atributo",
-        "views": 662,
+        "views": 665,
         "likes": 10,
         "reposts": 3,
         "replies": 5,
@@ -608,7 +701,7 @@
             "link": "https://mastodon.gamedev.place/@dawnbringergame/117682957308375456"
           },
           "threads": {
-            "views": 17,
+            "views": 19,
             "likes": 0,
             "reposts": 0,
             "replies": 2,
@@ -640,7 +733,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/2553276948494031"
           },
           "youtube": {
-            "views": 493,
+            "views": 494,
             "likes": 2,
             "reposts": null,
             "replies": 0,
@@ -678,7 +771,7 @@
         "item": "1389-pecas",
         "formato": 5,
         "assunto": "Peças de arte: no tamanho de jogo, vários desenhos novos de inimigos e equipamentos sumiam no fundo escuro; a 0.8 redesenhou 32, e cada redesenho só entrou vencendo o antigo num voto cego",
-        "views": 249,
+        "views": 252,
         "likes": 5,
         "reposts": 3,
         "replies": 1,
@@ -701,7 +794,7 @@
             "link": "https://mastodon.gamedev.place/@dawnbringergame/117677342289026343"
           },
           "threads": {
-            "views": 8,
+            "views": 9,
             "likes": 0,
             "reposts": 0,
             "replies": 0,
@@ -733,7 +826,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/1129227076621869"
           },
           "youtube": {
-            "views": 154,
+            "views": 156,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -771,7 +864,7 @@
         "item": "1444-casa",
         "formato": 5,
         "assunto": "A Casa: a tela antes de cada run tinha 109 palavras em inglês; a 0.8 deixou 55 e trocou as listas de nomes de itens por um pote de vidro com uma conta por item",
-        "views": 96,
+        "views": 97,
         "likes": 5,
         "reposts": 3,
         "replies": 0,
@@ -818,7 +911,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/1661122268836037"
           },
           "youtube": {
-            "views": 75,
+            "views": 76,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -1034,7 +1127,7 @@
         "item": "1387-tonico",
         "formato": 5,
         "assunto": "Semana 1: em vez de construir um restaurante de cura, a 0.8 baixou os inimigos da semana 1 para 90% e deu um Tônico de Sangue no começo de toda run",
-        "views": 1234,
+        "views": 1237,
         "likes": 12,
         "reposts": 3,
         "replies": 1,
@@ -1073,7 +1166,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/2250745895785147"
           },
           "youtube": {
-            "views": 1104,
+            "views": 1107,
             "likes": 2,
             "reposts": null,
             "replies": 0,
@@ -2173,20 +2266,20 @@
       }
     ],
     "format5": {
-      "posts": 8,
-      "views": 4561,
-      "medianViews": 154,
+      "posts": 9,
+      "views": 4947,
+      "medianViews": 255,
       "humans": 9
     }
   },
   "pulse": {
     "totals": {
-      "humanPageviews": 22,
+      "humanPageviews": 28,
       "humanClicks": 11,
       "humanGo": 1,
-      "botEvents": 5,
-      "last7dHuman": 34,
-      "last30dHuman": 34
+      "botEvents": 7,
+      "last7dHuman": 40,
+      "last30dHuman": 40
     },
     "daily": [
       {
@@ -2394,10 +2487,10 @@
       },
       {
         "d": "2026-11-29",
-        "pageviews": 2,
+        "pageviews": 8,
         "clicks": 1,
         "go": 1,
-        "bots": 3
+        "bots": 5
       }
     ],
     "topTargets": [
@@ -2440,11 +2533,15 @@
     "topReferrers": [
       {
         "ref": "direct",
-        "n": 24
+        "n": 27
       },
       {
         "ref": "com.reddit.frontpage",
         "n": 6
+      },
+      {
+        "ref": "m.facebook.com",
+        "n": 3
       },
       {
         "ref": "reddit.com",
@@ -2460,6 +2557,21 @@
       }
     ],
     "topSources": [
+      {
+        "source": "threads",
+        "campaign": "",
+        "n": 2
+      },
+      {
+        "source": "youtube",
+        "campaign": "",
+        "n": 2
+      },
+      {
+        "source": "facebook",
+        "campaign": "",
+        "n": 1
+      },
       {
         "source": "mastodon",
         "campaign": "",
@@ -2499,6 +2611,21 @@
         "n": 1
       },
       {
+        "country": "BR",
+        "region": "Rio de Janeiro",
+        "n": 1
+      },
+      {
+        "country": "BR",
+        "region": "Santa Catarina",
+        "n": 1
+      },
+      {
+        "country": "CN",
+        "region": "Hunan",
+        "n": 1
+      },
+      {
         "country": "DE",
         "region": "Saxony",
         "n": 1
@@ -2506,6 +2633,21 @@
       {
         "country": "FR",
         "region": "Hauts-de-France",
+        "n": 1
+      },
+      {
+        "country": "SE",
+        "region": "Norrbotten",
+        "n": 1
+      },
+      {
+        "country": "US",
+        "region": "Oregon",
+        "n": 1
+      },
+      {
+        "country": "US",
+        "region": "Tennessee",
         "n": 1
       },
       {
@@ -2522,14 +2664,14 @@
     "topPages": [
       {
         "page": "/",
-        "n": 15
-      },
-      {
-        "page": "/download/",
-        "n": 3
+        "n": 16
       },
       {
         "page": "/beta/",
+        "n": 8
+      },
+      {
+        "page": "/download/",
         "n": 3
       },
       {
@@ -2540,638 +2682,21 @@
     "devices": [
       {
         "device": "mobile",
-        "n": 21
+        "n": 25
       },
       {
         "device": "desktop",
-        "n": 13
+        "n": 15
       },
       {
         "device": "bot",
-        "n": 5
+        "n": 7
       }
     ],
     "langs": [
       {
         "lang": "en",
-        "n": 33
-      }
-    ],
-    "sites": [
-      {
-        "key": "dawnbringer",
-        "label": "Dawnbringer",
-        "host": "dawnbringergame.com",
-        "totals": {
-          "humanPageviews": 22,
-          "humanClicks": 11,
-          "humanGo": 1,
-          "botEvents": 5,
-          "last7dHuman": 34,
-          "last30dHuman": 34
-        },
-        "daily": [
-          {
-            "d": "2026-10-31",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-01",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-02",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-03",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-04",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-05",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-06",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-07",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-08",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-09",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-10",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-11",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-12",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-13",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-14",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-15",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-16",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-17",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-18",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-19",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-20",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-21",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-22",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-23",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-24",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-25",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-26",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-27",
-            "pageviews": 7,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-28",
-            "pageviews": 13,
-            "clicks": 10,
-            "go": 0,
-            "bots": 2
-          },
-          {
-            "d": "2026-11-29",
-            "pageviews": 2,
-            "clicks": 1,
-            "go": 1,
-            "bots": 3
-          }
-        ],
-        "topTargets": [
-          {
-            "kind": "click",
-            "target": "nav_beta",
-            "n": 3
-          },
-          {
-            "kind": "click",
-            "target": "nav_download",
-            "n": 2
-          },
-          {
-            "kind": "click",
-            "target": "play_store",
-            "n": 2
-          },
-          {
-            "kind": "click",
-            "target": "play_testing",
-            "n": 2
-          },
-          {
-            "kind": "click",
-            "target": "beta_group",
-            "n": 1
-          },
-          {
-            "kind": "click",
-            "target": "nav_presskit",
-            "n": 1
-          },
-          {
-            "kind": "go",
-            "target": "site",
-            "n": 1
-          }
-        ],
-        "topReferrers": [
-          {
-            "ref": "direct",
-            "n": 24
-          },
-          {
-            "ref": "com.reddit.frontpage",
-            "n": 6
-          },
-          {
-            "ref": "reddit.com",
-            "n": 2
-          },
-          {
-            "ref": "praisetc.com",
-            "n": 1
-          },
-          {
-            "ref": "github.com",
-            "n": 1
-          }
-        ],
-        "topSources": [
-          {
-            "source": "mastodon",
-            "campaign": "",
-            "n": 1
-          }
-        ],
-        "topWho": [],
-        "topRegions": [
-          {
-            "country": "BR",
-            "region": "Rio Grande do Sul",
-            "n": 11
-          },
-          {
-            "country": "BR",
-            "region": "São Paulo",
-            "n": 9
-          },
-          {
-            "country": "US",
-            "region": "Iowa",
-            "n": 6
-          },
-          {
-            "country": "NL",
-            "region": "North Holland",
-            "n": 2
-          },
-          {
-            "country": "BR",
-            "region": "Espírito Santo",
-            "n": 1
-          },
-          {
-            "country": "BR",
-            "region": "Rio Grande do Norte",
-            "n": 1
-          },
-          {
-            "country": "DE",
-            "region": "Saxony",
-            "n": 1
-          },
-          {
-            "country": "FR",
-            "region": "Hauts-de-France",
-            "n": 1
-          },
-          {
-            "country": "US",
-            "region": "Texas",
-            "n": 1
-          },
-          {
-            "country": "US",
-            "region": "Virginia",
-            "n": 1
-          }
-        ],
-        "topPages": [
-          {
-            "page": "/",
-            "n": 15
-          },
-          {
-            "page": "/download/",
-            "n": 3
-          },
-          {
-            "page": "/beta/",
-            "n": 3
-          },
-          {
-            "page": "/presskit/",
-            "n": 1
-          }
-        ],
-        "devices": [
-          {
-            "device": "mobile",
-            "n": 21
-          },
-          {
-            "device": "desktop",
-            "n": 13
-          },
-          {
-            "device": "bot",
-            "n": 5
-          }
-        ],
-        "langs": [
-          {
-            "lang": "en",
-            "n": 33
-          }
-        ]
-      },
-      {
-        "key": "praisetc",
-        "label": "PraiseTC",
-        "host": "praisetc.com",
-        "totals": {
-          "humanPageviews": 0,
-          "humanClicks": 0,
-          "humanGo": 0,
-          "botEvents": 0,
-          "last7dHuman": 0,
-          "last30dHuman": 0
-        },
-        "daily": [
-          {
-            "d": "2026-10-31",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-01",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-02",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-03",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-04",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-05",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-06",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-07",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-08",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-09",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-10",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-11",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-12",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-13",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-14",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-15",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-16",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-17",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-18",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-19",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-20",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-21",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-22",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-23",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-24",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-25",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-26",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-27",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-28",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
-          {
-            "d": "2026-11-29",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          }
-        ],
-        "topTargets": [],
-        "topReferrers": [],
-        "topSources": [],
-        "topWho": [],
-        "topRegions": [],
-        "topPages": [],
-        "devices": [],
-        "langs": []
+        "n": 39
       }
     ]
   },
@@ -3335,9 +2860,9 @@
         "totalInstalls": 6,
         "totalUninstalls": 5,
         "latestActive": 7,
-        "latestDate": "2026-11-24"
+        "latestDate": "2026-11-25"
       },
-      "installsNote": "2 CSVs lidos (última data: 2026-11-24)"
+      "installsNote": "2 CSVs lidos (última data: 2026-11-25)"
     }
   },
   "game": {
