@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28 14:15:02",
+  "generatedAt": "2026-11-29 07:31:21",
   "sources": {
     "social": {
       "ok": true,
@@ -136,13 +136,13 @@
         "network": "bluesky",
         "account": "@dawnbringergame.bsky.social",
         "followers": 11,
-        "posts": 14
+        "posts": 16
       },
       {
         "network": "mastodon",
         "account": "@dawnbringergame (mastodon.gamedev.place)",
         "followers": 0,
-        "posts": 12
+        "posts": 13
       },
       {
         "network": "praisetc",
@@ -152,14 +152,6 @@
       }
     ],
     "daily": [
-      {
-        "d": "2026-10-30",
-        "views": 0,
-        "likes": 0,
-        "reposts": 0,
-        "humans": 0,
-        "posts": 0
-      },
       {
         "d": "2026-10-31",
         "views": 0,
@@ -391,6 +383,14 @@
         "reposts": 4,
         "humans": 2,
         "posts": 1
+      },
+      {
+        "d": "2026-11-29",
+        "views": 0,
+        "likes": 0,
+        "reposts": 0,
+        "humans": 0,
+        "posts": 0
       }
     ],
     "posts": [
@@ -2032,6 +2032,36 @@
         "link": "https://mastodon.gamedev.place/@PowerSpikeStudio/117693779050117715"
       },
       {
+        "date": "2026-11-28",
+        "network": "bluesky",
+        "type": "reply",
+        "author": "@democracyvibe.bsky.social",
+        "system": "efeitos do mapa (svg)",
+        "tone": "positivo",
+        "summary": "Acha o SVG uma boa escolha para os efeitos do mapa: nítido em qualquer tela e ainda com textura nas poeiras e faíscas.",
+        "link": "https://bsky.app/profile/democracyvibe.bsky.social/post/3n3et25ianv2i"
+      },
+      {
+        "date": "2026-11-28",
+        "network": "mastodon",
+        "type": "reply",
+        "author": "@somestudiojp",
+        "system": "efeitos do mapa (svg)",
+        "tone": "positivo",
+        "summary": "Achou que a segunda passada valeu: os efeitos novos ficam mais limpos sobre os tiles do mapa.",
+        "link": "https://mastodon.gamedev.place/@somestudiojp/117694339841305854"
+      },
+      {
+        "date": "2026-11-28",
+        "network": "bluesky",
+        "type": "reply",
+        "author": "@k-tabb.bsky.social",
+        "system": "árvore de nós (regra de teste)",
+        "tone": "positivo",
+        "summary": "Gostou do teste que exige efeito na luta em todo nó da árvore, como um mecanismo concreto para manter os princípios de design.",
+        "link": "https://bsky.app/profile/k-tabb.bsky.social/post/3n3ew6yz43d2e"
+      },
+      {
         "date": "2026-11-27",
         "network": "mastodon",
         "type": "reply",
@@ -2151,21 +2181,14 @@
   },
   "pulse": {
     "totals": {
-      "humanPageviews": 15,
-      "humanClicks": 3,
-      "humanGo": 0,
-      "botEvents": 2,
-      "last7dHuman": 18,
-      "last30dHuman": 18
+      "humanPageviews": 22,
+      "humanClicks": 11,
+      "humanGo": 1,
+      "botEvents": 5,
+      "last7dHuman": 34,
+      "last30dHuman": 34
     },
     "daily": [
-      {
-        "d": "2026-10-30",
-        "pageviews": 0,
-        "clicks": 0,
-        "go": 0,
-        "bots": 0
-      },
       {
         "d": "2026-10-31",
         "pageviews": 0,
@@ -2364,13 +2387,25 @@
       },
       {
         "d": "2026-11-28",
-        "pageviews": 8,
-        "clicks": 3,
+        "pageviews": 13,
+        "clicks": 10,
         "go": 0,
         "bots": 2
+      },
+      {
+        "d": "2026-11-29",
+        "pageviews": 2,
+        "clicks": 1,
+        "go": 1,
+        "bots": 3
       }
     ],
     "topTargets": [
+      {
+        "kind": "click",
+        "target": "nav_beta",
+        "n": 3
+      },
       {
         "kind": "click",
         "target": "nav_download",
@@ -2378,18 +2413,42 @@
       },
       {
         "kind": "click",
-        "target": "nav_beta",
+        "target": "play_store",
+        "n": 2
+      },
+      {
+        "kind": "click",
+        "target": "play_testing",
+        "n": 2
+      },
+      {
+        "kind": "click",
+        "target": "beta_group",
+        "n": 1
+      },
+      {
+        "kind": "click",
+        "target": "nav_presskit",
+        "n": 1
+      },
+      {
+        "kind": "go",
+        "target": "site",
         "n": 1
       }
     ],
     "topReferrers": [
       {
         "ref": "direct",
-        "n": 15
+        "n": 24
+      },
+      {
+        "ref": "com.reddit.frontpage",
+        "n": 6
       },
       {
         "ref": "reddit.com",
-        "n": 1
+        "n": 2
       },
       {
         "ref": "praisetc.com",
@@ -2400,18 +2459,29 @@
         "n": 1
       }
     ],
-    "topSources": [],
+    "topSources": [
+      {
+        "source": "mastodon",
+        "campaign": "",
+        "n": 1
+      }
+    ],
     "topWho": [],
     "topRegions": [
       {
-        "country": "US",
-        "region": "Iowa",
-        "n": 6
+        "country": "BR",
+        "region": "Rio Grande do Sul",
+        "n": 11
       },
       {
         "country": "BR",
         "region": "São Paulo",
-        "n": 5
+        "n": 9
+      },
+      {
+        "country": "US",
+        "region": "Iowa",
+        "n": 6
       },
       {
         "country": "NL",
@@ -2434,6 +2504,11 @@
         "n": 1
       },
       {
+        "country": "FR",
+        "region": "Hauts-de-France",
+        "n": 1
+      },
+      {
         "country": "US",
         "region": "Texas",
         "n": 1
@@ -2447,7 +2522,7 @@
     "topPages": [
       {
         "page": "/",
-        "n": 11
+        "n": 15
       },
       {
         "page": "/download/",
@@ -2455,27 +2530,648 @@
       },
       {
         "page": "/beta/",
+        "n": 3
+      },
+      {
+        "page": "/presskit/",
         "n": 1
       }
     ],
     "devices": [
       {
-        "device": "desktop",
-        "n": 11
+        "device": "mobile",
+        "n": 21
       },
       {
-        "device": "mobile",
-        "n": 7
+        "device": "desktop",
+        "n": 13
       },
       {
         "device": "bot",
-        "n": 2
+        "n": 5
       }
     ],
     "langs": [
       {
         "lang": "en",
-        "n": 18
+        "n": 33
+      }
+    ],
+    "sites": [
+      {
+        "key": "dawnbringer",
+        "label": "Dawnbringer",
+        "host": "dawnbringergame.com",
+        "totals": {
+          "humanPageviews": 22,
+          "humanClicks": 11,
+          "humanGo": 1,
+          "botEvents": 5,
+          "last7dHuman": 34,
+          "last30dHuman": 34
+        },
+        "daily": [
+          {
+            "d": "2026-10-31",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-01",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-02",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-03",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-04",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-05",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-06",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-07",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-08",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-09",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-10",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-11",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-12",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-13",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-14",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-15",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-16",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-17",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-18",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-19",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-20",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-21",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-22",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-23",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-24",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-25",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-26",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-27",
+            "pageviews": 7,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-28",
+            "pageviews": 13,
+            "clicks": 10,
+            "go": 0,
+            "bots": 2
+          },
+          {
+            "d": "2026-11-29",
+            "pageviews": 2,
+            "clicks": 1,
+            "go": 1,
+            "bots": 3
+          }
+        ],
+        "topTargets": [
+          {
+            "kind": "click",
+            "target": "nav_beta",
+            "n": 3
+          },
+          {
+            "kind": "click",
+            "target": "nav_download",
+            "n": 2
+          },
+          {
+            "kind": "click",
+            "target": "play_store",
+            "n": 2
+          },
+          {
+            "kind": "click",
+            "target": "play_testing",
+            "n": 2
+          },
+          {
+            "kind": "click",
+            "target": "beta_group",
+            "n": 1
+          },
+          {
+            "kind": "click",
+            "target": "nav_presskit",
+            "n": 1
+          },
+          {
+            "kind": "go",
+            "target": "site",
+            "n": 1
+          }
+        ],
+        "topReferrers": [
+          {
+            "ref": "direct",
+            "n": 24
+          },
+          {
+            "ref": "com.reddit.frontpage",
+            "n": 6
+          },
+          {
+            "ref": "reddit.com",
+            "n": 2
+          },
+          {
+            "ref": "praisetc.com",
+            "n": 1
+          },
+          {
+            "ref": "github.com",
+            "n": 1
+          }
+        ],
+        "topSources": [
+          {
+            "source": "mastodon",
+            "campaign": "",
+            "n": 1
+          }
+        ],
+        "topWho": [],
+        "topRegions": [
+          {
+            "country": "BR",
+            "region": "Rio Grande do Sul",
+            "n": 11
+          },
+          {
+            "country": "BR",
+            "region": "São Paulo",
+            "n": 9
+          },
+          {
+            "country": "US",
+            "region": "Iowa",
+            "n": 6
+          },
+          {
+            "country": "NL",
+            "region": "North Holland",
+            "n": 2
+          },
+          {
+            "country": "BR",
+            "region": "Espírito Santo",
+            "n": 1
+          },
+          {
+            "country": "BR",
+            "region": "Rio Grande do Norte",
+            "n": 1
+          },
+          {
+            "country": "DE",
+            "region": "Saxony",
+            "n": 1
+          },
+          {
+            "country": "FR",
+            "region": "Hauts-de-France",
+            "n": 1
+          },
+          {
+            "country": "US",
+            "region": "Texas",
+            "n": 1
+          },
+          {
+            "country": "US",
+            "region": "Virginia",
+            "n": 1
+          }
+        ],
+        "topPages": [
+          {
+            "page": "/",
+            "n": 15
+          },
+          {
+            "page": "/download/",
+            "n": 3
+          },
+          {
+            "page": "/beta/",
+            "n": 3
+          },
+          {
+            "page": "/presskit/",
+            "n": 1
+          }
+        ],
+        "devices": [
+          {
+            "device": "mobile",
+            "n": 21
+          },
+          {
+            "device": "desktop",
+            "n": 13
+          },
+          {
+            "device": "bot",
+            "n": 5
+          }
+        ],
+        "langs": [
+          {
+            "lang": "en",
+            "n": 33
+          }
+        ]
+      },
+      {
+        "key": "praisetc",
+        "label": "PraiseTC",
+        "host": "praisetc.com",
+        "totals": {
+          "humanPageviews": 0,
+          "humanClicks": 0,
+          "humanGo": 0,
+          "botEvents": 0,
+          "last7dHuman": 0,
+          "last30dHuman": 0
+        },
+        "daily": [
+          {
+            "d": "2026-10-31",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-01",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-02",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-03",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-04",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-05",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-06",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-07",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-08",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-09",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-10",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-11",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-12",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-13",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-14",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-15",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-16",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-17",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-18",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-19",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-20",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-21",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-22",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-23",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-24",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-25",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-26",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-27",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-28",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-11-29",
+            "pageviews": 0,
+            "clicks": 0,
+            "go": 0,
+            "bots": 0
+          }
+        ],
+        "topTargets": [],
+        "topReferrers": [],
+        "topSources": [],
+        "topWho": [],
+        "topRegions": [],
+        "topPages": [],
+        "devices": [],
+        "langs": []
       }
     ]
   },
@@ -2585,7 +3281,7 @@
         },
         {
           "track": "internal",
-          "release": "0.2.0 (2)"
+          "release": "0.8.1 (9)"
         }
       ],
       "vitals": [],
@@ -2594,10 +3290,16 @@
       "installs": {
         "weeks": [
           {
-            "week": "2026-W47",
+            "week": "2026-W48",
             "installs": 0,
             "uninstalls": 0,
             "active": 7
+          },
+          {
+            "week": "2026-W47",
+            "installs": 0,
+            "uninstalls": 0,
+            "active": 8
           },
           {
             "week": "2026-W46",
@@ -2633,32 +3335,24 @@
         "totalInstalls": 6,
         "totalUninstalls": 5,
         "latestActive": 7,
-        "latestDate": "2026-11-21"
+        "latestDate": "2026-11-24"
       },
-      "installsNote": "2 CSVs lidos (última data: 2026-11-21)"
+      "installsNote": "2 CSVs lidos (última data: 2026-11-24)"
     }
   },
   "game": {
     "telemetry": {
       "totals": {
-        "players": 6,
-        "runs": 32,
+        "players": 7,
+        "runs": 33,
         "wins": 1,
-        "winRate": 3.1,
-        "minutes": 324,
+        "winRate": 3,
+        "minutes": 328,
         "medianMinutes": 5,
         "medianEndWeek": 1,
         "duels": 0
       },
       "daily": [
-        {
-          "d": "2026-10-30",
-          "players": 0,
-          "newPlayers": 0,
-          "runs": 0,
-          "wins": 0,
-          "minutes": 0
-        },
         {
           "d": "2026-10-31",
           "players": 0,
@@ -2890,9 +3584,24 @@
           "runs": 0,
           "wins": 0,
           "minutes": 0
+        },
+        {
+          "d": "2026-11-29",
+          "players": 1,
+          "newPlayers": 1,
+          "runs": 1,
+          "wins": 0,
+          "minutes": 4
         }
       ],
       "weeklyInstalls": [
+        {
+          "week": "2026-W48",
+          "platforms": {
+            "android": 1
+          },
+          "total": 1
+        },
         {
           "week": "2026-W47",
           "platforms": {
@@ -2919,10 +3628,10 @@
       "byPlatform": [
         {
           "platform": "android",
-          "players": 5,
-          "runs": 20,
+          "players": 6,
+          "runs": 21,
           "wins": 1,
-          "minutes": 226
+          "minutes": 230
         },
         {
           "platform": "windows",
@@ -2935,8 +3644,8 @@
       "byVersion": [
         {
           "version": "0.8.0",
-          "players": 1,
-          "runs": 3,
+          "players": 2,
+          "runs": 4,
           "wins": 0
         },
         {
@@ -2961,7 +3670,7 @@
       "outcomes": [
         {
           "outcome": "death",
-          "n": 27
+          "n": 28
         },
         {
           "outcome": "abandoned",
@@ -2985,9 +3694,9 @@
         },
         {
           "champion": "ironbound_penitent",
-          "runs": 12,
+          "runs": 13,
           "wins": 1,
-          "players": 3
+          "players": 4
         },
         {
           "champion": "ashglass_zealot",
@@ -3052,15 +3761,15 @@
           "n": 1
         },
         {
+          "enemy": "tithe_taker_t3",
+          "n": 1
+        },
+        {
           "enemy": "tithe_taker_elite",
           "n": 1
         },
         {
           "enemy": "the_hollow_king",
-          "n": 1
-        },
-        {
-          "enemy": "the_cinderglass",
           "n": 1
         }
       ],
@@ -3068,7 +3777,7 @@
         "d1": 50,
         "d3": 16.7,
         "d7": 0,
-        "base": 6
+        "base": 7
       },
       "reportRegions": [
         {
