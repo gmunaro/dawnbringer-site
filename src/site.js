@@ -1,6 +1,6 @@
 // Dawnbringer site script: sends old #beta and #download links to their pages, suggests the visitor's
-// language (never redirects), closes the language menu on an outside click or Escape, and plays the
-// gameplay clip only while it is on screen. On the duel page (duelo/) it shows the code in the link's
+// language (never redirects), closes the language menu on an outside click or Escape, plays the
+// gameplay clip only while it is on screen and opens the QR codes beside the phone links. On the duel page (duelo/) it shows the code in the link's
 // fragment and copies it.
 // tools/build.ts fills in LANGS (every locale's suggestion strings) and BASE.
 (() => {
@@ -121,6 +121,42 @@
       if (e.isIntersecting) { if (!userPaused) video.play().catch(() => {}); }
       else if (!video.paused) { auto = true; video.pause(); }
     }, { threshold: 0.4 }).observe(video);
+  }
+
+  // QR buttons beside links that open on a phone (tools/qr.ts; site.css shows them only with a mouse
+  // or trackpad). Hovering shows the QR through CSS, keyboard focus shows it ("peek"), and a click pins
+  // it open until a second click, Escape or a click outside. A QR that would leave the window opens on
+  // the button's left.
+  const qrs = [...document.querySelectorAll(".qr")];
+  if (qrs.length) {
+    const pin = (q, on) => {
+      q.classList.toggle("pin", on);
+      q.querySelector(".qr-btn").setAttribute("aria-expanded", String(on));
+    };
+    // Closes q; "shut" keeps it closed while the pointer is still on it.
+    const close = (q) => { pin(q, false); q.classList.remove("peek"); if (q.matches(":hover")) q.classList.add("shut"); };
+    const place = (q) => {
+      const room = document.documentElement.clientWidth - q.getBoundingClientRect().right;
+      q.classList.toggle("qr-flip", room < q.querySelector(".qr-pop").offsetWidth + 24);
+    };
+    for (const q of qrs) {
+      const btn = q.querySelector(".qr-btn");
+      q.addEventListener("mouseenter", () => place(q));
+      q.addEventListener("mouseleave", () => q.classList.remove("shut"));
+      btn.addEventListener("focus", () => { place(q); if (btn.matches(":focus-visible")) q.classList.add("peek"); });
+      btn.addEventListener("blur", () => q.classList.remove("peek"));
+      btn.addEventListener("click", () => {
+        if (q.classList.contains("pin")) { close(q); return; }
+        for (const o of qrs) if (o !== q) close(o);
+        q.classList.remove("shut");
+        pin(q, true);
+        place(q);
+      });
+    }
+    document.addEventListener("click", (e) => { for (const q of qrs) if (!q.contains(e.target) && q.classList.contains("pin")) close(q); });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") for (const q of qrs) if (q.matches(".pin, .peek, :hover")) close(q);
+    });
   }
 
   // Cookieless, IP-free aggregate visit and link-click counter (HTTPS only, never reads URL hash).

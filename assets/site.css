@@ -208,6 +208,42 @@ button.btn { background: none; cursor: pointer; font-family: var(--pixel); }
 button.btn:hover, button.btn:focus-visible { border-image-source: url(ui/button_hover.png); color: var(--glow); }
 button.btn:active { border-image-source: url(ui/button_pressed.png); }
 
+/* QR buttons beside links that open on a phone (tools/qr.ts, site.js). Only with a mouse or trackpad,
+   never on a touch screen. The QR grows out of the button in a tooltip frame; with reduced motion it
+   just appears. */
+.qr { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .qr { display: inline-block; position: relative; vertical-align: middle; margin-left: 8px; }
+}
+.qr-btn {
+  display: grid; place-items: center; width: 44px; height: 44px; padding: 0; cursor: pointer; color: var(--parchment); background: none;
+  border: 8px solid transparent; border-image: url(ui/button_normal.png) 4 fill / 8px stretch; image-rendering: pixelated;
+}
+.qr-btn:hover, .qr-btn:focus-visible, .qr.pin .qr-btn, .qr.peek .qr-btn { border-image-source: url(ui/button_hover.png); color: var(--glow); }
+.qr-btn:active { border-image-source: url(ui/button_pressed.png); }
+.qr-icon { display: block; width: 20px; height: 20px; }
+/* Beside a link inside a sentence, a smaller button that keeps the line height. */
+p:not(.qr-row) > .qr { margin: -8px 0 -8px 6px; }
+p:not(.qr-row) > .qr .qr-btn { width: 34px; height: 34px; border-width: 6px; border-image-width: 6px; }
+p:not(.qr-row) > .qr .qr-icon { width: 16px; height: 16px; }
+.qr-pop {
+  position: absolute; z-index: 12; left: calc(100% + 8px); top: 50%;
+  display: flex; flex-direction: column; align-items: center; gap: 8px; width: min-content; padding: 6px 6px 4px;
+  border: 8px solid transparent; border-image: url(ui/tooltip.png) 4 fill / 8px stretch; image-rendering: pixelated;
+  filter: drop-shadow(0 8px 16px rgb(11 7 16 / 0.8));
+  transform-origin: 0 50%; transform: translateY(-50%) scale(0.2); opacity: 0; visibility: hidden;
+  transition: transform 0.16s ease-out, opacity 0.12s ease-out, visibility 0s linear 0.16s;
+}
+.qr-flip .qr-pop { left: auto; right: calc(100% + 8px); transform-origin: 100% 50%; }
+.qr:not(.shut):hover .qr-pop, .qr.peek .qr-pop, .qr.pin .qr-pop {
+  transform: translateY(-50%) scale(1); opacity: 1; visibility: visible; transition-delay: 0s;
+}
+.qr-code { display: block; }
+.qr-cap { color: var(--bone); font-size: 16px; line-height: 1.3; text-align: center; }
+.stores li { display: flex; align-items: center; }
+.qr-row .btn { vertical-align: middle; }
+@media (prefers-reduced-motion: reduce) { .qr-pop { transition: none; } }
+
 /* Press kit and plain text pages. */
 .press h1 { margin-top: 0; }
 .facts { width: 100%; border-collapse: separate; border-spacing: 0; }

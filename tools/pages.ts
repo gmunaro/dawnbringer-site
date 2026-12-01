@@ -2,6 +2,20 @@
 // escaped with esc(); every link starts with BASE so the site also works under a sub-path.
 import { BASE, BETA, CONTACT, LOCALES, SHOTS, SITE, SOCIALS, STUDIO, WHY, type Locale, type PixelFont } from "./config.ts";
 import type en from "../src/locales/en.json";
+import { qrSvg, qrUrl } from "./qr.ts";
+
+/** A small QR glyph (three finder squares and a few modules) for the QR button. */
+const QR_ICON = `<svg class="qr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path fill="currentColor" fill-rule="evenodd" d="M3 3h8v8H3zm2 2v4h4V5zm1 1h2v2H6zm7-3h8v8h-8zm2 2v4h4V5zm1 1h2v2h-2zM3 13h8v8H3zm2 2v4h4v-4zm1 1h2v2H6zm7-3h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-6 2h2v2h-2zm4 0h2v2h-2zm2 2h2v2h-2zm-4 0h2v2h-2z"/></svg>`;
+
+/**
+ * The QR button placed after a link that leads to a phone (desktop only, src/site.css): hovering,
+ * focusing or clicking it grows it into the link's QR, tagged for the Pulse counter (tools/qr.ts).
+ * `label` is the link's text, for the button's accessible name.
+ */
+function qrButton(t: Strings, href: string, label: string): string {
+  return `<span class="qr"><button type="button" class="qr-btn" aria-expanded="false" aria-label="${esc(`${t.qr.show}: ${label}`)}">${QR_ICON}</button>`
+    + `<span class="qr-pop">${qrSvg(qrUrl(href, SITE))}<span class="qr-cap">${esc(t.qr.scan)}</span></span></span>`;
+}
 
 /** The shape of a locale file (en.json is the reference; tools/check.ts checks the others). */
 export type Strings = typeof en;
@@ -179,7 +193,7 @@ function betaSection(t: Strings, beta: NonNullable<typeof BETA>): string {
   const mail = `<a href="mailto:${CONTACT}">${CONTACT}</a>`;
   const step = (n: number, title: string, text: string, shots: Shot[], link?: { label: string; url: string }, extra = "") =>
     `<li class="panel beta-step"><h2><span class="beta-n">${n}</span> ${esc(title)}</h2><p>${esc(text)}</p>`
-    + (link ? `<p><a class="btn" href="${esc(link.url)}" rel="noopener">${esc(link.label)}</a></p>` : "")
+    + (link ? `<p class="qr-row"><a class="btn" href="${esc(link.url)}" rel="noopener">${esc(link.label)}</a>${qrButton(t, link.url, link.label)}</p>` : "")
     + extra
     + `<div class="beta-shots">${shots.map(shot).join("")}</div></li>`;
   return `<section id="beta" class="wrap" aria-labelledby="beta-title">
@@ -205,7 +219,7 @@ ${step(4, b.step4Title, b.step4, [{ file: "beta-test-card.png", w: 1080, h: 1408
 <div class="panel beta-demo">
 <h2>${esc(b.demoTitle)}</h2>
 <p>${esc(b.demoText)}</p>
-<p><a class="btn" href="${esc(beta.demoTest)}" rel="noopener">${esc(b.demoTestLink)}</a> <a class="btn" href="${esc(beta.demoInstall)}" rel="noopener">${esc(b.demoInstallLink)}</a></p>
+<p class="qr-row"><a class="btn" href="${esc(beta.demoTest)}" rel="noopener">${esc(b.demoTestLink)}</a>${qrButton(t, beta.demoTest, b.demoTestLink)} <a class="btn" href="${esc(beta.demoInstall)}" rel="noopener">${esc(b.demoInstallLink)}</a>${qrButton(t, beta.demoInstall, b.demoInstallLink)}</p>
 </div>
 <p>${esc(b.note)}</p>
 <div class="beta-help">
@@ -224,7 +238,8 @@ function demoSection(c: Ctx, demo: Demo): string {
     const f = demo.files[os];
     return `<li class="card"><h3>${esc(name)}</h3>${notes.map((n) => `<p>${esc(n)}</p>`).join("")}<a class="btn" href="${esc(f.url)}" download>${esc(t.demo.download.replace("{size}", c.mb(f.bytes)))}<small>${type}</small></a></li>`;
   };
-  const androidLink = BETA ? ` <a href="${BASE + pathOf(c.loc, "beta/")}">${esc(t.demo.androidLink)}</a>` : "";
+  const betaHref = BASE + pathOf(c.loc, "beta/");
+  const androidLink = BETA ? ` <a href="${betaHref}">${esc(t.demo.androidLink)}</a>${qrButton(t, betaHref, t.demo.androidLink)}` : "";
   return `<section id="download" class="wrap" aria-labelledby="demo-title">
 <h1 id="demo-title">${esc(t.demo.title)}</h1>
 <p class="lead">${esc(t.demo.intro)} ${esc(t.demo.version.replace("{version}", demo.version))}</p>
@@ -273,7 +288,7 @@ export function homePage(c: Ctx): Page {
   }).join("\n");
   const buttons = [
     c.demo ? `<li id="download"><a class="btn store" href="${BASE + pathOf(loc, "download/")}">${esc(t.hero.demo)}<small>${esc(t.hero.demoSub)}</small></a></li>` : "",
-    BETA ? `<li id="beta"><a class="btn store" href="${BASE + pathOf(loc, "beta/")}">${esc(t.hero.play)}<small>${esc(t.hero.playSub)}</small></a></li>` : "",
+    BETA ? `<li id="beta"><a class="btn store" href="${BASE + pathOf(loc, "beta/")}">${esc(t.hero.play)}<small>${esc(t.hero.playSub)}</small></a>${qrButton(t, BASE + pathOf(loc, "beta/"), t.hero.play)}</li>` : "",
   ].join("");
   const main = `<section class="hero">
 <picture class="hero-art">

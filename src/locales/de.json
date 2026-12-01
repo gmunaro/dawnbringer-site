@@ -297,5 +297,9 @@
     "title": "Presse und Community",
     "press": "Logos, Key-Art, 1920x1080-Screenshots und Faktenblatt für Berichte und Videos.",
     "follow": "Dawnbringer folgen"
+  },
+  "qr": {
+    "show": "QR-Code anzeigen",
+    "scan": "Mit dem Handy scannen"
   }
 }
