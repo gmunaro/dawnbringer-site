@@ -297,5 +297,9 @@
     "title": "Imprensa e comunidade",
     "press": "Logos, arte principal, capturas em 1920x1080 e ficha técnica para matérias e vídeos.",
     "follow": "Siga o Dawnbringer"
+  },
+  "qr": {
+    "show": "Mostrar código QR",
+    "scan": "Escaneie com o celular"
   }
 }

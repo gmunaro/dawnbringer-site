@@ -297,5 +297,9 @@
     "title": "Press and community",
     "press": "Logos, key art, 1920x1080 screenshots, and fact sheet for coverage and videos.",
     "follow": "Follow Dawnbringer"
+  },
+  "qr": {
+    "show": "Show QR code",
+    "scan": "Scan with your phone"
   }
 }

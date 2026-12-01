@@ -297,5 +297,9 @@
     "title": "Stampa e comunità",
     "press": "Loghi, key art, screenshot 1920x1080 e scheda tecnica per articoli e video.",
     "follow": "Segui Dawnbringer"
+  },
+  "qr": {
+    "show": "Mostra il codice QR",
+    "scan": "Inquadralo con il telefono"
   }
 }

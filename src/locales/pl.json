@@ -297,5 +297,9 @@
     "title": "Prasa i społeczność",
     "press": "Logo, główna grafika, zrzuty ekranu 1920x1080 i karta faktów do artykułów oraz filmów.",
     "follow": "Śledź Dawnbringer"
+  },
+  "qr": {
+    "show": "Pokaż kod QR",
+    "scan": "Zeskanuj telefonem"
   }
 }

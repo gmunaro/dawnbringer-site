@@ -297,5 +297,9 @@
     "title": "Basın ve topluluk",
     "press": "Yazılar ve videolar için logolar, ana görsel, 1920x1080 ekran görüntüleri ve bilgi kartı.",
     "follow": "Dawnbringer'ı takip et"
+  },
+  "qr": {
+    "show": "QR kodunu göster",
+    "scan": "Telefonunla tara"
   }
 }
