@@ -22,7 +22,7 @@ export const SOCIALS: { name: string; url: string }[] = [
 ];
 
 /** The studio behind the game, linked in the footer ("Made by"). */
-export const STUDIO = { name: "PraiseTC", url: "https://github.com/praisetcdev" };
+export const STUDIO = { name: "PraiseTC", url: "https://praisetc.com/" };
 
 /** Which pixel font sets the headings: Kenney Pixel (Latin and Cyrillic) or a Fusion Pixel variant. */
 export type PixelFont = "latin" | "ja" | "ko" | "zh_hans" | "zh_tw";

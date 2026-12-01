@@ -254,7 +254,7 @@ make this check.
 ## Update check
 
 On the title screen, the game downloads the file latest.json from this website
-(gmunaro.github.io/dawnbringer-site) to see whether a newer version exists. It asks once a day at
+(dawnbringergame.com) to see whether a newer version exists. It asks once a day at
 most and keeps the answer on your device. The request has no id, no cookie and nothing about you.
 Like any web request, it shows your IP address to the server that hosts this website (GitHub
 Pages, GitHub, Inc.).
@@ -550,7 +550,7 @@ versões do jogo não fazem essa verificação.
 
 ## Verificação de atualização
 
-Na tela de título, o jogo baixa o arquivo latest.json deste site (gmunaro.github.io/dawnbringer-site)
+Na tela de título, o jogo baixa o arquivo latest.json deste site (dawnbringergame.com)
 para ver se existe uma versão mais nova. Ele pergunta no máximo uma vez por dia e guarda a resposta
 no seu aparelho. O pedido não leva id, cookie nem nada sobre você. Como em qualquer pedido web, ele
 mostra o seu endereço IP ao servidor que hospeda este site (GitHub Pages, GitHub, Inc.).
