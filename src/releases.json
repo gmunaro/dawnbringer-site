@@ -72,17 +72,17 @@
         "market": "market://details?id=com.gmunaro.dawnbringer"
       },
       "windows-demo": {
-        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "url": "https://dawnbringergame.com/#download",
         "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.7.2/DawnbringerDemo-0.7.2-windows.exe",
         "bytes": 234661608
       },
       "macos-demo": {
-        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "url": "https://dawnbringergame.com/#download",
         "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.7.2/DawnbringerDemo-0.7.2-macos.zip",
         "bytes": 166428282
       },
       "linux-demo": {
-        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "url": "https://dawnbringergame.com/#download",
         "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.7.2/DawnbringerDemo-0.7.2-linux-x86_64.tar.gz",
         "bytes": 130037441
       }
@@ -115,17 +115,17 @@
         "market": "market://details?id=com.gmunaro.dawnbringer"
       },
       "windows-demo": {
-        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "url": "https://dawnbringergame.com/#download",
         "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.5.0/DawnbringerDemo-0.5.0-windows.exe",
         "bytes": 199637240
       },
       "macos-demo": {
-        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "url": "https://dawnbringergame.com/#download",
         "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.5.0/DawnbringerDemo-0.5.0-macos.zip",
         "bytes": 149723183
       },
       "linux-demo": {
-        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "url": "https://dawnbringergame.com/#download",
         "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.5.0/DawnbringerDemo-0.5.0-linux-x86_64.tar.gz",
         "bytes": 113287224
       }
@@ -154,17 +154,17 @@
     },
     "platforms": {
       "windows-demo": {
-        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "url": "https://dawnbringergame.com/#download",
         "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.4.0/DawnbringerDemo-0.4.0-windows.exe",
         "bytes": 163205744
       },
       "macos-demo": {
-        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "url": "https://dawnbringergame.com/#download",
         "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.4.0/DawnbringerDemo-0.4.0-macos.zip",
         "bytes": 116716409
       },
       "linux-demo": {
-        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "url": "https://dawnbringergame.com/#download",
         "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.4.0/DawnbringerDemo-0.4.0-linux-x86_64.tar.gz",
         "bytes": 80292183
       }
@@ -193,17 +193,17 @@
     },
     "platforms": {
       "windows-demo": {
-        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "url": "https://dawnbringergame.com/#download",
         "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.3.0/DawnbringerDemo-0.3.0-windows.exe",
         "bytes": 151483104
       },
       "macos-demo": {
-        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "url": "https://dawnbringergame.com/#download",
         "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.3.0/DawnbringerDemo-0.3.0-macos.zip",
         "bytes": 108912131
       },
       "linux-demo": {
-        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "url": "https://dawnbringergame.com/#download",
         "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.3.0/DawnbringerDemo-0.3.0-linux-x86_64.tar.gz",
         "bytes": 72503752
       }

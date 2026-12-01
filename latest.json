@@ -3,7 +3,7 @@
   "version": "0.8.0",
   "date": "2026-11-19",
   "min_supported": "0.3.0",
-  "changelog": "https://gmunaro.github.io/dawnbringer-site/changelog/",
+  "changelog": "https://dawnbringergame.com/changelog/",
   "platforms": {
     "android": {
       "version": "0.8.0",
@@ -17,19 +17,19 @@
     },
     "linux-demo": {
       "version": "0.8.0",
-      "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+      "url": "https://dawnbringergame.com/#download",
       "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.0/DawnbringerDemo-0.8.0-linux-x86_64.tar.gz",
       "bytes": 356321304
     },
     "macos-demo": {
       "version": "0.8.0",
-      "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+      "url": "https://dawnbringergame.com/#download",
       "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.0/DawnbringerDemo-0.8.0-macos.zip",
       "bytes": 392617816
     },
     "windows-demo": {
       "version": "0.8.0",
-      "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+      "url": "https://dawnbringergame.com/#download",
       "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.0/DawnbringerDemo-0.8.0-windows.zip",
       "bytes": 360245825
     }
