@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30 14:15:02",
+  "generatedAt": "2026-12-01 14:15:04",
   "sources": {
     "social": {
       "ok": true,
@@ -32,18 +32,18 @@
   },
   "social": {
     "totals": {
-      "posts": 23,
-      "views": 5875,
-      "likes": 94,
-      "reposts": 39,
-      "replies": 9,
-      "humans": 9
+      "posts": 24,
+      "views": 6495,
+      "likes": 100,
+      "reposts": 42,
+      "replies": 10,
+      "humans": 10
     },
     "byNetwork": [
       {
         "network": "youtube",
-        "posts": 22,
-        "views": 4493,
+        "posts": 23,
+        "views": 5013,
         "likes": 12,
         "reposts": 0,
         "replies": 0,
@@ -51,8 +51,8 @@
       },
       {
         "network": "instagram",
-        "posts": 16,
-        "views": 1269,
+        "posts": 17,
+        "views": 1350,
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -60,8 +60,8 @@
       },
       {
         "network": "threads",
-        "posts": 18,
-        "views": 109,
+        "posts": 19,
+        "views": 128,
         "likes": 0,
         "reposts": 0,
         "replies": 2,
@@ -69,7 +69,7 @@
       },
       {
         "network": "facebook",
-        "posts": 22,
+        "posts": 23,
         "views": 4,
         "likes": 0,
         "reposts": 0,
@@ -78,16 +78,16 @@
       },
       {
         "network": "bluesky",
-        "posts": 23,
+        "posts": 24,
         "views": 0,
-        "likes": 69,
-        "reposts": 36,
-        "replies": 4,
-        "humans": 4
+        "likes": 75,
+        "reposts": 39,
+        "replies": 5,
+        "humans": 5
       },
       {
         "network": "mastodon",
-        "posts": 23,
+        "posts": 24,
         "views": 0,
         "likes": 9,
         "reposts": 1,
@@ -96,7 +96,7 @@
       },
       {
         "network": "praisetc",
-        "posts": 23,
+        "posts": 24,
         "views": 0,
         "likes": 4,
         "reposts": 2,
@@ -105,7 +105,7 @@
       },
       {
         "network": "discord",
-        "posts": 23,
+        "posts": 24,
         "views": 0,
         "likes": 0,
         "reposts": 0,
@@ -114,7 +114,7 @@
       },
       {
         "network": "x",
-        "posts": 9,
+        "posts": 10,
         "views": 0,
         "likes": 0,
         "reposts": 0,
@@ -123,7 +123,7 @@
       },
       {
         "network": "tiktok",
-        "posts": 10,
+        "posts": 11,
         "views": 0,
         "likes": 0,
         "reposts": 0,
@@ -136,30 +136,22 @@
         "network": "bluesky",
         "account": "@dawnbringergame.bsky.social",
         "followers": 12,
-        "posts": 21
+        "posts": 25
       },
       {
         "network": "mastodon",
         "account": "@dawnbringergame (mastodon.gamedev.place)",
-        "followers": 0,
-        "posts": 19
+        "followers": 1,
+        "posts": 22
       },
       {
         "network": "praisetc",
         "account": "@praisetc.bsky.social",
         "followers": 4,
-        "posts": 10
+        "posts": 11
       }
     ],
     "daily": [
-      {
-        "d": "2026-11-01",
-        "views": 0,
-        "likes": 0,
-        "reposts": 0,
-        "humans": 0,
-        "posts": 0
-      },
       {
         "d": "2026-11-02",
         "views": 0,
@@ -314,7 +306,7 @@
       },
       {
         "d": "2026-11-21",
-        "views": 1239,
+        "views": 1240,
         "likes": 12,
         "reposts": 3,
         "humans": 1,
@@ -322,7 +314,7 @@
       },
       {
         "d": "2026-11-22",
-        "views": 1243,
+        "views": 1244,
         "likes": 8,
         "reposts": 3,
         "humans": 0,
@@ -346,7 +338,7 @@
       },
       {
         "d": "2026-11-25",
-        "views": 258,
+        "views": 260,
         "likes": 5,
         "reposts": 3,
         "humans": 1,
@@ -354,7 +346,7 @@
       },
       {
         "d": "2026-11-26",
-        "views": 668,
+        "views": 669,
         "likes": 10,
         "reposts": 3,
         "humans": 5,
@@ -362,7 +354,7 @@
       },
       {
         "d": "2026-11-27",
-        "views": 296,
+        "views": 297,
         "likes": 6,
         "reposts": 3,
         "humans": 0,
@@ -378,7 +370,7 @@
       },
       {
         "d": "2026-11-29",
-        "views": 330,
+        "views": 332,
         "likes": 7,
         "reposts": 3,
         "humans": 0,
@@ -386,8 +378,16 @@
       },
       {
         "d": "2026-11-30",
-        "views": 30,
+        "views": 591,
         "likes": 4,
+        "reposts": 3,
+        "humans": 1,
+        "posts": 1
+      },
+      {
+        "d": "2026-12-01",
+        "views": 51,
+        "likes": 6,
         "reposts": 3,
         "humans": 0,
         "posts": 1
@@ -395,22 +395,115 @@
     ],
     "posts": [
       {
-        "date": "2026-11-30",
-        "item": "1264-senhorio",
+        "date": "2026-12-01",
+        "item": "1410-narrador",
         "formato": 5,
-        "assunto": "A presença do Senhorio na luta: as animações de entrada, especial e derrota existiam e nunca tocavam; na 0.8 elas tocam, o golpe final ganha 0,5 s de câmera lenta a 0,3x, flash, brasas, 3 tremores e até 12 moedas voando para quem ganhou; tick grande de queimadura treme mas não ganha estrela, que fica com o golpe físico",
-        "views": 30,
-        "likes": 4,
+        "assunto": "A narradora: o jogo não tinha narrador; na 0.8 a Margem comenta a run em voz alta, com 715 falas em 30 momentos e nenhuma repetida; outras vozes a cortavam no meio (no bot, 16 de 36 falas) e agora toda fala termina inteira (0 de 37); 65 falas ficaram de fora porque pedem mecânicas que o jogo ainda não tem",
+        "views": 51,
+        "likes": 6,
         "reposts": 3,
         "replies": 0,
         "humans": 0,
         "networks": {
           "bluesky": {
             "views": null,
-            "likes": 3,
+            "likes": 6,
             "reposts": 3,
             "replies": 0,
             "humans": 0,
+            "link": "https://bsky.app/profile/dawnbringergame.bsky.social/post/3n3meek6xqi2s"
+          },
+          "mastodon": {
+            "views": null,
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://mastodon.gamedev.place/@dawnbringergame/117711310839700734"
+          },
+          "threads": {
+            "views": 8,
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://www.threads.com/@dawnbringergame/post/DgaGRkBkS5O"
+          },
+          "instagram": {
+            "views": 39,
+            "likes": 0,
+            "reposts": null,
+            "replies": 0,
+            "humans": null,
+            "link": "https://www.instagram.com/reel/DgaGTPYMr8F/"
+          },
+          "tiktok": {
+            "views": null,
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": "https://www.tiktok.com/@dawnbringer_game/video/7714328687226768661"
+          },
+          "facebook": {
+            "views": 0,
+            "likes": 0,
+            "reposts": null,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://www.facebook.com/1362473893625258/videos/3854181181426310"
+          },
+          "youtube": {
+            "views": 4,
+            "likes": 0,
+            "reposts": null,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://youtube.com/shorts/Je8fytGmMnY"
+          },
+          "discord": {
+            "views": null,
+            "likes": 0,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": null
+          },
+          "praisetc": {
+            "views": null,
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://bsky.app/profile/praisetc.bsky.social/post/3n3meieoz5l2m"
+          },
+          "x": {
+            "views": null,
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": "https://x.com/dawnbringergame/status/2127759912495395236"
+          }
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "item": "1264-senhorio",
+        "formato": 5,
+        "assunto": "A presença do Senhorio na luta: as animações de entrada, especial e derrota existiam e nunca tocavam; na 0.8 elas tocam, o golpe final ganha 0,5 s de câmera lenta a 0,3x, flash, brasas, 3 tremores e até 12 moedas voando para quem ganhou; tick grande de queimadura treme mas não ganha estrela, que fica com o golpe físico",
+        "views": 591,
+        "likes": 4,
+        "reposts": 3,
+        "replies": 1,
+        "humans": 1,
+        "networks": {
+          "bluesky": {
+            "views": null,
+            "likes": 3,
+            "reposts": 3,
+            "replies": 1,
+            "humans": 1,
             "link": "https://bsky.app/profile/dawnbringergame.bsky.social/post/3n3jsun57v42p"
           },
           "mastodon": {
@@ -422,7 +515,7 @@
             "link": "https://mastodon.gamedev.place/@dawnbringergame/117705576055691053"
           },
           "threads": {
-            "views": 7,
+            "views": 17,
             "likes": 0,
             "reposts": 0,
             "replies": 0,
@@ -430,7 +523,7 @@
             "link": "https://www.threads.com/@dawnbringergame/post/DgXfXwhkY_q"
           },
           "instagram": {
-            "views": 5,
+            "views": 47,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -454,7 +547,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/945974191842215"
           },
           "youtube": {
-            "views": 18,
+            "views": 527,
             "likes": 1,
             "reposts": null,
             "replies": 0,
@@ -492,7 +585,7 @@
         "item": "1431-npcs",
         "formato": 5,
         "assunto": "As vozes dos NPCs: depois da reescrita da história na 0.7 nenhuma fala de NPC tinha voz (92 com áudio de texto antigo, 110 sem áudio e as 37 do botão Falar nunca gravadas); na 0.8, 328 falas foram gravadas com o texto atual, na voz de cada NPC, sem reaproveitar gravação de texto antigo",
-        "views": 330,
+        "views": 332,
         "likes": 7,
         "reposts": 3,
         "replies": 0,
@@ -539,7 +632,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/2341024736470407"
           },
           "youtube": {
-            "views": 209,
+            "views": 211,
             "likes": 1,
             "reposts": null,
             "replies": 0,
@@ -678,7 +771,7 @@
         "item": "1263-armadura",
         "formato": 5,
         "assunto": "A armadura: a armadura do herói funcionava como Shield e absorvia dano até acabar; na 0.8 ela é Def e corta cada golpe, e a regra mudou só para o herói porque 9 inimigos e chefes usam os mesmos itens",
-        "views": 296,
+        "views": 297,
         "likes": 6,
         "reposts": 3,
         "replies": 0,
@@ -733,7 +826,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/1890324308640768"
           },
           "youtube": {
-            "views": 157,
+            "views": 158,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -771,7 +864,7 @@
         "item": "1397-arvore",
         "formato": 5,
         "assunto": "A árvore de skills: 26 nós só somavam atributo e comprar um não mudava nada visível na luta; a 0.8 trocou por 8 skills ativas com recarga e 18 nós que mudam uma regra, e um teste barra nó só de atributo",
-        "views": 668,
+        "views": 669,
         "likes": 10,
         "reposts": 3,
         "replies": 5,
@@ -794,7 +887,7 @@
             "link": "https://mastodon.gamedev.place/@dawnbringergame/117682957308375456"
           },
           "threads": {
-            "views": 22,
+            "views": 23,
             "likes": 0,
             "reposts": 0,
             "replies": 2,
@@ -864,7 +957,7 @@
         "item": "1389-pecas",
         "formato": 5,
         "assunto": "Peças de arte: no tamanho de jogo, vários desenhos novos de inimigos e equipamentos sumiam no fundo escuro; a 0.8 redesenhou 32, e cada redesenho só entrou vencendo o antigo num voto cego",
-        "views": 258,
+        "views": 260,
         "likes": 5,
         "reposts": 3,
         "replies": 1,
@@ -919,7 +1012,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/1129227076621869"
           },
           "youtube": {
-            "views": 160,
+            "views": 162,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -1127,7 +1220,7 @@
         "item": "1456-svg",
         "formato": 5,
         "assunto": "Arte: a 0.8 trocou os sprites de pixel art por pinturas que se movem, e aceitou o download do Android subir de 211,9 MB para 278,2 MB",
-        "views": 1243,
+        "views": 1244,
         "likes": 8,
         "reposts": 3,
         "replies": 0,
@@ -1166,7 +1259,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/1881873486583493"
           },
           "youtube": {
-            "views": 1113,
+            "views": 1114,
             "likes": 3,
             "reposts": null,
             "replies": 0,
@@ -1220,7 +1313,7 @@
         "item": "1387-tonico",
         "formato": 5,
         "assunto": "Semana 1: em vez de construir um restaurante de cura, a 0.8 baixou os inimigos da semana 1 para 90% e deu um Tônico de Sangue no começo de toda run",
-        "views": 1239,
+        "views": 1240,
         "likes": 12,
         "reposts": 3,
         "replies": 1,
@@ -1259,7 +1352,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/2250745895785147"
           },
           "youtube": {
-            "views": 1109,
+            "views": 1110,
             "likes": 2,
             "reposts": null,
             "replies": 0,
@@ -2208,6 +2301,16 @@
     ],
     "interactions": [
       {
+        "date": "2026-11-30",
+        "network": "bluesky",
+        "type": "reply",
+        "author": "@kaimasdev.bsky.social",
+        "system": "golpe final do landlord",
+        "tone": "positivo",
+        "summary": "Gostou da câmera lenta de meio segundo no golpe final do chefe; achou que dá peso à vitória e perguntou se ela também vale quando a queimadura dá o último dano.",
+        "link": "https://bsky.app/profile/kaimasdev.bsky.social/post/3n3jzo66ryl2n"
+      },
+      {
         "date": "2026-11-28",
         "network": "mastodon",
         "type": "reply",
@@ -2359,29 +2462,22 @@
       }
     ],
     "format5": {
-      "posts": 10,
-      "views": 5284,
-      "medianViews": 209,
-      "humans": 9
+      "posts": 11,
+      "views": 5904,
+      "medianViews": 260,
+      "humans": 10
     }
   },
   "pulse": {
     "totals": {
-      "humanPageviews": 55,
-      "humanClicks": 19,
-      "humanGo": 24,
-      "botEvents": 12,
-      "last7dHuman": 98,
-      "last30dHuman": 98
+      "humanPageviews": 104,
+      "humanClicks": 29,
+      "humanGo": 57,
+      "botEvents": 13,
+      "last7dHuman": 190,
+      "last30dHuman": 190
     },
     "daily": [
-      {
-        "d": "2026-11-01",
-        "pageviews": 0,
-        "clicks": 0,
-        "go": 0,
-        "bots": 0
-      },
       {
         "d": "2026-11-02",
         "pageviews": 0,
@@ -2580,17 +2676,34 @@
       },
       {
         "d": "2026-11-30",
-        "pageviews": 5,
-        "clicks": 1,
-        "go": 7,
-        "bots": 3
+        "pageviews": 40,
+        "clicks": 9,
+        "go": 40,
+        "bots": 4
+      },
+      {
+        "d": "2026-12-01",
+        "pageviews": 14,
+        "clicks": 2,
+        "go": 0,
+        "bots": 0
       }
     ],
     "topTargets": [
       {
         "kind": "go",
         "target": "site",
-        "n": 24
+        "n": 57
+      },
+      {
+        "kind": "click",
+        "target": "nav_surto",
+        "n": 5
+      },
+      {
+        "kind": "click",
+        "target": "nav_download",
+        "n": 4
       },
       {
         "kind": "click",
@@ -2599,17 +2712,22 @@
       },
       {
         "kind": "click",
-        "target": "nav_download",
+        "target": "nav_dawnbringer",
         "n": 3
       },
       {
         "kind": "click",
-        "target": "nav_presskit",
+        "target": "nav_engineering",
         "n": 2
       },
       {
         "kind": "click",
-        "target": "nav_surto",
+        "target": "nav_openstrut",
+        "n": 2
+      },
+      {
+        "kind": "click",
+        "target": "nav_presskit",
         "n": 2
       },
       {
@@ -2634,32 +2752,35 @@
       },
       {
         "kind": "click",
-        "target": "nav_engineering",
-        "n": 1
-      },
-      {
-        "kind": "click",
-        "target": "nav_openstrut",
-        "n": 1
-      },
-      {
-        "kind": "click",
         "target": "reddit",
+        "n": 1
+      },
+      {
+        "kind": "click",
+        "target": "surto-jogo_app",
         "n": 1
       }
     ],
     "topReferrers": [
       {
         "ref": "direct",
-        "n": 78
+        "n": 157
+      },
+      {
+        "ref": "google.com",
+        "n": 9
       },
       {
         "ref": "com.reddit.frontpage",
         "n": 8
       },
       {
+        "ref": "facebook.com",
+        "n": 5
+      },
+      {
         "ref": "m.facebook.com",
-        "n": 3
+        "n": 4
       },
       {
         "ref": "lnkd.in",
@@ -2667,10 +2788,6 @@
       },
       {
         "ref": "reddit.com",
-        "n": 2
-      },
-      {
-        "ref": "google.com",
         "n": 2
       },
       {
@@ -2686,12 +2803,12 @@
       {
         "source": "mastodon",
         "campaign": "",
-        "n": 24
+        "n": 57
       },
       {
         "source": "threads",
         "campaign": "",
-        "n": 2
+        "n": 4
       },
       {
         "source": "youtube",
@@ -2699,7 +2816,17 @@
         "n": 2
       },
       {
+        "source": "bluesky",
+        "campaign": "",
+        "n": 1
+      },
+      {
         "source": "facebook",
+        "campaign": "",
+        "n": 1
+      },
+      {
+        "source": "instagram",
         "campaign": "",
         "n": 1
       }
@@ -2709,12 +2836,22 @@
       {
         "country": "BR",
         "region": "São Paulo",
-        "n": 30
+        "n": 61
       },
       {
         "country": "BR",
         "region": "Rio Grande do Sul",
         "n": 11
+      },
+      {
+        "country": "DE",
+        "region": "Saxony",
+        "n": 10
+      },
+      {
+        "country": "FR",
+        "region": "Hauts-de-France",
+        "n": 10
       },
       {
         "country": "DE",
@@ -2724,31 +2861,51 @@
       {
         "country": "US",
         "region": "Iowa",
-        "n": 6
+        "n": 8
       },
       {
         "country": "FI",
         "region": "Uusimaa",
-        "n": 5
-      },
-      {
-        "country": "DE",
-        "region": "Saxony",
-        "n": 4
+        "n": 7
       },
       {
         "country": "DE",
         "region": "Bavaria",
-        "n": 3
+        "n": 4
       },
       {
         "country": "FR",
-        "region": "Hauts-de-France",
-        "n": 3
+        "region": "Île-de-France",
+        "n": 4
       },
       {
         "country": "GB",
         "region": "England",
+        "n": 4
+      },
+      {
+        "country": "IN",
+        "region": "Uttar Pradesh",
+        "n": 4
+      },
+      {
+        "country": "PL",
+        "region": "Mazovia",
+        "n": 3
+      },
+      {
+        "country": "SE",
+        "region": "Norrbotten",
+        "n": 3
+      },
+      {
+        "country": "US",
+        "region": "New York",
+        "n": 3
+      },
+      {
+        "country": "US",
+        "region": "Oregon",
         "n": 3
       },
       {
@@ -2757,105 +2914,79 @@
         "n": 2
       },
       {
+        "country": "CA",
+        "region": "British Columbia",
+        "n": 2
+      },
+      {
+        "country": "CA",
+        "region": "Quebec",
+        "n": 2
+      },
+      {
+        "country": "FR",
+        "region": "Grand Est",
+        "n": 2
+      },
+      {
         "country": "NL",
         "region": "North Holland",
         "n": 2
       },
       {
-        "country": "UY",
-        "region": "Maldonado",
+        "country": "PH",
+        "region": "Central Luzon",
         "n": 2
       },
       {
-        "country": "BR",
-        "region": "Espírito Santo",
-        "n": 1
-      },
-      {
-        "country": "BR",
-        "region": "Rio Grande do Norte",
-        "n": 1
-      },
-      {
-        "country": "BR",
-        "region": "Rio de Janeiro",
-        "n": 1
-      },
-      {
-        "country": "BR",
-        "region": "Santa Catarina",
-        "n": 1
-      },
-      {
-        "country": "CA",
-        "region": "Ontario",
-        "n": 1
-      },
-      {
-        "country": "CN",
-        "region": "Hunan",
-        "n": 1
-      },
-      {
-        "country": "FR",
-        "region": "Île-de-France",
-        "n": 1
-      },
-      {
-        "country": "IN",
-        "region": "Madhya Pradesh",
-        "n": 1
-      },
-      {
-        "country": "IS",
-        "region": "Capital Region",
-        "n": 1
-      },
-      {
-        "country": "SE",
-        "region": "Norrbotten",
-        "n": 1
-      },
-      {
-        "country": "SE",
-        "region": "Västra Götaland",
-        "n": 1
+        "country": "US",
+        "region": "California",
+        "n": 2
       },
       {
         "country": "US",
-        "region": "Minnesota",
-        "n": 1
+        "region": "Colorado",
+        "n": 2
       },
       {
         "country": "US",
         "region": "North Carolina",
-        "n": 1
+        "n": 2
+      },
+      {
+        "country": "US",
+        "region": "Texas",
+        "n": 2
       }
     ],
     "topPages": [
       {
         "page": "/",
-        "n": 30
+        "n": 60
       },
       {
         "page": "/beta/",
-        "n": 9
-      },
-      {
-        "page": "/download/",
-        "n": 5
+        "n": 14
       },
       {
         "page": "/projects/surto/",
-        "n": 4
+        "n": 8
+      },
+      {
+        "page": "/download/",
+        "n": 8
       },
       {
         "page": "/projects/openstrut/",
-        "n": 2
+        "n": 4
+      },
+      {
+        "page": "/projects/dawnbringer/",
+        "n": 4
       },
       {
         "page": "/projects/engineering/",
-        "n": 2
+        "n": 3
       },
       {
         "page": "/presskit/",
@@ -2868,22 +2999,22 @@
     ],
     "devices": [
       {
-        "device": "mobile",
-        "n": 54
+        "device": "desktop",
+        "n": 129
       },
       {
-        "device": "desktop",
-        "n": 44
+        "device": "mobile",
+        "n": 61
       },
       {
         "device": "bot",
-        "n": 12
+        "n": 13
       }
     ],
     "langs": [
       {
         "lang": "en",
-        "n": 74
+        "n": 133
       }
     ]
   },
@@ -3005,7 +3136,7 @@
             "week": "2026-W48",
             "installs": 0,
             "uninstalls": 0,
-            "active": 7
+            "active": 6
           },
           {
             "week": "2026-W47",
@@ -3046,10 +3177,10 @@
         ],
         "totalInstalls": 6,
         "totalUninstalls": 5,
-        "latestActive": 7,
-        "latestDate": "2026-11-25"
+        "latestActive": 6,
+        "latestDate": "2026-11-26"
       },
-      "installsNote": "2 CSVs lidos (última data: 2026-11-25)"
+      "installsNote": "2 CSVs lidos (última data: 2026-11-26)"
     }
   },
   "game": {
@@ -3065,14 +3196,6 @@
         "duels": 0
       },
       "daily": [
-        {
-          "d": "2026-11-01",
-          "players": 0,
-          "newPlayers": 0,
-          "runs": 0,
-          "wins": 0,
-          "minutes": 0
-        },
         {
           "d": "2026-11-02",
           "players": 0,
@@ -3299,6 +3422,14 @@
         },
         {
           "d": "2026-11-30",
+          "players": 0,
+          "newPlayers": 0,
+          "runs": 0,
+          "wins": 0,
+          "minutes": 0
+        },
+        {
+          "d": "2026-12-01",
           "players": 0,
           "newPlayers": 0,
           "runs": 0,
