@@ -1,5 +1,52 @@
 [
   {
+    "version": "0.8.2",
+    "date": "2026-12-01",
+    "min_supported": "0.3.0",
+    "notes": {
+      "en": "- The free demo now leads to the Android alpha test, where the full game is free\n- New title screen with animated eclipse and forged-gold wordmark\n- New typography and forged basalt UI panels\n- Re-sculpted Landlords and updated heroes\n- Painted Ossuary Steps arena, dynamic battle lighting (quality in Options) and soft shadows\n- Clearer status names in combat and compact Dusk banner",
+      "pt_BR": "- A demo grátis agora leva ao teste alfa do Android, onde o jogo completo é de graça\n- Nova tela de título com eclipse animado e emblema em ouro forjado\n- Nova tipografia e painéis de basalto\n- Senhorios reesculpidos e heróis atualizados\n- Arena do Ossuário pintada, iluminação dinâmica na batalha (qualidade nas Opções) e sombras suaves\n- Nomes de status mais claros no combate e banner Crepúsculo compacto",
+      "es": "- La demo gratuita ahora lleva a la prueba alfa de Android, donde el juego completo es gratis\n- Nueva pantalla de título con eclipse animado y emblema en oro forjado\n- Nueva tipografía y paneles de basalto\n- Señores reesculpidos y héroes actualizados\n- Arena del Osario pintada, luz dinámica en combate (ajuste en Opciones) y sombras suaves\n- Nombres de estado más claros en combate y aviso de Ocaso compacto",
+      "fr": "- La démo gratuite mène désormais au test alpha Android, où le jeu complet est gratuit\n- Nouvel écran titre avec éclipse animée et titre en or forgé\n- Nouvelle typographie et panneaux en basalte\n- Seigneurs resculptés et héros mis à jour\n- Arène de l'Ossuaire peinte, éclairage dynamique de combat (réglable dans Options) et ombres douces\n- Noms de statuts plus lisibles en combat et bannière Crépuscule compacte",
+      "de": "- Die kostenlose Demo führt jetzt zum Android-Alphatest, wo das Vollspiel gratis ist\n- Neuer Titelbildschirm mit animierter Finsternis und geschmiedetem Goldschriftzug\n- Neue Typografie und dunkle Basalt-Menüs\n- Neu gestaltete Landlords und überarbeitete Helden\n- Gemalte Beinhaus-Arena, dynamisches Kampflicht (Qualität in den Optionen) und weiche Schatten\n- Klarere Statusnamen im Kampf und kompakteres Dämmerungsbanner",
+      "it": "- La demo gratuita ora porta al test alpha su Android, dove il gioco completo è gratis\n- Nuova schermata del titolo con eclissi animata e logo in oro forgiato\n- Nuova tipografia e pannelli in basalto scuro\n- Signori riscolpiti ed eroi aggiornati\n- Arena dell'Ossario dipinta, illuminazione dinamica in battaglia (regolabile nelle Opzioni) e ombre morbide\n- Nomi di stato più chiari in combattimento e banner Crepuscolo compatto",
+      "ru": "- Бесплатное демо теперь ведёт в альфа-тест на Android, где полная версия бесплатна\n- Новый титульный экран с анимированным затмением и золотым логотипом\n- Новая типографика и панели из базальта\n- Переработанные Владыки и обновлённые герои\n- Живописная арена Костницы, динамический свет в бою (качество в Опциях) и мягкие тени\n- Понятные названия статусов в бою и компактный баннер Сумерек",
+      "uk": "- Безкоштовне демо тепер веде до альфа-тесту на Android, де повна версія безкоштовна\n- Новий титульний екран з анімованим затемненням і золотим логотипом\n- Нова типографіка та панелі з базальту\n- Перероблені Владики та оновлені герої\n- Живописна арена Костниці, динамічне світло в бою (якість у Налаштуваннях) і м'які тіні\n- Зрозуміліші назви статусів у бою та компактний банер Сутінків",
+      "pl": "- Darmowe demo prowadzi teraz do testów alfa na Androidzie, gdzie pełna wersja jest za darmo\n- Nowy ekran tytułowy z animowanym zaćmieniem i złotym logotypem\n- Nowa typografia i ciemne panele z bazaltu\n- Przeprojektowani Władcy i odświeżeni bohaterowie\n- Malowana arena Ossuarium, dynamiczne światło w walce (jakość w Opcjach) i miękkie cienie\n- Czytelniejsze nazwy statusów w walce i zwarty baner Zmierzchu",
+      "tr": "- Ücretsiz demo artık tam sürümün ücretsiz olduğu Android alfa testine yönlendiriyor\n- Hareketli tutulma ve dövme altın başlıklı yeni giriş ekranı\n- Yeni yazı tipleri ve koyu bazalt arayüz panelleri\n- Yeniden tasarlanan Derebeyleri ve güncellenen kahramanlar\n- Boyanmış Kemiklik arenası, dinamik savaş ışığı (Seçeneklerde kalite ayarı) ve yumuşak gölgeler\n- Savaşta daha okunaklı durum adları ve daha sade Alacakaranlık şeridi",
+      "ja": "- 無料体験版から、製品版を無料で遊べるAndroidアルファテストに参加できるように\n- 新タイトル画面：動く日食と鍛造ゴールドのロゴ\n- タイポグラフィ刷新と玄武岩パネルUI\n- 領主と主人公の造形を刷新\n- 納骨堂アリーナを絵画調に刷新し、動的戦闘ライト（設定で品質調整可）と滑らかな影を追加\n- 戦闘中の状態異常名を明確化し、黄昏バナーをコンパクト化",
+      "ko": "- 무료 데모에서 정식판을 무료로 즐기는 Android 알파 테스트로 바로 이동 가능\n- 새 타이틀 화면: 움직이는 일식과 단조 금빛 로고\n- 새 타이포그래피와 현무암 UI 패널\n- 영주와 영웅 외형 리뉴얼\n- 회화풍 납골당 아레나, 동적 전투 조명(옵션에서 품질 조절) 및 부드러운 그림자\n- 전투 상태 이름 가독성 개선과 간결한 황혼 배너",
+      "zh_CN": "- 免费演示版现可直达 Android Alpha 测试，完整版免费畅玩\n- 全新标题界面：动态日蚀与锻金徽标\n- 全新字体排版与暗玄武岩界面面板\n- 重塑领主并更新英雄造型\n- 绘风藏骨堂竞技场、动态战斗光照（可在选项中调节画质）与柔和阴影\n- 战斗状态名称更清晰，黄昏横幅更紧凑",
+      "zh_TW": "- 免費試玩版現可直達 Android Alpha 測試，完整版免費暢玩\n- 全新標題畫面：動態日蝕與鍛金徽標\n- 全新字體排版與暗玄武岩介面面板\n- 重塑領主並更新英雄造型\n- 繪風藏骨堂競技場、動態戰鬥光照（可在選項中調整畫質）與柔和陰影\n- 戰鬥狀態名稱更清晰，黃昏橫幅更緊湊"
+    },
+    "platforms": {
+      "android": {
+        "url": "https://play.google.com/store/apps/details?id=com.gmunaro.dawnbringer",
+        "market": "market://details?id=com.gmunaro.dawnbringer"
+      },
+      "android-demo": {
+        "url": "https://play.google.com/store/apps/details?id=com.gmunaro.dawnbringer.demo",
+        "market": "market://details?id=com.gmunaro.dawnbringer.demo"
+      },
+      "windows-demo": {
+        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.2/DawnbringerDemo-0.8.2-windows.zip",
+        "bytes": 362994801
+      },
+      "macos-demo": {
+        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.2/DawnbringerDemo-0.8.2-macos.zip",
+        "bytes": 395343968
+      },
+      "linux-demo": {
+        "url": "https://gmunaro.github.io/dawnbringer-site/#download",
+        "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.2/DawnbringerDemo-0.8.2-linux-x86_64.tar.gz",
+        "bytes": 359068318
+      }
+    },
+    "checksums": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.2/SHA256SUMS.txt"
+  },
+  {
     "version": "0.8.0",
     "date": "2026-11-19",
     "min_supported": "0.3.0",
