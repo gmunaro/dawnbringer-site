@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05 14:15:03",
+  "generatedAt": "2026-12-06 14:15:02",
   "sources": {
     "social": {
       "ok": true,
@@ -32,27 +32,27 @@
   },
   "social": {
     "totals": {
-      "posts": 27,
-      "views": 7377,
-      "likes": 118,
-      "reposts": 53,
-      "replies": 11,
-      "humans": 10
+      "posts": 28,
+      "views": 7650,
+      "likes": 130,
+      "reposts": 58,
+      "replies": 13,
+      "humans": 16
     },
     "byNetwork": [
       {
         "network": "youtube",
-        "posts": 26,
-        "views": 5665,
-        "likes": 12,
+        "posts": 27,
+        "views": 5916,
+        "likes": 15,
         "reposts": 0,
         "replies": 0,
         "humans": 0
       },
       {
         "network": "instagram",
-        "posts": 20,
-        "views": 1519,
+        "posts": 21,
+        "views": 1534,
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -60,8 +60,8 @@
       },
       {
         "network": "threads",
-        "posts": 22,
-        "views": 189,
+        "posts": 23,
+        "views": 196,
         "likes": 0,
         "reposts": 0,
         "replies": 2,
@@ -69,7 +69,7 @@
       },
       {
         "network": "facebook",
-        "posts": 26,
+        "posts": 27,
         "views": 4,
         "likes": 0,
         "reposts": 0,
@@ -78,25 +78,25 @@
       },
       {
         "network": "bluesky",
-        "posts": 27,
+        "posts": 28,
         "views": 0,
-        "likes": 90,
-        "reposts": 48,
+        "likes": 96,
+        "reposts": 51,
         "replies": 5,
         "humans": 5
       },
       {
         "network": "mastodon",
-        "posts": 27,
+        "posts": 28,
         "views": 0,
-        "likes": 12,
-        "reposts": 3,
-        "replies": 4,
-        "humans": 5
+        "likes": 15,
+        "reposts": 5,
+        "replies": 6,
+        "humans": 11
       },
       {
         "network": "praisetc",
-        "posts": 27,
+        "posts": 28,
         "views": 0,
         "likes": 4,
         "reposts": 2,
@@ -105,7 +105,7 @@
       },
       {
         "network": "discord",
-        "posts": 27,
+        "posts": 28,
         "views": 0,
         "likes": 0,
         "reposts": 0,
@@ -114,7 +114,7 @@
       },
       {
         "network": "x",
-        "posts": 13,
+        "posts": 14,
         "views": 0,
         "likes": 0,
         "reposts": 0,
@@ -123,7 +123,7 @@
       },
       {
         "network": "tiktok",
-        "posts": 14,
+        "posts": 15,
         "views": 0,
         "likes": 0,
         "reposts": 0,
@@ -135,31 +135,23 @@
       {
         "network": "bluesky",
         "account": "@dawnbringergame.bsky.social",
-        "followers": 15,
-        "posts": 43
+        "followers": 16,
+        "posts": 48
       },
       {
         "network": "mastodon",
         "account": "@dawnbringergame (mastodon.gamedev.place)",
         "followers": 3,
-        "posts": 33
+        "posts": 43
       },
       {
         "network": "praisetc",
         "account": "@praisetc.bsky.social",
         "followers": 4,
-        "posts": 15
+        "posts": 16
       }
     ],
     "daily": [
-      {
-        "d": "2026-11-06",
-        "views": 0,
-        "likes": 0,
-        "reposts": 0,
-        "humans": 0,
-        "posts": 0
-      },
       {
         "d": "2026-11-07",
         "views": 0,
@@ -298,7 +290,7 @@
       },
       {
         "d": "2026-11-24",
-        "views": 98,
+        "views": 99,
         "likes": 5,
         "reposts": 3,
         "humans": 0,
@@ -346,7 +338,7 @@
       },
       {
         "d": "2026-11-30",
-        "views": 603,
+        "views": 605,
         "likes": 4,
         "reposts": 3,
         "humans": 1,
@@ -378,7 +370,7 @@
       },
       {
         "d": "2026-12-04",
-        "views": 286,
+        "views": 325,
         "likes": 5,
         "reposts": 3,
         "humans": 0,
@@ -386,6 +378,14 @@
       },
       {
         "d": "2026-12-05",
+        "views": 231,
+        "likes": 12,
+        "reposts": 5,
+        "humans": 6,
+        "posts": 1
+      },
+      {
+        "d": "2026-12-06",
         "views": 0,
         "likes": 0,
         "reposts": 0,
@@ -395,11 +395,104 @@
     ],
     "posts": [
       {
+        "date": "2026-12-05",
+        "item": "1486-guarda",
+        "formato": 5,
+        "assunto": "A guarda: parado na luta, o herói ficava com os braços quase retos, como um boneco em posição de sentido; na 0.8.2 ele espera em guarda, com a espada à frente da cintura e a lâmina apontada para o inimigo, e ataque, golpe sofrido e vitória começam e terminam nela; na queda a guarda não ficou como era, porque um arpão caía sobre o rosto da heroína nova, e o cotovelo de perto agora dobra",
+        "views": 231,
+        "likes": 12,
+        "reposts": 5,
+        "replies": 2,
+        "humans": 6,
+        "networks": {
+          "bluesky": {
+            "views": null,
+            "likes": 6,
+            "reposts": 3,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://bsky.app/profile/dawnbringergame.bsky.social/post/3n3wmmnspsz2i"
+          },
+          "mastodon": {
+            "views": null,
+            "likes": 3,
+            "reposts": 2,
+            "replies": 2,
+            "humans": 6,
+            "link": "https://mastodon.gamedev.place/@dawnbringergame/117734409622268265"
+          },
+          "threads": {
+            "views": 7,
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://www.threads.com/@dawnbringergame/post/DgkmiX6EeWN"
+          },
+          "instagram": {
+            "views": 15,
+            "likes": 0,
+            "reposts": null,
+            "replies": 0,
+            "humans": null,
+            "link": "https://www.instagram.com/reel/DgkmkeKsa6t/"
+          },
+          "tiktok": {
+            "views": null,
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": null
+          },
+          "facebook": {
+            "views": 0,
+            "likes": 0,
+            "reposts": null,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://www.facebook.com/1362473893625258/videos/1896276754886422"
+          },
+          "youtube": {
+            "views": 209,
+            "likes": 3,
+            "reposts": null,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://youtube.com/shorts/KthDqJx0tIA"
+          },
+          "discord": {
+            "views": null,
+            "likes": 0,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": null
+          },
+          "praisetc": {
+            "views": null,
+            "likes": 0,
+            "reposts": 0,
+            "replies": 0,
+            "humans": 0,
+            "link": "https://bsky.app/profile/praisetc.bsky.social/post/3n3wmqxtdsh2b"
+          },
+          "x": {
+            "views": null,
+            "likes": null,
+            "reposts": null,
+            "replies": null,
+            "humans": null,
+            "link": "https://x.com/dawnbringergame/status/2129238286229033300"
+          }
+        }
+      },
+      {
         "date": "2026-12-04",
         "item": "reerguido",
         "formato": 5,
         "assunto": "O caçador reerguido: quando seu caçador morre, parte do ouro fica com ele; na run seguinte ele espera na estrada e você escolhe lutar pela bolsa ou pagar para passar",
-        "views": 286,
+        "views": 325,
         "likes": 5,
         "reposts": 3,
         "replies": 0,
@@ -454,7 +547,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/2098126944221896"
           },
           "youtube": {
-            "views": 232,
+            "views": 271,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -771,7 +864,7 @@
         "item": "1264-senhorio",
         "formato": 5,
         "assunto": "A presença do Senhorio na luta: as animações de entrada, especial e derrota existiam e nunca tocavam; na 0.8 elas tocam, o golpe final ganha 0,5 s de câmera lenta a 0,3x, flash, brasas, 3 tremores e até 12 moedas voando para quem ganhou; tick grande de queimadura treme mas não ganha estrela, que fica com o golpe físico",
-        "views": 603,
+        "views": 605,
         "likes": 4,
         "reposts": 3,
         "replies": 1,
@@ -826,7 +919,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/945974191842215"
           },
           "youtube": {
-            "views": 538,
+            "views": 540,
             "likes": 1,
             "reposts": null,
             "replies": 0,
@@ -1329,7 +1422,7 @@
         "item": "1444-casa",
         "formato": 5,
         "assunto": "A Casa: a tela antes de cada run tinha 109 palavras em inglês; a 0.8 deixou 55 e trocou as listas de nomes de itens por um pote de vidro com uma conta por item",
-        "views": 98,
+        "views": 99,
         "likes": 5,
         "reposts": 3,
         "replies": 0,
@@ -1376,7 +1469,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/1661122268836037"
           },
           "youtube": {
-            "views": 77,
+            "views": 78,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -2580,6 +2673,56 @@
     ],
     "interactions": [
       {
+        "date": "2026-12-06",
+        "network": "mastodon",
+        "type": "reply",
+        "author": "@igotsomad",
+        "system": "reerguidos",
+        "tone": "positivo",
+        "summary": "Leu o caçador morto que volta como reerguido em runs futuras como alguém esperando a revanche; achou a ideia simpática.",
+        "link": "https://mastodon.gamedev.place/@igotsomad/117738144610109204"
+      },
+      {
+        "date": "2026-12-06",
+        "network": "mastodon",
+        "type": "reply",
+        "author": "@igotsomad",
+        "system": "reerguidos",
+        "tone": "positivo",
+        "summary": "Brincou que o reerguido que vai encontrar é o caçador que morreu esquecendo os controles: volta com 60% da força e ainda entra em pânico melhor que o jogador. Gostou da ideia do morto que volta com a build.",
+        "link": "https://mastodon.gamedev.place/@igotsomad/117739056260851131"
+      },
+      {
+        "date": "2026-12-05",
+        "network": "mastodon",
+        "type": "reply",
+        "author": "@igotsomad",
+        "system": "animação do herói",
+        "tone": "positivo",
+        "summary": "Notou a nova pose de guarda do herói na luta (braço solto) no lugar da postura de boneco em sentido; comparou, brincando, com o próprio personagem.",
+        "link": "https://mastodon.gamedev.place/@igotsomad/117734473563650588"
+      },
+      {
+        "date": "2026-12-05",
+        "network": "mastodon",
+        "type": "reply",
+        "author": "@igotsomad",
+        "system": "animação de combate",
+        "tone": "positivo",
+        "summary": "Gostou da pose de guarda do personagem; brincou que esquecer os controles vira o tutorial do pânico.",
+        "link": "https://mastodon.gamedev.place/@igotsomad/117735291326291823"
+      },
+      {
+        "date": "2026-12-05",
+        "network": "mastodon",
+        "type": "reply",
+        "author": "@igotsomad",
+        "system": "animação de combate",
+        "tone": "positivo",
+        "summary": "Aprova a nova pose de guarda do herói em combate; diz que o pânico do jogador é o tutorial de verdade.",
+        "link": "https://mastodon.gamedev.place/@igotsomad/117736275154240154"
+      },
+      {
         "date": "2026-11-30",
         "network": "bluesky",
         "type": "reply",
@@ -2741,29 +2884,22 @@
       }
     ],
     "format5": {
-      "posts": 14,
-      "views": 6786,
+      "posts": 15,
+      "views": 7059,
       "medianViews": 215,
-      "humans": 10
+      "humans": 16
     }
   },
   "pulse": {
     "totals": {
-      "humanPageviews": 204,
-      "humanClicks": 70,
+      "humanPageviews": 213,
+      "humanClicks": 71,
       "humanGo": 57,
-      "botEvents": 24,
-      "last7dHuman": 301,
-      "last30dHuman": 331
+      "botEvents": 25,
+      "last7dHuman": 256,
+      "last30dHuman": 341
     },
     "daily": [
-      {
-        "d": "2026-11-06",
-        "pageviews": 0,
-        "clicks": 0,
-        "go": 0,
-        "bots": 0
-      },
       {
         "d": "2026-11-07",
         "pageviews": 0,
@@ -2962,10 +3098,17 @@
       },
       {
         "d": "2026-12-05",
-        "pageviews": 9,
+        "pageviews": 13,
         "clicks": 2,
         "go": 0,
-        "bots": 2
+        "bots": 3
+      },
+      {
+        "d": "2026-12-06",
+        "pageviews": 5,
+        "clicks": 1,
+        "go": 0,
+        "bots": 0
       }
     ],
     "topTargets": [
@@ -2977,7 +3120,7 @@
       {
         "kind": "click",
         "target": "nav_download",
-        "n": 12
+        "n": 13
       },
       {
         "kind": "click",
@@ -3053,7 +3196,7 @@
     "topReferrers": [
       {
         "ref": "direct",
-        "n": 291
+        "n": 300
       },
       {
         "ref": "google.com",
@@ -3092,6 +3235,10 @@
         "n": 1
       },
       {
+        "ref": "go.bsky.app",
+        "n": 1
+      },
+      {
         "ref": "github.com",
         "n": 1
       }
@@ -3115,7 +3262,7 @@
       {
         "source": "bluesky",
         "campaign": "",
-        "n": 1
+        "n": 2
       },
       {
         "source": "facebook",
@@ -3133,12 +3280,12 @@
       {
         "country": "BR",
         "region": "São Paulo",
-        "n": 155
+        "n": 156
       },
       {
         "country": "US",
         "region": "Iowa",
-        "n": 29
+        "n": 34
       },
       {
         "country": "BR",
@@ -3201,6 +3348,11 @@
         "n": 4
       },
       {
+        "country": "US",
+        "region": "Texas",
+        "n": 4
+      },
+      {
         "country": "CA",
         "region": "British Columbia",
         "n": 3
@@ -3217,12 +3369,12 @@
       },
       {
         "country": "US",
-        "region": "Oregon",
+        "region": "North Carolina",
         "n": 3
       },
       {
         "country": "US",
-        "region": "Texas",
+        "region": "Oregon",
         "n": 3
       },
       {
@@ -3249,25 +3401,20 @@
         "country": "FR",
         "region": "Grand Est",
         "n": 2
-      },
-      {
-        "country": "NL",
-        "region": "North Holland",
-        "n": 2
       }
     ],
     "topPages": [
       {
         "page": "/",
-        "n": 115
+        "n": 122
       },
       {
         "page": "/beta/",
-        "n": 30
+        "n": 31
       },
       {
         "page": "/download/",
-        "n": 16
+        "n": 17
       },
       {
         "page": "/projects/surto/",
@@ -3301,21 +3448,21 @@
     "devices": [
       {
         "device": "desktop",
-        "n": 229
+        "n": 238
       },
       {
         "device": "mobile",
-        "n": 102
+        "n": 103
       },
       {
         "device": "bot",
-        "n": 24
+        "n": 25
       }
     ],
     "langs": [
       {
         "lang": "en",
-        "n": 273
+        "n": 283
       },
       {
         "lang": "es",
@@ -3328,21 +3475,14 @@
         "label": "Dawnbringer",
         "host": "dawnbringergame.com",
         "totals": {
-          "humanPageviews": 118,
-          "humanClicks": 42,
+          "humanPageviews": 124,
+          "humanClicks": 43,
           "humanGo": 57,
-          "botEvents": 19,
-          "last7dHuman": 187,
-          "last30dHuman": 217
+          "botEvents": 20,
+          "last7dHuman": 160,
+          "last30dHuman": 224
         },
         "daily": [
-          {
-            "d": "2026-11-06",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
           {
             "d": "2026-11-07",
             "pageviews": 0,
@@ -3541,10 +3681,17 @@
           },
           {
             "d": "2026-12-05",
-            "pageviews": 3,
+            "pageviews": 4,
             "clicks": 1,
             "go": 0,
-            "bots": 2
+            "bots": 3
+          },
+          {
+            "d": "2026-12-06",
+            "pageviews": 5,
+            "clicks": 1,
+            "go": 0,
+            "bots": 0
           }
         ],
         "topTargets": [
@@ -3556,7 +3703,7 @@
           {
             "kind": "click",
             "target": "nav_download",
-            "n": 12
+            "n": 13
           },
           {
             "kind": "click",
@@ -3602,7 +3749,7 @@
         "topReferrers": [
           {
             "ref": "direct",
-            "n": 181
+            "n": 187
           },
           {
             "ref": "google.com",
@@ -3637,6 +3784,10 @@
             "n": 1
           },
           {
+            "ref": "go.bsky.app",
+            "n": 1
+          },
+          {
             "ref": "github.com",
             "n": 1
           }
@@ -3660,7 +3811,7 @@
           {
             "source": "bluesky",
             "campaign": "",
-            "n": 1
+            "n": 2
           },
           {
             "source": "facebook",
@@ -3683,7 +3834,7 @@
           {
             "country": "US",
             "region": "Iowa",
-            "n": 21
+            "n": 24
           },
           {
             "country": "BR",
@@ -3741,6 +3892,11 @@
             "n": 4
           },
           {
+            "country": "US",
+            "region": "Texas",
+            "n": 4
+          },
+          {
             "country": "PL",
             "region": "Mazovia",
             "n": 3
@@ -3752,12 +3908,12 @@
           },
           {
             "country": "US",
-            "region": "Oregon",
+            "region": "North Carolina",
             "n": 3
           },
           {
             "country": "US",
-            "region": "Texas",
+            "region": "Oregon",
             "n": 3
           },
           {
@@ -3794,25 +3950,20 @@
             "country": "NL",
             "region": "North Holland",
             "n": 2
-          },
-          {
-            "country": "PH",
-            "region": "Central Luzon",
-            "n": 2
           }
         ],
         "topPages": [
           {
             "page": "/",
-            "n": 68
+            "n": 72
           },
           {
             "page": "/beta/",
-            "n": 30
+            "n": 31
           },
           {
             "page": "/download/",
-            "n": 16
+            "n": 17
           },
           {
             "page": "/presskit/",
@@ -3830,21 +3981,21 @@
         "devices": [
           {
             "device": "desktop",
-            "n": 140
+            "n": 146
           },
           {
             "device": "mobile",
-            "n": 77
+            "n": 78
           },
           {
             "device": "bot",
-            "n": 19
+            "n": 20
           }
         ],
         "langs": [
           {
             "lang": "en",
-            "n": 159
+            "n": 166
           },
           {
             "lang": "es",
@@ -3857,21 +4008,14 @@
         "label": "PraiseTC",
         "host": "praisetc.com",
         "totals": {
-          "humanPageviews": 86,
+          "humanPageviews": 89,
           "humanClicks": 28,
           "humanGo": 0,
           "botEvents": 5,
-          "last7dHuman": 114,
-          "last30dHuman": 114
+          "last7dHuman": 96,
+          "last30dHuman": 117
         },
         "daily": [
-          {
-            "d": "2026-11-06",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
           {
             "d": "2026-11-07",
             "pageviews": 0,
@@ -4070,8 +4214,15 @@
           },
           {
             "d": "2026-12-05",
-            "pageviews": 6,
+            "pageviews": 9,
             "clicks": 1,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-12-06",
+            "pageviews": 0,
+            "clicks": 0,
             "go": 0,
             "bots": 0
           }
@@ -4111,7 +4262,7 @@
         "topReferrers": [
           {
             "ref": "direct",
-            "n": 110
+            "n": 113
           },
           {
             "ref": "lnkd.in",
@@ -4128,12 +4279,12 @@
           {
             "country": "BR",
             "region": "São Paulo",
-            "n": 97
+            "n": 98
           },
           {
             "country": "US",
             "region": "Iowa",
-            "n": 8
+            "n": 10
           },
           {
             "country": "CA",
@@ -4164,7 +4315,7 @@
         "topPages": [
           {
             "page": "/",
-            "n": 47
+            "n": 50
           },
           {
             "page": "/projects/surto/",
@@ -4186,7 +4337,7 @@
         "devices": [
           {
             "device": "desktop",
-            "n": 89
+            "n": 92
           },
           {
             "device": "mobile",
@@ -4200,7 +4351,7 @@
         "langs": [
           {
             "lang": "en",
-            "n": 114
+            "n": 117
           }
         ]
       }
@@ -4392,9 +4543,9 @@
         "totalInstalls": 7,
         "totalUninstalls": 6,
         "latestActive": 8,
-        "latestDate": "2026-12-01"
+        "latestDate": "2026-12-02"
       },
-      "installsNote": "3 CSVs lidos (última data: 2026-12-01)"
+      "installsNote": "3 CSVs lidos (última data: 2026-12-02)"
     }
   },
   "game": {
@@ -4410,14 +4561,6 @@
         "duels": 0
       },
       "daily": [
-        {
-          "d": "2026-11-06",
-          "players": 1,
-          "newPlayers": 0,
-          "runs": 2,
-          "wins": 0,
-          "minutes": 0
-        },
         {
           "d": "2026-11-07",
           "players": 0,
@@ -4644,6 +4787,14 @@
         },
         {
           "d": "2026-12-05",
+          "players": 0,
+          "newPlayers": 0,
+          "runs": 0,
+          "wins": 0,
+          "minutes": 0
+        },
+        {
+          "d": "2026-12-06",
           "players": 0,
           "newPlayers": 0,
           "runs": 0,
