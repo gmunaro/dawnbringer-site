@@ -1,5 +1,52 @@
 [
   {
+    "version": "0.8.3",
+    "date": "2026-12-08",
+    "min_supported": "0.3.0",
+    "notes": {
+      "en": "- Four guilds to join: Fighters Guild, Mages Guild, Thieves Guild and The Dark Brotherhood, each with its own quest chain and ranks\n- Every run now starts in the same room, with Fennick, Ilse, Abel and a Stable\n- Mounts: buy one of three at the Stable to walk faster\n- Equipment now scales with your hero's stats instead of giving flat bonuses\n- Animated title screen and new layered backdrops with weather\n- Risen hunters no longer show as a green box in night battles",
+      "pt_BR": "- Quatro guildas: Guilda dos Lutadores, Guilda dos Magos, Guilda dos Ladrões e Irmandade Sombria, cada uma com missões e postos\n- Toda run agora começa na mesma sala, com Fennick, Ilse, Abel e um Estábulo\n- Montarias: compre uma de três no Estábulo para andar mais rápido\n- O equipamento agora escala com os atributos do herói em vez de dar bônus fixos\n- Tela de título animada e novos cenários em camadas com clima\n- Caçadores reerguidos não aparecem mais como um retângulo verde à noite",
+      "es": "- Cuatro gremios: Gremio de Luchadores, Gremio de Magos, Gremio de Ladrones y Hermandad Oscura, cada uno con misiones y rangos\n- Cada partida empieza ahora en la misma sala, con Fennick, Ilse, Abel y un Establo\n- Monturas: compra una en el Establo para caminar más rápido\n- El equipo ahora escala con los atributos del héroe en lugar de dar bonos fijos\n- Pantalla de título animada y nuevos fondos por capas con clima\n- Los cazadores resurgidos ya no se ven como un recuadro verde de noche",
+      "fr": "- Quatre guildes : Guilde des guerriers, Guilde des mages, Guilde des voleurs et Confrérie noire, chacune avec quêtes et rangs\n- Chaque partie commence désormais dans la même salle, avec Fennick, Ilse, Abel et une Écurie\n- Montures : achetez-en une à l'Écurie pour aller plus vite\n- L'équipement évolue désormais avec les attributs du héros au lieu de bonus fixes\n- Écran titre animé et nouveaux décors en couches avec météo\n- Les chasseurs relevés ne s'affichent plus en rectangle vert la nuit",
+      "de": "- Vier Gilden: Kriegergilde, Magiergilde, Diebesgilde und Dunkle Bruderschaft, jede mit eigener Questkette und Rängen\n- Jeder Lauf beginnt jetzt im selben Raum, mit Fennick, Ilse, Abel und einem Stall\n- Reittiere: Kaufe eines von dreien im Stall, um schneller zu gehen\n- Ausrüstung skaliert jetzt mit den Werten des Helden statt fester Boni\n- Animierter Titelbildschirm und neue Hintergründe in Ebenen mit Wetter\n- Auferstandene Jäger erscheinen nachts nicht mehr als grünes Rechteck",
+      "it": "- Quattro gilde: Gilda dei Guerrieri, Gilda dei Maghi, Gilda dei Ladri e Confraternita Oscura, ognuna con missioni e gradi\n- Ogni partita ora inizia nella stessa stanza, con Fennick, Ilse, Abel e una Stalla\n- Cavalcature: comprane una nella Stalla per camminare più veloce\n- L'equipaggiamento ora scala con gli attributi dell'eroe invece di dare bonus fissi\n- Schermata del titolo animata e nuovi sfondi a strati con meteo\n- I cacciatori risorti non appaiono più come un rettangolo verde di notte",
+      "ru": "- Четыре гильдии: Гильдия бойцов, Гильдия магов, Гильдия воров и Тёмное Братство, у каждой свои задания и ранги\n- Каждый забег теперь начинается в одной и той же комнате, с Fennick, Ilse, Abel и Конюшней\n- Скакуны: купите одного из трёх в Конюшне, чтобы ходить быстрее\n- Снаряжение теперь растёт вместе с характеристиками героя вместо фиксированных бонусов\n- Анимированный титульный экран и новые многослойные фоны с погодой\n- Восставшие охотники больше не выглядят зелёным прямоугольником ночью",
+      "uk": "- Чотири гільдії: Гільдія бійців, Гільдія магів, Гільдія злодіїв і Темне Братство, у кожної свій ланцюжок завдань і ранги\n- Кожен забіг тепер починається в тій самій кімнаті, з Fennick, Ilse, Abel і Стайнею\n- Верхові тварини: купіть одну з трьох у Стайні, щоб ходити швидше\n- Спорядження тепер зростає разом із характеристиками героя замість фіксованих бонусів\n- Анімований титульний екран і нові багатошарові фони з погодою\n- Повсталі мисливці більше не видні зеленим прямокутником уночі",
+      "pl": "- Cztery gildie: Gildia Wojowników, Gildia Magów, Gildia Złodziei i Mroczne Bractwo, każda z własnym łańcuchem zadań i rangami\n- Każda rozgrywka zaczyna się teraz w tej samej komnacie, z Fennick, Ilse, Abel i Stajnią\n- Wierzchowce: kup jednego z trzech w Stajni, by chodzić szybciej\n- Ekwipunek skaluje się teraz z atrybutami bohatera zamiast stałych premii\n- Animowany ekran tytułowy i nowe warstwowe tła z pogodą\n- Powstali łowcy nie wyglądają już nocą jak zielony prostokąt",
+      "tr": "- Dört lonca: Savaşçılar Loncası, Büyücüler Loncası, Hırsızlar Loncası ve Karanlık Kardeşlik; her birinin kendi görev zinciri ve rütbeleri var\n- Her oyun artık aynı odada başlıyor: Fennick, Ilse, Abel ve bir Ahır\n- Binekler: daha hızlı yürümek için Ahır'dan üçünden birini satın al\n- Ekipman artık sabit bonuslar yerine kahramanın özellikleriyle ölçekleniyor\n- Hareketli başlık ekranı ve havası olan yeni katmanlı arka planlar\n- Dirilen avcılar gece savaşlarında artık yeşil kutu olarak görünmüyor",
+      "ja": "- 加入できる4つのギルド：戦士ギルド、魔術師ギルド、盗賊ギルド、闇の一党。それぞれ専用のクエストと階級あり\n- すべてのランが同じ部屋から始まるように。Fennick、Ilse、Abel、そして馬屋がある\n- 乗騎：馬屋で3種から1つを買うと速く歩ける\n- 装備は固定ボーナスではなく英雄の能力値に応じて強くなるように\n- アニメーションするタイトル画面と、天候のある新しい多層背景\n- 蘇った狩人が夜の戦闘で緑の四角に見える不具合を修正",
+      "ko": "- 가입할 수 있는 네 길드: 전사 길드, 마법사 길드, 도적 길드, 암흑 형제단. 각자 퀘스트 사슬과 계급이 있다\n- 이제 모든 런이 같은 방에서 시작한다. Fennick, Ilse, Abel, 그리고 마구간이 있다\n- 탈것: 마구간에서 셋 중 하나를 사면 더 빨리 걷는다\n- 장비가 고정 보너스 대신 영웅의 능력치에 따라 강해진다\n- 움직이는 타이틀 화면과 날씨가 있는 새 다층 배경\n- 되살아난 사냥꾼이 밤 전투에서 초록 상자로 보이던 문제 수정",
+      "zh_CN": "- 可加入的四个公会：战士公会、法师公会、盗贼公会和黑暗兄弟会，各有任务链与等级\n- 每局现在都从同一个房间开始，那里有 Fennick、Ilse、Abel 和马棚\n- 坐骑：在马棚三选一购买，走得更快\n- 装备现在随英雄属性成长，不再给固定加成\n- 动态标题画面，以及带天气的全新分层背景\n- 修复复起的猎人在夜间战斗中显示为绿色方块的问题",
+      "zh_TW": "- 可加入的四個公會：戰士公會、法師公會、盜賊公會和黑暗兄弟會，各有任務鏈與等級\n- 每局現在都從同一個房間開始，那裡有 Fennick、Ilse、Abel 和馬棚\n- 坐騎：在馬棚三選一購買，走得更快\n- 裝備現在隨英雄屬性成長，不再給固定加成\n- 動態標題畫面，以及帶天氣的全新分層背景\n- 修復復起的獵人在夜間戰鬥中顯示為綠色方塊的問題"
+    },
+    "platforms": {
+      "android": {
+        "url": "https://play.google.com/store/apps/details?id=com.gmunaro.dawnbringer",
+        "market": "market://details?id=com.gmunaro.dawnbringer"
+      },
+      "android-demo": {
+        "url": "https://play.google.com/store/apps/details?id=com.gmunaro.dawnbringer.demo",
+        "market": "market://details?id=com.gmunaro.dawnbringer.demo"
+      },
+      "windows-demo": {
+        "url": "https://dawnbringergame.com/#download",
+        "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip",
+        "bytes": 379028815
+      },
+      "macos-demo": {
+        "url": "https://dawnbringergame.com/#download",
+        "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip",
+        "bytes": 411424072
+      },
+      "linux-demo": {
+        "url": "https://dawnbringergame.com/#download",
+        "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz",
+        "bytes": 375116166
+      }
+    },
+    "checksums": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/SHA256SUMS.txt"
+  },
+  {
     "version": "0.8.2",
     "date": "2026-12-01",
     "min_supported": "0.3.0",

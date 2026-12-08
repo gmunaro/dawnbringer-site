@@ -1,53 +1,53 @@
 {
   "schema": 1,
-  "version": "0.8.2",
-  "date": "2026-12-01",
+  "version": "0.8.3",
+  "date": "2026-12-08",
   "min_supported": "0.3.0",
-  "changelog": "https://gmunaro.github.io/dawnbringer-site/changelog/",
+  "changelog": "https://dawnbringergame.com/changelog/",
   "platforms": {
     "android": {
-      "version": "0.8.2",
+      "version": "0.8.3",
       "url": "https://play.google.com/store/apps/details?id=com.gmunaro.dawnbringer",
       "market": "market://details?id=com.gmunaro.dawnbringer"
     },
     "android-demo": {
-      "version": "0.8.2",
+      "version": "0.8.3",
       "url": "https://play.google.com/store/apps/details?id=com.gmunaro.dawnbringer.demo",
       "market": "market://details?id=com.gmunaro.dawnbringer.demo"
     },
     "linux-demo": {
-      "version": "0.8.2",
-      "url": "https://gmunaro.github.io/dawnbringer-site/#download",
-      "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.2/DawnbringerDemo-0.8.2-linux-x86_64.tar.gz",
-      "bytes": 359068318
+      "version": "0.8.3",
+      "url": "https://dawnbringergame.com/#download",
+      "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz",
+      "bytes": 375116166
     },
     "macos-demo": {
-      "version": "0.8.2",
-      "url": "https://gmunaro.github.io/dawnbringer-site/#download",
-      "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.2/DawnbringerDemo-0.8.2-macos.zip",
-      "bytes": 395343968
+      "version": "0.8.3",
+      "url": "https://dawnbringergame.com/#download",
+      "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip",
+      "bytes": 411424072
     },
     "windows-demo": {
-      "version": "0.8.2",
-      "url": "https://gmunaro.github.io/dawnbringer-site/#download",
-      "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.2/DawnbringerDemo-0.8.2-windows.zip",
-      "bytes": 362994801
+      "version": "0.8.3",
+      "url": "https://dawnbringergame.com/#download",
+      "file": "https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip",
+      "bytes": 379028815
     }
   },
   "notes": {
-    "en": "- The free demo now leads to the Android alpha test, where the full game is free\n- New title screen with animated eclipse and forged-gold wordmark\n- New typography and forged basalt UI panels\n- Re-sculpted Landlords and updated heroes\n- Painted Ossuary Steps arena, dynamic battle lighting (quality in Options) and soft shadows\n- Clearer status names in combat and compact Dusk banner",
-    "pt_BR": "- A demo grátis agora leva ao teste alfa do Android, onde o jogo completo é de graça\n- Nova tela de título com eclipse animado e emblema em ouro forjado\n- Nova tipografia e painéis de basalto\n- Senhorios reesculpidos e heróis atualizados\n- Arena do Ossuário pintada, iluminação dinâmica na batalha (qualidade nas Opções) e sombras suaves\n- Nomes de status mais claros no combate e banner Crepúsculo compacto",
-    "es": "- La demo gratuita ahora lleva a la prueba alfa de Android, donde el juego completo es gratis\n- Nueva pantalla de título con eclipse animado y emblema en oro forjado\n- Nueva tipografía y paneles de basalto\n- Señores reesculpidos y héroes actualizados\n- Arena del Osario pintada, luz dinámica en combate (ajuste en Opciones) y sombras suaves\n- Nombres de estado más claros en combate y aviso de Ocaso compacto",
-    "fr": "- La démo gratuite mène désormais au test alpha Android, où le jeu complet est gratuit\n- Nouvel écran titre avec éclipse animée et titre en or forgé\n- Nouvelle typographie et panneaux en basalte\n- Seigneurs resculptés et héros mis à jour\n- Arène de l'Ossuaire peinte, éclairage dynamique de combat (réglable dans Options) et ombres douces\n- Noms de statuts plus lisibles en combat et bannière Crépuscule compacte",
-    "de": "- Die kostenlose Demo führt jetzt zum Android-Alphatest, wo das Vollspiel gratis ist\n- Neuer Titelbildschirm mit animierter Finsternis und geschmiedetem Goldschriftzug\n- Neue Typografie und dunkle Basalt-Menüs\n- Neu gestaltete Landlords und überarbeitete Helden\n- Gemalte Beinhaus-Arena, dynamisches Kampflicht (Qualität in den Optionen) und weiche Schatten\n- Klarere Statusnamen im Kampf und kompakteres Dämmerungsbanner",
-    "it": "- La demo gratuita ora porta al test alpha su Android, dove il gioco completo è gratis\n- Nuova schermata del titolo con eclissi animata e logo in oro forgiato\n- Nuova tipografia e pannelli in basalto scuro\n- Signori riscolpiti ed eroi aggiornati\n- Arena dell'Ossario dipinta, illuminazione dinamica in battaglia (regolabile nelle Opzioni) e ombre morbide\n- Nomi di stato più chiari in combattimento e banner Crepuscolo compatto",
-    "ru": "- Бесплатное демо теперь ведёт в альфа-тест на Android, где полная версия бесплатна\n- Новый титульный экран с анимированным затмением и золотым логотипом\n- Новая типографика и панели из базальта\n- Переработанные Владыки и обновлённые герои\n- Живописная арена Костницы, динамический свет в бою (качество в Опциях) и мягкие тени\n- Понятные названия статусов в бою и компактный баннер Сумерек",
-    "uk": "- Безкоштовне демо тепер веде до альфа-тесту на Android, де повна версія безкоштовна\n- Новий титульний екран з анімованим затемненням і золотим логотипом\n- Нова типографіка та панелі з базальту\n- Перероблені Владики та оновлені герої\n- Живописна арена Костниці, динамічне світло в бою (якість у Налаштуваннях) і м'які тіні\n- Зрозуміліші назви статусів у бою та компактний банер Сутінків",
-    "pl": "- Darmowe demo prowadzi teraz do testów alfa na Androidzie, gdzie pełna wersja jest za darmo\n- Nowy ekran tytułowy z animowanym zaćmieniem i złotym logotypem\n- Nowa typografia i ciemne panele z bazaltu\n- Przeprojektowani Władcy i odświeżeni bohaterowie\n- Malowana arena Ossuarium, dynamiczne światło w walce (jakość w Opcjach) i miękkie cienie\n- Czytelniejsze nazwy statusów w walce i zwarty baner Zmierzchu",
-    "tr": "- Ücretsiz demo artık tam sürümün ücretsiz olduğu Android alfa testine yönlendiriyor\n- Hareketli tutulma ve dövme altın başlıklı yeni giriş ekranı\n- Yeni yazı tipleri ve koyu bazalt arayüz panelleri\n- Yeniden tasarlanan Derebeyleri ve güncellenen kahramanlar\n- Boyanmış Kemiklik arenası, dinamik savaş ışığı (Seçeneklerde kalite ayarı) ve yumuşak gölgeler\n- Savaşta daha okunaklı durum adları ve daha sade Alacakaranlık şeridi",
-    "ja": "- 無料体験版から、製品版を無料で遊べるAndroidアルファテストに参加できるように\n- 新タイトル画面：動く日食と鍛造ゴールドのロゴ\n- タイポグラフィ刷新と玄武岩パネルUI\n- 領主と主人公の造形を刷新\n- 納骨堂アリーナを絵画調に刷新し、動的戦闘ライト（設定で品質調整可）と滑らかな影を追加\n- 戦闘中の状態異常名を明確化し、黄昏バナーをコンパクト化",
-    "ko": "- 무료 데모에서 정식판을 무료로 즐기는 Android 알파 테스트로 바로 이동 가능\n- 새 타이틀 화면: 움직이는 일식과 단조 금빛 로고\n- 새 타이포그래피와 현무암 UI 패널\n- 영주와 영웅 외형 리뉴얼\n- 회화풍 납골당 아레나, 동적 전투 조명(옵션에서 품질 조절) 및 부드러운 그림자\n- 전투 상태 이름 가독성 개선과 간결한 황혼 배너",
-    "zh_CN": "- 免费演示版现可直达 Android Alpha 测试，完整版免费畅玩\n- 全新标题界面：动态日蚀与锻金徽标\n- 全新字体排版与暗玄武岩界面面板\n- 重塑领主并更新英雄造型\n- 绘风藏骨堂竞技场、动态战斗光照（可在选项中调节画质）与柔和阴影\n- 战斗状态名称更清晰，黄昏横幅更紧凑",
-    "zh_TW": "- 免費試玩版現可直達 Android Alpha 測試，完整版免費暢玩\n- 全新標題畫面：動態日蝕與鍛金徽標\n- 全新字體排版與暗玄武岩介面面板\n- 重塑領主並更新英雄造型\n- 繪風藏骨堂競技場、動態戰鬥光照（可在選項中調整畫質）與柔和陰影\n- 戰鬥狀態名稱更清晰，黃昏橫幅更緊湊"
+    "en": "- Four guilds to join: Fighters Guild, Mages Guild, Thieves Guild and The Dark Brotherhood, each with its own quest chain and ranks\n- Every run now starts in the same room, with Fennick, Ilse, Abel and a Stable\n- Mounts: buy one of three at the Stable to walk faster\n- Equipment now scales with your hero's stats instead of giving flat bonuses\n- Animated title screen and new layered backdrops with weather\n- Risen hunters no longer show as a green box in night battles",
+    "pt_BR": "- Quatro guildas: Guilda dos Lutadores, Guilda dos Magos, Guilda dos Ladrões e Irmandade Sombria, cada uma com missões e postos\n- Toda run agora começa na mesma sala, com Fennick, Ilse, Abel e um Estábulo\n- Montarias: compre uma de três no Estábulo para andar mais rápido\n- O equipamento agora escala com os atributos do herói em vez de dar bônus fixos\n- Tela de título animada e novos cenários em camadas com clima\n- Caçadores reerguidos não aparecem mais como um retângulo verde à noite",
+    "es": "- Cuatro gremios: Gremio de Luchadores, Gremio de Magos, Gremio de Ladrones y Hermandad Oscura, cada uno con misiones y rangos\n- Cada partida empieza ahora en la misma sala, con Fennick, Ilse, Abel y un Establo\n- Monturas: compra una en el Establo para caminar más rápido\n- El equipo ahora escala con los atributos del héroe en lugar de dar bonos fijos\n- Pantalla de título animada y nuevos fondos por capas con clima\n- Los cazadores resurgidos ya no se ven como un recuadro verde de noche",
+    "fr": "- Quatre guildes : Guilde des guerriers, Guilde des mages, Guilde des voleurs et Confrérie noire, chacune avec quêtes et rangs\n- Chaque partie commence désormais dans la même salle, avec Fennick, Ilse, Abel et une Écurie\n- Montures : achetez-en une à l'Écurie pour aller plus vite\n- L'équipement évolue désormais avec les attributs du héros au lieu de bonus fixes\n- Écran titre animé et nouveaux décors en couches avec météo\n- Les chasseurs relevés ne s'affichent plus en rectangle vert la nuit",
+    "de": "- Vier Gilden: Kriegergilde, Magiergilde, Diebesgilde und Dunkle Bruderschaft, jede mit eigener Questkette und Rängen\n- Jeder Lauf beginnt jetzt im selben Raum, mit Fennick, Ilse, Abel und einem Stall\n- Reittiere: Kaufe eines von dreien im Stall, um schneller zu gehen\n- Ausrüstung skaliert jetzt mit den Werten des Helden statt fester Boni\n- Animierter Titelbildschirm und neue Hintergründe in Ebenen mit Wetter\n- Auferstandene Jäger erscheinen nachts nicht mehr als grünes Rechteck",
+    "it": "- Quattro gilde: Gilda dei Guerrieri, Gilda dei Maghi, Gilda dei Ladri e Confraternita Oscura, ognuna con missioni e gradi\n- Ogni partita ora inizia nella stessa stanza, con Fennick, Ilse, Abel e una Stalla\n- Cavalcature: comprane una nella Stalla per camminare più veloce\n- L'equipaggiamento ora scala con gli attributi dell'eroe invece di dare bonus fissi\n- Schermata del titolo animata e nuovi sfondi a strati con meteo\n- I cacciatori risorti non appaiono più come un rettangolo verde di notte",
+    "ru": "- Четыре гильдии: Гильдия бойцов, Гильдия магов, Гильдия воров и Тёмное Братство, у каждой свои задания и ранги\n- Каждый забег теперь начинается в одной и той же комнате, с Fennick, Ilse, Abel и Конюшней\n- Скакуны: купите одного из трёх в Конюшне, чтобы ходить быстрее\n- Снаряжение теперь растёт вместе с характеристиками героя вместо фиксированных бонусов\n- Анимированный титульный экран и новые многослойные фоны с погодой\n- Восставшие охотники больше не выглядят зелёным прямоугольником ночью",
+    "uk": "- Чотири гільдії: Гільдія бійців, Гільдія магів, Гільдія злодіїв і Темне Братство, у кожної свій ланцюжок завдань і ранги\n- Кожен забіг тепер починається в тій самій кімнаті, з Fennick, Ilse, Abel і Стайнею\n- Верхові тварини: купіть одну з трьох у Стайні, щоб ходити швидше\n- Спорядження тепер зростає разом із характеристиками героя замість фіксованих бонусів\n- Анімований титульний екран і нові багатошарові фони з погодою\n- Повсталі мисливці більше не видні зеленим прямокутником уночі",
+    "pl": "- Cztery gildie: Gildia Wojowników, Gildia Magów, Gildia Złodziei i Mroczne Bractwo, każda z własnym łańcuchem zadań i rangami\n- Każda rozgrywka zaczyna się teraz w tej samej komnacie, z Fennick, Ilse, Abel i Stajnią\n- Wierzchowce: kup jednego z trzech w Stajni, by chodzić szybciej\n- Ekwipunek skaluje się teraz z atrybutami bohatera zamiast stałych premii\n- Animowany ekran tytułowy i nowe warstwowe tła z pogodą\n- Powstali łowcy nie wyglądają już nocą jak zielony prostokąt",
+    "tr": "- Dört lonca: Savaşçılar Loncası, Büyücüler Loncası, Hırsızlar Loncası ve Karanlık Kardeşlik; her birinin kendi görev zinciri ve rütbeleri var\n- Her oyun artık aynı odada başlıyor: Fennick, Ilse, Abel ve bir Ahır\n- Binekler: daha hızlı yürümek için Ahır'dan üçünden birini satın al\n- Ekipman artık sabit bonuslar yerine kahramanın özellikleriyle ölçekleniyor\n- Hareketli başlık ekranı ve havası olan yeni katmanlı arka planlar\n- Dirilen avcılar gece savaşlarında artık yeşil kutu olarak görünmüyor",
+    "ja": "- 加入できる4つのギルド：戦士ギルド、魔術師ギルド、盗賊ギルド、闇の一党。それぞれ専用のクエストと階級あり\n- すべてのランが同じ部屋から始まるように。Fennick、Ilse、Abel、そして馬屋がある\n- 乗騎：馬屋で3種から1つを買うと速く歩ける\n- 装備は固定ボーナスではなく英雄の能力値に応じて強くなるように\n- アニメーションするタイトル画面と、天候のある新しい多層背景\n- 蘇った狩人が夜の戦闘で緑の四角に見える不具合を修正",
+    "ko": "- 가입할 수 있는 네 길드: 전사 길드, 마법사 길드, 도적 길드, 암흑 형제단. 각자 퀘스트 사슬과 계급이 있다\n- 이제 모든 런이 같은 방에서 시작한다. Fennick, Ilse, Abel, 그리고 마구간이 있다\n- 탈것: 마구간에서 셋 중 하나를 사면 더 빨리 걷는다\n- 장비가 고정 보너스 대신 영웅의 능력치에 따라 강해진다\n- 움직이는 타이틀 화면과 날씨가 있는 새 다층 배경\n- 되살아난 사냥꾼이 밤 전투에서 초록 상자로 보이던 문제 수정",
+    "zh_CN": "- 可加入的四个公会：战士公会、法师公会、盗贼公会和黑暗兄弟会，各有任务链与等级\n- 每局现在都从同一个房间开始，那里有 Fennick、Ilse、Abel 和马棚\n- 坐骑：在马棚三选一购买，走得更快\n- 装备现在随英雄属性成长，不再给固定加成\n- 动态标题画面，以及带天气的全新分层背景\n- 修复复起的猎人在夜间战斗中显示为绿色方块的问题",
+    "zh_TW": "- 可加入的四個公會：戰士公會、法師公會、盜賊公會和黑暗兄弟會，各有任務鏈與等級\n- 每局現在都從同一個房間開始，那裡有 Fennick、Ilse、Abel 和馬棚\n- 坐騎：在馬棚三選一購買，走得更快\n- 裝備現在隨英雄屬性成長，不再給固定加成\n- 動態標題畫面，以及帶天氣的全新分層背景\n- 修復復起的獵人在夜間戰鬥中顯示為綠色方塊的問題"
   }
 }
