@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07 14:15:02",
+  "generatedAt": "2026-12-08 14:15:02",
   "sources": {
     "social": {
       "ok": true,
@@ -33,17 +33,17 @@
   "social": {
     "totals": {
       "posts": 29,
-      "views": 7764,
-      "likes": 136,
+      "views": 8123,
+      "likes": 137,
       "reposts": 61,
       "replies": 14,
-      "humans": 10
+      "humans": 11
     },
     "byNetwork": [
       {
         "network": "youtube",
         "posts": 28,
-        "views": 5938,
+        "views": 6156,
         "likes": 16,
         "reposts": 0,
         "replies": 0,
@@ -52,7 +52,7 @@
       {
         "network": "instagram",
         "posts": 22,
-        "views": 1622,
+        "views": 1762,
         "likes": 0,
         "reposts": 0,
         "replies": 0,
@@ -61,7 +61,7 @@
       {
         "network": "threads",
         "posts": 24,
-        "views": 200,
+        "views": 201,
         "likes": 0,
         "reposts": 0,
         "replies": 2,
@@ -89,10 +89,10 @@
         "network": "mastodon",
         "posts": 29,
         "views": 0,
-        "likes": 17,
+        "likes": 18,
         "reposts": 5,
         "replies": 7,
-        "humans": 5
+        "humans": 6
       },
       {
         "network": "praisetc",
@@ -135,14 +135,14 @@
       {
         "network": "bluesky",
         "account": "@dawnbringergame.bsky.social",
-        "followers": 19,
-        "posts": 53
+        "followers": 21,
+        "posts": 55
       },
       {
         "network": "mastodon",
         "account": "@dawnbringergame (mastodon.gamedev.place)",
         "followers": 3,
-        "posts": 47
+        "posts": 49
       },
       {
         "network": "praisetc",
@@ -152,14 +152,6 @@
       }
     ],
     "daily": [
-      {
-        "d": "2026-11-08",
-        "views": 0,
-        "likes": 0,
-        "reposts": 0,
-        "humans": 0,
-        "posts": 1
-      },
       {
         "d": "2026-11-09",
         "views": 0,
@@ -322,7 +314,7 @@
       },
       {
         "d": "2026-11-29",
-        "views": 337,
+        "views": 338,
         "likes": 7,
         "reposts": 3,
         "humans": 0,
@@ -330,7 +322,7 @@
       },
       {
         "d": "2026-11-30",
-        "views": 610,
+        "views": 611,
         "likes": 4,
         "reposts": 3,
         "humans": 1,
@@ -338,7 +330,7 @@
       },
       {
         "d": "2026-12-01",
-        "views": 186,
+        "views": 187,
         "likes": 8,
         "reposts": 4,
         "humans": 0,
@@ -346,7 +338,7 @@
       },
       {
         "d": "2026-12-02",
-        "views": 192,
+        "views": 193,
         "likes": 5,
         "reposts": 4,
         "humans": 0,
@@ -354,7 +346,7 @@
       },
       {
         "d": "2026-12-03",
-        "views": 221,
+        "views": 222,
         "likes": 6,
         "reposts": 3,
         "humans": 0,
@@ -362,7 +354,7 @@
       },
       {
         "d": "2026-12-04",
-        "views": 333,
+        "views": 336,
         "likes": 5,
         "reposts": 3,
         "humans": 0,
@@ -370,7 +362,7 @@
       },
       {
         "d": "2026-12-05",
-        "views": 237,
+        "views": 240,
         "likes": 13,
         "reposts": 5,
         "humans": 0,
@@ -386,11 +378,19 @@
       },
       {
         "d": "2026-12-07",
-        "views": 90,
-        "likes": 5,
+        "views": 438,
+        "likes": 6,
         "reposts": 3,
-        "humans": 1,
+        "humans": 2,
         "posts": 1
+      },
+      {
+        "d": "2026-12-08",
+        "views": 0,
+        "likes": 0,
+        "reposts": 0,
+        "humans": 0,
+        "posts": 0
       }
     ],
     "posts": [
@@ -399,11 +399,11 @@
         "item": "1253-nomes",
         "formato": 5,
         "assunto": "Nomes de itens: um jogador achou os nomes chiques demais, e 99 de 105 itens ganharam duas palavras simples de inglês",
-        "views": 90,
-        "likes": 5,
+        "views": 438,
+        "likes": 6,
         "reposts": 3,
         "replies": 1,
-        "humans": 1,
+        "humans": 2,
         "networks": {
           "bluesky": {
             "views": null,
@@ -415,10 +415,10 @@
           },
           "mastodon": {
             "views": null,
-            "likes": 1,
+            "likes": 2,
             "reposts": 0,
             "replies": 1,
-            "humans": 1,
+            "humans": 2,
             "link": "https://mastodon.gamedev.place/@dawnbringergame/117745196995861238"
           },
           "threads": {
@@ -430,7 +430,7 @@
             "link": "https://www.threads.com/@dawnbringergame/post/DgpgfZdm59E"
           },
           "instagram": {
-            "views": 88,
+            "views": 221,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -454,7 +454,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/2122291988397477"
           },
           "youtube": {
-            "views": 1,
+            "views": 216,
             "likes": 1,
             "reposts": null,
             "replies": 0,
@@ -492,7 +492,7 @@
         "item": "1486-guarda",
         "formato": 5,
         "assunto": "A guarda: parado na luta, o herói ficava com os braços quase retos, como um boneco em posição de sentido; na 0.8.2 ele espera em guarda, com a espada à frente da cintura e a lâmina apontada para o inimigo, e ataque, golpe sofrido e vitória começam e terminam nela; na queda a guarda não ficou como era, porque um arpão caía sobre o rosto da heroína nova, e o cotovelo de perto agora dobra",
-        "views": 237,
+        "views": 240,
         "likes": 13,
         "reposts": 5,
         "replies": 2,
@@ -523,7 +523,7 @@
             "link": "https://www.threads.com/@dawnbringergame/post/DgkmiX6EeWN"
           },
           "instagram": {
-            "views": 15,
+            "views": 16,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -547,7 +547,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/1896276754886422"
           },
           "youtube": {
-            "views": 214,
+            "views": 216,
             "likes": 3,
             "reposts": null,
             "replies": 0,
@@ -585,7 +585,7 @@
         "item": "reerguido",
         "formato": 5,
         "assunto": "O caçador reerguido: quando seu caçador morre, parte do ouro fica com ele; na run seguinte ele espera na estrada e você escolhe lutar pela bolsa ou pagar para passar",
-        "views": 333,
+        "views": 336,
         "likes": 5,
         "reposts": 3,
         "replies": 0,
@@ -616,7 +616,7 @@
             "link": "https://www.threads.com/@dawnbringergame/post/Dghx1jHG3S1"
           },
           "instagram": {
-            "views": 46,
+            "views": 48,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -640,7 +640,7 @@
             "link": "https://www.facebook.com/1362473893625258/videos/2098126944221896"
           },
           "youtube": {
-            "views": 279,
+            "views": 280,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -678,7 +678,7 @@
         "item": "1258-golpes",
         "formato": 5,
         "assunto": "Os golpes: os números de dano entravam todos do mesmo tamanho e a opção de reduzir animação não parava o tremor, o zoom nem o hit-stop; na 0.8 os números nascem pequenos e saltam (overshoot de 1,1 a 1,3) e o crítico congela 3 quadros, com um quadro branco no alvo, estrela de faíscas douradas e zoom de 0,05; com reduzir animação ligado, tremor e zoom ficam desligados e o hit-stop dura no máximo 1 quadro",
-        "views": 221,
+        "views": 222,
         "likes": 6,
         "reposts": 3,
         "replies": 0,
@@ -709,7 +709,7 @@
             "link": "https://www.threads.com/@dawnbringergame/post/DgfSAc7G8Xv"
           },
           "instagram": {
-            "views": 9,
+            "views": 10,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -771,7 +771,7 @@
         "item": "1388-forja",
         "formato": 5,
         "assunto": "A prévia da Forja: armar uma carta só mostrava o nome dela e a prévia seguia mostrando a têmpera do item; na 0.8 armar uma carta foca o primeiro item em que ela cabe e a prévia mostra YOURS (o item como está) e NEW (o mesmo item com a carta); esperar a interface em SVG foi descartado, porque a migração estava em 0% (29 peças de UI e HUD, nenhuma em SVG)",
-        "views": 192,
+        "views": 193,
         "likes": 5,
         "reposts": 4,
         "replies": 0,
@@ -802,7 +802,7 @@
             "link": "https://www.threads.com/@dawnbringergame/post/DgcqSUkm83Q"
           },
           "instagram": {
-            "views": 38,
+            "views": 39,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -864,7 +864,7 @@
         "item": "1410-narrador",
         "formato": 5,
         "assunto": "A narradora: o jogo não tinha narrador; na 0.8 a Margem comenta a run em voz alta, com 715 falas em 30 momentos e nenhuma repetida; outras vozes a cortavam no meio (no bot, 16 de 36 falas) e agora toda fala termina inteira (0 de 37); 65 falas ficaram de fora porque pedem mecânicas que o jogo ainda não tem",
-        "views": 186,
+        "views": 187,
         "likes": 8,
         "reposts": 4,
         "replies": 1,
@@ -895,7 +895,7 @@
             "link": "https://www.threads.com/@dawnbringergame/post/DgaGRkBkS5O"
           },
           "instagram": {
-            "views": 115,
+            "views": 116,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -957,7 +957,7 @@
         "item": "1264-senhorio",
         "formato": 5,
         "assunto": "A presença do Senhorio na luta: as animações de entrada, especial e derrota existiam e nunca tocavam; na 0.8 elas tocam, o golpe final ganha 0,5 s de câmera lenta a 0,3x, flash, brasas, 3 tremores e até 12 moedas voando para quem ganhou; tick grande de queimadura treme mas não ganha estrela, que fica com o golpe físico",
-        "views": 610,
+        "views": 611,
         "likes": 4,
         "reposts": 3,
         "replies": 1,
@@ -980,7 +980,7 @@
             "link": "https://mastodon.gamedev.place/@dawnbringergame/117705576055691053"
           },
           "threads": {
-            "views": 20,
+            "views": 21,
             "likes": 0,
             "reposts": 0,
             "replies": 0,
@@ -1050,7 +1050,7 @@
         "item": "1431-npcs",
         "formato": 5,
         "assunto": "As vozes dos NPCs: depois da reescrita da história na 0.7 nenhuma fala de NPC tinha voz (92 com áudio de texto antigo, 110 sem áudio e as 37 do botão Falar nunca gravadas); na 0.8, 328 falas foram gravadas com o texto atual, na voz de cada NPC, sem reaproveitar gravação de texto antigo",
-        "views": 337,
+        "views": 338,
         "likes": 7,
         "reposts": 3,
         "replies": 0,
@@ -1073,7 +1073,7 @@
             "link": "https://mastodon.gamedev.place/@dawnbringergame/117699949013700602"
           },
           "instagram": {
-            "views": 105,
+            "views": 106,
             "likes": 0,
             "reposts": null,
             "replies": 0,
@@ -2766,6 +2766,36 @@
     ],
     "interactions": [
       {
+        "date": "2026-12-07",
+        "network": "mastodon",
+        "type": "reply",
+        "author": "@landelare",
+        "system": "nomes dos itens",
+        "tone": "misto",
+        "summary": "Aprendeu ingles com palavras raras nos jogos e gostou de procurar o que era gibbet; ve valor em nomes incomuns, o que pesa contra a troca para nomes simples.",
+        "link": "https://mastodon.gamedev.place/@landelare/117745341304979978"
+      },
+      {
+        "date": "2026-12-07",
+        "network": "bluesky",
+        "type": "reply",
+        "author": "@techwhoknows.com",
+        "system": "rig svg",
+        "tone": "positivo",
+        "summary": "Achou interessante a divisão do rig: ossos numa árvore de Node2D e as peças soltas sob um nó só.",
+        "link": "https://bsky.app/profile/techwhoknows.com/post/3n44fpripu42u"
+      },
+      {
+        "date": "2026-12-07",
+        "network": "bluesky",
+        "type": "reply",
+        "author": "@dokaebimoon.bsky.social",
+        "system": "rig svg",
+        "tone": "positivo",
+        "summary": "Elogiou as peças soltas sob um pai só, que deixam um shader piscar a silhueta inteira; usa y_sort com CanvasGroup para multidões em 2D.",
+        "link": "https://bsky.app/profile/dokaebimoon.bsky.social/post/3n44gbhouw225"
+      },
+      {
         "date": "2026-11-30",
         "network": "bluesky",
         "type": "reply",
@@ -2928,28 +2958,21 @@
     ],
     "format5": {
       "posts": 16,
-      "views": 7173,
-      "medianViews": 214,
-      "humans": 10
+      "views": 7532,
+      "medianViews": 216,
+      "humans": 11
     }
   },
   "pulse": {
     "totals": {
-      "humanPageviews": 219,
-      "humanClicks": 72,
+      "humanPageviews": 230,
+      "humanClicks": 76,
       "humanGo": 57,
       "botEvents": 25,
-      "last7dHuman": 174,
-      "last30dHuman": 348
+      "last7dHuman": 114,
+      "last30dHuman": 363
     },
     "daily": [
-      {
-        "d": "2026-11-08",
-        "pageviews": 0,
-        "clicks": 0,
-        "go": 0,
-        "bots": 0
-      },
       {
         "d": "2026-11-09",
         "pageviews": 0,
@@ -3148,8 +3171,15 @@
       },
       {
         "d": "2026-12-07",
-        "pageviews": 3,
+        "pageviews": 6,
         "clicks": 1,
+        "go": 0,
+        "bots": 0
+      },
+      {
+        "d": "2026-12-08",
+        "pageviews": 8,
+        "clicks": 4,
         "go": 0,
         "bots": 0
       }
@@ -3163,7 +3193,7 @@
       {
         "kind": "click",
         "target": "nav_download",
-        "n": 14
+        "n": 15
       },
       {
         "kind": "click",
@@ -3177,13 +3207,13 @@
       },
       {
         "kind": "click",
-        "target": "play_store",
+        "target": "nav_dawnbringer",
         "n": 8
       },
       {
         "kind": "click",
-        "target": "nav_dawnbringer",
-        "n": 7
+        "target": "play_store",
+        "n": 8
       },
       {
         "kind": "click",
@@ -3209,6 +3239,11 @@
         "kind": "click",
         "target": "play_testing",
         "n": 3
+      },
+      {
+        "kind": "click",
+        "target": "dawnbringer_download",
+        "n": 2
       },
       {
         "kind": "click",
@@ -3239,11 +3274,11 @@
     "topReferrers": [
       {
         "ref": "direct",
-        "n": 306
+        "n": 318
       },
       {
         "ref": "google.com",
-        "n": 12
+        "n": 13
       },
       {
         "ref": "com.reddit.frontpage",
@@ -3254,12 +3289,12 @@
         "n": 5
       },
       {
-        "ref": "m.facebook.com",
+        "ref": "praisetc.com",
         "n": 4
       },
       {
-        "ref": "praisetc.com",
-        "n": 3
+        "ref": "m.facebook.com",
+        "n": 4
       },
       {
         "ref": "lnkd.in",
@@ -3272,6 +3307,10 @@
       {
         "ref": "com.google.android.googlequicksearchbox",
         "n": 2
+      },
+      {
+        "ref": "youtube.com",
+        "n": 1
       },
       {
         "ref": "l.threads.com",
@@ -3323,12 +3362,12 @@
       {
         "country": "BR",
         "region": "São Paulo",
-        "n": 157
+        "n": 163
       },
       {
         "country": "US",
         "region": "Iowa",
-        "n": 39
+        "n": 44
       },
       {
         "country": "BR",
@@ -3336,13 +3375,13 @@
         "n": 11
       },
       {
-        "country": "DE",
-        "region": "Saxony",
-        "n": 10
-      },
-      {
         "country": "FR",
         "region": "Hauts-de-France",
+        "n": 11
+      },
+      {
+        "country": "DE",
+        "region": "Saxony",
         "n": 10
       },
       {
@@ -3449,22 +3488,22 @@
     "topPages": [
       {
         "page": "/",
-        "n": 126
+        "n": 132
       },
       {
         "page": "/beta/",
-        "n": 31
+        "n": 33
       },
       {
         "page": "/download/",
-        "n": 18
-      },
-      {
-        "page": "/projects/surto/",
-        "n": 14
+        "n": 20
       },
       {
         "page": "/projects/dawnbringer/",
+        "n": 15
+      },
+      {
+        "page": "/projects/surto/",
         "n": 14
       },
       {
@@ -3495,11 +3534,11 @@
     "devices": [
       {
         "device": "desktop",
-        "n": 245
+        "n": 259
       },
       {
         "device": "mobile",
-        "n": 103
+        "n": 104
       },
       {
         "device": "bot",
@@ -3509,7 +3548,7 @@
     "langs": [
       {
         "lang": "en",
-        "n": 289
+        "n": 304
       },
       {
         "lang": "zh-TW",
@@ -3526,21 +3565,14 @@
         "label": "Dawnbringer",
         "host": "dawnbringergame.com",
         "totals": {
-          "humanPageviews": 127,
-          "humanClicks": 44,
+          "humanPageviews": 133,
+          "humanClicks": 45,
           "humanGo": 57,
           "botEvents": 20,
-          "last7dHuman": 104,
-          "last30dHuman": 228
+          "last7dHuman": 74,
+          "last30dHuman": 235
         },
         "daily": [
-          {
-            "d": "2026-11-08",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
           {
             "d": "2026-11-09",
             "pageviews": 0,
@@ -3739,7 +3771,14 @@
           },
           {
             "d": "2026-12-07",
-            "pageviews": 2,
+            "pageviews": 4,
+            "clicks": 1,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-12-08",
+            "pageviews": 4,
             "clicks": 1,
             "go": 0,
             "bots": 0
@@ -3754,7 +3793,7 @@
           {
             "kind": "click",
             "target": "nav_download",
-            "n": 14
+            "n": 15
           },
           {
             "kind": "click",
@@ -3800,11 +3839,11 @@
         "topReferrers": [
           {
             "ref": "direct",
-            "n": 190
+            "n": 194
           },
           {
             "ref": "google.com",
-            "n": 11
+            "n": 12
           },
           {
             "ref": "com.reddit.frontpage",
@@ -3815,12 +3854,12 @@
             "n": 5
           },
           {
-            "ref": "m.facebook.com",
+            "ref": "praisetc.com",
             "n": 4
           },
           {
-            "ref": "praisetc.com",
-            "n": 3
+            "ref": "m.facebook.com",
+            "n": 4
           },
           {
             "ref": "reddit.com",
@@ -3829,6 +3868,10 @@
           {
             "ref": "com.google.android.googlequicksearchbox",
             "n": 2
+          },
+          {
+            "ref": "youtube.com",
+            "n": 1
           },
           {
             "ref": "l.threads.com",
@@ -3880,12 +3923,12 @@
           {
             "country": "BR",
             "region": "São Paulo",
-            "n": 58
+            "n": 59
           },
           {
             "country": "US",
             "region": "Iowa",
-            "n": 27
+            "n": 30
           },
           {
             "country": "BR",
@@ -3998,23 +4041,23 @@
             "n": 2
           },
           {
-            "country": "NL",
-            "region": "North Holland",
+            "country": "IN",
+            "region": "Maharashtra",
             "n": 2
           }
         ],
         "topPages": [
           {
             "page": "/",
-            "n": 73
+            "n": 75
           },
           {
             "page": "/beta/",
-            "n": 31
+            "n": 33
           },
           {
             "page": "/download/",
-            "n": 18
+            "n": 20
           },
           {
             "page": "/presskit/",
@@ -4036,11 +4079,11 @@
         "devices": [
           {
             "device": "desktop",
-            "n": 150
+            "n": 156
           },
           {
             "device": "mobile",
-            "n": 78
+            "n": 79
           },
           {
             "device": "bot",
@@ -4050,7 +4093,7 @@
         "langs": [
           {
             "lang": "en",
-            "n": 169
+            "n": 176
           },
           {
             "lang": "zh-TW",
@@ -4067,21 +4110,14 @@
         "label": "PraiseTC",
         "host": "praisetc.com",
         "totals": {
-          "humanPageviews": 92,
-          "humanClicks": 28,
+          "humanPageviews": 97,
+          "humanClicks": 31,
           "humanGo": 0,
           "botEvents": 5,
-          "last7dHuman": 70,
-          "last30dHuman": 120
+          "last7dHuman": 40,
+          "last30dHuman": 128
         },
         "daily": [
-          {
-            "d": "2026-11-08",
-            "pageviews": 0,
-            "clicks": 0,
-            "go": 0,
-            "bots": 0
-          },
           {
             "d": "2026-11-09",
             "pageviews": 0,
@@ -4280,8 +4316,15 @@
           },
           {
             "d": "2026-12-07",
-            "pageviews": 1,
+            "pageviews": 2,
             "clicks": 0,
+            "go": 0,
+            "bots": 0
+          },
+          {
+            "d": "2026-12-08",
+            "pageviews": 4,
+            "clicks": 3,
             "go": 0,
             "bots": 0
           }
@@ -4295,7 +4338,7 @@
           {
             "kind": "click",
             "target": "nav_dawnbringer",
-            "n": 7
+            "n": 8
           },
           {
             "kind": "click",
@@ -4306,6 +4349,11 @@
             "kind": "click",
             "target": "nav_openstrut",
             "n": 4
+          },
+          {
+            "kind": "click",
+            "target": "dawnbringer_download",
+            "n": 2
           },
           {
             "kind": "click",
@@ -4321,7 +4369,7 @@
         "topReferrers": [
           {
             "ref": "direct",
-            "n": 116
+            "n": 124
           },
           {
             "ref": "lnkd.in",
@@ -4338,12 +4386,12 @@
           {
             "country": "BR",
             "region": "São Paulo",
-            "n": 99
+            "n": 104
           },
           {
             "country": "US",
             "region": "Iowa",
-            "n": 12
+            "n": 14
           },
           {
             "country": "CA",
@@ -4366,6 +4414,11 @@
             "n": 2
           },
           {
+            "country": "FR",
+            "region": "Hauts-de-France",
+            "n": 1
+          },
+          {
             "country": "US",
             "region": "Utah",
             "n": 1
@@ -4374,14 +4427,14 @@
         "topPages": [
           {
             "page": "/",
-            "n": 53
-          },
-          {
-            "page": "/projects/surto/",
-            "n": 14
+            "n": 57
           },
           {
             "page": "/projects/dawnbringer/",
+            "n": 15
+          },
+          {
+            "page": "/projects/surto/",
             "n": 14
           },
           {
@@ -4396,7 +4449,7 @@
         "devices": [
           {
             "device": "desktop",
-            "n": 95
+            "n": 103
           },
           {
             "device": "mobile",
@@ -4410,7 +4463,7 @@
         "langs": [
           {
             "lang": "en",
-            "n": 120
+            "n": 128
           }
         ]
       }
@@ -4418,30 +4471,50 @@
   },
   "installs": {
     "downloads": {
-      "total": 61,
+      "total": 67,
       "byOs": [
         {
           "os": "Windows",
-          "n": 22
+          "n": 25
         },
         {
           "os": "Linux",
-          "n": 20
+          "n": 22
         },
         {
           "os": "macOS",
-          "n": 19
+          "n": 20
         }
       ],
       "byTag": [
         {
-          "tag": "demo-v0.8.2",
-          "date": "2026-12-02",
+          "tag": "demo-v0.8.3",
+          "date": "2026-12-08",
           "total": 4,
           "os": {
             "Linux": 2,
             "macOS": 1,
             "Windows": 1
+          }
+        },
+        {
+          "tag": "v0.8.3",
+          "date": "2026-12-08",
+          "total": 0,
+          "os": {
+            "Linux": 0,
+            "macOS": 0,
+            "Windows": 0
+          }
+        },
+        {
+          "tag": "demo-v0.8.2",
+          "date": "2026-12-02",
+          "total": 6,
+          "os": {
+            "Linux": 2,
+            "macOS": 1,
+            "Windows": 3
           }
         },
         {
@@ -4538,7 +4611,7 @@
         },
         {
           "track": "alpha",
-          "release": "0.8.2 (10)"
+          "release": "0.8.3 (11)"
         },
         {
           "track": "internal",
@@ -4554,7 +4627,7 @@
             "week": "2026-W49",
             "installs": 1,
             "uninstalls": 0,
-            "active": 8
+            "active": 6
           },
           {
             "week": "2026-W48",
@@ -4601,10 +4674,10 @@
         ],
         "totalInstalls": 7,
         "totalUninstalls": 6,
-        "latestActive": 8,
-        "latestDate": "2026-12-02"
+        "latestActive": 6,
+        "latestDate": "2026-12-03"
       },
-      "installsNote": "3 CSVs lidos (última data: 2026-12-02)"
+      "installsNote": "3 CSVs lidos (última data: 2026-12-03)"
     }
   },
   "game": {
@@ -4620,14 +4693,6 @@
         "duels": 0
       },
       "daily": [
-        {
-          "d": "2026-11-08",
-          "players": 0,
-          "newPlayers": 0,
-          "runs": 0,
-          "wins": 0,
-          "minutes": 0
-        },
         {
           "d": "2026-11-09",
           "players": 1,
@@ -4854,6 +4919,14 @@
         },
         {
           "d": "2026-12-07",
+          "players": 0,
+          "newPlayers": 0,
+          "runs": 0,
+          "wins": 0,
+          "minutes": 0
+        },
+        {
+          "d": "2026-12-08",
           "players": 0,
           "newPlayers": 0,
           "runs": 0,
