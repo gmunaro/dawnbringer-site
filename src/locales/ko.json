@@ -225,7 +225,7 @@
     "icon": "아이콘 (PNG, 512x512)",
     "keyart": "로고 포함 키 아트 (PNG, 1920x1080)",
     "keyartNoLogo": "로고 없는 키 아트 (PNG, 1920x1080)",
-    "screensNote": "모든 스크린샷은 0.8.0 버전의 1920x1080 PNG 이미지입니다.",
+    "screensNote": "모든 스크린샷은 0.8.3 버전의 1920x1080 PNG 이미지입니다.",
     "creditsTitle": "크레딧",
     "credits": [
       "디자인, 코드 및 디렉팅: gmunaro, PraiseTC",

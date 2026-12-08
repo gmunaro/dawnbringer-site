@@ -225,7 +225,7 @@
     "icon": "Icon (PNG, 512x512)",
     "keyart": "Key art with logo (PNG, 1920x1080)",
     "keyartNoLogo": "Key art without logo (PNG, 1920x1080)",
-    "screensNote": "All screenshots are 1920x1080 PNG captures from version 0.8.0.",
+    "screensNote": "All screenshots are 1920x1080 PNG captures from version 0.8.3.",
     "creditsTitle": "Credits",
     "credits": [
       "Design, code, and direction: gmunaro, PraiseTC",

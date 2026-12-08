@@ -225,7 +225,7 @@
     "icon": "Icône (PNG, 512x512)",
     "keyart": "Illustration principale avec logo (PNG, 1920x1080)",
     "keyartNoLogo": "Illustration principale sans logo (PNG, 1920x1080)",
-    "screensNote": "Toutes les captures sont des PNG en 1920x1080 de la version 0.8.0.",
+    "screensNote": "Toutes les captures sont des PNG en 1920x1080 de la version 0.8.3.",
     "creditsTitle": "Crédits",
     "credits": [
       "Conception, code et direction : gmunaro, PraiseTC",

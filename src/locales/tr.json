@@ -225,7 +225,7 @@
     "icon": "Simge (PNG, 512x512)",
     "keyart": "Logolu ana görsel (PNG, 1920x1080)",
     "keyartNoLogo": "Logosuz ana görsel (PNG, 1920x1080)",
-    "screensNote": "Tüm ekran görüntüleri 0.8.0 sürümünden 1920x1080 PNG kayıtlarıdır.",
+    "screensNote": "Tüm ekran görüntüleri 0.8.3 sürümünden 1920x1080 PNG kayıtlarıdır.",
     "creditsTitle": "Emeği geçenler",
     "credits": [
       "Tasarım, kod ve yönetim: gmunaro, PraiseTC",

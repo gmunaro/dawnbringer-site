@@ -225,7 +225,7 @@
     "icon": "圖示 (PNG，512x512)",
     "keyart": "帶標誌主視覺 (PNG，1920x1080)",
     "keyartNoLogo": "無標誌主視覺 (PNG，1920x1080)",
-    "screensNote": "所有截圖均為 0.8.0 版本的 1920x1080 PNG 畫面。",
+    "screensNote": "所有截圖均為 0.8.3 版本的 1920x1080 PNG 畫面。",
     "creditsTitle": "製作名單",
     "credits": [
       "設計、程式與導演：gmunaro、PraiseTC",
