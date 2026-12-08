@@ -27,7 +27,7 @@
     "clipTitle": "Oynanış",
     "clipAlt": "Tam ekipmanlı bir avcının bir canavar grubuyla otomatik olarak savaştığını gösteren oynanış videosu.",
     "clipFallback": "Tarayıcın bu videoyu oynatamıyor.",
-    "stateNote": "Ana görsel 0.9 için planlanan görsel tarzı gösterir. 0.8.0 sürümü piksel sanat arka planlar ve arayüz üzerinde vektör karakterler ile ekipman kullanır, kontrolcü desteği ise kısmidir.",
+    "stateNote": "Ana görsel 0.9 için planlanan görsel tarzı gösterir. 0.8.3 sürümü vektör karakterler, ekipman ve binekler, havası olan katmanlı savaş arka planları, bazalt paneller ve piksel sanat harita karoları kullanır, kontrolcü desteği ise kısmidir.",
     "play": "Android testine katıl",
     "playSub": "Google Play, testçilere ücretsiz",
     "demo": "Ücretsiz demoyu indir",
@@ -118,7 +118,7 @@
       "Devriyeler, sürüler, pusucular, muhafızlar ve mimikler dahil 35 düşman türü, 31 sabit yol olayı, sözleşmeli 4 lonca ve her biri zafer altınını %10 artıran zorluklar sunan 9 isteğe bağlı adak.",
       "Düşen avcılar sonraki koşularda dirilip seni avlar, 2. ya da 3. haftada düşen bir avcı sapkın olarak bir Ev sahibinin yerini alabilir ve 11 ölümlü NPC ile savaşıp onları öldürebilirsin.",
       "Sunucu tekrarıyla doğrulanan ortak haftalık meydan okuma, şehir, bölge ya da ülkeye göre isteğe bağlı çevrim içi sıralama, inlerde çevrim içi rakipler ve kodla ya da tek cihazda çevrim dışı düellolar.",
-      "0.8.0 sürümünde avcılar, canavarlar, Ev sahipleri ve kuşanılmış ekipman için vektör SVG çizim. Savaş arka planları, harita karoları ve arayüz hâlâ piksel sanattır, savaş efektleri vektör ve piksel karışımıdır, 0.9 ise hepsini vektörde birleştirmeyi planlar.",
+      "0.8.3 sürümünde avcılar, canavarlar, Ev sahipleri, binekler ve kuşanılmış ekipman için vektör SVG çizim, havası olan katmanlı savaş arka planlarıyla. Harita karoları hâlâ piksel sanattır, savaş efektleri vektör ve piksel karışımıdır, 0.9 ise hepsini vektörde birleştirmeyi planlar.",
       "Her karakter ve canavar için sentetik sesler ile Kenar Notu adlı anlatıcı, İngilizce ve Brezilya Portekizcesiyle; ayrıca renk körlüğü paletleri, şekil işaretleri, Android cihaz içi sesle kontrol, ayarlanabilir metin süresi ve canlı seçenek şemaları.",
       "12 bitki ve hayvandan oluşan katalog, koşu kurallarını büken 24 Tuhaf nesne ve PC'de 15 oyun içi başarım, Android'de özel kartpostal başarımıyla birlikte 16.",
       "Fare, klavye, dokunmatik veya kısmi kontrolcü desteğiyle oyna, tam kontrolcü desteği 0.9 için planlandı. Arayüz ve altyazılar 14 dili kapsar."
@@ -283,7 +283,7 @@
   "whatsnew": {
     "title": "0.8 yenilikleri",
     "items": [
-      "Avcılar, canavarlar, Ev sahipleri ve kuşanılmış ekipman için SVG vektör çizim. 0.8.0 sürümünde savaş arka planları, harita karoları ve arayüz hâlâ piksel sanattır, savaş efektleri vektör ve piksel karışımıdır, 0.9 ise hepsini vektörde birleştirmeyi planlar.",
+      "Avcılar, canavarlar, Ev sahipleri, binekler ve kuşanılmış ekipman için SVG vektör çizim, havası olan katmanlı savaş arka planlarıyla. 0.8.3 sürümünde harita karoları hâlâ piksel sanattır, savaş efektleri vektör ve piksel karışımıdır, 0.9 ise hepsini vektörde birleştirmeyi planlar.",
       "Haftalık meydan okuma ve çevrim içi sıralama. Herkes aynı harita düzeninde oynar ve sunucu puanları doğrulamak için koşuları yeniden oynatır. Şehrini, yalnızca ülkeni ya da hiçbir yeri paylaşmamayı seçebilirsin; yer seçmemek koşularını herkese açık tablolardan uzak tutar ve diğer oyuncuların avcıları inlerde rakip olarak görünebilir.",
       "Çevrim dışı düellolar. Bir arkadaşınla avcı kodu takas et ya da tek cihazda iki kayıtlı avcıyı karşılaştır.",
       "Yetenek ağacında turla dolan 8 aktif yetenek ve kuralları değiştiren 18 düğüm, ayrıca ekipman yuvasına göre uzman dükkânlar.",

@@ -27,7 +27,7 @@
     "clipTitle": "Gameplay",
     "clipAlt": "Extrait de gameplay montrant un chasseur équipé combattant automatiquement un groupe de monstres.",
     "clipFallback": "Votre navigateur ne peut pas lire cette vidéo.",
-    "stateNote": "L'illustration principale montre le style visuel prévu pour la 0.9. La version 0.8.0 associe personnages et équipement vectoriels à des décors et une interface en pixel art, avec une prise en charge partielle de la manette.",
+    "stateNote": "L'illustration principale montre le style visuel prévu pour la 0.9. La version 0.8.3 associe personnages, équipement et montures vectoriels, décors de combat en couches avec météo, panneaux de basalte et tuiles de carte en pixel art, avec une prise en charge partielle de la manette.",
     "play": "Rejoindre le test Android",
     "playSub": "Google Play, gratuit pour les testeurs",
     "demo": "Télécharger la démo gratuite",
@@ -118,7 +118,7 @@
       "35 types d'ennemis dont patrouilles, meutes, embusqués, gardiens et mimiques, 31 événements fixes, 4 guildes avec contrats et 9 vœux optionnels, des handicaps ajoutant 10% d'or de victoire chacun.",
       "Vos chasseurs tombés se relèvent et vous traquent dans les parties suivantes, un chasseur perdu en semaine 2 ou 3 peut prendre le siège d'un Seigneur en hérétique, et vous pouvez combattre ou tuer 11 PNJ mortels.",
       "Un défi hebdomadaire identique pour tous vérifié par relecture serveur avec classement en ligne optionnel par ville, région ou pays, rivaux en ligne en tanière et duels hors ligne par code ou sur un appareil.",
-      "Art vectoriel SVG pour les chasseurs, monstres, Seigneurs et pièces portées en 0.8.0. Décors de combat, tuiles de carte et interface restent en pixel art, les effets mêlent vecteurs et pixels, et la 0.9 prévoit de tout unifier en vectoriel.",
+      "Art vectoriel SVG pour les chasseurs, monstres, Seigneurs, montures et pièces portées en 0.8.3, avec des décors de combat en couches et une météo. Les tuiles de carte restent en pixel art, les effets mêlent vecteurs et pixels, et la 0.9 prévoit de tout unifier en vectoriel.",
       "Voix synthétiques pour chaque personnage et monstre plus la narratrice La Marge, en anglais et portugais du Brésil, avec palettes pour daltoniens, repères de forme, commande vocale locale sur Android, durée du texte réglable et schémas en direct.",
       "Herbier et bestiaire de 12 plantes et animaux, 24 Curiosités qui plient les règles d'une partie et 15 exploits sur PC, plus 1 exploit de carte postale exclusif sur Android pour 16 au total.",
       "Jouez à la souris, au clavier, au tactile ou avec prise en charge partielle de la manette, la prise en charge complète étant prévue pour la 0.9. Interface et sous-titres couvrent 14 langues."
@@ -283,7 +283,7 @@
   "whatsnew": {
     "title": "Nouveautés 0.8",
     "items": [
-      "Art vectoriel SVG pour les chasseurs, monstres, Seigneurs et pièces portées. Décors de combat, tuiles de carte et interface restent en pixel art en 0.8.0, les effets mêlent vecteurs et pixels, et la 0.9 prévoit de tout unifier en vectoriel.",
+      "Art vectoriel SVG pour les chasseurs, monstres, Seigneurs, montures et pièces portées, avec des décors de combat en couches et une météo. Les tuiles de carte restent en pixel art en 0.8.3, les effets mêlent vecteurs et pixels, et la 0.9 prévoit de tout unifier en vectoriel.",
       "Défi hebdomadaire et classement en ligne. Tout le monde joue la même carte et un serveur rejoue les parties pour vérifier les scores. Vous choisissez de partager votre ville, votre pays seul ou aucun lieu, ce qui garde vos parties hors des classements publics, et les chasseurs d'autres joueurs peuvent apparaître en tanière comme rivaux.",
       "Duels hors ligne. Échangez un code de chasseur avec un ami ou faites s'affronter deux chasseurs sauvegardés sur un seul appareil.",
       "8 compétences actives à recharge par manches et 18 nœuds qui changent les règles dans l'arbre de compétences, plus des boutiques spécialisées par emplacement d'équipement.",

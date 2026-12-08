@@ -27,7 +27,7 @@
     "clipTitle": "Jugabilidad",
     "clipAlt": "Clip de jugabilidad que muestra a un cazador equipado combatiendo automáticamente contra un grupo de monstruos.",
     "clipFallback": "Tu navegador no puede reproducir este video.",
-    "stateNote": "El arte principal muestra el estilo visual previsto para la 0.9. La versión 0.8.0 usa personajes y equipo vectoriales sobre fondos e interfaz en pixel art, con soporte parcial para mando.",
+    "stateNote": "El arte principal muestra el estilo visual previsto para la 0.9. La versión 0.8.3 usa personajes, equipo y monturas vectoriales, fondos de combate por capas con clima, paneles de basalto y tiles del mapa en pixel art, con soporte parcial para mando.",
     "play": "Unirse a la prueba Android",
     "playSub": "Google Play, gratis para testers",
     "demo": "Descargar demo gratis",
@@ -118,7 +118,7 @@
       "35 tipos de enemigos con patrullas, hordas, emboscadores, guardianes y mímicos, además de 31 eventos fijos, 4 gremios con contratos y 9 votos opcionales, desventajas que suman 10% de oro por victoria cada una.",
       "Los cazadores caídos resurgen y te cazan en partidas futuras, un cazador caído en la semana 2 o 3 puede ocupar el asiento de un Terrateniente como hereje y puedes enfrentar o matar a 11 PNJ mortales.",
       "Desafío semanal idéntico para todos verificado por repetición en servidor con tablero en línea opcional por ciudad, región o país, rivales en línea en guaridas y duelos sin conexión por código o en un dispositivo.",
-      "Arte vectorial SVG para cazadores, monstruos, Terratenientes y el equipo que llevas en la 0.8.0. Los fondos de combate, los tiles del mapa y la interfaz siguen en pixel art, los efectos mezclan vector y píxeles, y la 0.9 está planeada para unificarlos en arte vectorial.",
+      "Arte vectorial SVG para cazadores, monstruos, Terratenientes, monturas y el equipo que llevas en la 0.8.3, con fondos de combate por capas y clima. Los tiles del mapa siguen en pixel art, los efectos mezclan vector y píxeles, y la 0.9 está planeada para unificarlos en arte vectorial.",
       "Voces sintéticas para cada personaje y monstruo más la narradora El Margen, en inglés y portugués de Brasil, junto a paletas para daltonismo, marcas de forma en cada señal de color, control por voz local en Android, duración de texto ajustable y diagramas en vivo.",
       "Herbario y bestiario con 12 plantas y animales, 24 Curiosidades que cambian reglas de la partida y 15 logros en PC, más 1 logro de postal exclusivo de Android para 16 en total.",
       "Juega con ratón, teclado, pantalla táctil o soporte parcial para mando, con soporte completo planeado para la 0.9. La interfaz y los subtítulos cubren 14 idiomas."
@@ -283,7 +283,7 @@
   "whatsnew": {
     "title": "Novedades en 0.8",
     "items": [
-      "Arte vectorial SVG para cazadores, monstruos, Terratenientes y el equipo que llevas. Fondos de combate, tiles del mapa e interfaz siguen en pixel art en la 0.8.0, los efectos mezclan vector y píxeles, y la 0.9 está planeada para unificarlos en arte vectorial.",
+      "Arte vectorial SVG para cazadores, monstruos, Terratenientes, monturas y el equipo que llevas, con fondos de combate por capas y clima. Los tiles del mapa siguen en pixel art en la 0.8.3, los efectos mezclan vector y píxeles, y la 0.9 está planeada para unificarlos en arte vectorial.",
       "Desafío semanal y tablero en línea. Todos juegan el mismo mapa, y un servidor repite las partidas para verificar los puntajes. Eliges si compartir tu ciudad, solo tu país o ningún lugar, lo que deja tus partidas fuera de los tableros públicos, y los cazadores de otros jugadores pueden aparecer en guaridas como rivales.",
       "Duelos sin conexión. Intercambia el código de un cazador con un amigo o enfrenta a dos cazadores guardados en un solo dispositivo.",
       "8 habilidades activas con recarga por rondas y 18 nodos que cambian reglas en el árbol de habilidades, además de tiendas especializadas por ranura de equipo.",

@@ -27,7 +27,7 @@
     "clipTitle": "Rozgrywka",
     "clipAlt": "Nagranie z rozgrywki pokazujące wyposażonego łowcę walczącego automatycznie z grupą potworów.",
     "clipFallback": "Twoja przeglądarka nie potrafi odtworzyć tego filmu.",
-    "stateNote": "Główna grafika pokazuje planowany styl wersji 0.9. Wersja 0.8.0 łączy wektorowe postacie i sprzęt z tłami oraz interfejsem w pixel arcie i oferuje częściową obsługę kontrolera.",
+    "stateNote": "Główna grafika pokazuje planowany styl wersji 0.9. Wersja 0.8.3 łączy wektorowe postacie, sprzęt i wierzchowce, warstwowe tła bitew z pogodą, bazaltowe panele i kafelki mapy w pixel arcie oraz oferuje częściową obsługę kontrolera.",
     "play": "Dołącz do testów Android",
     "playSub": "Google Play, za darmo dla testerów",
     "demo": "Pobierz darmowe demo",
@@ -118,7 +118,7 @@
       "35 typów wrogów, w tym patrole, watahy, zasadzki, strażnicy i mimiki, 31 stałych zdarzeń drogowych, 4 gildie z kontraktami i 9 opcjonalnych ślubów, utrudnień dających po +10% złota za wygraną.",
       "Polegli łowcy powstają i polują na ciebie w kolejnych wyprawach, łowca stracony w tygodniu 2 lub 3 może zasiąść na tronie Właściciela jako heretyk, a 11 śmiertelnych NPC możesz wyzwać lub zabić.",
       "Wspólne wyzwanie tygodnia weryfikowane przez odtworzenie na serwerze z opcjonalną tablicą online dla miasta, regionu lub kraju, rywalami online w legowiskach oraz pojedynkami offline przez kod albo na jednym urządzeniu.",
-      "Grafika wektorowa SVG dla łowców, potworów, Właścicieli i noszonego sprzętu w wersji 0.8.0. Tła bitew, kafelki mapy i interfejs wciąż używają pixel artu, efekty walki łączą wektor i piksele, a wersja 0.9 planuje ujednolicić je w wektorze.",
+      "Grafika wektorowa SVG dla łowców, potworów, Właścicieli, wierzchowców i noszonego sprzętu w wersji 0.8.3, z warstwowymi tłami bitew i pogodą. Kafelki mapy wciąż używają pixel artu, efekty walki łączą wektor i piksele, a wersja 0.9 planuje ujednolicić je w wektorze.",
       "Syntetyczne głosy dla każdej postaci i potwora oraz narratorka Margines po angielsku i w portugalskim brazylijskim, a także palety dla daltonistów, znaki kształtu, lokalne sterowanie głosem na Androidzie, regulowany czas tekstu i schematy na żywo.",
       "Zielnik i bestiariusz z 12 roślinami i zwierzętami, 24 Osobliwości zmieniające zasady wyprawy i 15 wyczynów na PC plus 1 wyczyn pocztówkowy wyłącznie na Androidzie, razem 16.",
       "Graj myszą, klawiaturą, dotykiem lub z częściową obsługą kontrolera, z pełną obsługą kontrolera planowaną na 0.9. Interfejs i napisy obejmują 14 języków."
@@ -283,7 +283,7 @@
   "whatsnew": {
     "title": "Nowości w 0.8",
     "items": [
-      "Grafika wektorowa SVG dla łowców, potworów, Właścicieli i noszonego sprzętu. Tła bitew, kafelki mapy i interfejs wciąż używają pixel artu w 0.8.0, efekty walki łączą wektor i piksele, a wersja 0.9 planuje ujednolicić je w wektorze.",
+      "Grafika wektorowa SVG dla łowców, potworów, Właścicieli, wierzchowców i noszonego sprzętu, z warstwowymi tłami bitew i pogodą. Kafelki mapy wciąż używają pixel artu w 0.8.3, efekty walki łączą wektor i piksele, a wersja 0.9 planuje ujednolicić je w wektorze.",
       "Wyzwanie tygodnia i tablica online. Wszyscy grają ten sam układ mapy, a serwer odtwarza wyprawy, by zweryfikować wyniki. Wybierasz, czy podać miasto, tylko kraj czy brak lokalizacji, co utrzymuje twoje wyprawy poza publicznymi tablicami, a łowcy innych graczy mogą czekać w legowiskach jako rywale.",
       "Pojedynki offline. Wymień się kodem łowcy ze znajomym albo wystaw dwóch zapisanych łowców przeciw sobie na jednym urządzeniu.",
       "8 aktywnych umiejętności odnawiających się co rundy i 18 węzłów zmieniających zasady w drzewie umiejętności oraz specjalistyczne sklepy według gniazd sprzętu.",

@@ -27,7 +27,7 @@
     "clipTitle": "Gameplay",
     "clipAlt": "Trecho de gameplay mostrando um caçador equipado lutando automaticamente contra um grupo de monstros.",
     "clipFallback": "Seu navegador não consegue reproduzir este vídeo.",
-    "stateNote": "A arte principal mostra o estilo visual previsto para a 0.9. A versão 0.8.0 usa personagens e equipamentos em vetor sobre fundos e interface em pixel art, com suporte parcial a controle.",
+    "stateNote": "A arte principal mostra o estilo visual previsto para a 0.9. A versão 0.8.3 usa personagens, equipamentos e montarias em vetor, fundos de batalha em camadas com clima, painéis de basalto e mapa em pixel art, com suporte parcial a controle.",
     "play": "Entrar no teste Android",
     "playSub": "Google Play, grátis para testers",
     "demo": "Baixar demo grátis",
@@ -118,7 +118,7 @@
       "35 tipos de inimigos incluindo patrulhas, bandos, emboscadores, guardiões e mímicos, além de 31 eventos de estrada fixos, 4 guildas com contratos e 9 Votos opcionais, desvantagens que somam 10% de ouro na vitória cada.",
       "Caçadores caídos se reerguem e caçam você em partidas futuras, um caçador perdido na semana 2 ou 3 pode tomar o lugar de um Senhorio como herege, e você pode enfrentar ou matar 11 NPCs mortais.",
       "Desafio semanal idêntico para todos conferido por replay no servidor com placar online opcional por cidade, estado ou país, rivais online em covis e duelos offline por código ou no mesmo aparelho.",
-      "Arte vetorial SVG para caçadores, monstros, Senhorios e equipamentos vestidos na 0.8.0. Fundos de batalha, mapa e interface ainda usam pixel art, efeitos de combate misturam vetor e pixel, e a 0.9 está prevista para unificar tudo em vetor.",
+      "Arte vetorial SVG para caçadores, monstros, Senhorios, montarias e equipamentos vestidos na 0.8.3, com fundos de batalha em camadas e clima. O mapa ainda usa pixel art, efeitos de combate misturam vetor e pixel, e a 0.9 está prevista para unificar tudo em vetor.",
       "Vozes sintéticas para todo personagem e monstro mais a narradora Margem, em inglês e português do Brasil, junto de paletas para daltonismo, marcas de forma em cada pista de cor, controle por voz local no Android, tempo de texto ajustável e diagramas ao vivo.",
       "Herbário e bestiário com 12 plantas e animais, 24 Achados que mudam regras da partida e 15 conquistas no PC, mais 1 conquista de cartão-postal no Android, totalizando 16.",
       "Jogue com mouse, teclado, toque ou suporte parcial a controle, com suporte completo previsto para a 0.9. Interface e legendas cobrem 14 idiomas."
@@ -283,7 +283,7 @@
   "whatsnew": {
     "title": "Novidades na 0.8",
     "items": [
-      "Arte vetorial SVG para caçadores, monstros, Senhorios e equipamentos vestidos. Fundos de batalha, mapa e interface seguem em pixel art na 0.8.0, efeitos de combate misturam vetor e pixel, e a 0.9 está prevista para unificar tudo em vetor.",
+      "Arte vetorial SVG para caçadores, monstros, Senhorios, montarias e equipamentos vestidos, com fundos de batalha em camadas e clima. O mapa segue em pixel art na 0.8.3, efeitos de combate misturam vetor e pixel, e a 0.9 está prevista para unificar tudo em vetor.",
       "Desafio semanal e placar online. Todos jogam o mesmo mapa, e um servidor repete as partidas para conferir a pontuação. Você escolhe compartilhar sua cidade, só o país ou nenhum local, o que mantém suas partidas fora dos placares públicos, e caçadores de outros jogadores podem aparecer em covis como rivais.",
       "Duelos offline. Troque o código de um caçador com um amigo ou coloque dois caçadores salvos para lutar no mesmo aparelho.",
       "8 habilidades ativas que recarregam por rodadas e 18 nós que mudam regras na árvore de habilidades, além de lojas especialistas por espaço de equipamento.",

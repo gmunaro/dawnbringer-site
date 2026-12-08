@@ -27,7 +27,7 @@
     "clipTitle": "Gameplay",
     "clipAlt": "Video di gameplay che mostra un cacciatore equipaggiato mentre combatte automaticamente contro un gruppo di mostri.",
     "clipFallback": "Il tuo browser non può riprodurre questo video.",
-    "stateNote": "La key art mostra lo stile visivo previsto per la 0.9. La versione 0.8.0 usa personaggi e dotazione vettoriali su sfondi e interfaccia in pixel art, con supporto parziale al controller.",
+    "stateNote": "La key art mostra lo stile visivo previsto per la 0.9. La versione 0.8.3 usa personaggi, dotazione e cavalcature vettoriali, sfondi di battaglia a strati con meteo, pannelli di basalto e tile della mappa in pixel art, con supporto parziale al controller.",
     "play": "Partecipa al test Android",
     "playSub": "Google Play, gratis per i tester",
     "demo": "Scarica la demo gratis",
@@ -118,7 +118,7 @@
       "35 tipi di nemici fra pattuglie, branchi, imboscati, guardiani e mimic, 31 eventi fissi, 4 gilde con contratti e 9 voti opzionali, svantaggi che aggiungono il 10% di oro alla vittoria ciascuno.",
       "I cacciatori caduti risorgono e ti danno la caccia nelle partite successive, un cacciatore perso nella settimana 2 o 3 può prendere il posto di un Signore come eretico, e puoi affrontare o uccidere 11 PNG mortali.",
       "Sfida settimanale identica per tutti verificata tramite replay sul server con classifica online opzionale per città, regione o nazione, rivali online nelle tane e duelli offline per codice o su un solo dispositivo.",
-      "Grafica vettoriale SVG per cacciatori, mostri, Signori e dotazione indossata nella 0.8.0. Sfondi di battaglia, tile della mappa e interfaccia usano ancora pixel art, gli effetti misti uniscono vettori e pixel, e la 0.9 prevede di unificarli in grafica vettoriale.",
+      "Grafica vettoriale SVG per cacciatori, mostri, Signori, cavalcature e dotazione indossata nella 0.8.3, con sfondi di battaglia a strati e meteo. Le tile della mappa usano ancora pixel art, gli effetti uniscono vettori e pixel, e la 0.9 prevede di unificarli in grafica vettoriale.",
       "Voci sintetiche per ogni personaggio e mostro più la voce narrante Il Margine, in inglese e portoghese del Brasile, insieme a tavolozze per daltonismo, simboli di forma, controllo vocale locale su Android, durata del testo regolabile e diagrammi dal vivo.",
       "Erbario e bestiario con 12 piante e animali, 24 Stranezze che modificano le regole della partita e 15 imprese su PC, più 1 impresa cartolina esclusiva Android per 16 in totale.",
       "Gioca con mouse, tastiera, touch o supporto parziale al controller, con supporto completo previsto per la 0.9. Interfaccia e sottotitoli coprono 14 lingue."
@@ -283,7 +283,7 @@
   "whatsnew": {
     "title": "Novità nella 0.8",
     "items": [
-      "Grafica vettoriale SVG per cacciatori, mostri, Signori e dotazione indossata. Sfondi di battaglia, tile della mappa e interfaccia usano ancora pixel art nella 0.8.0, gli effetti uniscono vettori e pixel, e la 0.9 prevede di unificarli in grafica vettoriale.",
+      "Grafica vettoriale SVG per cacciatori, mostri, Signori, cavalcature e dotazione indossata, con sfondi di battaglia a strati e meteo. Le tile della mappa usano ancora pixel art nella 0.8.3, gli effetti uniscono vettori e pixel, e la 0.9 prevede di unificarli in grafica vettoriale.",
       "Sfida settimanale e classifica online. Tutti giocano la stessa mappa e un server riproduce le partite per verificare i punteggi. Scegli se condividere la tua città, solo il tuo paese o nessun luogo, tenendo le tue partite fuori dalle classifiche pubbliche, e i cacciatori di altri giocatori possono apparire nelle tane come rivali.",
       "Duelli offline. Scambia il codice di un cacciatore con un amico o fai scontrare due cacciatori salvati sullo stesso dispositivo.",
       "8 abilità attive con ricarica a round e 18 nodi che cambiano le regole nell'albero delle abilità, più botteghe specializzate per slot di equipaggiamento.",

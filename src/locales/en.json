@@ -27,7 +27,7 @@
     "clipTitle": "Gameplay",
     "clipAlt": "Gameplay clip showing a geared hunter fighting a group of monsters automatically.",
     "clipFallback": "Your browser cannot play this video.",
-    "stateNote": "Key art shows the planned v0.9 visual style. Version 0.8.0 uses vector characters and gear on pixel-art backdrops and UI, with partial controller support.",
+    "stateNote": "Key art shows the planned v0.9 visual style. Version 0.8.3 uses vector characters, gear, and mounts, layered battle backdrops with weather, basalt UI panels, and pixel-art map tiles, with partial controller support.",
     "play": "Join Android test",
     "playSub": "Google Play, free for testers",
     "demo": "Download free demo",
@@ -118,7 +118,7 @@
       "35 enemy types including patrols, packs, ambushers, guardians, and mimics, plus 31 fixed road events, 4 guilds with contracts, and 9 optional Vows, handicaps that add 10% victory gold each.",
       "Fallen hunters rise and hunt you in later runs, a hunter lost in week 2 or 3 can claim a Landlord's seat as a heretic, and you can fight or kill 11 mortal NPCs.",
       "A shared weekly challenge verified by server replay with an optional online board by city, region, or country, online lair rivals, and offline duels by code or on one device.",
-      "Vector SVG art for hunters, monsters, Landlords, and equipped gear in 0.8.0. Battle backdrops, map tiles, and UI still use pixel art, combat effects mix vector shapes and pixel sprites, and v0.9 is planned to unify them in vector art.",
+      "Vector SVG art for hunters, monsters, Landlords, mounts, and equipped gear in 0.8.3, with layered battle backdrops and weather. Map tiles still use pixel art, combat effects mix vector shapes and pixel sprites, and v0.9 is planned to unify them in vector art.",
       "Synthetic voices for every character and monster plus a narrator called the Margin, in English and Portuguese (Brazil), alongside colorblind palettes, shape marks on every color cue, on-device Android voice control, adjustable text duration, and live option diagrams.",
       "A 12-entry herbarium and bestiary, 24 rule-bending Oddities, and 15 in-game feats on PC, plus 1 Android-only postcard feat for 16 on Android.",
       "Play with mouse, keyboard, touch, or partial controller support, with full controller support planned for 0.9. Interface and subtitles cover 14 languages."
@@ -283,7 +283,7 @@
   "whatsnew": {
     "title": "New in 0.8",
     "items": [
-      "Vector SVG art for hunters, monsters, Landlords, and equipped gear. Battle backdrops, map tiles, and UI still use pixel art in 0.8.0, combat effects mix vector shapes and pixel sprites, and v0.9 is planned to unify them in vector art.",
+      "Vector SVG art for hunters, monsters, Landlords, mounts, and equipped gear, with layered battle backdrops and weather. Map tiles still use pixel art in 0.8.3, combat effects mix vector shapes and pixel sprites, and v0.9 is planned to unify them in vector art.",
       "Weekly challenge and online leaderboard. Everyone plays the same map layout, and a server replays runs to verify scores. You choose whether to share your city, your country only, or no place, which keeps your runs off public boards, and other players' hunters can appear in lairs as rivals.",
       "Offline duels. Trade a hunter code with a friend or pit two saved hunters against each other on one device.",
       "8 active skills that recharge by rounds and 18 rule-changing nodes in the skill tree, plus slot-specific specialist shops.",
