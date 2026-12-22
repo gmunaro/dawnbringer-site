@@ -55,8 +55,6 @@
 --muted: #B89B7A;
 --gold: #F5C05C;
 --glow: #FFE9A8;
---blood: #9C3233;
---blood-lit: #B13C3C;
 --title: "DB Title", "DB Title Georgia", "DB Title Noto", serif;
 --body: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
 --gut: 16px;
@@ -249,7 +247,7 @@ h3 + .note { margin-top: 0; }
 .swap small, .swap b { display: block; }
 .swap b { color: #FFF4DC; font-weight: 600; }
 .swap i { font-style: normal; font-size: 1.3em; color: #F5BE58; }
-.js .nojs, html:not(.js) :is(#fight .do, #fight .note.small, .places) { display: none; }
+.js:not(.stuck) .nojs, html:is(:not(.js), .stuck) :is(#fight .do, #fight .note.small, .places) { display: none; }
 .lands { position: relative; }
 .rail { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .rail::-webkit-scrollbar { display: none; }
@@ -331,10 +329,10 @@ h3 + .note { margin-top: 0; }
 .say.low { width: 94vw; padding-bottom: 14px; }
 .bars { margin-top: 12px; }
 }
-.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-pc, .on-phone { display: none; }
+.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-phone { display: none; }
 .on-any { display: flex; }
 .known .on-any { display: none; }
-.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-pc .on-pc, .is-phone .on-phone { display: flex; }
+.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-phone .on-phone { display: flex; }
 p.on-any, .is-droid p.on-droid, .is-ios p.on-ios { display: block; }
 .known p.on-any:not(.on-droid), .is-pc p.on-any, .is-ios p.on-any { display: none; }
 .get { display: flex; flex-direction: column; gap: 9px; }
@@ -534,10 +532,10 @@ h1 { font-size: 56px; }
 <picture class="art"><source media="(max-width: 760px), (max-aspect-ratio: 1/1)" srcset="/assets/scene/still-tall.webp"><source media="(max-height: 520px)" srcset="/assets/scene/still-low.webp"><img src="/assets/scene/still.webp" width="1440" height="900" alt="Un cacciatore in armatura con mantello rosso solleva una lanterna su una roccia sopra rovine gotiche allagate, di fronte a una creatura gigante di pietra sotto un'eclissi solare spezzata." fetchpriority="high"></picture>
 <canvas id="scene" aria-hidden="true"></canvas>
 <div class="over">
-<h1><img src="/assets/img/logo-large.webp" width="1268" height="352" alt="Dawnbringer"></h1>
+<h1><img src="/assets/img/logo-large.webp" srcset="/assets/img/logo-medium.webp 760w, /assets/img/logo-large.webp 1268w" sizes="(max-width: 760px) 96vw, 54vw" width="1268" height="352" alt="Dawnbringer" fetchpriority="high"></h1>
 <p class="kind">Roguelike auto-battler dark fantasy</p>
 <div class="base">
-<p class="pitch"><span>Scegli i tuoi combattimenti.</span> <span>La morte prende tutto ciò che porti.</span></p>
+<p class="pitch"><span>Scegli i tuoi combattimenti.</span> <span>La morte si prende tutto ciò che hai con te.</span></p>
 <div class="get">
 <a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Scarica la demo gratis</b><small>Windows · 379 MB</small></a>
 <a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Scarica la demo gratis</b><small>macOS · 411 MB</small></a>
@@ -546,8 +544,8 @@ h1 { font-size: 56px; }
 <a class="second on-win" href="/it/download/">macOS, Linux, Android</a><a class="second on-mac" href="/it/download/">Windows, Linux, Android</a><a class="second on-linux" href="/it/download/">Windows, macOS, Android</a>
 <a class="cta on-droid on-any" href="/it/beta/"><b>Gioca gratis su Android</b><small>Test su Google Play, 3 passaggi</small></a>
 <p class="steps on-droid on-any">1 Iscriviti al gruppo · 2 Accetta il test · 3 Installa</p>
-<button class="cta on-ios" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Inviati la demo per PC</b><small>condividi o copia il link</small></button>
-<button class="btn on-droid" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Inviati la demo per PC</b><small>condividi o copia il link</small></button>
+<button class="cta on-ios" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Ricevi il link della demo PC</b><small>condividi o copia il link</small></button>
+<button class="btn on-droid" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Ricevi il link della demo PC</b><small>condividi o copia il link</small></button>
 <p class="ios on-ios">iPhone e iPad sono previsti e non sono ancora disponibili.</p>
 <div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 o 11, 64 bit. Scarica l'archivio .zip, estrailo ed esegui DawnbringerDemo.exe senza installatore. Poiché il file non è ancora firmato digitalmente, Windows SmartScreen può mostrare un avviso una volta. Fai clic su Ulteriori informazioni, poi su Esegui comunque.</p><p class="how" data-os="mac" hidden>App universale per Mac con Apple silicon e Intel. Estrai l'archivio e trascina Dawnbringer in Applicazioni. Apple non ha ancora autenticato l'app, quindi macOS blocca il primo avvio. Fai clic con il tasto destro o Control-clic sull'app e scegli Apri. Se Apri non compare, vai in Impostazioni di Sistema &gt; Privacy e sicurezza e fai clic su Apri comunque.</p><p class="how" data-os="linux" hidden>Archivio x86_64. Estrailo ed esegui DawnbringerDemo.x86_64. Richiede driver grafici compatibili con OpenGL 3.3.</p></div>
 </div>
@@ -564,7 +562,7 @@ h1 { font-size: 56px; }
 <ul class="gear"><li><img src="/assets/items/emberbrand.webp" width="192" height="192" alt="" loading="lazy"><span><b>Spada Nera</b> <small>ogni colpo ustiona</small></span></li><li><img src="/assets/items/hangmans_hood.webp" width="192" height="192" alt="" loading="lazy"><span><b>Cappuccio Scuro</b> <small>ogni quarto colpo si ripete</small></span></li><li><img src="/assets/items/ashen_lung.webp" width="192" height="192" alt="" loading="lazy"><span><b>Maschera di Fumo</b> <small>l'ustione avvelena anche</small></span></li><li><img src="/assets/items/riveted_gauntlet.webp" width="192" height="192" alt="" loading="lazy"><span><b>Guanto Arrugginito</b> <small>ogni terzo colpo dà 2 di scudo</small></span></li></ul></div><div class="side"><h3>Signore</h3><p class="stats"><span><b>185</b> Salute</span> <span><b>9</b> Attacco</span></p>
 <ul class="gear"><li><img src="/assets/items/grave_iron_mace.webp" width="192" height="192" alt="" loading="lazy"><span><b>Clava di Ferro</b> <small>ogni terzo colpo fa più male</small></span></li></ul></div></div>
 <div class="do"><button type="button" class="act-btn" data-go="loss">Combatti</button><button type="button" class="act-btn quiet" data-go="paid">Paga 18 oro</button></div>
-<p class="note small">Lo scontro si svolge da solo, senza fortuna.</p>
+<p class="note small">Lo scontro si svolge da solo, senza elementi casuali.</p>
 <p class="note nojs">Con questa dotazione perdi al round 9. Con Coperchio di Bara al posto di Guanto Arrugginito, vinci. Se paghi, prosegui con 42 monete d'oro.</p></div>
 <div class="say low" data-on="run"><div class="do"><button type="button" class="act-btn quiet" data-go="skip">Vai alla fine</button></div></div>
 <div class="say low" data-on="loss"><h2>Hai perso. Al Signore restavano 4 PV.</h2>
@@ -579,8 +577,8 @@ h1 { font-size: 56px; }
 <a class="second on-win" href="/it/download/">macOS, Linux, Android</a><a class="second on-mac" href="/it/download/">Windows, Linux, Android</a><a class="second on-linux" href="/it/download/">Windows, macOS, Android</a>
 <a class="cta on-droid on-any" href="/it/beta/"><b>Gioca gratis su Android</b><small>Test su Google Play, 3 passaggi</small></a>
 <p class="steps on-droid on-any">1 Iscriviti al gruppo · 2 Accetta il test · 3 Installa</p>
-<button class="cta on-ios" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Inviati la demo per PC</b><small>condividi o copia il link</small></button>
-<button class="btn on-droid" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Inviati la demo per PC</b><small>condividi o copia il link</small></button>
+<button class="cta on-ios" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Ricevi il link della demo PC</b><small>condividi o copia il link</small></button>
+<button class="btn on-droid" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Ricevi il link della demo PC</b><small>condividi o copia il link</small></button>
 <p class="ios on-ios">iPhone e iPad sono previsti e non sono ancora disponibili.</p>
 <div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 o 11, 64 bit. Scarica l'archivio .zip, estrailo ed esegui DawnbringerDemo.exe senza installatore. Poiché il file non è ancora firmato digitalmente, Windows SmartScreen può mostrare un avviso una volta. Fai clic su Ulteriori informazioni, poi su Esegui comunque.</p><p class="how" data-os="mac" hidden>App universale per Mac con Apple silicon e Intel. Estrai l'archivio e trascina Dawnbringer in Applicazioni. Apple non ha ancora autenticato l'app, quindi macOS blocca il primo avvio. Fai clic con il tasto destro o Control-clic sull'app e scegli Apri. Se Apri non compare, vai in Impostazioni di Sistema &gt; Privacy e sicurezza e fai clic su Apri comunque.</p><p class="how" data-os="linux" hidden>Archivio x86_64. Estrailo ed esegui DawnbringerDemo.x86_64. Richiede driver grafici compatibili con OpenGL 3.3.</p></div>
 </div></div>
@@ -624,8 +622,8 @@ h1 { font-size: 56px; }
 <a class="second on-win" href="/it/download/">macOS, Linux, Android</a><a class="second on-mac" href="/it/download/">Windows, Linux, Android</a><a class="second on-linux" href="/it/download/">Windows, macOS, Android</a>
 <a class="cta on-droid on-any" href="/it/beta/"><b>Gioca gratis su Android</b><small>Test su Google Play, 3 passaggi</small></a>
 <p class="steps on-droid on-any">1 Iscriviti al gruppo · 2 Accetta il test · 3 Installa</p>
-<button class="cta on-ios" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Inviati la demo per PC</b><small>condividi o copia il link</small></button>
-<button class="btn on-droid" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Inviati la demo per PC</b><small>condividi o copia il link</small></button>
+<button class="cta on-ios" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Ricevi il link della demo PC</b><small>condividi o copia il link</small></button>
+<button class="btn on-droid" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Ricevi il link della demo PC</b><small>condividi o copia il link</small></button>
 <p class="ios on-ios">iPhone e iPad sono previsti e non sono ancora disponibili.</p>
 <div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 o 11, 64 bit. Scarica l'archivio .zip, estrailo ed esegui DawnbringerDemo.exe senza installatore. Poiché il file non è ancora firmato digitalmente, Windows SmartScreen può mostrare un avviso una volta. Fai clic su Ulteriori informazioni, poi su Esegui comunque.</p><p class="how" data-os="mac" hidden>App universale per Mac con Apple silicon e Intel. Estrai l'archivio e trascina Dawnbringer in Applicazioni. Apple non ha ancora autenticato l'app, quindi macOS blocca il primo avvio. Fai clic con il tasto destro o Control-clic sull'app e scegli Apri. Se Apri non compare, vai in Impostazioni di Sistema &gt; Privacy e sicurezza e fai clic su Apri comunque.</p><p class="how" data-os="linux" hidden>Archivio x86_64. Estrailo ed esegui DawnbringerDemo.x86_64. Richiede driver grafici compatibili con OpenGL 3.3.</p></div>
 </div>

@@ -55,8 +55,6 @@
 --muted: #B89B7A;
 --gold: #F5C05C;
 --glow: #FFE9A8;
---blood: #9C3233;
---blood-lit: #B13C3C;
 --title: "DB Title", "DB Title Georgia", "DB Title Noto", serif;
 --body: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
 --gut: 16px;
@@ -249,7 +247,7 @@ h3 + .note { margin-top: 0; }
 .swap small, .swap b { display: block; }
 .swap b { color: #FFF4DC; font-weight: 600; }
 .swap i { font-style: normal; font-size: 1.3em; color: #F5BE58; }
-.js .nojs, html:not(.js) :is(#fight .do, #fight .note.small, .places) { display: none; }
+.js:not(.stuck) .nojs, html:is(:not(.js), .stuck) :is(#fight .do, #fight .note.small, .places) { display: none; }
 .lands { position: relative; }
 .rail { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .rail::-webkit-scrollbar { display: none; }
@@ -331,10 +329,10 @@ h3 + .note { margin-top: 0; }
 .say.low { width: 94vw; padding-bottom: 14px; }
 .bars { margin-top: 12px; }
 }
-.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-pc, .on-phone { display: none; }
+.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-phone { display: none; }
 .on-any { display: flex; }
 .known .on-any { display: none; }
-.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-pc .on-pc, .is-phone .on-phone { display: flex; }
+.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-phone .on-phone { display: flex; }
 p.on-any, .is-droid p.on-droid, .is-ios p.on-ios { display: block; }
 .known p.on-any:not(.on-droid), .is-pc p.on-any, .is-ios p.on-any { display: none; }
 .get { display: flex; flex-direction: column; gap: 9px; }
@@ -534,8 +532,8 @@ h1 { font-size: 56px; }
 <picture class="art"><source media="(max-width: 760px), (max-aspect-ratio: 1/1)" srcset="/assets/scene/still-tall.webp"><source media="(max-height: 520px)" srcset="/assets/scene/still-low.webp"><img src="/assets/scene/still.webp" width="1440" height="900" alt="Opancerzony łowca w czerwonym płaszczu trzyma latarnię na skale nad zalanymi gotyckimi ruinami, naprzeciw olbrzymiej kamiennej istoty pod rozbitym zaćmieniem słońca." fetchpriority="high"></picture>
 <canvas id="scene" aria-hidden="true"></canvas>
 <div class="over">
-<h1><img src="/assets/img/logo-large.webp" width="1268" height="352" alt="Dawnbringer"></h1>
-<p class="kind">Roguelike auto-battler dark fantasy</p>
+<h1><img src="/assets/img/logo-large.webp" srcset="/assets/img/logo-medium.webp 760w, /assets/img/logo-large.webp 1268w" sizes="(max-width: 760px) 96vw, 54vw" width="1268" height="352" alt="Dawnbringer" fetchpriority="high"></h1>
+<p class="kind">Roguelike’owy auto-battler w klimacie dark fantasy</p>
 <div class="base">
 <p class="pitch"><span>Wybieraj swoje walki.</span> <span>Śmierć zabiera wszystko, co niesiesz.</span></p>
 <div class="get">
@@ -559,7 +557,7 @@ h1 { font-size: 56px; }
 <div class="set"><img class="land" src="/assets/lands/dustfall.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body" data-landlord="hollow_king" aria-hidden="true"></canvas><noscript><img class="body on" src="/assets/landlords/hollow_king-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><img id="end" alt="" hidden><video id="film" muted playsinline preload="none" aria-hidden="true"></video><div class="shade"></div></div>
 <div class="bars" data-on="run loss win" aria-hidden="true"><p class="bar"><span>Twój łowca</span><b></b><i></i></p><p id="round" data-text="Runda {n}"></p><p class="bar"><span>Właściciel</span><b></b><i></i></p></div>
 <div class="say" data-on="ask"><h2>Właściciel chce 18 złota z twoich 60.</h2>
-<p class="note">Właściciel to boss regionu. Pod koniec każdego tygodnia jeden przychodzi po swoją część.</p>
+<p class="note">Właściciel to boss regionu. Pod koniec każdego tygodnia jeden z nich przychodzi po swoją część.</p>
 <div class="sides"><div class="side"><h3>Twój łowca</h3><p class="stats"><span><b>47</b> Zdrowie</span> <span><b>6</b> Atak</span></p>
 <ul class="gear"><li><img src="/assets/items/emberbrand.webp" width="192" height="192" alt="" loading="lazy"><span><b>Czarny Miecz</b> <small>każdy cios podpala</small></span></li><li><img src="/assets/items/hangmans_hood.webp" width="192" height="192" alt="" loading="lazy"><span><b>Ciemny Kaptur</b> <small>co czwarty cios się powtarza</small></span></li><li><img src="/assets/items/ashen_lung.webp" width="192" height="192" alt="" loading="lazy"><span><b>Maska Dymu</b> <small>podpalenie też zatruwa</small></span></li><li><img src="/assets/items/riveted_gauntlet.webp" width="192" height="192" alt="" loading="lazy"><span><b>Zardzewiała Rękawica</b> <small>co trzeci cios daje +2 do tarczy</small></span></li></ul></div><div class="side"><h3>Właściciel</h3><p class="stats"><span><b>185</b> Zdrowie</span> <span><b>9</b> Atak</span></p>
 <ul class="gear"><li><img src="/assets/items/grave_iron_mace.webp" width="192" height="192" alt="" loading="lazy"><span><b>Żelazna Maczuga</b> <small>co trzeci cios jest mocniejszy</small></span></li></ul></div></div>
@@ -609,7 +607,7 @@ h1 { font-size: 56px; }
 <button class="halt" type="button" data-pause="Wstrzymaj animację" data-play="Wznów animację" aria-label="Wstrzymaj animację" hidden></button>
 </section>
 <section class="act" id="risen" data-weather="mist">
-<div class="set"><img class="land" src="/assets/lands/hanging-wood-night.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body" role="img" aria-label="Martwy łowca w zbroi i kapturze wychodzi z mroku z mieczem. Z sakiewki u pasa sypią się monety."></canvas><noscript><img class="body on" src="/assets/risen-still.webp" alt="Martwy łowca w zbroi i kapturze wychodzi z mroku z mieczem. Z sakiewki u pasa sypią się monety."></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="set"><img class="land" src="/assets/lands/hanging-wood-night.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body" role="img" aria-label="Martwy łowca w zardzewiałej zbroi i kapturze wychodzi z mroku z mieczem. Z sakiewki u pasa sypią się monety."></canvas><noscript><img class="body on" src="/assets/risen-still.webp" alt="Martwy łowca w zardzewiałej zbroi i kapturze wychodzi z mroku z mieczem. Z sakiewki u pasa sypią się monety."></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
 <div class="say"><h2>Twój martwy łowca wrócił. Z twoim złotem.</h2><p class="note">Polegli łowcy wracają w kolejnych wyprawach, w tym samym ekwipunku, w którym zginęli.</p></div>
 <button class="halt" type="button" data-pause="Wstrzymaj animację" data-play="Wznów animację" aria-label="Wstrzymaj animację" hidden></button>
 </section>

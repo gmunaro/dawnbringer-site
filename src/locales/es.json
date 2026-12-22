@@ -22,7 +22,7 @@
   "play": {
     "demo": "Descargar demo gratis",
     "systems": "Windows, macOS, Linux",
-    "android": "Juega gratis en Android",
+    "android": "Jugar gratis en Android",
     "androidSub": "Prueba de Google Play, 3 pasos",
     "androidSteps": "1 Únete al grupo · 2 Acepta la prueba · 3 Instala",
     "send": "Enviarme la demo para PC",
@@ -34,7 +34,7 @@
     "kind": "Roguelike auto-battler de fantasía oscura",
     "choose": "Elige tus combates.",
     "death": "Morir te quita todo lo que llevas.",
-    "alt": "Un cazador con armadura y capa roja sostiene una linterna sobre una roca ante ruinas góticas inundadas, frente a una criatura gigante de piedra bajo un eclipse solar partido.",
+    "alt": "Un cazador con armadura y capa roja sostiene un farol sobre una roca ante ruinas góticas inundadas, frente a una criatura gigante de piedra bajo un eclipse solar partido.",
     "pause": "Pausar la animación",
     "resume": "Reanudar la animación"
   },
@@ -82,7 +82,7 @@
     "fight": "Luchar",
     "landlordTerm": "Terrateniente",
     "who": "Un Terrateniente es el jefe de una región. Al final de cada semana, uno viene a cobrar.",
-    "auto": "El combate se resuelve solo, sin suerte.",
+    "auto": "El combate se resuelve solo, sin azar.",
     "oneItem": "Cambiaste un objeto.",
     "swap": "Cambiar un objeto y volver a luchar"
   },
@@ -91,7 +91,7 @@
   },
   "risen": {
     "title": "Tu personaje muerto ha vuelto. Con tu oro.",
-    "text": "Los personajes que pierdes vuelven en otras partidas con el equipo que llevaban al morir.",
+    "text": "Los personajes que pierdes vuelven en partidas posteriores con el equipo que llevaban al morir.",
     "alt": "Un cazador muerto, con capucha y armadura, sale de la oscuridad con una espada. De la bolsa del cinto caen monedas."
   },
   "last": {

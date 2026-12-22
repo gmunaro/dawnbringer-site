@@ -4,7 +4,7 @@
     python tools/art/make.py --game <checkout of the game> --takes <recordings> [lands landlords items risen words fight]
 
 --game is a checkout of the game's repo at the release the site describes. --takes holds what only the running
-game can give (tools/art/capture): loss.mp4, loss.json, win.mp4, win.json and risen/walk_NN.png. With no step
+game can give, recorded from its fight scene and its walk: loss.mp4, loss.json, win.mp4, win.json and risen/walk_NN.png. With no step
 named it does all six; then `bun run build`. The opening's painting (src/assets/scene) is not made here.
 
   lands      src/assets/lands/<name>.webp         the backdrops of LANDS and GATE_DAWN
@@ -12,7 +12,7 @@ named it does all six; then `bun run build`. The opening's painting (src/assets/
              src/assets/landlords/<id>.json       size for phones, -still the figure for a page without script;
                                                   the JSON has the rig and its animations
   items      src/assets/items/<id>.webp           the items of src/fight.json, and coin.webp
-  risen      src/assets/risen.webp                the dead hunter's walk, one row of frames, lit by the moon
+  risen      src/assets/risen.webp                the dead hunter's walk, two rows of eight frames, lit by the moon
   words      src/landlords.json                   names, regions and lines in the 14 languages, from game/i18n
   fight      src/assets/fight, src/fight.json     see tools/art/fight.py
 """
@@ -263,8 +263,10 @@ if __name__ == "__main__":
     args = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     args.add_argument("--game", type=Path, required=True)
     args.add_argument("--takes", type=Path, required=True)
-    args.add_argument("steps", nargs="*", default=list(STEPS), choices=[*STEPS, []])
+    args.add_argument("steps", nargs="*", metavar="step")
     a = args.parse_args()
+    if wrong := set(a.steps) - set(STEPS):
+        args.error("no such step: " + ", ".join(wrong))
     GAME, TAKES = a.game.resolve(), a.takes.resolve()
     for s in a.steps or STEPS:
         STEPS[s]()

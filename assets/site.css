@@ -1,6 +1,6 @@
-/* Dawnbringer site. The colours are the game's palette (game/ui/ui_palette.gd) with fixed jobs: gold is
-   only for getting the game and blood only for fighting. Titles are set in the game's own title font, EB Garamond SemiBold; the rest in the
-   system's font. */
+/* Dawnbringer site. The colours are the game's palette (game/ui/ui_palette.gd) with fixed jobs: gold
+   buttons get the game, red ones fight. Titles are set in the game's own title font, EB Garamond SemiBold; the
+   rest in the system's font. */
 
 /* Cut to fixed Unicode ranges (README, "Title font"). */
 @font-face { font-family: "DB Title"; src: url(fonts/eb-garamond-latin.woff2) format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+20-7E, U+A0-17F, U+218-21B, U+2010-203A, U+20AC, U+2116, U+2122, U+2212; }
@@ -20,8 +20,6 @@
   --muted: #B89B7A;
   --gold: #F5C05C;
   --glow: #FFE9A8;
-  --blood: #9C3233;
-  --blood-lit: #B13C3C;
   --title: "DB Title", "DB Title Georgia", "DB Title Noto", serif;
   --body: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
   --gut: 16px;
@@ -238,7 +236,7 @@ h3 + .note { margin-top: 0; }
 .swap small, .swap b { display: block; }
 .swap b { color: #FFF4DC; font-weight: 600; }
 .swap i { font-style: normal; font-size: 1.3em; color: #F5BE58; }
-.js .nojs, html:not(.js) :is(#fight .do, #fight .note.small, .places) { display: none; }
+.js:not(.stuck) .nojs, html:is(:not(.js), .stuck) :is(#fight .do, #fight .note.small, .places) { display: none; }
 
 /* The lands: a row that scrolls sideways by itself. */
 .lands { position: relative; }
@@ -330,10 +328,10 @@ h3 + .note { margin-top: 0; }
 }
 
 /* Get the game (tools/parts.ts getBlock): every button is in the page, the system's class picks. */
-.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-pc, .on-phone { display: none; }
+.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-phone { display: none; }
 .on-any { display: flex; }
 .known .on-any { display: none; }
-.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-pc .on-pc, .is-phone .on-phone { display: flex; }
+.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-phone .on-phone { display: flex; }
 p.on-any, .is-droid p.on-droid, .is-ios p.on-ios { display: block; }
 .known p.on-any:not(.on-droid), .is-pc p.on-any, .is-ios p.on-any { display: none; }
 .get { display: flex; flex-direction: column; gap: 9px; }

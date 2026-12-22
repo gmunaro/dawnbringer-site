@@ -1,5 +1,5 @@
 // The home page's opening scene: the title painting of the game, alive, in layers (WebGL), ported from the
-// game's own title screen. src/site.js loads it after the page is ready and lays it over the still picture
+// game's own title screen. src/home.js loads it once that picture is on the screen and lays it over the still picture
 // (assets/scene/still*.webp); a device that cannot keep up, or has no WebGL, keeps the still. Nothing in it
 // moves faster than 3 Hz. A new painting needs new layers and the numbers in LAYERS and frame().
 
@@ -61,11 +61,11 @@ float b=smoothstep(0.,.45,u.y)*(1.-smoothstep(.55,1.,u.y));gl_FragColor=vec4(cl*
 const file = (n, light) => new URL("scene/" + (n.includes(".") ? n : n + (light ? "_m.webp" : ".webp")), import.meta.url).href;
 
 /**
- * Starts the scene on `canvas` and returns { go(on), state }, or null without WebGL. It runs while `go` says
- * so and the canvas is on the screen. `at` (seconds) draws one fixed moment instead, for captures.
+ * Starts the scene on `canvas` and returns { go(on) }, or null without WebGL. It runs while `go` says so and
+ * the canvas is on the screen. `light` loads the smaller layers.
  */
-export async function scene(canvas, { at = null, light = false } = {}) {
-  const layout = frame, plate = "plate2", mid = tall(innerWidth, innerHeight) ? "mid4" : "mid2", near = "near", fixed = at;
+export async function scene(canvas, { light = false } = {}) {
+  const plate = "plate2", mid = tall(innerWidth, innerHeight) ? "mid4" : "mid2", near = "near";
   const op = { alpha: false, antialias: true, premultipliedAlpha: true }, gl2 = canvas.getContext("webgl2", op), gl = gl2 ?? canvas.getContext("webgl", op);
   if (!gl) return null;
   const prog = {};
@@ -86,7 +86,7 @@ export async function scene(canvas, { at = null, light = false } = {}) {
   const LAYERS = {"near": [-24, 514, 711, 590], "mid": [637, 298, 1307, 592], "face": {"rect": [1259, 452, 258, 313], "c": [126.96, 156.86], "ax": [118.81, 154.44], "ang": 163.74}}; // each layer's box in the painting
   const tex = {};
   await Promise.all([plate, mid, near, "cape_w", "face_lo", "face_detail", "crow_up.svg", "crow_mid.svg", "crow_down.svg"].map(async (n) => {
-    const im = new Image(); im.src = file(n, light); await im.decode();
+    const im = new Image(); im.fetchPriority = "high"; im.src = file(n, light); await im.decode();
     const x = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, x);
     gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
     let src = im; if (n.endsWith("svg")) { src = document.createElement("canvas"); src.width = 192; src.height = 96; src.getContext("2d").drawImage(im, 0, 0, 192, 96); }
@@ -109,13 +109,13 @@ export async function scene(canvas, { at = null, light = false } = {}) {
   const mouse = { x: 0, y: 0, X: 0, Y: 0 };
   const sin = (hz, f = 0) => Math.sin(T * 6.28318 * hz + f);
   function paint() {
-    const L = layout(W, HH), z = L.z, sx = sin(.045), sy = sin(.031, 1.1), par = L.par ?? 1;
-    const off = (d) => [(sx * d * .5 + mouse.X * d) * par, (sy * d * .2 + mouse.Y * d * .5 + (L.rola ?? 0) * d) * par];
+    const L = frame(W, HH), z = L.z, sx = sin(.045), sy = sin(.031, 1.1);
+    const off = (d) => [sx * d * .5 + mouse.X * d, sy * d * .2 + mouse.Y * d * .5];
     const [px, py] = off(-3), [mx, my] = off(3), [nx, ny] = off(14);
     const at = (x, y, ox = px, oy = py) => [L.ox + x * z + ox, L.oy + y * z + oy];
     gl.viewport(0, 0, canvas.width, canvas.height); gl.clearColor(.03, .017, .043, 1); gl.clear(gl.COLOR_BUFFER_BIT);
     const ep = .5 + .5 * sin(.22), pp = .5 + .5 * sin(.3), e = 1.012;
-    draw("plate", [...at(-960 * (e - 1), -540 * (e - 1) - 270 * e), 1920 * z * e, 1350 * z * e], { ep, pp, E: L.E ?? [.768, .335], P: L.P ?? [.712, .57], rf: L.rf ?? [.5, .32, .85] }, plate);
+    draw("plate", [...at(-960 * (e - 1), -540 * (e - 1) - 270 * e), 1920 * z * e, 1350 * z * e], { ep, pp, E: [.768, .335], P: [.712, .57], rf: [.5, .32, .85] }, plate);
     // crows
     const since = T - 2, k = (since % 24) / 15, F = ["crow_up.svg", "crow_mid.svg", "crow_down.svg", "crow_mid.svg"];
     if (L.flight && since > 0 && k < 1) [[0, 0, .3], [-51, 15, .25], [-87, -9, .23], [-120, 24, .21], [-156, 6, .19]].forEach(([x, y, s], i) => {
@@ -124,7 +124,7 @@ export async function scene(canvas, { at = null, light = false } = {}) {
       draw("img", [X, Y, 192 * s * z * 1.15, 96 * s * z * 1.15], { o: fade }, F[Math.floor((T * 2.4 + i * .37) * 4) % 4]);
     });
     const glow = (x, y, R, cl, o, g = 5) => draw("glow", [x - R, y - R, 2 * R, 2 * R], { cl, o, g });
-        { const [x, y] = at(1386, 609, mx, my); glow(x, y, 330 * z, [.62, .42, .95], (.2 + .1 * sin(.3)) * (L.core ?? 1)); }
+    glow(...at(1386, 609, mx, my), 330 * z, [.62, .42, .95], (.2 + .1 * sin(.3)) * (L.core ?? 1));
     const [Mx, My, Mw, Mh] = LAYERS.mid; draw("img", [...at(Mx, My, mx, my), Mw * z, Mh * z], { o: 1 }, mid);
     const f = LAYERS.face; draw("face", [...at(f.rect[0], f.rect[1], mx, my), f.rect[2] * z, f.rect[3] * z], { z: [f.rect[2], f.rect[3]], cc: f.c, ax: f.ax, an: f.ang * Math.PI / 180, sp: (T / 48 % 1) * 6.28318, tw: (T / 14 % 1) * 6.28318, pp, nu: L.core ?? 1 }, "face_lo", "face_detail");
     [[1168, 487], [1209, 547], [1483, 456]].forEach(([x, y], i) => { if (i === 1 && mid === "mid4") return; const q = .5 + .5 * sin([.41, .53, .37][i], i * 1.7); const [X, Y] = at(x, y, mx, my); glow(X, Y, (34 + 10 * q) * z, [1, .82, .45], .18 + .34 * q, 4); });
@@ -138,9 +138,8 @@ export async function scene(canvas, { at = null, light = false } = {}) {
     draw("mist", [...at(-100, 690, mx * 1.6, my), 2120 * z, 210 * z], { z: [2120, 210], o: .17, dr: 10, cl: [.55, .48, .72] });
     // the hunter, the cape and the lamp
     const n = L.near, [Nx, Ny, Nw, Nh] = LAYERS.near, X0 = n.x + nx, Y0 = n.y + ny;
-    if (L.veu) glow(X0 + L.veu[0] * n.s, Y0 + L.veu[1] * n.s, L.veu[2] * n.s, [.62, .55, .8], L.veu[3], 3);
     if (L.haze) glow(X0 + 330 * n.s, Y0 + 120 * n.s, 330 * n.s, [.55, .4, .85], .3 * L.haze, 3); // a light mist sets the hunter off from the portal
-    if (n.fundo !== false) draw("fill", [L.ilha ? X0 + 30 * n.s : -10, Y0 + (Nh - 26) * n.s, L.ilha ? 660 * n.s : X0 + 10 + 690 * n.s, HH], { cl: [.026, .016, .036, 1] });
+    draw("fill", [-10, Y0 + (Nh - 26) * n.s, X0 + 10 + 690 * n.s, HH], { cl: [.026, .016, .036, 1] });
     draw("near", [X0, Y0, Nw * n.s, Nh * n.s], { z: [Nw, Nh] }, near, "cape_w");
     const fl = 1 + .16 * (.6 * sin(.85) + .4 * sin(1.65)), lx = X0 + 467 * n.s, ly = Y0 + 72 * n.s;
     glow(lx, ly, 460 * n.s, [.96, .66, .3], .20 * fl, 6); glow(lx, ly, 150 * n.s, [1, .8, .45], .30 * fl, 5); glow(lx, ly + 6 * n.s, 34 * n.s, [1, .9, .6], .5 * fl, 3);
@@ -151,12 +150,11 @@ export async function scene(canvas, { at = null, light = false } = {}) {
       const x = X0 + (x0 + (capa ? -90 : 26) * a + 16 * Math.sin(T * .9 + i * 2.1) * a) * n.s, y = Y0 + (y0 - (capa ? 60 : 130) * a) * n.s;
       glow(x, y, (2.2 + 2.6 * rnd(i + 4)) * (.55 + .6 * n.s) * 1.15, [1, .62, .24], Math.min(a * 8, 1) * (1 - a) * (.75 + .25 * Math.sin(T * 5 + i)), 3);
     }
-    draw("mist", [-60 + nx * 1.6, (L.mist ?? HH * .8), W + 120, HH * .3], { z: [W + 120, HH * .3], o: L.bruma ?? .075, dr: 26, cl: [.5, .4, .72] });
+    draw("mist", [-60 + nx * 1.6, (L.mist ?? HH * .8), W + 120, HH * .3], { z: [W + 120, HH * .3], o: .075, dr: 26, cl: [.5, .4, .72] });
   }
   let cap = 2, n = 0, sum = 0, slow = 0, gaveUp = false;
   function measure() { W = canvas.clientWidth; HH = canvas.clientHeight; dpr = Math.min(devicePixelRatio || 1, cap); canvas.width = Math.round(W * dpr); canvas.height = Math.round(HH * dpr); }
   measure(); addEventListener("resize", () => { measure(); paint(); });
-  if (fixed !== null) { T = fixed; paint(); return { at(t) { T = t; paint(); gl.finish(); } }; }
   addEventListener("pointermove", (ev) => { mouse.x = -(ev.clientX / innerWidth - .5); mouse.y = -(ev.clientY / innerHeight - .5); });
   T = 6; paint();
   let on = false, start = null, seen = true, asked = 0, last = 0;
@@ -173,5 +171,5 @@ export async function scene(canvas, { at = null, light = false } = {}) {
     T = (ms - start) / 1000; mouse.X += (mouse.x - mouse.X) * .04; mouse.Y += (mouse.y - mouse.Y) * .04; paint(); ask();
   }
   document.addEventListener("visibilitychange", () => { start = null; ask(); });
-  return { go(v) { on = v; start = null; ask(); }, get state() { return { t: T, gaveUp, dpr }; } };
+  return { go(v) { on = v; start = null; ask(); } };
 }

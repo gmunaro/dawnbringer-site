@@ -22,7 +22,7 @@
   "play": {
     "demo": "Baixar demo grátis",
     "systems": "Windows, macOS, Linux",
-    "android": "Jogue grátis no Android",
+    "android": "Jogar grátis no Android",
     "androidSub": "Teste do Google Play, 3 passos",
     "androidSteps": "1 Entre no grupo · 2 Aceite o teste · 3 Instale",
     "send": "Enviar a demo de PC para mim",
@@ -62,15 +62,15 @@
       },
       "riveted_gauntlet": {
         "name": "Manopla Enferrujada",
-        "does": "cada terceiro golpe dá 2 de escudo"
+        "does": "a cada terceiro golpe, 2 de escudo"
       },
       "grave_iron_mace": {
         "name": "Clava de Ferro",
-        "does": "cada terceiro golpe bate mais forte"
+        "does": "a cada terceiro golpe, bate mais forte"
       },
       "hangmans_hood": {
         "name": "Capuz Escuro",
-        "does": "cada quarto golpe se repete"
+        "does": "a cada quarto golpe, um golpe extra"
       },
       "ashen_lung": {
         "name": "Máscara de Fumaça",
@@ -81,8 +81,8 @@
     "attack": "Ataque",
     "fight": "Lutar",
     "landlordTerm": "Senhorio",
-    "who": "Senhorio é o chefe de uma região. No fim de cada semana, um deles vem cobrar.",
-    "auto": "A luta se resolve sozinha, sem sorte.",
+    "who": "Cada Senhorio é o chefe de uma região. No fim de cada semana, um deles vem cobrar.",
+    "auto": "A luta se resolve sozinha, sem sorteio.",
     "oneItem": "Um item trocado.",
     "swap": "Trocar um item e lutar de novo"
   },
@@ -91,7 +91,7 @@
   },
   "risen": {
     "title": "Seu personagem morto voltou. Com o seu ouro.",
-    "text": "Quem você perde volta em partidas futuras, vestindo o que usava ao morrer.",
+    "text": "Os personagens que você perde voltam em partidas futuras, vestindo o que usavam ao morrer.",
     "alt": "Um caçador morto, de capuz e armadura, sai do escuro com uma espada. Moedas caem da bolsa no cinto."
   },
   "last": {

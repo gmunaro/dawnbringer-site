@@ -147,7 +147,7 @@ ${[
  */
 export function duelPage(c: Ctx): Page {
   const d = c.t.duel;
-  const main = `<section class="wrap prose duel" aria-labelledby="duel-title">
+  const main = `<section class="wrap prose" aria-labelledby="duel-title">
 <h1 id="duel-title">${esc(d.title)}</h1>
 <noscript><p>${esc(d.needsJs)}</p></noscript>
 <div id="duel-ok" hidden>
@@ -286,7 +286,7 @@ ${lines.map((l) => `<li>${esc(l)}</li>`).join("\n")}
 <p class="lead">${esc(t.changelog.description)}</p>
 ${items}
 </div>
-<section class="last"><div class="yes"><h2>${esc(t.last.title)}</h2><p>${esc(t.play.note)}</p>${getBlock(c)}</div></section>`;
+<section><div class="yes"><h2>${esc(t.last.title)}</h2><p>${esc(t.play.note)}</p>${getBlock(c)}</div></section>`;
   return frame(c, "changelog/", { title: `${t.changelog.title} · Dawnbringer`, description: t.changelog.description, main });
 }
 

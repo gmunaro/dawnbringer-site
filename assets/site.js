@@ -26,6 +26,8 @@
     location.replace(carry(location.pathname.replace(/[^/]*$/, "") + location.hash.slice(1) + "/"));
     return;
   }
+  // The fight needs src/home.js. When it did not load or did not run, the page is the one for no script.
+  if (page === "") addEventListener("load", () => { const c = document.documentElement.classList; if (!c.contains("live")) c.add("stuck"); });
   if (origin.length) {
     for (const a of document.querySelectorAll("a[href]")) {
       const href = a.getAttribute("href");

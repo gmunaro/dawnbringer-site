@@ -95,28 +95,35 @@ async function risen(canvas) {
 }
 
 // ---- The scenes: each .act has a canvas for its weather and, some, a canvas for who stands there.
-const acts = $$(".act").map((el) => ({ el, seen: false, who: null, asked: null, sky: $(".sky", el) }));
+// `part` is how much of it is on the screen.
+const acts = $$(".act").map((el) => ({ el, part: 0, who: null, asked: null, sky: $(".sky", el) }));
 let clock = 0, before = 0; // the page's own time, which stops while it is held
 function paint(act) {
   if (!act.el.classList.contains("filmed")) act.who?.draw(clock);
   if (act.sky) weather(act.sky, act.el.dataset.weather, clock / 1000 + 20);
 }
-/** Loads who stands in a scene, once, and draws it; a Landlord makes its entrance the first time. */
+/** Shows who stands in a scene. The Landlords of the lands walk in, once a quarter of their scene is in sight. */
+function enter(act) {
+  const c = $(".body", act.el), walks = act.el.id !== "fight" && act.who?.play && !still();
+  if (!act.who || c.classList.contains("on") || (walks && act.part < 0.25)) return;
+  if (walks) act.who.play("entrance");
+  paint(act);
+  c.classList.add("on");
+}
+/** Loads who stands in a scene, once. */
 function wake(act) {
   const c = $(".body", act.el);
   act.asked ??= !c ? Promise.resolve() : (c.dataset.landlord ? puppet(c, here(`landlords/${c.dataset.landlord}`), light) : risen(c)).then((who) => {
     act.who = who;
-    if (!still() && act.el.id !== "fight") who.play?.("entrance");
-    paint(act);
-    c.classList.add("on");
+    enter(act);
   }).catch(() => { act.asked = null; }); // the scene stays without it; the next time it is seen it tries again
 }
 function tick(ms) {
-  running = !still() && acts.some((a) => a.seen);
+  running = !still() && acts.some((a) => a.part);
   if (!running) return;
   clock += Math.min(100, ms - before);
   before = ms;
-  for (const act of acts) if (act.seen) paint(act);
+  for (const act of acts) if (act.part) paint(act);
   requestAnimationFrame(tick);
 }
 let running = false;
@@ -130,30 +137,44 @@ const byEl = new Map(acts.map((a) => [a.el, a]));
 const watch = new IntersectionObserver((entries) => {
   for (const e of entries) {
     const act = byEl.get(e.target);
-    act.seen = e.isIntersecting;
-    if (!act.seen) continue;
-    wake(act);
-    const next = byEl.get(act.el.nextElementSibling);
-    if (next && act.el.closest(".rail")) wake(next); // the next land is ready before the swipe
+    act.part = e.intersectionRatio; // 0 for the next land, which only touches the edge of the screen
+    if (!act.part) continue;
+    enter(act);
     paint(act);
   }
   run();
-}, { rootMargin: "300px 0px" });
+}, { threshold: [0, 0.01, 0.25] });
 for (const a of acts) watch.observe(a.el);
-addEventListener("resize", () => { for (const a of acts) if (a.seen) paint(a); });
+addEventListener("resize", () => { for (const a of acts) if (a.part) paint(a); });
 
-// ---- The opening (src/scene.js), after the page is ready; the still picture stays until then, and for good
-// with reduced motion or data saving.
+// Who stands in a scene loads a little before it is reached, and the next land's before the swipe. None of it
+// starts until the opening's painting has loaded or the visitor scrolls, whichever comes first.
+const near = new IntersectionObserver((entries) => {
+  for (const e of entries) {
+    if (!e.intersectionRatio) continue;
+    wake(byEl.get(e.target));
+    const next = e.target.closest(".rail") && byEl.get(e.target.nextElementSibling);
+    if (next) wake(next);
+  }
+}, { rootMargin: "300px 0px", threshold: [0, 0.01] });
+const load = () => { for (const a of acts) near.observe(a.el); };
+if (scrollY > 0) load(); else addEventListener("scroll", load, { once: true, passive: true });
+
+// ---- The opening (src/scene.js), once its still picture and the name are on the screen; the still stays until
+// the painting is ready, and for good with reduced motion or data saving.
 const art = $("#scene");
 let opening = null, asked = false, openSeen = true;
 async function open() {
-  if (asked || calm.matches || saving) return;
+  if (asked) return;
+  if (calm.matches || saving) return load();
   asked = true;
   try {
+    await Promise.allSettled($$("#open img").map((im) => im.decode()));
     const { scene } = await import(here("scene.js"));
     opening = await scene(art, { light: innerWidth <= 480 });
     if (opening) art.classList.add("on");
   } catch { /* the still picture stays */ }
+  load();
   sync();
 }
 
@@ -168,10 +189,11 @@ function sync() {
   }
   if (held) film.pause();
   else if (name && !told && filmSeen) film.play().catch(() => {});
+  for (const a of acts) enter(a);
   run();
 }
 for (const b of halts) b.addEventListener("click", () => { held = !held; sync(); });
-calm.addEventListener("change", () => { open(); sync(); });
+calm.addEventListener("change", () => { open(); if (calm.matches && name && !told) skip(); sync(); });
 
 // ---- The fight (src/fight.json). A choice sets data-state on the section, whose texts and buttons CSS then
 // shows, and plays the recording while the bars follow its beats: [second, round, hunter's health, Landlord's].
@@ -191,11 +213,11 @@ function show(t) {
     bar.style.setProperty("--v", health[i] / max[i]);
   });
 }
-/** Changes the state; when the focused button leaves with the old one, focus goes to the new state's first. */
+/** Changes the state; when the focused button leaves with the old one, focus goes to the first one shown in the new state. */
 function state(next) {
   const had = fight.contains(document.activeElement) && document.activeElement.closest("[data-on]");
   fight.dataset.state = next;
-  if (had && !had.matches(`[data-on~="${next}"]`)) $(`[data-on~="${next}"] :is(button, a[href])`, fight)?.focus({ preventScroll: true });
+  if (had && !had.matches(`[data-on~="${next}"]`)) $$(`[data-on~="${next}"] :is(button, a[href])`, fight).find((b) => b.getClientRects().length)?.focus({ preventScroll: true });
 }
 function tell() {
   told = true;
@@ -213,11 +235,13 @@ function skip() {
   film.classList.remove("on");
   tell();
 }
+let following = 0;
 function follow() {
+  cancelAnimationFrame(following);
   if (told || !name) return;
   show(film.currentTime);
   if (film.currentTime >= scenes[name].verdict) return tell();
-  if (!film.paused) requestAnimationFrame(follow);
+  if (!film.paused) following = requestAnimationFrame(follow);
 }
 function choose(next) {
   status.textContent = "";
@@ -270,4 +294,5 @@ rail.addEventListener("scroll", mark, { passive: true });
 mark();
 
 sync();
-if (document.readyState === "complete") open(); else addEventListener("load", open);
+open();
+document.documentElement.classList.add("live"); // without it src/site.js shows the page for no script

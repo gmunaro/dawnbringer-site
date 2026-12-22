@@ -55,8 +55,6 @@
 --muted: #B89B7A;
 --gold: #F5C05C;
 --glow: #FFE9A8;
---blood: #9C3233;
---blood-lit: #B13C3C;
 --title: "DB Title", "DB Title Georgia", "DB Title Noto", serif;
 --body: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
 --gut: 16px;
@@ -249,7 +247,7 @@ h3 + .note { margin-top: 0; }
 .swap small, .swap b { display: block; }
 .swap b { color: #FFF4DC; font-weight: 600; }
 .swap i { font-style: normal; font-size: 1.3em; color: #F5BE58; }
-.js .nojs, html:not(.js) :is(#fight .do, #fight .note.small, .places) { display: none; }
+.js:not(.stuck) .nojs, html:is(:not(.js), .stuck) :is(#fight .do, #fight .note.small, .places) { display: none; }
 .lands { position: relative; }
 .rail { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .rail::-webkit-scrollbar { display: none; }
@@ -331,10 +329,10 @@ h3 + .note { margin-top: 0; }
 .say.low { width: 94vw; padding-bottom: 14px; }
 .bars { margin-top: 12px; }
 }
-.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-pc, .on-phone { display: none; }
+.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-phone { display: none; }
 .on-any { display: flex; }
 .known .on-any { display: none; }
-.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-pc .on-pc, .is-phone .on-phone { display: flex; }
+.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-phone .on-phone { display: flex; }
 p.on-any, .is-droid p.on-droid, .is-ios p.on-ios { display: block; }
 .known p.on-any:not(.on-droid), .is-pc p.on-any, .is-ios p.on-any { display: none; }
 .get { display: flex; flex-direction: column; gap: 9px; }
@@ -534,7 +532,7 @@ h1 { font-size: 56px; }
 <picture class="art"><source media="(max-width: 760px), (max-aspect-ratio: 1/1)" srcset="/assets/scene/still-tall.webp"><source media="(max-height: 520px)" srcset="/assets/scene/still-low.webp"><img src="/assets/scene/still.webp" width="1440" height="900" alt="Un chasseur en armure à cape rouge lève une lanterne sur un rocher au-dessus de ruines gothiques inondées, face à une créature géante de pierre sous une éclipse solaire brisée." fetchpriority="high"></picture>
 <canvas id="scene" aria-hidden="true"></canvas>
 <div class="over">
-<h1><img src="/assets/img/logo-large.webp" width="1268" height="352" alt="Dawnbringer"></h1>
+<h1><img src="/assets/img/logo-large.webp" srcset="/assets/img/logo-medium.webp 760w, /assets/img/logo-large.webp 1268w" sizes="(max-width: 760px) 96vw, 54vw" width="1268" height="352" alt="Dawnbringer" fetchpriority="high"></h1>
 <p class="kind">Roguelike auto-battler de dark fantasy</p>
 <div class="base">
 <p class="pitch"><span>Choisissez vos combats.</span> <span>La mort prend tout ce que vous portez.</span></p>
@@ -562,7 +560,7 @@ h1 { font-size: 56px; }
 <p class="note">Un Seigneur est le boss d'une région. À la fin de chaque semaine, l'un d'eux vient réclamer sa part.</p>
 <div class="sides"><div class="side"><h3>Votre chasseur</h3><p class="stats"><span><b>47</b> Vie</span> <span><b>6</b> Attaque</span></p>
 <ul class="gear"><li><img src="/assets/items/emberbrand.webp" width="192" height="192" alt="" loading="lazy"><span><b>Épée Noire</b> <small>chaque coup brûle</small></span></li><li><img src="/assets/items/hangmans_hood.webp" width="192" height="192" alt="" loading="lazy"><span><b>Capuche Sombre</b> <small>un coup sur quatre se répète</small></span></li><li><img src="/assets/items/ashen_lung.webp" width="192" height="192" alt="" loading="lazy"><span><b>Masque de Fumée</b> <small>la brûlure empoisonne aussi</small></span></li><li><img src="/assets/items/riveted_gauntlet.webp" width="192" height="192" alt="" loading="lazy"><span><b>Gantelet Rouillé</b> <small>tous les trois coups, 2 de bouclier</small></span></li></ul></div><div class="side"><h3>Seigneur</h3><p class="stats"><span><b>185</b> Vie</span> <span><b>9</b> Attaque</span></p>
-<ul class="gear"><li><img src="/assets/items/grave_iron_mace.webp" width="192" height="192" alt="" loading="lazy"><span><b>Massue de Fer</b> <small>tous les trois coups, frappe plus fort</small></span></li></ul></div></div>
+<ul class="gear"><li><img src="/assets/items/grave_iron_mace.webp" width="192" height="192" alt="" loading="lazy"><span><b>Massue de Fer</b> <small>un coup sur trois frappe plus fort</small></span></li></ul></div></div>
 <div class="do"><button type="button" class="act-btn" data-go="loss">Combattre</button><button type="button" class="act-btn quiet" data-go="paid">Payer 18 or</button></div>
 <p class="note small">Le combat se joue tout seul, sans hasard.</p>
 <p class="note nojs">Avec cet équipement, vous perdez à la manche 9. Si Couvercle de Cercueil remplace Gantelet Rouillé, vous gagnez. Si vous payez, vous repartez avec 42 pièces d'or.</p></div>
@@ -615,7 +613,7 @@ h1 { font-size: 56px; }
 </section>
 <section class="act" id="last" data-weather="motes">
 <div class="set"><img class="land" src="/assets/lands/gate-dawn.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
-<div class="say low"><h2>Une partie entière, gratuite.</h2>
+<div class="say low"><h2>Une partie complète, gratuite.</h2>
 <div class="get">
 <a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Télécharger la démo gratuite</b><small>Windows · 379 MB</small></a>
 <a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Télécharger la démo gratuite</b><small>macOS · 411 MB</small></a>

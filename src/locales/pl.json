@@ -31,7 +31,7 @@
     "sendSub": "udostępnij lub skopiuj link"
   },
   "open": {
-    "kind": "Roguelike auto-battler dark fantasy",
+    "kind": "Roguelike’owy auto-battler w klimacie dark fantasy",
     "choose": "Wybieraj swoje walki.",
     "death": "Śmierć zabiera wszystko, co niesiesz.",
     "alt": "Opancerzony łowca w czerwonym płaszczu trzyma latarnię na skale nad zalanymi gotyckimi ruinami, naprzeciw olbrzymiej kamiennej istoty pod rozbitym zaćmieniem słońca.",
@@ -81,7 +81,7 @@
     "attack": "Atak",
     "fight": "Walcz",
     "landlordTerm": "Właściciel",
-    "who": "Właściciel to boss regionu. Pod koniec każdego tygodnia jeden przychodzi po swoją część.",
+    "who": "Właściciel to boss regionu. Pod koniec każdego tygodnia jeden z nich przychodzi po swoją część.",
     "auto": "Walka toczy się sama, bez losowości.",
     "oneItem": "Jeden przedmiot zmieniony.",
     "swap": "Zmień przedmiot i walcz znowu"
@@ -92,7 +92,7 @@
   "risen": {
     "title": "Twój martwy łowca wrócił. Z twoim złotem.",
     "text": "Polegli łowcy wracają w kolejnych wyprawach, w tym samym ekwipunku, w którym zginęli.",
-    "alt": "Martwy łowca w zbroi i kapturze wychodzi z mroku z mieczem. Z sakiewki u pasa sypią się monety."
+    "alt": "Martwy łowca w zardzewiałej zbroi i kapturze wychodzi z mroku z mieczem. Z sakiewki u pasa sypią się monety."
   },
   "last": {
     "title": "Cała wyprawa za darmo.",

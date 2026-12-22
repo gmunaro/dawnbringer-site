@@ -25,7 +25,7 @@
     "android": "Gioca gratis su Android",
     "androidSub": "Test su Google Play, 3 passaggi",
     "androidSteps": "1 Iscriviti al gruppo · 2 Accetta il test · 3 Installa",
-    "send": "Inviati la demo per PC",
+    "send": "Ricevi il link della demo PC",
     "copied": "Link copiato",
     "note": "La demo gratis è una partita intera, dall'inizio alla fine, senza limiti di tempo.",
     "sendSub": "condividi o copia il link"
@@ -33,7 +33,7 @@
   "open": {
     "kind": "Roguelike auto-battler dark fantasy",
     "choose": "Scegli i tuoi combattimenti.",
-    "death": "La morte prende tutto ciò che porti.",
+    "death": "La morte si prende tutto ciò che hai con te.",
     "alt": "Un cacciatore in armatura con mantello rosso solleva una lanterna su una roccia sopra rovine gotiche allagate, di fronte a una creatura gigante di pietra sotto un'eclissi solare spezzata.",
     "pause": "Metti in pausa l'animazione",
     "resume": "Riprendi l'animazione"
@@ -82,7 +82,7 @@
     "fight": "Combatti",
     "landlordTerm": "Signore",
     "who": "Un Signore è il boss di una regione. Alla fine di ogni settimana, uno viene a riscuotere.",
-    "auto": "Lo scontro si svolge da solo, senza fortuna.",
+    "auto": "Lo scontro si svolge da solo, senza elementi casuali.",
     "oneItem": "Un solo oggetto cambiato.",
     "swap": "Cambia un oggetto e riprova"
   },

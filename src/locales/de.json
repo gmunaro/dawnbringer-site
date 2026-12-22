@@ -54,7 +54,7 @@
     "items": {
       "emberbrand": {
         "name": "Schwarzes Schwert",
-        "does": "jeder Schlag verbrennt"
+        "does": "jeder Schlag setzt in Brand"
       },
       "ashen_warplate": {
         "name": "Sargdeckel",
@@ -70,7 +70,7 @@
       },
       "hangmans_hood": {
         "name": "Dunkle Kapuze",
-        "does": "jeder vierte Schlag trifft doppelt"
+        "does": "jeder vierte Schlag trifft zweimal"
       },
       "ashen_lung": {
         "name": "Rauchmaske",
@@ -82,9 +82,9 @@
     "fight": "Kämpfen",
     "landlordTerm": "Hausherr",
     "who": "Ein Hausherr ist der Boss einer Region. Am Ende jeder Woche kommt einer zum Kassieren.",
-    "auto": "Der Kampf läuft von selbst, ganz ohne Glück.",
-    "oneItem": "Ein Teil getauscht.",
-    "swap": "Ein Teil tauschen, nochmal kämpfen"
+    "auto": "Der Kampf läuft von selbst ab, ganz ohne Zufall.",
+    "oneItem": "Ein Gegenstand getauscht.",
+    "swap": "Gegenstand tauschen, neuer Kampf"
   },
   "lands": {
     "title": "Die Hausherren"

@@ -55,8 +55,6 @@
 --muted: #B89B7A;
 --gold: #F5C05C;
 --glow: #FFE9A8;
---blood: #9C3233;
---blood-lit: #B13C3C;
 --title: "DB Title", "DB Title Georgia", "DB Title Noto", serif;
 --body: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
 --gut: 16px;
@@ -249,7 +247,7 @@ h3 + .note { margin-top: 0; }
 .swap small, .swap b { display: block; }
 .swap b { color: #FFF4DC; font-weight: 600; }
 .swap i { font-style: normal; font-size: 1.3em; color: #F5BE58; }
-.js .nojs, html:not(.js) :is(#fight .do, #fight .note.small, .places) { display: none; }
+.js:not(.stuck) .nojs, html:is(:not(.js), .stuck) :is(#fight .do, #fight .note.small, .places) { display: none; }
 .lands { position: relative; }
 .rail { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .rail::-webkit-scrollbar { display: none; }
@@ -331,10 +329,10 @@ h3 + .note { margin-top: 0; }
 .say.low { width: 94vw; padding-bottom: 14px; }
 .bars { margin-top: 12px; }
 }
-.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-pc, .on-phone { display: none; }
+.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-phone { display: none; }
 .on-any { display: flex; }
 .known .on-any { display: none; }
-.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-pc .on-pc, .is-phone .on-phone { display: flex; }
+.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-phone .on-phone { display: flex; }
 p.on-any, .is-droid p.on-droid, .is-ios p.on-ios { display: block; }
 .known p.on-any:not(.on-droid), .is-pc p.on-any, .is-ios p.on-any { display: none; }
 .get { display: flex; flex-direction: column; gap: 9px; }
@@ -531,10 +529,10 @@ h1 { font-size: 56px; }
 </header>
 <main id="main">
 <section class="open" id="open">
-<picture class="art"><source media="(max-width: 760px), (max-aspect-ratio: 1/1)" srcset="/assets/scene/still-tall.webp"><source media="(max-height: 520px)" srcset="/assets/scene/still-low.webp"><img src="/assets/scene/still.webp" width="1440" height="900" alt="Un cazador con armadura y capa roja sostiene una linterna sobre una roca ante ruinas góticas inundadas, frente a una criatura gigante de piedra bajo un eclipse solar partido." fetchpriority="high"></picture>
+<picture class="art"><source media="(max-width: 760px), (max-aspect-ratio: 1/1)" srcset="/assets/scene/still-tall.webp"><source media="(max-height: 520px)" srcset="/assets/scene/still-low.webp"><img src="/assets/scene/still.webp" width="1440" height="900" alt="Un cazador con armadura y capa roja sostiene un farol sobre una roca ante ruinas góticas inundadas, frente a una criatura gigante de piedra bajo un eclipse solar partido." fetchpriority="high"></picture>
 <canvas id="scene" aria-hidden="true"></canvas>
 <div class="over">
-<h1><img src="/assets/img/logo-large.webp" width="1268" height="352" alt="Dawnbringer"></h1>
+<h1><img src="/assets/img/logo-large.webp" srcset="/assets/img/logo-medium.webp 760w, /assets/img/logo-large.webp 1268w" sizes="(max-width: 760px) 96vw, 54vw" width="1268" height="352" alt="Dawnbringer" fetchpriority="high"></h1>
 <p class="kind">Roguelike auto-battler de fantasía oscura</p>
 <div class="base">
 <p class="pitch"><span>Elige tus combates.</span> <span>Morir te quita todo lo que llevas.</span></p>
@@ -544,7 +542,7 @@ h1 { font-size: 56px; }
 <a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Descargar demo gratis</b><small>Linux · 375 MB</small></a>
 <a class="cta on-any" href="/es/download/"><b>Descargar demo gratis</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/es/download/">macOS, Linux, Android</a><a class="second on-mac" href="/es/download/">Windows, Linux, Android</a><a class="second on-linux" href="/es/download/">Windows, macOS, Android</a>
-<a class="cta on-droid on-any" href="/es/beta/"><b>Juega gratis en Android</b><small>Prueba de Google Play, 3 pasos</small></a>
+<a class="cta on-droid on-any" href="/es/beta/"><b>Jugar gratis en Android</b><small>Prueba de Google Play, 3 pasos</small></a>
 <p class="steps on-droid on-any">1 Únete al grupo · 2 Acepta la prueba · 3 Instala</p>
 <button class="cta on-ios" type="button" data-send="/es/download/" data-title="Demo gratis para PC · Dawnbringer" data-copied="Enlace copiado"><b>Enviarme la demo para PC</b><small>comparte o copia el enlace</small></button>
 <button class="btn on-droid" type="button" data-send="/es/download/" data-title="Demo gratis para PC · Dawnbringer" data-copied="Enlace copiado"><b>Enviarme la demo para PC</b><small>comparte o copia el enlace</small></button>
@@ -564,7 +562,7 @@ h1 { font-size: 56px; }
 <ul class="gear"><li><img src="/assets/items/emberbrand.webp" width="192" height="192" alt="" loading="lazy"><span><b>Espada Negra</b> <small>cada golpe quema</small></span></li><li><img src="/assets/items/hangmans_hood.webp" width="192" height="192" alt="" loading="lazy"><span><b>Capucha Oscura</b> <small>cada cuarto golpe se repite</small></span></li><li><img src="/assets/items/ashen_lung.webp" width="192" height="192" alt="" loading="lazy"><span><b>Máscara de Humo</b> <small>la quemadura también envenena</small></span></li><li><img src="/assets/items/riveted_gauntlet.webp" width="192" height="192" alt="" loading="lazy"><span><b>Guantelete Oxidado</b> <small>cada tercer golpe da 2 de escudo</small></span></li></ul></div><div class="side"><h3>Terrateniente</h3><p class="stats"><span><b>185</b> Vida</span> <span><b>9</b> Ataque</span></p>
 <ul class="gear"><li><img src="/assets/items/grave_iron_mace.webp" width="192" height="192" alt="" loading="lazy"><span><b>Porra de Hierro</b> <small>cada tercer golpe pega más fuerte</small></span></li></ul></div></div>
 <div class="do"><button type="button" class="act-btn" data-go="loss">Luchar</button><button type="button" class="act-btn quiet" data-go="paid">Pagar 18 de oro</button></div>
-<p class="note small">El combate se resuelve solo, sin suerte.</p>
+<p class="note small">El combate se resuelve solo, sin azar.</p>
 <p class="note nojs">Lucha tal como estás y pierdes en la ronda 9. Cambia Guantelete Oxidado por Tapa de Ataúd y ganas. Paga y sigues con 42 de oro.</p></div>
 <div class="say low" data-on="run"><div class="do"><button type="button" class="act-btn quiet" data-go="skip">Saltar al final</button></div></div>
 <div class="say low" data-on="loss"><h2>Perdiste. Al Terrateniente le quedaban 4 de vida.</h2>
@@ -577,7 +575,7 @@ h1 { font-size: 56px; }
 <a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Descargar demo gratis</b><small>Linux · 375 MB</small></a>
 <a class="cta on-any" href="/es/download/"><b>Descargar demo gratis</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/es/download/">macOS, Linux, Android</a><a class="second on-mac" href="/es/download/">Windows, Linux, Android</a><a class="second on-linux" href="/es/download/">Windows, macOS, Android</a>
-<a class="cta on-droid on-any" href="/es/beta/"><b>Juega gratis en Android</b><small>Prueba de Google Play, 3 pasos</small></a>
+<a class="cta on-droid on-any" href="/es/beta/"><b>Jugar gratis en Android</b><small>Prueba de Google Play, 3 pasos</small></a>
 <p class="steps on-droid on-any">1 Únete al grupo · 2 Acepta la prueba · 3 Instala</p>
 <button class="cta on-ios" type="button" data-send="/es/download/" data-title="Demo gratis para PC · Dawnbringer" data-copied="Enlace copiado"><b>Enviarme la demo para PC</b><small>comparte o copia el enlace</small></button>
 <button class="btn on-droid" type="button" data-send="/es/download/" data-title="Demo gratis para PC · Dawnbringer" data-copied="Enlace copiado"><b>Enviarme la demo para PC</b><small>comparte o copia el enlace</small></button>
@@ -610,7 +608,7 @@ h1 { font-size: 56px; }
 </section>
 <section class="act" id="risen" data-weather="mist">
 <div class="set"><img class="land" src="/assets/lands/hanging-wood-night.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body" role="img" aria-label="Un cazador muerto, con capucha y armadura, sale de la oscuridad con una espada. De la bolsa del cinto caen monedas."></canvas><noscript><img class="body on" src="/assets/risen-still.webp" alt="Un cazador muerto, con capucha y armadura, sale de la oscuridad con una espada. De la bolsa del cinto caen monedas."></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
-<div class="say"><h2>Tu personaje muerto ha vuelto. Con tu oro.</h2><p class="note">Los personajes que pierdes vuelven en otras partidas con el equipo que llevaban al morir.</p></div>
+<div class="say"><h2>Tu personaje muerto ha vuelto. Con tu oro.</h2><p class="note">Los personajes que pierdes vuelven en partidas posteriores con el equipo que llevaban al morir.</p></div>
 <button class="halt" type="button" data-pause="Pausar la animación" data-play="Reanudar la animación" aria-label="Pausar la animación" hidden></button>
 </section>
 <section class="act" id="last" data-weather="motes">
@@ -622,7 +620,7 @@ h1 { font-size: 56px; }
 <a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Descargar demo gratis</b><small>Linux · 375 MB</small></a>
 <a class="cta on-any" href="/es/download/"><b>Descargar demo gratis</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/es/download/">macOS, Linux, Android</a><a class="second on-mac" href="/es/download/">Windows, Linux, Android</a><a class="second on-linux" href="/es/download/">Windows, macOS, Android</a>
-<a class="cta on-droid on-any" href="/es/beta/"><b>Juega gratis en Android</b><small>Prueba de Google Play, 3 pasos</small></a>
+<a class="cta on-droid on-any" href="/es/beta/"><b>Jugar gratis en Android</b><small>Prueba de Google Play, 3 pasos</small></a>
 <p class="steps on-droid on-any">1 Únete al grupo · 2 Acepta la prueba · 3 Instala</p>
 <button class="cta on-ios" type="button" data-send="/es/download/" data-title="Demo gratis para PC · Dawnbringer" data-copied="Enlace copiado"><b>Enviarme la demo para PC</b><small>comparte o copia el enlace</small></button>
 <button class="btn on-droid" type="button" data-send="/es/download/" data-title="Demo gratis para PC · Dawnbringer" data-copied="Enlace copiado"><b>Enviarme la demo para PC</b><small>comparte o copia el enlace</small></button>

@@ -27,7 +27,7 @@ const landlord = (id: string, cls = "") => `<canvas class="body${cls}" data-land
 /**
  * The first screen: the game's title painting with the name, what the game is and the button that gets it.
  * The painting is a picture (a framing per window shape) and src/scene.js lays the moving one over it once
- * the page is ready.
+ * it has loaded.
  */
 function openSection(c: Ctx): string {
   const { t } = c, o = t.open;
@@ -35,7 +35,7 @@ function openSection(c: Ctx): string {
 <picture class="art"><source media="(max-width: 760px), (max-aspect-ratio: 1/1)" srcset="${asset("scene/still-tall.webp")}"><source media="(max-height: 520px)" srcset="${asset("scene/still-low.webp")}"><img src="${asset("scene/still.webp")}" width="1440" height="900" alt="${esc(o.alt)}" fetchpriority="high"></picture>
 <canvas id="scene" aria-hidden="true"></canvas>
 <div class="over">
-<h1><img src="${asset("img/logo-large.webp")}" width="1268" height="352" alt="Dawnbringer"></h1>
+<h1><img src="${asset("img/logo-large.webp")}" srcset="${asset("img/logo-medium.webp")} 760w, ${asset("img/logo-large.webp")} 1268w" sizes="(max-width: 760px) 96vw, 54vw" width="1268" height="352" alt="Dawnbringer" fetchpriority="high"></h1>
 <p class="kind">${esc(o.kind)}</p>
 <div class="base">
 <p class="pitch"><span>${esc(o.choose)}</span> <span>${esc(o.death)}</span></p>
@@ -100,7 +100,7 @@ ${halt(t)}
 </section>`;
 }
 
-/** The home page. The map of a run goes between the lands and the dead hunter once the game ships the vector one. */
+/** The home page. */
 export function homePage(c: Ctx): Page {
   const { t, loc } = c;
   const discord = SOCIALS.find((s) => s.name === "Discord");

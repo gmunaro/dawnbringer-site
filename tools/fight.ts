@@ -30,6 +30,7 @@ export function facts(f: Fight) {
   const [out, ...moreOut] = f.hunter.loss.items.filter((i) => !f.hunter.win.items.includes(i));
   const [into, ...moreIn] = f.hunter.win.items.filter((i) => !f.hunter.loss.items.includes(i));
   if (!out || !into || moreOut.length || moreIn.length) throw new Error("fight.json: hunter.loss and hunter.win must differ by exactly one item");
+  if (f.hunter.loss.max !== f.hunter.win.max) throw new Error("fight.json: hunter.loss and hunter.win must have the same max, the full bar the page draws");
   const { purse, tithe } = f.gold;
   return { purse, tithe, rest: purse - tithe, round: last[1], foeLeft: last[3], winLeft: won[2], outId: out, inId: into };
 }

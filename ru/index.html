@@ -56,8 +56,6 @@
 --muted: #B89B7A;
 --gold: #F5C05C;
 --glow: #FFE9A8;
---blood: #9C3233;
---blood-lit: #B13C3C;
 --title: "DB Title", "DB Title Georgia", "DB Title Noto", serif;
 --body: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
 --gut: 16px;
@@ -250,7 +248,7 @@ h3 + .note { margin-top: 0; }
 .swap small, .swap b { display: block; }
 .swap b { color: #FFF4DC; font-weight: 600; }
 .swap i { font-style: normal; font-size: 1.3em; color: #F5BE58; }
-.js .nojs, html:not(.js) :is(#fight .do, #fight .note.small, .places) { display: none; }
+.js:not(.stuck) .nojs, html:is(:not(.js), .stuck) :is(#fight .do, #fight .note.small, .places) { display: none; }
 .lands { position: relative; }
 .rail { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .rail::-webkit-scrollbar { display: none; }
@@ -332,10 +330,10 @@ h3 + .note { margin-top: 0; }
 .say.low { width: 94vw; padding-bottom: 14px; }
 .bars { margin-top: 12px; }
 }
-.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-pc, .on-phone { display: none; }
+.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-phone { display: none; }
 .on-any { display: flex; }
 .known .on-any { display: none; }
-.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-pc .on-pc, .is-phone .on-phone { display: flex; }
+.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-phone .on-phone { display: flex; }
 p.on-any, .is-droid p.on-droid, .is-ios p.on-ios { display: block; }
 .known p.on-any:not(.on-droid), .is-pc p.on-any, .is-ios p.on-any { display: none; }
 .get { display: flex; flex-direction: column; gap: 9px; }
@@ -535,10 +533,10 @@ h1 { font-size: 56px; }
 <picture class="art"><source media="(max-width: 760px), (max-aspect-ratio: 1/1)" srcset="/assets/scene/still-tall.webp"><source media="(max-height: 520px)" srcset="/assets/scene/still-low.webp"><img src="/assets/scene/still.webp" width="1440" height="900" alt="Охотник в доспехах и красном плаще поднимает фонарь на скале над затопленными готическими руинами напротив гигантского каменного существа под расколотым солнечным затмением." fetchpriority="high"></picture>
 <canvas id="scene" aria-hidden="true"></canvas>
 <div class="over">
-<h1><img src="/assets/img/logo-large.webp" width="1268" height="352" alt="Dawnbringer"></h1>
-<p class="kind">Рогалик-автобаттлер в тёмном фэнтези</p>
+<h1><img src="/assets/img/logo-large.webp" srcset="/assets/img/logo-medium.webp 760w, /assets/img/logo-large.webp 1268w" sizes="(max-width: 760px) 96vw, 54vw" width="1268" height="352" alt="Dawnbringer" fetchpriority="high"></h1>
+<p class="kind">Рогалик-автобаттлер в жанре тёмного фэнтези</p>
 <div class="base">
-<p class="pitch"><span>Выбирайте свои бои.</span> <span>Смерть забирает всё, что вы несёте.</span></p>
+<p class="pitch"><span>Выбирайте свои бои.</span> <span>Смерть забирает всё, что у вас с собой.</span></p>
 <div class="get">
 <a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Скачать бесплатное демо</b><small>Windows · 379 MB</small></a>
 <a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Скачать бесплатное демо</b><small>macOS · 411 MB</small></a>
@@ -560,12 +558,12 @@ h1 { font-size: 56px; }
 <div class="set"><img class="land" src="/assets/lands/dustfall.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body" data-landlord="hollow_king" aria-hidden="true"></canvas><noscript><img class="body on" src="/assets/landlords/hollow_king-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><img id="end" alt="" hidden><video id="film" muted playsinline preload="none" aria-hidden="true"></video><div class="shade"></div></div>
 <div class="bars" data-on="run loss win" aria-hidden="true"><p class="bar"><span>Ваш охотник</span><b></b><i></i></p><p id="round" data-text="Раунд {n}"></p><p class="bar"><span>Ростовщик</span><b></b><i></i></p></div>
 <div class="say" data-on="ask"><h2>Ростовщик требует 18 золота из ваших 60.</h2>
-<p class="note">Ростовщик — босс региона. В конце каждой недели один из них приходит за долей.</p>
+<p class="note">Ростовщик — босс региона. В конце каждой недели один из них приходит за своей долей.</p>
 <div class="sides"><div class="side"><h3>Ваш охотник</h3><p class="stats"><span><b>47</b> Здоровье</span> <span><b>6</b> Атака</span></p>
-<ul class="gear"><li><img src="/assets/items/emberbrand.webp" width="192" height="192" alt="" loading="lazy"><span><b>Чёрный меч</b> <small>каждый удар поджигает</small></span></li><li><img src="/assets/items/hangmans_hood.webp" width="192" height="192" alt="" loading="lazy"><span><b>Тёмный капюшон</b> <small>каждый четвёртый удар повторяется</small></span></li><li><img src="/assets/items/ashen_lung.webp" width="192" height="192" alt="" loading="lazy"><span><b>Дымовая маска</b> <small>поджог ещё и отравляет</small></span></li><li><img src="/assets/items/riveted_gauntlet.webp" width="192" height="192" alt="" loading="lazy"><span><b>Ржавая перчатка</b> <small>каждый третий удар даёт +2 к щиту</small></span></li></ul></div><div class="side"><h3>Ростовщик</h3><p class="stats"><span><b>185</b> Здоровье</span> <span><b>9</b> Атака</span></p>
+<ul class="gear"><li><img src="/assets/items/emberbrand.webp" width="192" height="192" alt="" loading="lazy"><span><b>Чёрный меч</b> <small>каждый удар поджигает</small></span></li><li><img src="/assets/items/hangmans_hood.webp" width="192" height="192" alt="" loading="lazy"><span><b>Тёмный капюшон</b> <small>каждый четвёртый удар повторяется</small></span></li><li><img src="/assets/items/ashen_lung.webp" width="192" height="192" alt="" loading="lazy"><span><b>Дымовая маска</b> <small>ожог ещё и отравляет</small></span></li><li><img src="/assets/items/riveted_gauntlet.webp" width="192" height="192" alt="" loading="lazy"><span><b>Ржавая перчатка</b> <small>каждый третий удар даёт +2 к щиту</small></span></li></ul></div><div class="side"><h3>Ростовщик</h3><p class="stats"><span><b>185</b> Здоровье</span> <span><b>9</b> Атака</span></p>
 <ul class="gear"><li><img src="/assets/items/grave_iron_mace.webp" width="192" height="192" alt="" loading="lazy"><span><b>Железная дубина</b> <small>каждый третий удар сильнее</small></span></li></ul></div></div>
 <div class="do"><button type="button" class="act-btn" data-go="loss">Бой</button><button type="button" class="act-btn quiet" data-go="paid">Заплатить 18</button></div>
-<p class="note small">Бой идёт сам, без удачи и случайностей.</p>
+<p class="note small">Бой идёт автоматически, без случайностей.</p>
 <p class="note nojs">С предметом «Ржавая перчатка» вы проиграете в раунде 9. С предметом «Крышка гроба» победите. Если заплатить, вы пойдёте дальше и золота останется 42.</p></div>
 <div class="say low" data-on="run"><div class="do"><button type="button" class="act-btn quiet" data-go="skip">Сразу к развязке</button></div></div>
 <div class="say low" data-on="loss"><h2>Вы проиграли. Здоровья у Ростовщика оставалось 4.</h2>
@@ -610,8 +608,8 @@ h1 { font-size: 56px; }
 <button class="halt" type="button" data-pause="Остановить анимацию" data-play="Включить анимацию" aria-label="Остановить анимацию" hidden></button>
 </section>
 <section class="act" id="risen" data-weather="mist">
-<div class="set"><img class="land" src="/assets/lands/hanging-wood-night.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body" role="img" aria-label="Мёртвый охотник в доспехах и капюшоне выходит из темноты с мечом. Из кошеля на поясе сыплются монеты."></canvas><noscript><img class="body on" src="/assets/risen-still.webp" alt="Мёртвый охотник в доспехах и капюшоне выходит из темноты с мечом. Из кошеля на поясе сыплются монеты."></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
-<div class="say"><h2>Ваш погибший охотник вернулся. С вашим золотом.</h2><p class="note">Погибшие охотники возвращаются в следующих забегах в том, в чём погибли.</p></div>
+<div class="set"><img class="land" src="/assets/lands/hanging-wood-night.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body" role="img" aria-label="Мёртвый охотник в ржавых доспехах и капюшоне выходит из темноты с мечом. Из кошеля на поясе сыплются монеты."></canvas><noscript><img class="body on" src="/assets/risen-still.webp" alt="Мёртвый охотник в ржавых доспехах и капюшоне выходит из темноты с мечом. Из кошеля на поясе сыплются монеты."></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><h2>Ваш погибший охотник вернулся. С вашим золотом.</h2><p class="note">Погибшие охотники возвращаются в следующих забегах в том же снаряжении, в котором погибли.</p></div>
 <button class="halt" type="button" data-pause="Остановить анимацию" data-play="Включить анимацию" aria-label="Остановить анимацию" hidden></button>
 </section>
 <section class="act" id="last" data-weather="motes">

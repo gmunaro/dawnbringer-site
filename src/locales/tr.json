@@ -31,7 +31,7 @@
     "sendSub": "bağlantıyı paylaş ya da kopyala"
   },
   "open": {
-    "kind": "Karanlık fantezi roguelike auto-battler",
+    "kind": "Karanlık fantezi temalı roguelike auto-battler",
     "choose": "Savaşlarını seç.",
     "death": "Ölüm taşıdığın her şeyi alır.",
     "alt": "Kırmızı pelerinli zırhlı bir avcı, sular altında kalmış gotik yıkıntıların üzerindeki bir kayada fener kaldırarak parçalanmış güneş tutulması altındaki dev taş yaratığa bakıyor.",
@@ -74,7 +74,7 @@
       },
       "ashen_lung": {
         "name": "Duman Maskesi",
-        "does": "yanık zehir de verir"
+        "does": "yanma ayrıca zehirler"
       }
     },
     "health": "CP",
@@ -83,8 +83,8 @@
     "landlordTerm": "Ev sahibi",
     "who": "Ev sahibi, bir bölgenin boss'udur. Her haftanın sonunda biri payını almaya gelir.",
     "auto": "Savaş kendi kendine ilerler, şansa yer yok.",
-    "oneItem": "Tek ekipman değişti.",
-    "swap": "Bir ekipman değiştir, yine savaş"
+    "oneItem": "Tek bir eşya değişti.",
+    "swap": "Bir eşya değiştir, yine savaş"
   },
   "lands": {
     "title": "Ev sahipleri"
@@ -92,7 +92,7 @@
   "risen": {
     "title": "Ölen avcın geri döndü. Altınınla birlikte.",
     "text": "Kaybettiğin avcılar sonraki koşularda, öldükleri andaki ekipmanla geri döner.",
-    "alt": "Zırhlı ve başlıklı ölü bir avcı, elinde kılıçla karanlıktan çıkıyor. Kemerindeki keseden altınlar dökülüyor."
+    "alt": "Paslı zırhlı ve başlıklı ölü bir avcı, elinde kılıçla karanlıktan çıkıyor. Kemerindeki keseden altınlar dökülüyor."
   },
   "last": {
     "title": "Baştan sona bir koşu, ücretsiz.",

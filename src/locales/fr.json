@@ -27,7 +27,7 @@
     "androidSteps": "1 Rejoindre le groupe · 2 Accepter le test · 3 Installer",
     "send": "M'envoyer la démo PC",
     "copied": "Lien copié",
-    "note": "La démo gratuite est une partie entière, du début à la fin, sans limite de temps.",
+    "note": "La démo gratuite est une partie complète, du début à la fin, sans limite de temps.",
     "sendSub": "partager ou copier le lien"
   },
   "open": {
@@ -66,7 +66,7 @@
       },
       "grave_iron_mace": {
         "name": "Massue de Fer",
-        "does": "tous les trois coups, frappe plus fort"
+        "does": "un coup sur trois frappe plus fort"
       },
       "hangmans_hood": {
         "name": "Capuche Sombre",
@@ -95,7 +95,7 @@
     "alt": "Un chasseur mort, en armure et capuche, sort de l'ombre l'épée à la main. Des pièces tombent de sa bourse."
   },
   "last": {
-    "title": "Une partie entière, gratuite.",
+    "title": "Une partie complète, gratuite.",
     "discord": "Rejoindre le Discord"
   },
   "demo": {

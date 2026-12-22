@@ -56,8 +56,6 @@
 --muted: #B89B7A;
 --gold: #F5C05C;
 --glow: #FFE9A8;
---blood: #9C3233;
---blood-lit: #B13C3C;
 --title: "DB Title", "DB Title Georgia", "DB Title Noto", serif;
 --body: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
 --gut: 16px;
@@ -250,7 +248,7 @@ h3 + .note { margin-top: 0; }
 .swap small, .swap b { display: block; }
 .swap b { color: #FFF4DC; font-weight: 600; }
 .swap i { font-style: normal; font-size: 1.3em; color: #F5BE58; }
-.js .nojs, html:not(.js) :is(#fight .do, #fight .note.small, .places) { display: none; }
+.js:not(.stuck) .nojs, html:is(:not(.js), .stuck) :is(#fight .do, #fight .note.small, .places) { display: none; }
 .lands { position: relative; }
 .rail { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .rail::-webkit-scrollbar { display: none; }
@@ -332,10 +330,10 @@ h3 + .note { margin-top: 0; }
 .say.low { width: 94vw; padding-bottom: 14px; }
 .bars { margin-top: 12px; }
 }
-.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-pc, .on-phone { display: none; }
+.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-phone { display: none; }
 .on-any { display: flex; }
 .known .on-any { display: none; }
-.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-pc .on-pc, .is-phone .on-phone { display: flex; }
+.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-phone .on-phone { display: flex; }
 p.on-any, .is-droid p.on-droid, .is-ios p.on-ios { display: block; }
 .known p.on-any:not(.on-droid), .is-pc p.on-any, .is-ios p.on-any { display: none; }
 .get { display: flex; flex-direction: column; gap: 9px; }
@@ -535,10 +533,10 @@ h1 { font-size: 56px; }
 <picture class="art"><source media="(max-width: 760px), (max-aspect-ratio: 1/1)" srcset="/assets/scene/still-tall.webp"><source media="(max-height: 520px)" srcset="/assets/scene/still-low.webp"><img src="/assets/scene/still.webp" width="1440" height="900" alt="Мисливець у броні та червоному плащі тримає ліхтар на скелі над затопленими готичними руїнами навпроти гігантської кам'яної істоти під розколотим сонячним затемненням." fetchpriority="high"></picture>
 <canvas id="scene" aria-hidden="true"></canvas>
 <div class="over">
-<h1><img src="/assets/img/logo-large.webp" width="1268" height="352" alt="Dawnbringer"></h1>
-<p class="kind">Рогалик-автобатлер у темному фентезі</p>
+<h1><img src="/assets/img/logo-large.webp" srcset="/assets/img/logo-medium.webp 760w, /assets/img/logo-large.webp 1268w" sizes="(max-width: 760px) 96vw, 54vw" width="1268" height="352" alt="Dawnbringer" fetchpriority="high"></h1>
+<p class="kind">Рогалик-автобатлер у жанрі темного фентезі</p>
 <div class="base">
-<p class="pitch"><span>Обирайте свої бої.</span> <span>Смерть забирає все, що ви несете.</span></p>
+<p class="pitch"><span>Обирайте свої бої.</span> <span>Смерть забирає все, що у вас із собою.</span></p>
 <div class="get">
 <a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Завантажити безкоштовне демо</b><small>Windows · 379 MB</small></a>
 <a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Завантажити безкоштовне демо</b><small>macOS · 411 MB</small></a>
@@ -562,16 +560,16 @@ h1 { font-size: 56px; }
 <div class="say" data-on="ask"><h2>Лихвар хоче 18 золота з ваших 60.</h2>
 <p class="note">Лихвар — це бос регіону. Наприкінці кожного тижня один із них приходить по свою частку.</p>
 <div class="sides"><div class="side"><h3>Ваш мисливець</h3><p class="stats"><span><b>47</b> Здоров'я</span> <span><b>6</b> Атака</span></p>
-<ul class="gear"><li><img src="/assets/items/emberbrand.webp" width="192" height="192" alt="" loading="lazy"><span><b>Чорний меч</b> <small>кожен удар підпалює</small></span></li><li><img src="/assets/items/hangmans_hood.webp" width="192" height="192" alt="" loading="lazy"><span><b>Темний каптур</b> <small>кожен четвертий удар повторюється</small></span></li><li><img src="/assets/items/ashen_lung.webp" width="192" height="192" alt="" loading="lazy"><span><b>Димова маска</b> <small>підпал ще й отруює</small></span></li><li><img src="/assets/items/riveted_gauntlet.webp" width="192" height="192" alt="" loading="lazy"><span><b>Іржава рукавиця</b> <small>кожен третій удар дає +2 до щита</small></span></li></ul></div><div class="side"><h3>Лихвар</h3><p class="stats"><span><b>185</b> Здоров'я</span> <span><b>9</b> Атака</span></p>
+<ul class="gear"><li><img src="/assets/items/emberbrand.webp" width="192" height="192" alt="" loading="lazy"><span><b>Чорний меч</b> <small>кожен удар підпалює</small></span></li><li><img src="/assets/items/hangmans_hood.webp" width="192" height="192" alt="" loading="lazy"><span><b>Темний каптур</b> <small>кожен четвертий удар повторюється</small></span></li><li><img src="/assets/items/ashen_lung.webp" width="192" height="192" alt="" loading="lazy"><span><b>Димова маска</b> <small>опік ще й отруює</small></span></li><li><img src="/assets/items/riveted_gauntlet.webp" width="192" height="192" alt="" loading="lazy"><span><b>Іржава рукавиця</b> <small>кожен третій удар дає +2 до щита</small></span></li></ul></div><div class="side"><h3>Лихвар</h3><p class="stats"><span><b>185</b> Здоров'я</span> <span><b>9</b> Атака</span></p>
 <ul class="gear"><li><img src="/assets/items/grave_iron_mace.webp" width="192" height="192" alt="" loading="lazy"><span><b>Залізна дубина</b> <small>кожен третій удар сильніший</small></span></li></ul></div></div>
 <div class="do"><button type="button" class="act-btn" data-go="loss">Бій</button><button type="button" class="act-btn quiet" data-go="paid">Заплатити 18</button></div>
-<p class="note small">Бій іде сам, без везіння й випадковостей.</p>
+<p class="note small">Бій іде автоматично, без випадковостей.</p>
 <p class="note nojs">З предметом «Іржава рукавиця» ви програєте в раунді 9. З предметом «Кришка труни» переможете. Якщо заплатити, ви підете далі й золота лишиться 42.</p></div>
 <div class="say low" data-on="run"><div class="do"><button type="button" class="act-btn quiet" data-go="skip">Одразу до розв'язки</button></div></div>
 <div class="say low" data-on="loss"><h2>Ви програли. Здоров'я в Лихваря лишалося 4.</h2>
 <p class="swap"><span><img src="/assets/items/riveted_gauntlet.webp" width="192" height="192" alt="" loading="lazy">Іржава рукавиця</span><i aria-hidden="true">→</i><span><img src="/assets/items/ashen_warplate.webp" width="192" height="192" alt="" loading="lazy"><span><b>Кришка труни</b> <small>на початку бою 7 щита</small></span></span></p>
-<div class="do"><button type="button" class="act-btn" data-go="win">Змінити предмет і знову в бій</button><button type="button" class="act-btn quiet" data-go="paid">Заплатити 18</button></div></div>
-<div class="say low" data-on="win"><h2><span>Змінили один предмет.</span> <span>Ви перемогли. Здоров'я лишилося 1.</span></h2>
+<div class="do"><button type="button" class="act-btn" data-go="win">Замінити предмет і знову в бій</button><button type="button" class="act-btn quiet" data-go="paid">Заплатити 18</button></div></div>
+<div class="say low" data-on="win"><h2><span>Замінили один предмет.</span> <span>Ви перемогли. Здоров'я лишилося 1.</span></h2>
 <div class="get">
 <a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Завантажити безкоштовне демо</b><small>Windows · 379 MB</small></a>
 <a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Завантажити безкоштовне демо</b><small>macOS · 411 MB</small></a>
@@ -610,8 +608,8 @@ h1 { font-size: 56px; }
 <button class="halt" type="button" data-pause="Зупинити анімацію" data-play="Увімкнути анімацію" aria-label="Зупинити анімацію" hidden></button>
 </section>
 <section class="act" id="risen" data-weather="mist">
-<div class="set"><img class="land" src="/assets/lands/hanging-wood-night.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body" role="img" aria-label="Мертвий мисливець в обладунку й каптурі виходить із темряви з мечем. З гаманця на поясі сиплються монети."></canvas><noscript><img class="body on" src="/assets/risen-still.webp" alt="Мертвий мисливець в обладунку й каптурі виходить із темряви з мечем. З гаманця на поясі сиплються монети."></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
-<div class="say"><h2>Ваш загиблий мисливець повернувся. З вашим золотом.</h2><p class="note">Загиблі мисливці повертаються в наступних забігах у тому, в чому загинули.</p></div>
+<div class="set"><img class="land" src="/assets/lands/hanging-wood-night.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body" role="img" aria-label="Мертвий мисливець в іржавому обладунку й каптурі виходить із темряви з мечем. З гаманця на поясі сиплються монети."></canvas><noscript><img class="body on" src="/assets/risen-still.webp" alt="Мертвий мисливець в іржавому обладунку й каптурі виходить із темряви з мечем. З гаманця на поясі сиплються монети."></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><h2>Ваш загиблий мисливець повернувся. З вашим золотом.</h2><p class="note">Загиблі мисливці повертаються в наступних забігах у тому ж спорядженні, в якому загинули.</p></div>
 <button class="halt" type="button" data-pause="Зупинити анімацію" data-play="Увімкнути анімацію" aria-label="Зупинити анімацію" hidden></button>
 </section>
 <section class="act" id="last" data-weather="motes">
