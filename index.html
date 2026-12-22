@@ -59,8 +59,8 @@
 <div class="says">
 <div class="say" data-on="ask"><h1 class="big">The Landlord wants 18 of your 60 gold. Pay, or fight?</h1><p>See what every enemy carries, then decide. The fight plays out on its own, and luck plays no part.</p></div>
 <div class="say" data-on="run"><p class="big">The fight plays out on its own.</p><p>What each side carries decides it.</p></div>
-<div class="say" data-on="loss"><p class="big">You lost. The Landlord had 9 health left.</p><p>Your gear lost this before the first blow. Change one item, and the ending changes.</p></div>
-<div class="say" data-on="win"><p class="big">You won with 1 health left.</p><p>One change: Red Ring for Rusty Gauntlet. Your 60 gold is now 78.</p></div>
+<div class="say" data-on="loss"><p class="big">You lost. The Landlord had 9 health left.</p><p>Change one item, and the ending changes. Red Ring: +2 attack once your health drops below half.</p></div>
+<div class="say" data-on="win"><p class="big">You won with 1 health left.</p><p>One change: Rusty Gauntlet → Red Ring. In the game, that choice is yours.</p></div>
 <div class="say" data-on="paid"><p class="big">You paid. You walk on with 42 gold.</p><p>You can pay in the first two weeks. In the third, you can only fight.</p></div>
 </div>
 </div>
@@ -78,29 +78,29 @@
 <section class="sheet" id="hunter">
 <h2>Your hunter</h2>
 <p class="who states"><span data-on="ask run">60 gold</span><span data-on="loss">0 gold</span><span data-on="win">78 gold</span><span data-on="paid">42 gold</span></p>
-<p class="hp"><i></i><i></i><span>Health <b class="now">47</b><span class="atk-in">Attack <b>6</b></span></span></p>
-<p class="atk">Attack <b>6</b></p>
-<div class="gears"><ul class="gear gear-loss"><li><b>Rusty Gauntlet</b> <span>every third strike adds a little shield</span></li><li class="rest">Black Sword · Smoking Whip · Coffin Lid</li></ul><ul class="gear gear-win"><li><b>Red Ring</b> <span>+2 attack once your health drops below half</span></li><li class="rest">Black Sword · Smoking Whip · Coffin Lid</li></ul></div>
+<p class="hp"><i></i><i></i><span>Health <b class="now">47</b><span class="atk-in">Attack <b class="hits">6</b></span></span></p>
+<p class="atk">Attack <b class="hits">6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>Rusty Gauntlet</b> <span>every third strike adds 2 shield</span></li><li class="rest">Black Sword · Smoking Whip · Coffin Lid</li></ul><ul class="gear gear-win"><li><b>Red Ring</b> <span>+2 attack once your health drops below half</span></li><li class="rest">Black Sword · Smoking Whip · Coffin Lid</li></ul></div>
 </section>
 <section class="sheet foe" id="landlord">
-<h2>The Orchard Eater</h2>
-<p class="who">Landlord, the region's boss</p>
-<p class="hp"><i></i><i></i><span>Health <b class="now">185</b><span class="atk-in">Attack <b>9</b></span></span></p>
-<p class="atk">Attack <b>9</b></p>
+<h2>The Landlord</h2>
+<p class="who">The Orchard Eater, the region's boss</p>
+<p class="hp"><i></i><i></i><span>Health <b class="now">185</b><span class="atk-in">Attack <b class="hits">9</b></span></span></p>
+<p class="atk">Attack <b class="hits">9</b></p>
 <div class="gears"><ul class="gear"><li><b>Iron Club</b> <span>every third strike hits harder</span></li></ul></div>
 </section>
 </div>
 <div class="forks">
-<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Pay 18 gold</b><small>walk on with 42</small></button><button type="button" class="go" data-go="loss"><b>Fight</b><small>win 18 more, or die broke</small></button></div>
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Pay 18 gold</b><small>walk on with 42</small></button><button type="button" class="go" data-go="loss"><b>Fight</b><small>win 18 more, or die</small></button></div>
 <div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>Skip to the end</b></button></div>
-<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Pay instead</b><small>walk on with 42</small></button><button type="button" class="go" data-go="win"><b>Change gear</b><small>Red Ring for Rusty Gauntlet</small></button></div>
-<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>Pay instead</b><small>walk on with 42</small></button><button type="button" class="go" data-go="loss"><b>Old gear again</b><small>Rusty Gauntlet for Red Ring</small></button></div>
-<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Fight instead</b><small>win 18 more, or die broke</small></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Pay instead</b><small>walk on with 42</small></button><button type="button" class="go" data-go="win"><b>Change gear</b><small>Rusty Gauntlet → Red Ring</small></button></div>
+<div class="fork solo" data-on="win"><button type="button" class="pay" data-go="loss"><b>Old gear again</b><small>Red Ring → Rusty Gauntlet</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Fight instead</b><small>win 18 more, or die</small></button></div>
 <p class="nojs">Fight as you are, and you lose in round 11. Swap Rusty Gauntlet for Red Ring, and you win. Pay, and you walk on with 42 gold.</p>
 </div>
 <p class="sr" id="fight-status" role="status"></p>
 </div>
-<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"attack":{"loss":6,"win":6},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[1.89,3,30,137,8],[2.07,3,35,137,8],[2.29,3,40,137,8],[2.5,3,45,137,8],[3,3,45,132,8],[3.13,9,8,17,8],[3.89,9,1,17,8],[4.7,9,1,12,8],[4.91,10,1,12,8],[5.34,10,1,4,8],[5.8,10,1,0,8]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
 <div class="way-in">
 <p class="note">The free demo is a whole run, start to finish, with no time limit.</p>
 <div class="get">
@@ -110,9 +110,9 @@
 <a class="cta on-any" href="/download/"><b>Download the free demo</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/download/">macOS, Linux</a><a class="second on-mac" href="/download/">Windows, Linux</a><a class="second on-linux" href="/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/beta/"><b>Play free on Android</b><small>Google Play test, 3 steps</small></a>
-<p class="steps on-droid on-any">1 Join the group · 2 Become a tester · 3 Install</p>
-<button class="cta on-ios" type="button" data-send="/download/" data-title="Free desktop demo · Dawnbringer" data-copied="Link copied"><b>Send the PC demo to yourself</b><small>share or copy the link</small></button>
-<button class="btn on-droid" type="button" data-send="/download/" data-title="Free desktop demo · Dawnbringer" data-copied="Link copied"><b>Send the PC demo to yourself</b><small>share or copy the link</small></button>
+<p class="steps on-droid on-any">1 Join the group · 2 Accept the test · 3 Install</p>
+<button class="cta on-ios" type="button" data-send="/download/" data-title="Free desktop demo · Dawnbringer" data-copied="Link copied"><b>Get the PC demo link</b><small>share or copy it</small></button>
+<button class="btn on-droid" type="button" data-send="/download/" data-title="Free desktop demo · Dawnbringer" data-copied="Link copied"><b>Get the PC demo link</b><small>share or copy it</small></button>
 <p class="ios on-ios">iPhone and iPad are planned and not available yet.</p>
 <div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 or 11, 64-bit. Download the .zip archive, extract it, and run DawnbringerDemo.exe with no installer. Because the file is not code-signed yet, Windows SmartScreen may warn you once. Click More info, then Run anyway.</p><p class="how" data-os="mac" hidden>Universal app for Apple silicon and Intel Macs. Unzip the file and drag Dawnbringer into Applications. Apple has not notarized the app yet, so macOS blocks the first launch. Right-click or Control-click the app and choose Open. If Open does not appear, go to System Settings &gt; Privacy &amp; Security and click Open Anyway.</p><p class="how" data-os="linux" hidden>x86_64 archive. Extract it and run DawnbringerDemo.x86_64. Requires graphics drivers supporting OpenGL 3.3.</p></div>
 </div>
@@ -144,9 +144,9 @@
 <a class="cta on-any" href="/download/"><b>Download the free demo</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/download/">macOS, Linux</a><a class="second on-mac" href="/download/">Windows, Linux</a><a class="second on-linux" href="/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/beta/"><b>Play free on Android</b><small>Google Play test, 3 steps</small></a>
-<p class="steps on-droid on-any">1 Join the group · 2 Become a tester · 3 Install</p>
-<button class="cta on-ios" type="button" data-send="/download/" data-title="Free desktop demo · Dawnbringer" data-copied="Link copied"><b>Send the PC demo to yourself</b><small>share or copy the link</small></button>
-<button class="btn on-droid" type="button" data-send="/download/" data-title="Free desktop demo · Dawnbringer" data-copied="Link copied"><b>Send the PC demo to yourself</b><small>share or copy the link</small></button>
+<p class="steps on-droid on-any">1 Join the group · 2 Accept the test · 3 Install</p>
+<button class="cta on-ios" type="button" data-send="/download/" data-title="Free desktop demo · Dawnbringer" data-copied="Link copied"><b>Get the PC demo link</b><small>share or copy it</small></button>
+<button class="btn on-droid" type="button" data-send="/download/" data-title="Free desktop demo · Dawnbringer" data-copied="Link copied"><b>Get the PC demo link</b><small>share or copy it</small></button>
 <p class="ios on-ios">iPhone and iPad are planned and not available yet.</p>
 <div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 or 11, 64-bit. Download the .zip archive, extract it, and run DawnbringerDemo.exe with no installer. Because the file is not code-signed yet, Windows SmartScreen may warn you once. Click More info, then Run anyway.</p><p class="how" data-os="mac" hidden>Universal app for Apple silicon and Intel Macs. Unzip the file and drag Dawnbringer into Applications. Apple has not notarized the app yet, so macOS blocks the first launch. Right-click or Control-click the app and choose Open. If Open does not appear, go to System Settings &gt; Privacy &amp; Security and click Open Anyway.</p><p class="how" data-os="linux" hidden>x86_64 archive. Extract it and run DawnbringerDemo.x86_64. Requires graphics drivers supporting OpenGL 3.3.</p></div>
 </div>

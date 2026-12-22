@@ -58,8 +58,8 @@
 <div class="says">
 <div class="say" data-on="ask"><h1 class="big">地主の要求は、手持ち60ゴールドのうち18。払うか、戦うか？</h1><p>どの敵も、持ち物は戦う前に確かめられる。決めるのはそれから。戦闘は自動で進み、運の要素はない。</p></div>
 <div class="say" data-on="run"><p class="big">戦闘は自動で進む。</p><p>勝敗を決めるのは、互いの持ち物。</p></div>
-<div class="say" data-on="loss"><p class="big">負けた。地主の残りHPは9だった。</p><p>最初の一撃より前に、装備で負けていた。1つ替えれば、結末も変わる。</p></div>
-<div class="say" data-on="win"><p class="big">HPを1残して勝った。</p><p>替えたのは1つ、錆びた籠手の代わりに赤い指輪。60ゴールドは78ゴールドになった。</p></div>
+<div class="say" data-on="loss"><p class="big">負けた。地主の残りHPは9だった。</p><p>1つ替えれば、結末も変わる。赤い指輪：HPが半分を切ると攻撃+2。</p></div>
+<div class="say" data-on="win"><p class="big">HPを1残して勝った。</p><p>替えたのは1つだけ、錆びた籠手 → 赤い指輪。ゲームでは、選ぶのはお前だ。</p></div>
 <div class="say" data-on="paid"><p class="big">上納金を払った。残り42ゴールドで先へ進む。</p><p>払って済むのは2週目まで。3週目は戦うしかない。</p></div>
 </div>
 </div>
@@ -77,29 +77,29 @@
 <section class="sheet" id="hunter">
 <h2>お前の狩人</h2>
 <p class="who states"><span data-on="ask run">60ゴールド</span><span data-on="loss">0ゴールド</span><span data-on="win">78ゴールド</span><span data-on="paid">42ゴールド</span></p>
-<p class="hp"><i></i><i></i><span>HP <b class="now">47</b><span class="atk-in">攻撃力 <b>6</b></span></span></p>
-<p class="atk">攻撃力 <b>6</b></p>
-<div class="gears"><ul class="gear gear-loss"><li><b>錆びた籠手</b> <span>3回目の攻撃ごとに盾を少し得る</span></li><li class="rest">黒い剣 · 煙る鞭 · 棺の蓋</li></ul><ul class="gear gear-win"><li><b>赤い指輪</b> <span>HPが半分を切ると攻撃+2</span></li><li class="rest">黒い剣 · 煙る鞭 · 棺の蓋</li></ul></div>
+<p class="hp"><i></i><i></i><span>HP <b class="now">47</b><span class="atk-in">攻撃力 <b class="hits">6</b></span></span></p>
+<p class="atk">攻撃力 <b class="hits">6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>錆びた籠手</b> <span>3回目の攻撃ごとに盾+2</span></li><li class="rest">黒い剣 · 煙る鞭 · 棺の蓋</li></ul><ul class="gear gear-win"><li><b>赤い指輪</b> <span>HPが半分を切ると攻撃+2</span></li><li class="rest">黒い剣 · 煙る鞭 · 棺の蓋</li></ul></div>
 </section>
 <section class="sheet foe" id="landlord">
-<h2>果樹園の喰らい手</h2>
-<p class="who">地主、この地域のボス</p>
-<p class="hp"><i></i><i></i><span>HP <b class="now">185</b><span class="atk-in">攻撃力 <b>9</b></span></span></p>
-<p class="atk">攻撃力 <b>9</b></p>
+<h2>地主</h2>
+<p class="who">果樹園の喰らい手、この地域のボス</p>
+<p class="hp"><i></i><i></i><span>HP <b class="now">185</b><span class="atk-in">攻撃力 <b class="hits">9</b></span></span></p>
+<p class="atk">攻撃力 <b class="hits">9</b></p>
 <div class="gears"><ul class="gear"><li><b>鉄の棍棒</b> <span>3回目の攻撃ごとに威力が増す</span></li></ul></div>
 </section>
 </div>
 <div class="forks">
-<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>18ゴールド払う</b><small>残り42で先へ進む</small></button><button type="button" class="go" data-go="loss"><b>戦う</b><small>勝てば+18、死ねば無一文</small></button></div>
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>18ゴールド払う</b><small>残り42で先へ進む</small></button><button type="button" class="go" data-go="loss"><b>戦う</b><small>勝てば+18、負ければ死</small></button></div>
 <div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>結末まで飛ばす</b></button></div>
-<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>やはり払う</b><small>残り42で先へ進む</small></button><button type="button" class="go" data-go="win"><b>装備を替える</b><small>錆びた籠手を赤い指輪に</small></button></div>
-<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>やはり払う</b><small>残り42で先へ進む</small></button><button type="button" class="go" data-go="loss"><b>元の装備でもう一度</b><small>赤い指輪を錆びた籠手に</small></button></div>
-<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>やはり戦う</b><small>勝てば+18、死ねば無一文</small></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>やはり払う</b><small>残り42で先へ進む</small></button><button type="button" class="go" data-go="win"><b>装備を替える</b><small>錆びた籠手 → 赤い指輪</small></button></div>
+<div class="fork solo" data-on="win"><button type="button" class="pay" data-go="loss"><b>元の装備でもう一度</b><small>赤い指輪 → 錆びた籠手</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>やはり戦う</b><small>勝てば+18、負ければ死</small></button></div>
 <p class="nojs">このまま戦えば、ラウンド11で負ける。錆びた籠手を赤い指輪に替えれば勝てる。払えば、残り42ゴールドで先へ進める。</p>
 </div>
 <p class="sr" id="fight-status" role="status"></p>
 </div>
-<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"attack":{"loss":6,"win":6},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[1.89,3,30,137,8],[2.07,3,35,137,8],[2.29,3,40,137,8],[2.5,3,45,137,8],[3,3,45,132,8],[3.13,9,8,17,8],[3.89,9,1,17,8],[4.7,9,1,12,8],[4.91,10,1,12,8],[5.34,10,1,4,8],[5.8,10,1,0,8]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
 <div class="way-in">
 <p class="note">無料体験版では、1回の挑戦を最初から最後まで、時間制限なしで遊べる。</p>
 <div class="get">
@@ -109,7 +109,7 @@
 <a class="cta on-any" href="/ja/download/"><b>無料体験版をダウンロード</b><small>Windows、macOS、Linux</small></a>
 <a class="second on-win" href="/ja/download/">macOS, Linux</a><a class="second on-mac" href="/ja/download/">Windows, Linux</a><a class="second on-linux" href="/ja/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/ja/beta/"><b>Android で無料プレイ</b><small>Google Play のテスト、手順は3つ</small></a>
-<p class="steps on-droid on-any">1 グループに参加 · 2 テスターになる · 3 インストール</p>
+<p class="steps on-droid on-any">1 グループに参加 · 2 テストに同意 · 3 インストール</p>
 <button class="cta on-ios" type="button" data-send="/ja/download/" data-title="無料PC体験版 · Dawnbringer" data-copied="リンクをコピーしました"><b>PC体験版のリンクを自分に送る</b><small>共有、またはリンクをコピー</small></button>
 <button class="btn on-droid" type="button" data-send="/ja/download/" data-title="無料PC体験版 · Dawnbringer" data-copied="リンクをコピーしました"><b>PC体験版のリンクを自分に送る</b><small>共有、またはリンクをコピー</small></button>
 <p class="ios on-ios">iPhone と iPad 版は予定されており、現在は未配信です。</p>
@@ -143,7 +143,7 @@
 <a class="cta on-any" href="/ja/download/"><b>無料体験版をダウンロード</b><small>Windows、macOS、Linux</small></a>
 <a class="second on-win" href="/ja/download/">macOS, Linux</a><a class="second on-mac" href="/ja/download/">Windows, Linux</a><a class="second on-linux" href="/ja/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/ja/beta/"><b>Android で無料プレイ</b><small>Google Play のテスト、手順は3つ</small></a>
-<p class="steps on-droid on-any">1 グループに参加 · 2 テスターになる · 3 インストール</p>
+<p class="steps on-droid on-any">1 グループに参加 · 2 テストに同意 · 3 インストール</p>
 <button class="cta on-ios" type="button" data-send="/ja/download/" data-title="無料PC体験版 · Dawnbringer" data-copied="リンクをコピーしました"><b>PC体験版のリンクを自分に送る</b><small>共有、またはリンクをコピー</small></button>
 <button class="btn on-droid" type="button" data-send="/ja/download/" data-title="無料PC体験版 · Dawnbringer" data-copied="リンクをコピーしました"><b>PC体験版のリンクを自分に送る</b><small>共有、またはリンクをコピー</small></button>
 <p class="ios on-ios">iPhone と iPad 版は予定されており、現在は未配信です。</p>

@@ -59,8 +59,8 @@
 <div class="says">
 <div class="say" data-on="ask"><h1 class="big">El Terrateniente quiere 18 de tus 60 monedas. ¿Pagar o luchar?</h1><p>Mira qué lleva cada enemigo y decide. El combate se resuelve solo, y la suerte no influye.</p></div>
 <div class="say" data-on="run"><p class="big">El combate se resuelve solo.</p><p>Lo que lleva cada bando decide el resultado.</p></div>
-<div class="say" data-on="loss"><p class="big">Perdiste. Al Terrateniente le quedaban 9 de vida.</p><p>Tu equipo ya había perdido antes del primer golpe. Cambia un objeto y cambia el final.</p></div>
-<div class="say" data-on="win"><p class="big">Ganaste con 1 de vida.</p><p>Un solo cambio: sale Guantelete Oxidado, entra Anillo Rojo. Tus 60 de oro ahora son 78.</p></div>
+<div class="say" data-on="loss"><p class="big">Perdiste. Al Terrateniente le quedaban 9 de vida.</p><p>Cambia un objeto y cambia el final. Anillo Rojo: +2 de ataque cuando tu vida baja de la mitad.</p></div>
+<div class="say" data-on="win"><p class="big">Ganaste con 1 de vida.</p><p>Un solo cambio: Guantelete Oxidado → Anillo Rojo. En el juego, eliges tú.</p></div>
 <div class="say" data-on="paid"><p class="big">Pagaste. Sigues con 42 de oro.</p><p>Puedes pagar en las dos primeras semanas. En la tercera, solo queda luchar.</p></div>
 </div>
 </div>
@@ -78,29 +78,29 @@
 <section class="sheet" id="hunter">
 <h2>Tú</h2>
 <p class="who states"><span data-on="ask run">60 de oro</span><span data-on="loss">0 de oro</span><span data-on="win">78 de oro</span><span data-on="paid">42 de oro</span></p>
-<p class="hp"><i></i><i></i><span>Vida <b class="now">47</b><span class="atk-in">Ataque <b>6</b></span></span></p>
-<p class="atk">Ataque <b>6</b></p>
-<div class="gears"><ul class="gear gear-loss"><li><b>Guantelete Oxidado</b> <span>cada tercer golpe da un poco de escudo</span></li><li class="rest">Espada Negra · Látigo Humeante · Tapa de Ataúd</li></ul><ul class="gear gear-win"><li><b>Anillo Rojo</b> <span>+2 de ataque cuando tu vida baja de la mitad</span></li><li class="rest">Espada Negra · Látigo Humeante · Tapa de Ataúd</li></ul></div>
+<p class="hp"><i></i><i></i><span>Vida <b class="now">47</b><span class="atk-in">Ataque <b class="hits">6</b></span></span></p>
+<p class="atk">Ataque <b class="hits">6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>Guantelete Oxidado</b> <span>cada tercer golpe da 2 de escudo</span></li><li class="rest">Espada Negra · Látigo Humeante · Tapa de Ataúd</li></ul><ul class="gear gear-win"><li><b>Anillo Rojo</b> <span>+2 de ataque cuando tu vida baja de la mitad</span></li><li class="rest">Espada Negra · Látigo Humeante · Tapa de Ataúd</li></ul></div>
 </section>
 <section class="sheet foe" id="landlord">
-<h2>El Devorador de Huertos</h2>
-<p class="who">Terrateniente, jefe de la región</p>
-<p class="hp"><i></i><i></i><span>Vida <b class="now">185</b><span class="atk-in">Ataque <b>9</b></span></span></p>
-<p class="atk">Ataque <b>9</b></p>
+<h2>Terrateniente</h2>
+<p class="who">El Devorador de Huertos, jefe regional</p>
+<p class="hp"><i></i><i></i><span>Vida <b class="now">185</b><span class="atk-in">Ataque <b class="hits">9</b></span></span></p>
+<p class="atk">Ataque <b class="hits">9</b></p>
 <div class="gears"><ul class="gear"><li><b>Porra de Hierro</b> <span>cada tercer golpe pega más fuerte</span></li></ul></div>
 </section>
 </div>
 <div class="forks">
-<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Pagar 18 de oro</b><small>y seguir con 42</small></button><button type="button" class="go" data-go="loss"><b>Luchar</b><small>gana 18 o muere sin nada</small></button></div>
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Pagar 18 de oro</b><small>y seguir con 42</small></button><button type="button" class="go" data-go="loss"><b>Luchar</b><small>gana 18 más o muere</small></button></div>
 <div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>Saltar al final</b></button></div>
-<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Mejor pagar</b><small>y seguir con 42</small></button><button type="button" class="go" data-go="win"><b>Cambiar un objeto</b><small>Guantelete Oxidado por Anillo Rojo</small></button></div>
-<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>Mejor pagar</b><small>y seguir con 42</small></button><button type="button" class="go" data-go="loss"><b>Luchar como antes</b><small>Anillo Rojo por Guantelete Oxidado</small></button></div>
-<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Mejor luchar</b><small>gana 18 o muere sin nada</small></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Mejor pagar</b><small>y seguir con 42</small></button><button type="button" class="go" data-go="win"><b>Cambiar un objeto</b><small>Guantelete Oxidado → Anillo Rojo</small></button></div>
+<div class="fork solo" data-on="win"><button type="button" class="pay" data-go="loss"><b>Luchar como antes</b><small>Anillo Rojo → Guantelete Oxidado</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Mejor luchar</b><small>gana 18 más o muere</small></button></div>
 <p class="nojs">Lucha tal como estás y pierdes en la ronda 11. Cambia Guantelete Oxidado por Anillo Rojo y ganas. Paga y sigues con 42 de oro.</p>
 </div>
 <p class="sr" id="fight-status" role="status"></p>
 </div>
-<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"attack":{"loss":6,"win":6},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[1.89,3,30,137,8],[2.07,3,35,137,8],[2.29,3,40,137,8],[2.5,3,45,137,8],[3,3,45,132,8],[3.13,9,8,17,8],[3.89,9,1,17,8],[4.7,9,1,12,8],[4.91,10,1,12,8],[5.34,10,1,4,8],[5.8,10,1,0,8]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
 <div class="way-in">
 <p class="note">La demo gratis es una partida entera, de principio a fin, sin límite de tiempo.</p>
 <div class="get">
@@ -110,7 +110,7 @@
 <a class="cta on-any" href="/es/download/"><b>Descargar demo gratis</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/es/download/">macOS, Linux</a><a class="second on-mac" href="/es/download/">Windows, Linux</a><a class="second on-linux" href="/es/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/es/beta/"><b>Juega gratis en Android</b><small>Prueba de Google Play, 3 pasos</small></a>
-<p class="steps on-droid on-any">1 Únete al grupo · 2 Hazte tester · 3 Instala</p>
+<p class="steps on-droid on-any">1 Únete al grupo · 2 Acepta la prueba · 3 Instala</p>
 <button class="cta on-ios" type="button" data-send="/es/download/" data-title="Demo gratis para PC · Dawnbringer" data-copied="Enlace copiado"><b>Enviarme la demo para PC</b><small>comparte o copia el enlace</small></button>
 <button class="btn on-droid" type="button" data-send="/es/download/" data-title="Demo gratis para PC · Dawnbringer" data-copied="Enlace copiado"><b>Enviarme la demo para PC</b><small>comparte o copia el enlace</small></button>
 <p class="ios on-ios">iPhone y iPad están planeados y aún no están disponibles.</p>
@@ -131,7 +131,7 @@
 </section>
 <section class="ask flip">
 <div class="crop c-risen"><img src="/assets/home/risen.es.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Un cuerpo resurgido, de pie en el mapa. La ficha dice: Tiradora de la Horca, resurgida de una partida anterior. Lleva 24 de oro de la bolsa que perdió, Ballesta Vieja, Capucha Oscura y Abrigo Quemado."></div>
-<div class="text"><h2 id="risen" data-lost="Quien acaba de morir ha vuelto. ¿Vas por el oro?">Quien murió en otra partida ha vuelto. ¿Vas por el oro?</h2><p>Si pierdes a alguien, vuelve en otras partidas con el equipo que llevaba al morir. Gana la pelea y recupera parte del oro.</p></div>
+<div class="text"><h2 id="risen" data-lost="El personaje que acabas de perder ha vuelto. ¿Vas por el oro?">Tu personaje muerto ha vuelto. ¿Vas por el oro?</h2><p>Los personajes que pierdes vuelven en otras partidas con el equipo que llevaban al morir. Gana la pelea y recupera parte del oro.</p></div>
 </section>
 <section class="last">
 <div class="yes">
@@ -144,7 +144,7 @@
 <a class="cta on-any" href="/es/download/"><b>Descargar demo gratis</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/es/download/">macOS, Linux</a><a class="second on-mac" href="/es/download/">Windows, Linux</a><a class="second on-linux" href="/es/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/es/beta/"><b>Juega gratis en Android</b><small>Prueba de Google Play, 3 pasos</small></a>
-<p class="steps on-droid on-any">1 Únete al grupo · 2 Hazte tester · 3 Instala</p>
+<p class="steps on-droid on-any">1 Únete al grupo · 2 Acepta la prueba · 3 Instala</p>
 <button class="cta on-ios" type="button" data-send="/es/download/" data-title="Demo gratis para PC · Dawnbringer" data-copied="Enlace copiado"><b>Enviarme la demo para PC</b><small>comparte o copia el enlace</small></button>
 <button class="btn on-droid" type="button" data-send="/es/download/" data-title="Demo gratis para PC · Dawnbringer" data-copied="Enlace copiado"><b>Enviarme la demo para PC</b><small>comparte o copia el enlace</small></button>
 <p class="ios on-ios">iPhone y iPad están planeados y aún no están disponibles.</p>

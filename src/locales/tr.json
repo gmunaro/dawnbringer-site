@@ -24,7 +24,7 @@
     "systems": "Windows, macOS, Linux",
     "android": "Android'de ücretsiz oyna",
     "androidSub": "Google Play testi, 3 adım",
-    "androidSteps": "1 Gruba katıl · 2 Testçi ol · 3 Kur",
+    "androidSteps": "1 Gruba katıl · 2 Testi kabul et · 3 Kur",
     "send": "PC demosunu kendine gönder",
     "copied": "Bağlantı kopyalandı",
     "note": "Ücretsiz demoda bir koşuyu baştan sona oynarsın, süre sınırı yok.",
@@ -32,25 +32,25 @@
   },
   "fight": {
     "genre": "Karanlık fantezi roguelike oyunu",
-    "title": "Ev sahibi {tithe} altın istiyor, kesende {purse} var. Öder misin, savaşır mısın?",
+    "title": "Ev sahibi {tithe} altın istiyor, kesende {purse} var. Öder misin, savaşır mısın?",
     "text": "Her düşmanın ne taşıdığını gör, sonra karar ver. Savaş kendi kendine ilerler, şansa yer yok.",
     "runTitle": "Savaş kendi kendine ilerliyor.",
     "runText": "Sonucu iki tarafın taşıdıkları belirler.",
     "lossTitle": "Kaybettin. Ev sahibinin {foeLeft} CP'si kalmıştı.",
-    "lossText": "Ekipmanın bu savaşı daha ilk vuruştan önce kaybetmişti. Tek bir eşyayı değiştir, sonu da değişsin.",
+    "lossText": "Tek bir eşyayı değiştir, sonu da değişsin. {in}: {inDoes}.",
     "winTitle": "Kazandın, {winLeft} CP'n kaldı.",
-    "winText": "Tek değişiklik: {out} yerine {in}. {purse} altının {total} oldu.",
+    "winText": "Tek değişiklik: {out} → {in}. Oyunda seçim senin.",
     "paidTitle": "Ödedin. {rest} altınla yola devam.",
     "paidText": "İlk iki hafta ödeyebilirsin. Üçüncü haftada savaşmaktan başka yol yok.",
     "you": "Avcın",
-    "landlordIs": "Ev sahibi, bölgenin patronu",
+    "landlordIs": "Meyve Bahçesi Yiyicisi, bölgenin boss'u",
     "gold": "{n} altın",
     "pay": "{tithe} altın öde",
     "paySub": "{rest} altınla devam et",
-    "fightSub": "yenersen +{bounty}, ölürsen sıfır",
+    "fightSub": "+{bounty} altın ya da ölüm",
     "payInstead": "Ödemeyi seç",
     "change": "Ekipmanı değiştir",
-    "changeSub": "{out} yerine {in}",
+    "changeSub": "{out} → {in}",
     "again": "Eski ekipmanla",
     "fightInstead": "Savaşmayı seç",
     "skip": "Sona atla",
@@ -72,21 +72,21 @@
       },
       "riveted_gauntlet": {
         "name": "Paslı Eldiven",
-        "does": "her üçüncü vuruş biraz kalkan verir"
+        "does": "her üçüncü vuruş 2 kalkan verir"
       },
       "bloodglass_ring": {
         "name": "Kırmızı Yüzük",
-        "does": "canın yarının altına inince +2 saldırı"
+        "does": "CP yarının altına düşünce +2 saldırı"
       },
       "grave_iron_mace": {
         "name": "Demir Gürz",
         "does": "her üçüncü vuruş daha sert"
       }
     },
-    "landlord": "Meyve Bahçesi Yiyicisi",
     "health": "CP",
     "attack": "Saldırı",
-    "fight": "Savaş"
+    "fight": "Savaş",
+    "landlordTerm": "Ev sahibi"
   },
   "warn": {
     "title": "Bu savaş seni öldürür. Yine de girecek misin?",
@@ -110,7 +110,7 @@
   },
   "last": {
     "title": "Sıra sende.",
-    "notToday": "Bugün olmaz mı?",
+    "notToday": "Bugün vaktin yok mu?",
     "discord": "Discord'a katıl"
   },
   "demo": {
@@ -121,7 +121,7 @@
     "includes": [
       "2 başlangıç bonusu, Karşılık ve İlk Kan, ile 2 başlangıç silahı, Demir Gürz ve Eski Arbalet.",
       "2 ilk sınıf, Kılıç Ustası ve Okçu, ile 4 ikinci sınıfları: Haçlı, Şövalye, Avcı ve Ozan.",
-      "Tüm bölgelerde tam üç haftalık koşu; yol olayları, ekipman yuvasına özel dükkânlar, daha zor kurallar karşılığı ekstra altın veren isteğe bağlı adaklar ve Ev sahibi denen haftalık patronlarla.",
+      "Tüm bölgelerde tam üç haftalık koşu; yol olayları, ekipman yuvasına özel dükkânlar, daha zor kurallar karşılığı ekstra altın veren isteğe bağlı adaklar ve Ev sahibi denen haftalık boss'larla.",
       "Tam oyundan ayrı bir kayıt dosyası. 4 ek bonus, 4 silah, 4 ilk sınıf, 6 eşya ailesi ve daha büyük başlangıç altın keseleri açan 22 kalıcı Hane odası tam oyundadır."
     ],
     "windowsNote": "Windows 10 veya 11, 64 bit. .zip arşivini indir, çıkar ve kurulum gerekmeden DawnbringerDemo.exe dosyasını çalıştır. Dosya henüz kod imzalı olmadığı için Windows SmartScreen bir kez uyarabilir. Ek bilgi'ye, ardından Yine de çalıştır'a tıkla.",
@@ -230,13 +230,13 @@
     "clipTitle": "Oynanış",
     "clipAlt": "Tam ekipmanlı bir avcının bir canavar grubuyla otomatik olarak savaştığını gösteren oynanış videosu.",
     "clipFallback": "Tarayıcın bu videoyu oynatamıyor.",
-    "description": "Dawnbringer, savaşlarında şansa yer olmayan bir karanlık fantezi roguelike auto-battler oyunudur. Güneş parçalandı ve dünya dondu; geriye tek sıcaklık ve para birimi olarak parlayan güneş metali kırıkları kaldı. Her hafta Ev sahibi denen bir bölge patronu vergi toplamaya gelir.\n\nHer koşu sisle kaplı bölgelerde üç hafta sürer. Savaşlar otomatik çözülür, sonucu iki tarafın kuşandıkları belirler ve oyun asla kazanma olasılığı göstermez. Her düşman, girmeden önce inceleyebileceğin gerçek ve görünür ekipman taşır. Tek uyarın, cam altında bir güneş kırığı olan ve yalnızca seni öldürecek dövüşün önünde kararıp Ev sahiplerine karşı sessiz kalan Umutsuzluk Taşıdır. 1. ve 2. haftaların sonunda ödül için savaşabilir ya da kesenin %30'u ile haftalık alt sınırdan hangisi yüksekse o tutarda onda bir ödeyebilirsin. 3. haftada onda bir yoktur.\n\nHane'den ayrılmadan önce yolda ekipman, yükseltme ve hizmetleri karşılamak için güvenli bankandan kesene altın aktarırsın. Ölüm keseyi alır ama bankaya dokunmaz; her Ev sahibinden sonra eve dönüp altınını yatırmaya ya da daha zor bir haftaya geçmeye karar verirsin. Geçmiş koşular dünyada iz bırakır: düşen avcılar eski düzenleriyle dirilip seni avlar, 2. ya da 3. haftada kaybedilen bir avcı sapkın olarak bir Ev sahibinin koltuğuna oturabilir ve isteğe bağlı çevrim içi sıralamalar, kodla çevrim dışı düelloların yanında başka oyuncuların avcılarını inlerde rakip olarak getirir."
+    "description": "Dawnbringer, savaşlarında şansa yer olmayan bir karanlık fantezi roguelike auto-battler oyunudur. Güneş parçalandı ve dünya dondu; geriye tek sıcaklık ve para birimi olarak parlayan güneş metali kırıkları kaldı. Her hafta Ev sahibi denen bir bölge boss'u vergi toplamaya gelir.\n\nHer koşu sisle kaplı bölgelerde üç hafta sürer. Savaşlar otomatik çözülür, sonucu iki tarafın kuşandıkları belirler ve oyun asla kazanma olasılığı göstermez. Her düşman, girmeden önce inceleyebileceğin gerçek ve görünür ekipman taşır. Tek uyarın, cam altında bir güneş kırığı olan ve yalnızca seni öldürecek bir savaştan önce kararıp Ev sahiplerine karşı sessiz kalan Umutsuzluk Taşı'dır. 1. ve 2. haftaların sonunda ödül için savaşabilir ya da kesenin %30'u ile haftalık alt sınırdan hangisi yüksekse o tutarda onda bir ödeyebilirsin. 3. haftada onda bir yoktur.\n\nHane'den ayrılmadan önce yolda ekipman, yükseltme ve hizmetleri karşılamak için güvenli bankandan kesene altın aktarırsın. Ölüm keseyi alır ama bankaya dokunmaz; her Ev sahibinden sonra eve dönüp altınını yatırmaya ya da daha zor bir haftaya geçmeye karar verirsin. Geçmiş koşular dünyada iz bırakır: düşen avcılar eski düzenleriyle dirilip seni avlar, 2. ya da 3. haftada kaybedilen bir avcı sapkın olarak bir Ev sahibinin koltuğuna oturabilir ve isteğe bağlı çevrim içi sıralamalar, kodla çevrim dışı düelloların yanında başka oyuncuların avcılarını inlerde rakip olarak getirir."
   },
   "screens": {
     "items": {
       "night": {
         "caption": "Asılı Orman'da gece. Sis görüşünü kısaltır ve gece gölgeleri yol boyunca seni avlar.",
-        "alt": "Gece Asılı Orman haritasında bir orman patikasındaki avcı, önde bir düşman, yakındaki savaşlar, bir sandık ve kenarlarda can, altın, haftalık patron, bölge haritası ile kemer kontrolleri."
+        "alt": "Gece Asılı Orman haritasında bir orman patikasındaki avcı, önde bir düşman, yakındaki savaşlar, bir sandık ve kenarlarda can, altın, haftanın boss'u, bölge haritası ile kemer kontrolleri."
       },
       "landlord": {
         "caption": "Her hafta bir Ev sahibiyle biter. Kesenden onda biri öde ya da tam ödül için savaş.",

@@ -24,7 +24,7 @@
     "systems": "Windows, macOS, Linux",
     "android": "Jogue grátis no Android",
     "androidSub": "Teste do Google Play, 3 passos",
-    "androidSteps": "1 Entre no grupo · 2 Vire tester · 3 Instale",
+    "androidSteps": "1 Entre no grupo · 2 Aceite o teste · 3 Instale",
     "send": "Enviar a demo de PC para mim",
     "copied": "Link copiado",
     "note": "A demo grátis é uma partida inteira, do começo ao fim, sem limite de tempo.",
@@ -36,26 +36,26 @@
     "text": "Veja o que cada inimigo carrega e decida. A luta se resolve sozinha, e a sorte não influi.",
     "runTitle": "A luta se resolve sozinha.",
     "runText": "O que cada lado carrega decide o resultado.",
-    "lossTitle": "Você perdeu. Restavam {foeLeft} de vida ao Senhorio.",
-    "lossText": "Seu equipamento já tinha perdido antes do primeiro golpe. Troque um item, e o final muda.",
+    "lossTitle": "Você perdeu. O Senhorio ficou com {foeLeft} de vida.",
+    "lossText": "Troque um item, e o final muda. {in}: {inDoes}.",
     "winTitle": "Você venceu com {winLeft} de vida.",
-    "winText": "Uma troca só: sai {out}, entra {in}. Seus {purse} de ouro agora são {total}.",
+    "winText": "Só uma troca: {out} → {in}. No jogo, quem escolhe é você.",
     "paidTitle": "Você pagou. Segue com {rest} de ouro.",
     "paidText": "Dá para pagar nas duas primeiras semanas. Na terceira, só resta lutar.",
     "you": "Você",
-    "landlordIs": "Senhorio, o chefe da região",
+    "landlordIs": "O Devorador de Pomares, o chefe da região",
     "gold": "{n} de ouro",
-    "pay": "Pagar {tithe} de ouro",
+    "pay": "Pagar {tithe}",
     "paySub": "e seguir com {rest}",
-    "fightSub": "ganhe {bounty} ou morra sem nada",
+    "fightSub": "ganhe mais {bounty} ou morra",
     "payInstead": "Melhor pagar",
     "change": "Trocar um item",
-    "changeSub": "{out} por {in}",
+    "changeSub": "{out} → {in}",
     "again": "Lutar como antes",
     "fightInstead": "Melhor lutar",
     "skip": "Pular para o final",
     "round": "Rodada {n}",
-    "noJs": "Lute como está, e você perde na rodada {round}. Troque {out} por {in}, e você vence. Pague, e você segue com {rest} de ouro.",
+    "noJs": "Se lutar assim, você perde na rodada {round}. Com {in} no lugar de {out}, você vence. Se pagar, segue com {rest} de ouro.",
     "alt": "Seu caçador, de espada na mão, encara o Senhorio: um gigante de madeira coberta de neve, com brasas acesas no peito.",
     "clip": "A luta, gravada no jogo",
     "playVideo": "Reproduzir vídeo",
@@ -72,7 +72,7 @@
       },
       "riveted_gauntlet": {
         "name": "Manopla Enferrujada",
-        "does": "cada terceiro golpe dá um pouco de escudo"
+        "does": "cada terceiro golpe dá 2 de escudo"
       },
       "bloodglass_ring": {
         "name": "Anel Vermelho",
@@ -83,10 +83,10 @@
         "does": "cada terceiro golpe bate mais forte"
       }
     },
-    "landlord": "O Devorador de Pomares",
     "health": "Vida",
     "attack": "Ataque",
-    "fight": "Lutar"
+    "fight": "Lutar",
+    "landlordTerm": "Senhorio"
   },
   "warn": {
     "title": "Esta luta mataria você. Vai entrar mesmo assim?",
@@ -96,17 +96,17 @@
   "road": {
     "title": "Você venceu o Senhorio. Voltar para casa ou seguir?",
     "home": "Voltar para casa",
-    "homeText": "Guarde o ouro no cofre. Lá a morte não alcança.",
+    "homeText": "Guarde o ouro no cofre. Lá a morte não chega.",
     "homeAlt": "Na Casa: você leva 30 de ouro, com 30 em risco e 110 a salvo.",
     "on": "Seguir em frente",
     "onText": "Mais uma semana, com tudo o que você leva em risco.",
     "onAlt": "Uma figura encapuzada sozinha no mapa à noite, ao lado de um baú, com névoa por todos os lados."
   },
   "risen": {
-    "title": "Quem morreu em outra partida voltou. Vai pegar o ouro?",
-    "titleLost": "Quem acabou de morrer voltou. Vai pegar o ouro?",
+    "title": "Seu personagem morto voltou. Vai pegar o ouro?",
+    "titleLost": "O personagem que você acabou de perder voltou. Vai pegar o ouro?",
     "text": "Quem você perde volta em partidas futuras, vestindo o que usava ao morrer. Vença a luta e recupere parte do ouro.",
-    "alt": "Um corpo reerguido, de pé no mapa. A ficha diz: Atirador da Forca, reerguido de uma partida anterior. Leva 24 de ouro da bolsa que perdeu, Besta Velha, Capuz Escuro e Casaco Queimado."
+    "alt": "Um corpo reerguido, de pé no mapa. A ficha diz: Atiradora da Forca, reerguida de uma partida anterior. Leva 24 de ouro da bolsa que perdeu, Besta Velha, Capuz Escuro e Casaco Queimado."
   },
   "last": {
     "title": "Sua vez.",
@@ -155,7 +155,7 @@
     "step1Title": "Entre no grupo de testers",
     "shotGroup": "Página do Google Group. Clique em \"Join group\", contornado em verde.",
     "shotJoin": "Janela de confirmação. Clique em \"Join group\" no rodapé e pode manter o nome como está.",
-    "step2Title": "Aceite virar testador",
+    "step2Title": "Vire tester",
     "shotOptin": "Página de entrada no teste. Clique em \"Become a tester\".",
     "shotTester": "Confirmado. A página agora mostra \"You are a tester.\"",
     "step3Title": "Abra a página na loja do Android",

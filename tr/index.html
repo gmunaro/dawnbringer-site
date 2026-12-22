@@ -57,10 +57,10 @@
 <div class="tell">
 <p class="genre">Karanlık fantezi roguelike oyunu</p>
 <div class="says">
-<div class="say" data-on="ask"><h1 class="big">Ev sahibi 18 altın istiyor, kesende 60 var. Öder misin, savaşır mısın?</h1><p>Her düşmanın ne taşıdığını gör, sonra karar ver. Savaş kendi kendine ilerler, şansa yer yok.</p></div>
+<div class="say" data-on="ask"><h1 class="big">Ev sahibi 18 altın istiyor, kesende 60 var. Öder misin, savaşır mısın?</h1><p>Her düşmanın ne taşıdığını gör, sonra karar ver. Savaş kendi kendine ilerler, şansa yer yok.</p></div>
 <div class="say" data-on="run"><p class="big">Savaş kendi kendine ilerliyor.</p><p>Sonucu iki tarafın taşıdıkları belirler.</p></div>
-<div class="say" data-on="loss"><p class="big">Kaybettin. Ev sahibinin 9 CP'si kalmıştı.</p><p>Ekipmanın bu savaşı daha ilk vuruştan önce kaybetmişti. Tek bir eşyayı değiştir, sonu da değişsin.</p></div>
-<div class="say" data-on="win"><p class="big">Kazandın, 1 CP'n kaldı.</p><p>Tek değişiklik: Paslı Eldiven yerine Kırmızı Yüzük. 60 altının 78 oldu.</p></div>
+<div class="say" data-on="loss"><p class="big">Kaybettin. Ev sahibinin 9 CP'si kalmıştı.</p><p>Tek bir eşyayı değiştir, sonu da değişsin. Kırmızı Yüzük: CP yarının altına düşünce +2 saldırı.</p></div>
+<div class="say" data-on="win"><p class="big">Kazandın, 1 CP'n kaldı.</p><p>Tek değişiklik: Paslı Eldiven → Kırmızı Yüzük. Oyunda seçim senin.</p></div>
 <div class="say" data-on="paid"><p class="big">Ödedin. 42 altınla yola devam.</p><p>İlk iki hafta ödeyebilirsin. Üçüncü haftada savaşmaktan başka yol yok.</p></div>
 </div>
 </div>
@@ -78,29 +78,29 @@
 <section class="sheet" id="hunter">
 <h2>Avcın</h2>
 <p class="who states"><span data-on="ask run">60 altın</span><span data-on="loss">0 altın</span><span data-on="win">78 altın</span><span data-on="paid">42 altın</span></p>
-<p class="hp"><i></i><i></i><span>CP <b class="now">47</b><span class="atk-in">Saldırı <b>6</b></span></span></p>
-<p class="atk">Saldırı <b>6</b></p>
-<div class="gears"><ul class="gear gear-loss"><li><b>Paslı Eldiven</b> <span>her üçüncü vuruş biraz kalkan verir</span></li><li class="rest">Kara Kılıç · Tüten Kırbaç · Tabut Kapağı</li></ul><ul class="gear gear-win"><li><b>Kırmızı Yüzük</b> <span>canın yarının altına inince +2 saldırı</span></li><li class="rest">Kara Kılıç · Tüten Kırbaç · Tabut Kapağı</li></ul></div>
+<p class="hp"><i></i><i></i><span>CP <b class="now">47</b><span class="atk-in">Saldırı <b class="hits">6</b></span></span></p>
+<p class="atk">Saldırı <b class="hits">6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>Paslı Eldiven</b> <span>her üçüncü vuruş 2 kalkan verir</span></li><li class="rest">Kara Kılıç · Tüten Kırbaç · Tabut Kapağı</li></ul><ul class="gear gear-win"><li><b>Kırmızı Yüzük</b> <span>CP yarının altına düşünce +2 saldırı</span></li><li class="rest">Kara Kılıç · Tüten Kırbaç · Tabut Kapağı</li></ul></div>
 </section>
 <section class="sheet foe" id="landlord">
-<h2>Meyve Bahçesi Yiyicisi</h2>
-<p class="who">Ev sahibi, bölgenin patronu</p>
-<p class="hp"><i></i><i></i><span>CP <b class="now">185</b><span class="atk-in">Saldırı <b>9</b></span></span></p>
-<p class="atk">Saldırı <b>9</b></p>
+<h2>Ev sahibi</h2>
+<p class="who">Meyve Bahçesi Yiyicisi, bölgenin boss'u</p>
+<p class="hp"><i></i><i></i><span>CP <b class="now">185</b><span class="atk-in">Saldırı <b class="hits">9</b></span></span></p>
+<p class="atk">Saldırı <b class="hits">9</b></p>
 <div class="gears"><ul class="gear"><li><b>Demir Gürz</b> <span>her üçüncü vuruş daha sert</span></li></ul></div>
 </section>
 </div>
 <div class="forks">
-<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>18 altın öde</b><small>42 altınla devam et</small></button><button type="button" class="go" data-go="loss"><b>Savaş</b><small>yenersen +18, ölürsen sıfır</small></button></div>
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>18 altın öde</b><small>42 altınla devam et</small></button><button type="button" class="go" data-go="loss"><b>Savaş</b><small>+18 altın ya da ölüm</small></button></div>
 <div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>Sona atla</b></button></div>
-<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Ödemeyi seç</b><small>42 altınla devam et</small></button><button type="button" class="go" data-go="win"><b>Ekipmanı değiştir</b><small>Paslı Eldiven yerine Kırmızı Yüzük</small></button></div>
-<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>Ödemeyi seç</b><small>42 altınla devam et</small></button><button type="button" class="go" data-go="loss"><b>Eski ekipmanla</b><small>Kırmızı Yüzük yerine Paslı Eldiven</small></button></div>
-<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Savaşmayı seç</b><small>yenersen +18, ölürsen sıfır</small></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Ödemeyi seç</b><small>42 altınla devam et</small></button><button type="button" class="go" data-go="win"><b>Ekipmanı değiştir</b><small>Paslı Eldiven → Kırmızı Yüzük</small></button></div>
+<div class="fork solo" data-on="win"><button type="button" class="pay" data-go="loss"><b>Eski ekipmanla</b><small>Kırmızı Yüzük → Paslı Eldiven</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Savaşmayı seç</b><small>+18 altın ya da ölüm</small></button></div>
 <p class="nojs">Bu ekipmanla savaşırsan 11. turda kaybedersin. Paslı Eldiven yerine Kırmızı Yüzük takarsan kazanırsın. Ödersen 42 altınla yola devam edersin.</p>
 </div>
 <p class="sr" id="fight-status" role="status"></p>
 </div>
-<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"attack":{"loss":6,"win":6},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[1.89,3,30,137,8],[2.07,3,35,137,8],[2.29,3,40,137,8],[2.5,3,45,137,8],[3,3,45,132,8],[3.13,9,8,17,8],[3.89,9,1,17,8],[4.7,9,1,12,8],[4.91,10,1,12,8],[5.34,10,1,4,8],[5.8,10,1,0,8]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
 <div class="way-in">
 <p class="note">Ücretsiz demoda bir koşuyu baştan sona oynarsın, süre sınırı yok.</p>
 <div class="get">
@@ -110,7 +110,7 @@
 <a class="cta on-any" href="/tr/download/"><b>Ücretsiz demoyu indir</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/tr/download/">macOS, Linux</a><a class="second on-mac" href="/tr/download/">Windows, Linux</a><a class="second on-linux" href="/tr/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/tr/beta/"><b>Android'de ücretsiz oyna</b><small>Google Play testi, 3 adım</small></a>
-<p class="steps on-droid on-any">1 Gruba katıl · 2 Testçi ol · 3 Kur</p>
+<p class="steps on-droid on-any">1 Gruba katıl · 2 Testi kabul et · 3 Kur</p>
 <button class="cta on-ios" type="button" data-send="/tr/download/" data-title="Ücretsiz masaüstü demosu · Dawnbringer" data-copied="Bağlantı kopyalandı"><b>PC demosunu kendine gönder</b><small>bağlantıyı paylaş ya da kopyala</small></button>
 <button class="btn on-droid" type="button" data-send="/tr/download/" data-title="Ücretsiz masaüstü demosu · Dawnbringer" data-copied="Bağlantı kopyalandı"><b>PC demosunu kendine gönder</b><small>bağlantıyı paylaş ya da kopyala</small></button>
 <p class="ios on-ios">iPhone ve iPad planlanıyor, henüz mevcut değil.</p>
@@ -144,7 +144,7 @@
 <a class="cta on-any" href="/tr/download/"><b>Ücretsiz demoyu indir</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/tr/download/">macOS, Linux</a><a class="second on-mac" href="/tr/download/">Windows, Linux</a><a class="second on-linux" href="/tr/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/tr/beta/"><b>Android'de ücretsiz oyna</b><small>Google Play testi, 3 adım</small></a>
-<p class="steps on-droid on-any">1 Gruba katıl · 2 Testçi ol · 3 Kur</p>
+<p class="steps on-droid on-any">1 Gruba katıl · 2 Testi kabul et · 3 Kur</p>
 <button class="cta on-ios" type="button" data-send="/tr/download/" data-title="Ücretsiz masaüstü demosu · Dawnbringer" data-copied="Bağlantı kopyalandı"><b>PC demosunu kendine gönder</b><small>bağlantıyı paylaş ya da kopyala</small></button>
 <button class="btn on-droid" type="button" data-send="/tr/download/" data-title="Ücretsiz masaüstü demosu · Dawnbringer" data-copied="Bağlantı kopyalandı"><b>PC demosunu kendine gönder</b><small>bağlantıyı paylaş ya da kopyala</small></button>
 <p class="ios on-ios">iPhone ve iPad planlanıyor, henüz mevcut değil.</p>
@@ -152,7 +152,7 @@
 </div>
 <p class="version">Sürüm 0.8.3. <time datetime="2026-12-08">8 Aralık 2026</time> · <a href="/tr/changelog/">Tüm değişiklikleri gör</a></p>
 </div>
-<div class="no"><h2>Bugün olmaz mı?</h2><a class="btn" href="https://discord.gg/vHQMuzdb7J" rel="me noopener"><b>Discord'a katıl</b></a></div>
+<div class="no"><h2>Bugün vaktin yok mu?</h2><a class="btn" href="https://discord.gg/vHQMuzdb7J" rel="me noopener"><b>Discord'a katıl</b></a></div>
 </section>
 </main>
 <footer class="foot">

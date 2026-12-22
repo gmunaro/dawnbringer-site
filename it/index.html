@@ -59,8 +59,8 @@
 <div class="says">
 <div class="say" data-on="ask"><h1 class="big">Il Signore vuole 18 delle tue 60 monete d'oro. Paghi o combatti?</h1><p>Guarda cosa porta ogni nemico, poi decidi. Lo scontro si svolge da solo e la fortuna non c'entra.</p></div>
 <div class="say" data-on="run"><p class="big">Lo scontro si svolge da solo.</p><p>A decidere è quello che ciascuno porta con sé.</p></div>
-<div class="say" data-on="loss"><p class="big">Hai perso. Al Signore restavano 9 PV.</p><p>La tua dotazione aveva perso prima del primo colpo. Cambia un oggetto e cambia il finale.</p></div>
-<div class="say" data-on="win"><p class="big">Hai vinto. Ti restano 1 PV.</p><p>Un solo cambio: Anello Rosso al posto di Guanto Arrugginito. Il tuo oro passa da 60 a 78.</p></div>
+<div class="say" data-on="loss"><p class="big">Hai perso. Al Signore restavano 9 PV.</p><p>Cambia un oggetto e cambia il finale. Anello Rosso: +2 attacco quando i PV scendono sotto la metà.</p></div>
+<div class="say" data-on="win"><p class="big">Hai vinto con 1 PV.</p><p>Un solo cambio: Guanto Arrugginito → Anello Rosso. Nel gioco scegli tu.</p></div>
 <div class="say" data-on="paid"><p class="big">Hai pagato. Prosegui con 42 monete d'oro.</p><p>Nelle prime due settimane puoi pagare. Nella terza puoi solo combattere.</p></div>
 </div>
 </div>
@@ -78,29 +78,29 @@
 <section class="sheet" id="hunter">
 <h2>Il tuo cacciatore</h2>
 <p class="who states"><span data-on="ask run">60 oro</span><span data-on="loss">0 oro</span><span data-on="win">78 oro</span><span data-on="paid">42 oro</span></p>
-<p class="hp"><i></i><i></i><span>Salute <b class="now">47</b><span class="atk-in">Attacco <b>6</b></span></span></p>
-<p class="atk">Attacco <b>6</b></p>
-<div class="gears"><ul class="gear gear-loss"><li><b>Guanto Arrugginito</b> <span>ogni terzo colpo dà un po' di scudo</span></li><li class="rest">Spada Nera · Frusta Fumante · Coperchio di Bara</li></ul><ul class="gear gear-win"><li><b>Anello Rosso</b> <span>+2 attacco sotto metà dei PV</span></li><li class="rest">Spada Nera · Frusta Fumante · Coperchio di Bara</li></ul></div>
+<p class="hp"><i></i><i></i><span>Salute <b class="now">47</b><span class="atk-in">Attacco <b class="hits">6</b></span></span></p>
+<p class="atk">Attacco <b class="hits">6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>Guanto Arrugginito</b> <span>ogni terzo colpo dà 2 di scudo</span></li><li class="rest">Spada Nera · Frusta Fumante · Coperchio di Bara</li></ul><ul class="gear gear-win"><li><b>Anello Rosso</b> <span>+2 attacco quando i PV scendono sotto la metà</span></li><li class="rest">Spada Nera · Frusta Fumante · Coperchio di Bara</li></ul></div>
 </section>
 <section class="sheet foe" id="landlord">
-<h2>Il Divoratore di Frutteti</h2>
-<p class="who">Signore, boss della regione</p>
-<p class="hp"><i></i><i></i><span>Salute <b class="now">185</b><span class="atk-in">Attacco <b>9</b></span></span></p>
-<p class="atk">Attacco <b>9</b></p>
+<h2>Signore</h2>
+<p class="who">Il Divoratore di Frutteti, boss della regione</p>
+<p class="hp"><i></i><i></i><span>Salute <b class="now">185</b><span class="atk-in">Attacco <b class="hits">9</b></span></span></p>
+<p class="atk">Attacco <b class="hits">9</b></p>
 <div class="gears"><ul class="gear"><li><b>Clava di Ferro</b> <span>ogni terzo colpo fa più male</span></li></ul></div>
 </section>
 </div>
 <div class="forks">
-<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Paga 18 oro</b><small>prosegui con 42</small></button><button type="button" class="go" data-go="loss"><b>Combatti</b><small>+18 oro o muori senza un soldo</small></button></div>
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Paga 18 oro</b><small>prosegui con 42</small></button><button type="button" class="go" data-go="loss"><b>Combatti</b><small>+18 oro o la morte</small></button></div>
 <div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>Vai alla fine</b></button></div>
-<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Meglio pagare</b><small>prosegui con 42</small></button><button type="button" class="go" data-go="win"><b>Cambia oggetto</b><small>Anello Rosso al posto di Guanto Arrugginito</small></button></div>
-<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>Meglio pagare</b><small>prosegui con 42</small></button><button type="button" class="go" data-go="loss"><b>Vecchia dotazione</b><small>Guanto Arrugginito al posto di Anello Rosso</small></button></div>
-<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Meglio combattere</b><small>+18 oro o muori senza un soldo</small></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Meglio pagare</b><small>prosegui con 42</small></button><button type="button" class="go" data-go="win"><b>Cambia oggetto</b><small>Guanto Arrugginito → Anello Rosso</small></button></div>
+<div class="fork solo" data-on="win"><button type="button" class="pay" data-go="loss"><b>Vecchia dotazione</b><small>Anello Rosso → Guanto Arrugginito</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Meglio combattere</b><small>+18 oro o la morte</small></button></div>
 <p class="nojs">Con questa dotazione perdi al round 11. Con Anello Rosso al posto di Guanto Arrugginito, vinci. Se paghi, prosegui con 42 monete d'oro.</p>
 </div>
 <p class="sr" id="fight-status" role="status"></p>
 </div>
-<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"attack":{"loss":6,"win":6},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[1.89,3,30,137,8],[2.07,3,35,137,8],[2.29,3,40,137,8],[2.5,3,45,137,8],[3,3,45,132,8],[3.13,9,8,17,8],[3.89,9,1,17,8],[4.7,9,1,12,8],[4.91,10,1,12,8],[5.34,10,1,4,8],[5.8,10,1,0,8]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
 <div class="way-in">
 <p class="note">La demo gratis è una partita intera, dall'inizio alla fine, senza limiti di tempo.</p>
 <div class="get">
@@ -110,7 +110,7 @@
 <a class="cta on-any" href="/it/download/"><b>Scarica la demo gratis</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/it/download/">macOS, Linux</a><a class="second on-mac" href="/it/download/">Windows, Linux</a><a class="second on-linux" href="/it/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/it/beta/"><b>Gioca gratis su Android</b><small>Test su Google Play, 3 passaggi</small></a>
-<p class="steps on-droid on-any">1 Iscriviti al gruppo · 2 Diventa tester · 3 Installa</p>
+<p class="steps on-droid on-any">1 Iscriviti al gruppo · 2 Accetta il test · 3 Installa</p>
 <button class="cta on-ios" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Inviati la demo per PC</b><small>condividi o copia il link</small></button>
 <button class="btn on-droid" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Inviati la demo per PC</b><small>condividi o copia il link</small></button>
 <p class="ios on-ios">iPhone e iPad sono previsti e non sono ancora disponibili.</p>
@@ -144,7 +144,7 @@
 <a class="cta on-any" href="/it/download/"><b>Scarica la demo gratis</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/it/download/">macOS, Linux</a><a class="second on-mac" href="/it/download/">Windows, Linux</a><a class="second on-linux" href="/it/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/it/beta/"><b>Gioca gratis su Android</b><small>Test su Google Play, 3 passaggi</small></a>
-<p class="steps on-droid on-any">1 Iscriviti al gruppo · 2 Diventa tester · 3 Installa</p>
+<p class="steps on-droid on-any">1 Iscriviti al gruppo · 2 Accetta il test · 3 Installa</p>
 <button class="cta on-ios" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Inviati la demo per PC</b><small>condividi o copia il link</small></button>
 <button class="btn on-droid" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Inviati la demo per PC</b><small>condividi o copia il link</small></button>
 <p class="ios on-ios">iPhone e iPad sono previsti e non sono ancora disponibili.</p>
@@ -152,7 +152,7 @@
 </div>
 <p class="version">Versione 0.8.3. <time datetime="2026-12-08">8 dicembre 2026</time> · <a href="/it/changelog/">Vedi tutta la cronologia</a></p>
 </div>
-<div class="no"><h2>Non oggi?</h2><a class="btn" href="https://discord.gg/vHQMuzdb7J" rel="me noopener"><b>Entra nel Discord</b></a></div>
+<div class="no"><h2>Oggi no?</h2><a class="btn" href="https://discord.gg/vHQMuzdb7J" rel="me noopener"><b>Entra nel Discord</b></a></div>
 </section>
 </main>
 <footer class="foot">

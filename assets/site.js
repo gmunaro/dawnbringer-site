@@ -83,7 +83,7 @@
   // by itself: a choice shows the outcome and its last picture, and the play button still runs the clip.
   const fight = document.getElementById("fight");
   if (fight) {
-    const { health, scenes, standoff } = JSON.parse(document.getElementById("fight-data").textContent);
+    const { health, attack, scenes, standoff } = JSON.parse(document.getElementById("fight-data").textContent);
     const $ = (s) => fight.querySelector(s);
     const idle = $("#idle"), act = $("#act"), pause = $("#pause"), round = $("#round"), forks = $(".forks");
     const saving = navigator.connection?.saveData === true;
@@ -107,11 +107,12 @@
     };
     const sync = (t) => {
       const { beats } = scenes[name];
-      const [, n, hunter, landlord] = beats.findLast((b) => b[0] <= t + 0.02) || beats[0];
+      const [, n, hunter, landlord, hits] = beats.findLast((b) => b[0] <= t + 0.02) || beats[0];
       round.hidden = !n;
       round.textContent = round.dataset.text.replace("{n}", n);
       setHealth("#hunter", hunter, health[fight.dataset.gear]);
       setHealth("#landlord", landlord, health.landlord);
+      for (const b of fight.querySelectorAll("#hunter .hits")) b.textContent = hits ?? attack[fight.dataset.gear];
     };
     // The buttons of the old state go away: keyboard focus moves to the new state's last one.
     const setState = (state) => {

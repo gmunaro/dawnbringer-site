@@ -24,7 +24,7 @@
     "systems": "Windows, macOS, Linux",
     "android": "Gratis auf Android spielen",
     "androidSub": "Google-Play-Test, 3 Schritte",
-    "androidSteps": "1 Gruppe beitreten · 2 Tester werden · 3 Installieren",
+    "androidSteps": "1 Gruppe beitreten · 2 Test annehmen · 3 Installieren",
     "send": "Schick dir die PC-Demo",
     "copied": "Link kopiert",
     "note": "Die kostenlose Demo ist ein ganzer Lauf, von Anfang bis Ende, ohne Zeitlimit.",
@@ -37,20 +37,20 @@
     "runTitle": "Der Kampf läuft von selbst.",
     "runText": "Es zählt nur, was beide Seiten tragen.",
     "lossTitle": "Du hast verloren. Der Hausherr hatte noch {foeLeft} LP.",
-    "lossText": "Mit dieser Ausrüstung war es vor dem ersten Schlag verloren. Tausch ein Teil, und der Kampf endet anders.",
-    "winTitle": "Sieg mit {winLeft} LP übrig.",
-    "winText": "Nur ein Tausch: „{in}“ statt „{out}“. Aus deinen {purse} Gold sind {total} geworden.",
+    "lossText": "Tausch ein Teil, und der Kampf endet anders. {in}: {inDoes}.",
+    "winTitle": "Du hast gewonnen und noch {winLeft} LP übrig.",
+    "winText": "Nur ein Tausch: {out} → {in}. Im Spiel entscheidest du.",
     "paidTitle": "Bezahlt. Du ziehst mit {rest} Gold weiter.",
     "paidText": "In den ersten zwei Wochen kannst du zahlen. In der dritten bleibt nur der Kampf.",
     "you": "Dein Jäger",
-    "landlordIs": "Hausherr, Boss der Region",
+    "landlordIs": "Der Obstgartenfresser, Boss der Region",
     "gold": "{n} Gold",
     "pay": "{tithe} Gold zahlen",
     "paySub": "mit {rest} weiterziehen",
-    "fightSub": "+{bounty} Gold oder tot und pleite",
+    "fightSub": "+{bounty} Gold oder der Tod",
     "payInstead": "Doch zahlen",
     "change": "Teil tauschen",
-    "changeSub": "„{in}“ statt „{out}“",
+    "changeSub": "{out} → {in}",
     "again": "Alte Ausrüstung",
     "fightInstead": "Doch kämpfen",
     "skip": "Zum Ende springen",
@@ -72,21 +72,21 @@
       },
       "riveted_gauntlet": {
         "name": "Rostige Panzerhand",
-        "does": "jeder dritte Schlag gibt etwas Schild"
+        "does": "jeder dritte Schlag gibt 2 Schild"
       },
       "bloodglass_ring": {
         "name": "Roter Ring",
-        "does": "+2 Angriff unter der Hälfte deiner LP"
+        "does": "+2 Angriff, sobald deine LP unter die Hälfte fallen"
       },
       "grave_iron_mace": {
         "name": "Eisenkeule",
         "does": "jeder dritte Schlag trifft härter"
       }
     },
-    "landlord": "Der Obstgartenfresser",
     "health": "Leben",
     "attack": "Angriff",
-    "fight": "Kämpfen"
+    "fight": "Kämpfen",
+    "landlordTerm": "Hausherr"
   },
   "warn": {
     "title": "Dieser Kampf würde dich töten. Gehst du trotzdem rein?",
@@ -110,7 +110,7 @@
   },
   "last": {
     "title": "Du bist dran.",
-    "notToday": "Nicht heute?",
+    "notToday": "Heute nicht?",
     "discord": "Discord beitreten"
   },
   "demo": {
@@ -122,7 +122,7 @@
       "2 Startboni, Riposte und Erstes Blut, sowie 2 Startwaffen, Eisenkeule und Alte Armbrust.",
       "2 erste Klassen, Schwertkämpfer und Bogenschütze, samt ihren 4 zweiten Klassen: Kreuzritter, Ritter, Jäger und Barde.",
       "Der komplette Drei-Wochen-Lauf durch alle Regionen, mit Weg-Ereignissen, Läden nach Ausrüstungsplatz, optionalen Gelübden, die härtere Regeln gegen mehr Gold tauschen, und wöchentlichen Hausherr-Bossen.",
-      "Ein eigener Spielstand getrennt vom Vollspiel. Die 22 dauerhaften Räume des Hauses, die 4 weitere Boni, 4 Waffen, 4 erste Klassen, 6 Gegenstandsfamilien und größere Start-Goldbörsen freischalten, gehören zum Vollspiel."
+      "Ein eigener Spielstand, getrennt vom Vollspiel. Die 22 dauerhaften Räume des Hauses, die 4 weitere Boni, 4 Waffen, 4 erste Klassen, 6 Gegenstandsfamilien und größere Start-Goldbörsen freischalten, gehören zum Vollspiel."
     ],
     "windowsNote": "Windows 10 oder 11, 64-Bit. Lade das .zip-Archiv herunter, entpacke es und starte DawnbringerDemo.exe ohne Installation. Da die Datei noch nicht signiert ist, warnt Windows SmartScreen eventuell einmal. Klicke auf Weitere Informationen und dann auf Trotzdem ausführen.",
     "macosNote": "Universelle App für Apple-Silicon- und Intel-Macs. Entpacke die Datei und ziehe Dawnbringer in den Ordner Programme.",

@@ -59,8 +59,8 @@
 <div class="says">
 <div class="say" data-on="ask"><h1 class="big">Le Seigneur réclame 18 de vos 60 pièces d'or. Payer ou combattre ?</h1><p>Voyez ce que porte chaque ennemi, puis décidez. Le combat se joue tout seul, le hasard n'y est pour rien.</p></div>
 <div class="say" data-on="run"><p class="big">Le combat se joue tout seul.</p><p>L'équipement de chaque camp décide de l'issue.</p></div>
-<div class="say" data-on="loss"><p class="big">Vous avez perdu. Il restait 9 PV au Seigneur.</p><p>Votre équipement avait perdu avant le premier coup. Changez un objet, et la fin change.</p></div>
-<div class="say" data-on="win"><p class="big">Vous avez gagné. Il vous reste 1 PV.</p><p>Un seul changement : Bague Rouge remplace Gantelet Rouillé. Votre or passe de 60 à 78.</p></div>
+<div class="say" data-on="loss"><p class="big">Vous avez perdu. Il restait 9 PV au Seigneur.</p><p>Changez un objet, et la fin change. Bague Rouge : +2 attaque quand vos PV passent sous la moitié.</p></div>
+<div class="say" data-on="win"><p class="big">Vous avez gagné. Il vous reste 1 PV.</p><p>Un seul changement : Gantelet Rouillé → Bague Rouge. Dans le jeu, c'est vous qui choisissez.</p></div>
 <div class="say" data-on="paid"><p class="big">Vous avez payé. Vous repartez avec 42 pièces d'or.</p><p>Les deux premières semaines, vous pouvez payer. La troisième, il faut combattre.</p></div>
 </div>
 </div>
@@ -78,29 +78,29 @@
 <section class="sheet" id="hunter">
 <h2>Votre chasseur</h2>
 <p class="who states"><span data-on="ask run">60 or</span><span data-on="loss">0 or</span><span data-on="win">78 or</span><span data-on="paid">42 or</span></p>
-<p class="hp"><i></i><i></i><span>Vie <b class="now">47</b><span class="atk-in">Attaque <b>6</b></span></span></p>
-<p class="atk">Attaque <b>6</b></p>
-<div class="gears"><ul class="gear gear-loss"><li><b>Gantelet Rouillé</b> <span>un coup sur trois donne un peu de bouclier</span></li><li class="rest">Épée Noire · Fouet Fumant · Couvercle de Cercueil</li></ul><ul class="gear gear-win"><li><b>Bague Rouge</b> <span>+2 attaque sous la moitié de vos PV</span></li><li class="rest">Épée Noire · Fouet Fumant · Couvercle de Cercueil</li></ul></div>
+<p class="hp"><i></i><i></i><span>Vie <b class="now">47</b><span class="atk-in">Attaque <b class="hits">6</b></span></span></p>
+<p class="atk">Attaque <b class="hits">6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>Gantelet Rouillé</b> <span>tous les trois coups, 2 de bouclier</span></li><li class="rest">Épée Noire · Fouet Fumant · Couvercle de Cercueil</li></ul><ul class="gear gear-win"><li><b>Bague Rouge</b> <span>+2 attaque quand vos PV passent sous la moitié</span></li><li class="rest">Épée Noire · Fouet Fumant · Couvercle de Cercueil</li></ul></div>
 </section>
 <section class="sheet foe" id="landlord">
-<h2>Le Dévoreur de Vergers</h2>
-<p class="who">Seigneur, boss de la région</p>
-<p class="hp"><i></i><i></i><span>Vie <b class="now">185</b><span class="atk-in">Attaque <b>9</b></span></span></p>
-<p class="atk">Attaque <b>9</b></p>
-<div class="gears"><ul class="gear"><li><b>Massue de Fer</b> <span>un coup sur trois frappe plus fort</span></li></ul></div>
+<h2>Seigneur</h2>
+<p class="who">Le Dévoreur de Vergers, boss de la région</p>
+<p class="hp"><i></i><i></i><span>Vie <b class="now">185</b><span class="atk-in">Attaque <b class="hits">9</b></span></span></p>
+<p class="atk">Attaque <b class="hits">9</b></p>
+<div class="gears"><ul class="gear"><li><b>Massue de Fer</b> <span>tous les trois coups, frappe plus fort</span></li></ul></div>
 </section>
 </div>
 <div class="forks">
-<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Payer 18 or</b><small>repartir avec 42</small></button><button type="button" class="go" data-go="loss"><b>Combattre</b><small>+18 or, ou mourir sans un sou</small></button></div>
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Payer 18 or</b><small>repartir avec 42</small></button><button type="button" class="go" data-go="loss"><b>Combattre</b><small>+18 or, ou la mort</small></button></div>
 <div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>Passer à la fin</b></button></div>
-<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Plutôt payer</b><small>repartir avec 42</small></button><button type="button" class="go" data-go="win"><b>Changer d'objet</b><small>Bague Rouge remplace Gantelet Rouillé</small></button></div>
-<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>Plutôt payer</b><small>repartir avec 42</small></button><button type="button" class="go" data-go="loss"><b>Ancien équipement</b><small>Gantelet Rouillé remplace Bague Rouge</small></button></div>
-<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Plutôt combattre</b><small>+18 or, ou mourir sans un sou</small></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Plutôt payer</b><small>repartir avec 42</small></button><button type="button" class="go" data-go="win"><b>Changer d'objet</b><small>Gantelet Rouillé → Bague Rouge</small></button></div>
+<div class="fork solo" data-on="win"><button type="button" class="pay" data-go="loss"><b>Ancien équipement</b><small>Bague Rouge → Gantelet Rouillé</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Plutôt combattre</b><small>+18 or, ou la mort</small></button></div>
 <p class="nojs">Avec cet équipement, vous perdez à la manche 11. Si Bague Rouge remplace Gantelet Rouillé, vous gagnez. Si vous payez, vous repartez avec 42 pièces d'or.</p>
 </div>
 <p class="sr" id="fight-status" role="status"></p>
 </div>
-<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"attack":{"loss":6,"win":6},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[1.89,3,30,137,8],[2.07,3,35,137,8],[2.29,3,40,137,8],[2.5,3,45,137,8],[3,3,45,132,8],[3.13,9,8,17,8],[3.89,9,1,17,8],[4.7,9,1,12,8],[4.91,10,1,12,8],[5.34,10,1,4,8],[5.8,10,1,0,8]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
 <div class="way-in">
 <p class="note">La démo gratuite est une partie entière, du début à la fin, sans limite de temps.</p>
 <div class="get">
@@ -110,7 +110,7 @@
 <a class="cta on-any" href="/fr/download/"><b>Télécharger la démo gratuite</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/fr/download/">macOS, Linux</a><a class="second on-mac" href="/fr/download/">Windows, Linux</a><a class="second on-linux" href="/fr/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/fr/beta/"><b>Jouer gratuitement sur Android</b><small>Test Google Play, 3 étapes</small></a>
-<p class="steps on-droid on-any">1 Rejoindre le groupe · 2 Devenir testeur · 3 Installer</p>
+<p class="steps on-droid on-any">1 Rejoindre le groupe · 2 Accepter le test · 3 Installer</p>
 <button class="cta on-ios" type="button" data-send="/fr/download/" data-title="Démo PC gratuite · Dawnbringer" data-copied="Lien copié"><b>M'envoyer la démo PC</b><small>partager ou copier le lien</small></button>
 <button class="btn on-droid" type="button" data-send="/fr/download/" data-title="Démo PC gratuite · Dawnbringer" data-copied="Lien copié"><b>M'envoyer la démo PC</b><small>partager ou copier le lien</small></button>
 <p class="ios on-ios">iPhone et iPad sont prévus et ne sont pas encore disponibles.</p>
@@ -130,7 +130,7 @@
 </div>
 </section>
 <section class="ask flip">
-<div class="crop c-risen"><img src="/assets/home/risen.fr.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Un chasseur mort, debout sur la carte. Sa fiche indique : Tireuse du Gibet, relevée d'une partie précédente. Elle porte 24 d'or de la bourse perdue, Vieille Arbalète, Cagoule Sombre et Manteau Brûlé."></div>
+<div class="crop c-risen"><img src="/assets/home/risen.fr.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Un chasseur mort, debout sur la carte. Sa fiche indique : Tireuse du Gibet, relevée d'une partie précédente. Elle porte 24 d'or de la bourse perdue, Vieille Arbalète, Capuche Sombre et Manteau Brûlé."></div>
 <div class="text"><h2 id="risen" data-lost="Le chasseur que vous venez de perdre est revenu. Prendre son or ?">Votre chasseur mort est revenu. Prendre son or ?</h2><p>Vos chasseurs morts reviennent dans les parties suivantes, avec ce qu'ils portaient. Battez-en un pour récupérer une part de l'or.</p></div>
 </section>
 <section class="last">
@@ -144,7 +144,7 @@
 <a class="cta on-any" href="/fr/download/"><b>Télécharger la démo gratuite</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/fr/download/">macOS, Linux</a><a class="second on-mac" href="/fr/download/">Windows, Linux</a><a class="second on-linux" href="/fr/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/fr/beta/"><b>Jouer gratuitement sur Android</b><small>Test Google Play, 3 étapes</small></a>
-<p class="steps on-droid on-any">1 Rejoindre le groupe · 2 Devenir testeur · 3 Installer</p>
+<p class="steps on-droid on-any">1 Rejoindre le groupe · 2 Accepter le test · 3 Installer</p>
 <button class="cta on-ios" type="button" data-send="/fr/download/" data-title="Démo PC gratuite · Dawnbringer" data-copied="Lien copié"><b>M'envoyer la démo PC</b><small>partager ou copier le lien</small></button>
 <button class="btn on-droid" type="button" data-send="/fr/download/" data-title="Démo PC gratuite · Dawnbringer" data-copied="Lien copié"><b>M'envoyer la démo PC</b><small>partager ou copier le lien</small></button>
 <p class="ios on-ios">iPhone et iPad sont prévus et ne sont pas encore disponibles.</p>

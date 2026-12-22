@@ -57,7 +57,7 @@ otherwise.
    last frame of the first three, the first frame of `standoff`.
 2. Fill `src/fight.json`: the gold, both sides' health, attack and item ids, and for each recording where it
    starts (`from`), when the result is clear (`verdict`) and its `beats`: `[second, round, hunter's health,
-   Landlord's health]`, one per change. A recording may skip rounds with plain cuts, never speed them up so
+   Landlord's health]`, one per change, with the hunter's attack as a fifth number while an item raises it. A recording may skip rounds with plain cuts, never speed them up so
    much that hits flash more than three times a second. `focus` is the part of the picture that must stay in
    view on phones (`narrow`) and computers (`wide`), as x, y, width and height in 1280x720.
 3. Every number in the fight comes from that file, and the build stops if the two hunters differ by more

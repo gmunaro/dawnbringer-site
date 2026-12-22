@@ -24,11 +24,11 @@
     "systems": "Windows, macOS, Linux",
     "android": "Play free on Android",
     "androidSub": "Google Play test, 3 steps",
-    "androidSteps": "1 Join the group · 2 Become a tester · 3 Install",
-    "send": "Send the PC demo to yourself",
+    "androidSteps": "1 Join the group · 2 Accept the test · 3 Install",
+    "send": "Get the PC demo link",
     "copied": "Link copied",
     "note": "The free demo is a whole run, start to finish, with no time limit.",
-    "sendSub": "share or copy the link"
+    "sendSub": "share or copy it"
   },
   "fight": {
     "genre": "A dark fantasy roguelike game",
@@ -37,20 +37,20 @@
     "runTitle": "The fight plays out on its own.",
     "runText": "What each side carries decides it.",
     "lossTitle": "You lost. The Landlord had {foeLeft} health left.",
-    "lossText": "Your gear lost this before the first blow. Change one item, and the ending changes.",
+    "lossText": "Change one item, and the ending changes. {in}: {inDoes}.",
     "winTitle": "You won with {winLeft} health left.",
-    "winText": "One change: {in} for {out}. Your {purse} gold is now {total}.",
+    "winText": "One change: {out} → {in}. In the game, that choice is yours.",
     "paidTitle": "You paid. You walk on with {rest} gold.",
     "paidText": "You can pay in the first two weeks. In the third, you can only fight.",
     "you": "Your hunter",
-    "landlordIs": "Landlord, the region's boss",
+    "landlordIs": "The Orchard Eater, the region's boss",
     "gold": "{n} gold",
     "pay": "Pay {tithe} gold",
     "paySub": "walk on with {rest}",
-    "fightSub": "win {bounty} more, or die broke",
+    "fightSub": "win {bounty} more, or die",
     "payInstead": "Pay instead",
     "change": "Change gear",
-    "changeSub": "{in} for {out}",
+    "changeSub": "{out} → {in}",
     "again": "Old gear again",
     "fightInstead": "Fight instead",
     "skip": "Skip to the end",
@@ -72,7 +72,7 @@
       },
       "riveted_gauntlet": {
         "name": "Rusty Gauntlet",
-        "does": "every third strike adds a little shield"
+        "does": "every third strike adds 2 shield"
       },
       "bloodglass_ring": {
         "name": "Red Ring",
@@ -83,10 +83,10 @@
         "does": "every third strike hits harder"
       }
     },
-    "landlord": "The Orchard Eater",
     "health": "Health",
     "attack": "Attack",
-    "fight": "Fight"
+    "fight": "Fight",
+    "landlordTerm": "The Landlord"
   },
   "warn": {
     "title": "This fight would kill you. Still going in?",

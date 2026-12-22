@@ -24,7 +24,7 @@
     "systems": "Windows, macOS, Linux",
     "android": "Juega gratis en Android",
     "androidSub": "Prueba de Google Play, 3 pasos",
-    "androidSteps": "1 Únete al grupo · 2 Hazte tester · 3 Instala",
+    "androidSteps": "1 Únete al grupo · 2 Acepta la prueba · 3 Instala",
     "send": "Enviarme la demo para PC",
     "copied": "Enlace copiado",
     "note": "La demo gratis es una partida entera, de principio a fin, sin límite de tiempo.",
@@ -37,20 +37,20 @@
     "runTitle": "El combate se resuelve solo.",
     "runText": "Lo que lleva cada bando decide el resultado.",
     "lossTitle": "Perdiste. Al Terrateniente le quedaban {foeLeft} de vida.",
-    "lossText": "Tu equipo ya había perdido antes del primer golpe. Cambia un objeto y cambia el final.",
+    "lossText": "Cambia un objeto y cambia el final. {in}: {inDoes}.",
     "winTitle": "Ganaste con {winLeft} de vida.",
-    "winText": "Un solo cambio: sale {out}, entra {in}. Tus {purse} de oro ahora son {total}.",
+    "winText": "Un solo cambio: {out} → {in}. En el juego, eliges tú.",
     "paidTitle": "Pagaste. Sigues con {rest} de oro.",
     "paidText": "Puedes pagar en las dos primeras semanas. En la tercera, solo queda luchar.",
     "you": "Tú",
-    "landlordIs": "Terrateniente, jefe de la región",
+    "landlordIs": "El Devorador de Huertos, jefe regional",
     "gold": "{n} de oro",
     "pay": "Pagar {tithe} de oro",
     "paySub": "y seguir con {rest}",
-    "fightSub": "gana {bounty} o muere sin nada",
+    "fightSub": "gana {bounty} más o muere",
     "payInstead": "Mejor pagar",
     "change": "Cambiar un objeto",
-    "changeSub": "{out} por {in}",
+    "changeSub": "{out} → {in}",
     "again": "Luchar como antes",
     "fightInstead": "Mejor luchar",
     "skip": "Saltar al final",
@@ -72,7 +72,7 @@
       },
       "riveted_gauntlet": {
         "name": "Guantelete Oxidado",
-        "does": "cada tercer golpe da un poco de escudo"
+        "does": "cada tercer golpe da 2 de escudo"
       },
       "bloodglass_ring": {
         "name": "Anillo Rojo",
@@ -83,10 +83,10 @@
         "does": "cada tercer golpe pega más fuerte"
       }
     },
-    "landlord": "El Devorador de Huertos",
     "health": "Vida",
     "attack": "Ataque",
-    "fight": "Luchar"
+    "fight": "Luchar",
+    "landlordTerm": "Terrateniente"
   },
   "warn": {
     "title": "Esta pelea te mataría. ¿Entras de todos modos?",
@@ -103,9 +103,9 @@
     "onAlt": "Una figura encapuchada sola en el mapa de noche, junto a un cofre, con niebla por todas partes."
   },
   "risen": {
-    "title": "Quien murió en otra partida ha vuelto. ¿Vas por el oro?",
-    "titleLost": "Quien acaba de morir ha vuelto. ¿Vas por el oro?",
-    "text": "Si pierdes a alguien, vuelve en otras partidas con el equipo que llevaba al morir. Gana la pelea y recupera parte del oro.",
+    "title": "Tu personaje muerto ha vuelto. ¿Vas por el oro?",
+    "titleLost": "El personaje que acabas de perder ha vuelto. ¿Vas por el oro?",
+    "text": "Los personajes que pierdes vuelven en otras partidas con el equipo que llevaban al morir. Gana la pelea y recupera parte del oro.",
     "alt": "Un cuerpo resurgido, de pie en el mapa. La ficha dice: Tiradora de la Horca, resurgida de una partida anterior. Lleva 24 de oro de la bolsa que perdió, Ballesta Vieja, Capucha Oscura y Abrigo Quemado."
   },
   "last": {
@@ -155,7 +155,7 @@
     "step1Title": "Únete al grupo de testers",
     "shotGroup": "Página del Grupo de Google. Haz clic en \"Join group\", rodeado en verde.",
     "shotJoin": "Ventana de confirmación. Pulsa \"Join group\" abajo y deja el nombre tal como está.",
-    "step2Title": "Actívate como tester",
+    "step2Title": "Hazte tester",
     "shotOptin": "Página de inscripción. Haz clic en \"Become a tester\".",
     "shotTester": "Confirmado. La página ahora muestra \"You are a tester.\"",
     "step3Title": "Abre la ficha en Android",

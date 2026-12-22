@@ -24,7 +24,7 @@
     "systems": "Windows、macOS、Linux",
     "android": "Android で無料プレイ",
     "androidSub": "Google Play のテスト、手順は3つ",
-    "androidSteps": "1 グループに参加 · 2 テスターになる · 3 インストール",
+    "androidSteps": "1 グループに参加 · 2 テストに同意 · 3 インストール",
     "send": "PC体験版のリンクを自分に送る",
     "copied": "リンクをコピーしました",
     "note": "無料体験版では、1回の挑戦を最初から最後まで、時間制限なしで遊べる。",
@@ -37,20 +37,20 @@
     "runTitle": "戦闘は自動で進む。",
     "runText": "勝敗を決めるのは、互いの持ち物。",
     "lossTitle": "負けた。地主の残りHPは{foeLeft}だった。",
-    "lossText": "最初の一撃より前に、装備で負けていた。1つ替えれば、結末も変わる。",
+    "lossText": "1つ替えれば、結末も変わる。{in}：{inDoes}。",
     "winTitle": "HPを{winLeft}残して勝った。",
-    "winText": "替えたのは1つ、{out}の代わりに{in}。{purse}ゴールドは{total}ゴールドになった。",
+    "winText": "替えたのは1つだけ、{out} → {in}。ゲームでは、選ぶのはお前だ。",
     "paidTitle": "上納金を払った。残り{rest}ゴールドで先へ進む。",
     "paidText": "払って済むのは2週目まで。3週目は戦うしかない。",
     "you": "お前の狩人",
-    "landlordIs": "地主、この地域のボス",
+    "landlordIs": "果樹園の喰らい手、この地域のボス",
     "gold": "{n}ゴールド",
     "pay": "{tithe}ゴールド払う",
     "paySub": "残り{rest}で先へ進む",
-    "fightSub": "勝てば+{bounty}、死ねば無一文",
+    "fightSub": "勝てば+{bounty}、負ければ死",
     "payInstead": "やはり払う",
     "change": "装備を替える",
-    "changeSub": "{out}を{in}に",
+    "changeSub": "{out} → {in}",
     "again": "元の装備でもう一度",
     "fightInstead": "やはり戦う",
     "skip": "結末まで飛ばす",
@@ -72,7 +72,7 @@
       },
       "riveted_gauntlet": {
         "name": "錆びた籠手",
-        "does": "3回目の攻撃ごとに盾を少し得る"
+        "does": "3回目の攻撃ごとに盾+2"
       },
       "bloodglass_ring": {
         "name": "赤い指輪",
@@ -83,10 +83,10 @@
         "does": "3回目の攻撃ごとに威力が増す"
       }
     },
-    "landlord": "果樹園の喰らい手",
     "health": "HP",
     "attack": "攻撃力",
-    "fight": "戦う"
+    "fight": "戦う",
+    "landlordTerm": "地主"
   },
   "warn": {
     "title": "この戦いはお前を殺す。それでも挑むか？",

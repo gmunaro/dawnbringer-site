@@ -59,8 +59,8 @@
 <div class="says">
 <div class="say" data-on="ask"><h1 class="big">O Senhorio quer 18 das suas 60 moedas. Pagar ou lutar?</h1><p>Veja o que cada inimigo carrega e decida. A luta se resolve sozinha, e a sorte não influi.</p></div>
 <div class="say" data-on="run"><p class="big">A luta se resolve sozinha.</p><p>O que cada lado carrega decide o resultado.</p></div>
-<div class="say" data-on="loss"><p class="big">Você perdeu. Restavam 9 de vida ao Senhorio.</p><p>Seu equipamento já tinha perdido antes do primeiro golpe. Troque um item, e o final muda.</p></div>
-<div class="say" data-on="win"><p class="big">Você venceu com 1 de vida.</p><p>Uma troca só: sai Manopla Enferrujada, entra Anel Vermelho. Seus 60 de ouro agora são 78.</p></div>
+<div class="say" data-on="loss"><p class="big">Você perdeu. O Senhorio ficou com 9 de vida.</p><p>Troque um item, e o final muda. Anel Vermelho: +2 de ataque quando sua vida cai abaixo da metade.</p></div>
+<div class="say" data-on="win"><p class="big">Você venceu com 1 de vida.</p><p>Só uma troca: Manopla Enferrujada → Anel Vermelho. No jogo, quem escolhe é você.</p></div>
 <div class="say" data-on="paid"><p class="big">Você pagou. Segue com 42 de ouro.</p><p>Dá para pagar nas duas primeiras semanas. Na terceira, só resta lutar.</p></div>
 </div>
 </div>
@@ -78,29 +78,29 @@
 <section class="sheet" id="hunter">
 <h2>Você</h2>
 <p class="who states"><span data-on="ask run">60 de ouro</span><span data-on="loss">0 de ouro</span><span data-on="win">78 de ouro</span><span data-on="paid">42 de ouro</span></p>
-<p class="hp"><i></i><i></i><span>Vida <b class="now">47</b><span class="atk-in">Ataque <b>6</b></span></span></p>
-<p class="atk">Ataque <b>6</b></p>
-<div class="gears"><ul class="gear gear-loss"><li><b>Manopla Enferrujada</b> <span>cada terceiro golpe dá um pouco de escudo</span></li><li class="rest">Espada Negra · Chicote Fumegante · Tampa de Caixão</li></ul><ul class="gear gear-win"><li><b>Anel Vermelho</b> <span>+2 de ataque quando sua vida cai abaixo da metade</span></li><li class="rest">Espada Negra · Chicote Fumegante · Tampa de Caixão</li></ul></div>
+<p class="hp"><i></i><i></i><span>Vida <b class="now">47</b><span class="atk-in">Ataque <b class="hits">6</b></span></span></p>
+<p class="atk">Ataque <b class="hits">6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>Manopla Enferrujada</b> <span>cada terceiro golpe dá 2 de escudo</span></li><li class="rest">Espada Negra · Chicote Fumegante · Tampa de Caixão</li></ul><ul class="gear gear-win"><li><b>Anel Vermelho</b> <span>+2 de ataque quando sua vida cai abaixo da metade</span></li><li class="rest">Espada Negra · Chicote Fumegante · Tampa de Caixão</li></ul></div>
 </section>
 <section class="sheet foe" id="landlord">
-<h2>O Devorador de Pomares</h2>
-<p class="who">Senhorio, o chefe da região</p>
-<p class="hp"><i></i><i></i><span>Vida <b class="now">185</b><span class="atk-in">Ataque <b>9</b></span></span></p>
-<p class="atk">Ataque <b>9</b></p>
+<h2>Senhorio</h2>
+<p class="who">O Devorador de Pomares, o chefe da região</p>
+<p class="hp"><i></i><i></i><span>Vida <b class="now">185</b><span class="atk-in">Ataque <b class="hits">9</b></span></span></p>
+<p class="atk">Ataque <b class="hits">9</b></p>
 <div class="gears"><ul class="gear"><li><b>Clava de Ferro</b> <span>cada terceiro golpe bate mais forte</span></li></ul></div>
 </section>
 </div>
 <div class="forks">
-<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Pagar 18 de ouro</b><small>e seguir com 42</small></button><button type="button" class="go" data-go="loss"><b>Lutar</b><small>ganhe 18 ou morra sem nada</small></button></div>
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Pagar 18</b><small>e seguir com 42</small></button><button type="button" class="go" data-go="loss"><b>Lutar</b><small>ganhe mais 18 ou morra</small></button></div>
 <div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>Pular para o final</b></button></div>
-<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Melhor pagar</b><small>e seguir com 42</small></button><button type="button" class="go" data-go="win"><b>Trocar um item</b><small>Manopla Enferrujada por Anel Vermelho</small></button></div>
-<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>Melhor pagar</b><small>e seguir com 42</small></button><button type="button" class="go" data-go="loss"><b>Lutar como antes</b><small>Anel Vermelho por Manopla Enferrujada</small></button></div>
-<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Melhor lutar</b><small>ganhe 18 ou morra sem nada</small></button></div>
-<p class="nojs">Lute como está, e você perde na rodada 11. Troque Manopla Enferrujada por Anel Vermelho, e você vence. Pague, e você segue com 42 de ouro.</p>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Melhor pagar</b><small>e seguir com 42</small></button><button type="button" class="go" data-go="win"><b>Trocar um item</b><small>Manopla Enferrujada → Anel Vermelho</small></button></div>
+<div class="fork solo" data-on="win"><button type="button" class="pay" data-go="loss"><b>Lutar como antes</b><small>Anel Vermelho → Manopla Enferrujada</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Melhor lutar</b><small>ganhe mais 18 ou morra</small></button></div>
+<p class="nojs">Se lutar assim, você perde na rodada 11. Com Anel Vermelho no lugar de Manopla Enferrujada, você vence. Se pagar, segue com 42 de ouro.</p>
 </div>
 <p class="sr" id="fight-status" role="status"></p>
 </div>
-<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"attack":{"loss":6,"win":6},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[1.89,3,30,137,8],[2.07,3,35,137,8],[2.29,3,40,137,8],[2.5,3,45,137,8],[3,3,45,132,8],[3.13,9,8,17,8],[3.89,9,1,17,8],[4.7,9,1,12,8],[4.91,10,1,12,8],[5.34,10,1,4,8],[5.8,10,1,0,8]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
 <div class="way-in">
 <p class="note">A demo grátis é uma partida inteira, do começo ao fim, sem limite de tempo.</p>
 <div class="get">
@@ -110,7 +110,7 @@
 <a class="cta on-any" href="/pt-br/download/"><b>Baixar demo grátis</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/pt-br/download/">macOS, Linux</a><a class="second on-mac" href="/pt-br/download/">Windows, Linux</a><a class="second on-linux" href="/pt-br/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/pt-br/beta/"><b>Jogue grátis no Android</b><small>Teste do Google Play, 3 passos</small></a>
-<p class="steps on-droid on-any">1 Entre no grupo · 2 Vire tester · 3 Instale</p>
+<p class="steps on-droid on-any">1 Entre no grupo · 2 Aceite o teste · 3 Instale</p>
 <button class="cta on-ios" type="button" data-send="/pt-br/download/" data-title="Demo grátis para computador · Dawnbringer" data-copied="Link copiado"><b>Enviar a demo de PC para mim</b><small>compartilhe ou copie o link</small></button>
 <button class="btn on-droid" type="button" data-send="/pt-br/download/" data-title="Demo grátis para computador · Dawnbringer" data-copied="Link copiado"><b>Enviar a demo de PC para mim</b><small>compartilhe ou copie o link</small></button>
 <p class="ios on-ios">iPhone e iPad estão planejados e ainda não estão disponíveis.</p>
@@ -125,13 +125,13 @@
 <section class="road">
 <h2>Você venceu o Senhorio. Voltar para casa ou seguir?</h2>
 <div class="ways">
-<div class="way home"><div class="crop c-camp"><img src="/assets/home/camp.pt-BR.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Na Casa: você leva 30 de ouro, com 30 em risco e 110 a salvo."></div><h3>Voltar para casa</h3><p>Guarde o ouro no cofre. Lá a morte não alcança.</p></div>
+<div class="way home"><div class="crop c-camp"><img src="/assets/home/camp.pt-BR.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Na Casa: você leva 30 de ouro, com 30 em risco e 110 a salvo."></div><h3>Voltar para casa</h3><p>Guarde o ouro no cofre. Lá a morte não chega.</p></div>
 <div class="way on"><div class="crop c-night"><img src="/assets/home/night.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Uma figura encapuzada sozinha no mapa à noite, ao lado de um baú, com névoa por todos os lados."></div><h3>Seguir em frente</h3><p>Mais uma semana, com tudo o que você leva em risco.</p></div>
 </div>
 </section>
 <section class="ask flip">
-<div class="crop c-risen"><img src="/assets/home/risen.pt-BR.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Um corpo reerguido, de pé no mapa. A ficha diz: Atirador da Forca, reerguido de uma partida anterior. Leva 24 de ouro da bolsa que perdeu, Besta Velha, Capuz Escuro e Casaco Queimado."></div>
-<div class="text"><h2 id="risen" data-lost="Quem acabou de morrer voltou. Vai pegar o ouro?">Quem morreu em outra partida voltou. Vai pegar o ouro?</h2><p>Quem você perde volta em partidas futuras, vestindo o que usava ao morrer. Vença a luta e recupere parte do ouro.</p></div>
+<div class="crop c-risen"><img src="/assets/home/risen.pt-BR.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Um corpo reerguido, de pé no mapa. A ficha diz: Atiradora da Forca, reerguida de uma partida anterior. Leva 24 de ouro da bolsa que perdeu, Besta Velha, Capuz Escuro e Casaco Queimado."></div>
+<div class="text"><h2 id="risen" data-lost="O personagem que você acabou de perder voltou. Vai pegar o ouro?">Seu personagem morto voltou. Vai pegar o ouro?</h2><p>Quem você perde volta em partidas futuras, vestindo o que usava ao morrer. Vença a luta e recupere parte do ouro.</p></div>
 </section>
 <section class="last">
 <div class="yes">
@@ -144,7 +144,7 @@
 <a class="cta on-any" href="/pt-br/download/"><b>Baixar demo grátis</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/pt-br/download/">macOS, Linux</a><a class="second on-mac" href="/pt-br/download/">Windows, Linux</a><a class="second on-linux" href="/pt-br/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/pt-br/beta/"><b>Jogue grátis no Android</b><small>Teste do Google Play, 3 passos</small></a>
-<p class="steps on-droid on-any">1 Entre no grupo · 2 Vire tester · 3 Instale</p>
+<p class="steps on-droid on-any">1 Entre no grupo · 2 Aceite o teste · 3 Instale</p>
 <button class="cta on-ios" type="button" data-send="/pt-br/download/" data-title="Demo grátis para computador · Dawnbringer" data-copied="Link copiado"><b>Enviar a demo de PC para mim</b><small>compartilhe ou copie o link</small></button>
 <button class="btn on-droid" type="button" data-send="/pt-br/download/" data-title="Demo grátis para computador · Dawnbringer" data-copied="Link copiado"><b>Enviar a demo de PC para mim</b><small>compartilhe ou copie o link</small></button>
 <p class="ios on-ios">iPhone e iPad estão planejados e ainda não estão disponíveis.</p>

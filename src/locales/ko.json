@@ -24,7 +24,7 @@
     "systems": "Windows, macOS, Linux",
     "android": "Android에서 무료 플레이",
     "androidSub": "Google Play 테스트, 3단계",
-    "androidSteps": "1 그룹 가입 · 2 테스터 되기 · 3 설치",
+    "androidSteps": "1 그룹 가입 · 2 테스트 수락 · 3 설치",
     "send": "PC 데모 링크를 나에게 보내기",
     "copied": "링크를 복사했습니다",
     "note": "무료 데모에서 런 한 판을 처음부터 끝까지 시간 제한 없이 즐길 수 있다.",
@@ -37,20 +37,20 @@
     "runTitle": "전투는 자동으로 진행된다.",
     "runText": "승패는 서로가 지닌 장비에서 갈린다.",
     "lossTitle": "졌다. 지주의 체력은 {foeLeft} 남아 있었다.",
-    "lossText": "첫 공격이 나오기도 전에 장비에서 이미 졌다. 하나만 바꾸면 결말도 바뀐다.",
+    "lossText": "하나만 바꾸면 결말도 바뀐다. {in}: {inDoes}.",
     "winTitle": "체력을 {winLeft} 남기고 이겼다.",
-    "winText": "딱 하나 바꿨다. {out} 대신 {in}. {purse} 골드는 이제 {total} 골드가 됐다.",
+    "winText": "딱 하나 바꿨다. {out} → {in}. 게임에서는 네가 고른다.",
     "paidTitle": "상납금을 냈다. 남은 {rest} 골드로 길을 이어 간다.",
     "paidText": "상납금은 2주차까지만 통한다. 3주차에는 싸우는 수밖에 없다.",
     "you": "네 사냥꾼",
-    "landlordIs": "지주, 이 지역의 보스",
+    "landlordIs": "과수원 포식자, 이 지역의 보스",
     "gold": "{n} 골드",
     "pay": "{tithe} 골드 상납",
     "paySub": "{rest} 골드로 계속 간다",
-    "fightSub": "이기면 +{bounty}, 죽으면 무일푼",
+    "fightSub": "이기면 +{bounty}, 지면 죽음",
     "payInstead": "그냥 상납금 내기",
     "change": "장비 교체",
-    "changeSub": "{out} 대신 {in}",
+    "changeSub": "{out} → {in}",
     "again": "원래 장비로 다시",
     "fightInstead": "차라리 싸우기",
     "skip": "결말로 건너뛰기",
@@ -72,7 +72,7 @@
       },
       "riveted_gauntlet": {
         "name": "녹슨 건틀릿",
-        "does": "세 번째 공격마다 방패를 조금 얻는다"
+        "does": "세 번째 공격마다 방패 +2"
       },
       "bloodglass_ring": {
         "name": "붉은 반지",
@@ -83,10 +83,10 @@
         "does": "세 번째 공격마다 더 세게 친다"
       }
     },
-    "landlord": "과수원 포식자",
     "health": "체력",
     "attack": "공격력",
-    "fight": "싸우기"
+    "fight": "싸우기",
+    "landlordTerm": "지주"
   },
   "warn": {
     "title": "이 싸움이면 죽는다. 그래도 들어갈까?",

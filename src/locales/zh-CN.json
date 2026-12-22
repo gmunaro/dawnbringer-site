@@ -24,7 +24,7 @@
     "systems": "Windows、macOS、Linux",
     "android": "在 Android 上免费玩",
     "androidSub": "Google Play 测试，共3步",
-    "androidSteps": "1 加入群组 · 2 成为测试员 · 3 安装",
+    "androidSteps": "1 加入群组 · 2 接受测试 · 3 安装",
     "send": "把电脑试玩版发给自己",
     "copied": "链接已复制",
     "note": "免费试玩版可以玩完整的一局，从头到尾，不限时间。",
@@ -37,20 +37,20 @@
     "runTitle": "战斗自动进行。",
     "runText": "胜负只看双方带了什么。",
     "lossTitle": "你输了。地主只剩{foeLeft}点生命。",
-    "lossText": "第一击还没落下，这身装备就已经输了。换一件，结局就会不同。",
+    "lossText": "换一件，结局就会不同。{in}：{inDoes}。",
     "winTitle": "你赢了，还剩{winLeft}点生命。",
-    "winText": "只换了一件装备：{out}换成{in}。你的{purse}金币变成了{total}。",
+    "winText": "只换了一件：{out} → {in}。在游戏里，由你来选。",
     "paidTitle": "交了钱，带着{rest}金币继续赶路。",
     "paidText": "前两周可以交钱。到了第三周，就只能打。",
     "you": "你的猎人",
-    "landlordIs": "地主，地区首领",
+    "landlordIs": "果园吞噬者，地区首领",
     "gold": "{n}金币",
     "pay": "交出{tithe}金币",
     "paySub": "带着{rest}金币继续赶路",
-    "fightSub": "赢了再得{bounty}金，输了人财两空",
+    "fightSub": "赢了再得{bounty}金，输了就死",
     "payInstead": "还是交钱",
     "change": "换装备",
-    "changeSub": "{out}换成{in}",
+    "changeSub": "{out} → {in}",
     "again": "换回旧装备",
     "fightInstead": "还是开打",
     "skip": "直接看结局",
@@ -72,7 +72,7 @@
       },
       "riveted_gauntlet": {
         "name": "生锈护手",
-        "does": "每第三次攻击获得少量护盾"
+        "does": "每第三次攻击获得2点护盾"
       },
       "bloodglass_ring": {
         "name": "红戒指",
@@ -83,10 +83,10 @@
         "does": "每第三次攻击更重"
       }
     },
-    "landlord": "果园吞噬者",
     "health": "生命",
     "attack": "攻击",
-    "fight": "战斗"
+    "fight": "战斗",
+    "landlordTerm": "地主"
   },
   "warn": {
     "title": "这场战斗会杀死你。还要上吗？",

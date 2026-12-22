@@ -24,7 +24,7 @@
     "systems": "Windows, macOS, Linux",
     "android": "Graj za darmo na Androidzie",
     "androidSub": "Testy w Google Play, 3 kroki",
-    "androidSteps": "1 Dołącz do grupy · 2 Zostań testerem · 3 Zainstaluj",
+    "androidSteps": "1 Dołącz do grupy · 2 Zaakceptuj test · 3 Zainstaluj",
     "send": "Wyślij sobie demo na PC",
     "copied": "Link skopiowany",
     "note": "Darmowe demo to cała wyprawa, od początku do końca, bez limitu czasu.",
@@ -37,17 +37,17 @@
     "runTitle": "Walka toczy się sama.",
     "runText": "Decyduje to, co niosą obie strony.",
     "lossTitle": "Przegrana. Właścicielowi zostało {foeLeft} zdrowia.",
-    "lossText": "Z tym ekwipunkiem walka była przegrana przed pierwszym ciosem. Zmień jeden przedmiot, a skończy się inaczej.",
-    "winTitle": "Wygrana. Zostało ci {winLeft} zdrowia.",
-    "winText": "Jedna zmiana: {out} → {in}. Złota było {purse}, jest {total}.",
+    "lossText": "Zmień jeden przedmiot, a skończy się inaczej. {in}: {inDoes}.",
+    "winTitle": "Wygrana. Pozostałe zdrowie: {winLeft}.",
+    "winText": "Jedna zmiana: {out} → {in}. W grze wybierasz ty.",
     "paidTitle": "Zapłacone. Idziesz dalej, zostało ci {rest} złota.",
     "paidText": "Przez pierwsze dwa tygodnie możesz płacić. W trzecim zostaje tylko walka.",
     "you": "Twój łowca",
-    "landlordIs": "Właściciel, boss regionu",
+    "landlordIs": "Pożeracz Sadów, boss regionu",
     "gold": "Złoto: {n}",
     "pay": "Zapłać {tithe} złota",
-    "paySub": "idziesz dalej, masz {rest}",
-    "fightSub": "zyskaj {bounty} albo zgiń bez grosza",
+    "paySub": "zostanie ci {rest} złota",
+    "fightSub": "+{bounty} złota albo śmierć",
     "payInstead": "Wolę zapłacić",
     "change": "Zmień ekwipunek",
     "changeSub": "{out} → {in}",
@@ -72,21 +72,21 @@
       },
       "riveted_gauntlet": {
         "name": "Zardzewiała Rękawica",
-        "does": "co trzeci cios daje trochę tarczy"
+        "does": "co trzeci cios daje +2 do tarczy"
       },
       "bloodglass_ring": {
         "name": "Czerwony Pierścień",
-        "does": "+2 do ataku, gdy masz mniej niż połowę zdrowia"
+        "does": "+2 do ataku, gdy zdrowie spadnie poniżej połowy"
       },
       "grave_iron_mace": {
         "name": "Żelazna Maczuga",
         "does": "co trzeci cios jest mocniejszy"
       }
     },
-    "landlord": "Pożeracz Sadów",
     "health": "Zdrowie",
     "attack": "Atak",
-    "fight": "Walcz"
+    "fight": "Walcz",
+    "landlordTerm": "Właściciel"
   },
   "warn": {
     "title": "Ta walka by cię zabiła. Wchodzisz mimo to?",
@@ -104,7 +104,7 @@
   },
   "risen": {
     "title": "Twój martwy łowca wrócił. Zabierzesz mu złoto?",
-    "titleLost": "Twój poległy przed chwilą łowca wrócił. Zabierzesz mu złoto?",
+    "titleLost": "Twój łowca, który właśnie zginął, wrócił. Zabierzesz mu złoto?",
     "text": "Polegli łowcy wracają w kolejnych wyprawach, w tym samym ekwipunku, w którym zginęli. Pokonaj takiego, a odzyskasz część złota.",
     "alt": "Martwy łowca stoi na mapie. Na karcie: Strzelczyni Szubienicy, powstała z wcześniejszej wyprawy. Ma przy sobie 24 złota z utraconej sakiewki. Ekwipunek: Stara Kusza, Ciemny Kaptur, Spalony Płaszcz."
   },
@@ -150,7 +150,7 @@
     "paymentTitle": "Dlaczego Google Play pokazuje cenę, skoro testy są darmowe?",
     "paymentHelp": "Płatne aplikacje w zamkniętych testach Google Play przechodzą przez ekran zakupu z użyciem \"Test card, always approves\". Gdy wybrana jest ta karta testowa, zakup jest symulowany i nie są pobierane żadne środki. Jeśli widzisz prawdziwą metodę płatności, anuluj i sprawdź konto w każdym kroku albo napisz do nas:",
     "unavailableTitle": "Google Play informuje, że aplikacja jest niedostępna lub nie została znaleziona",
-    "unavailableHelp": "Sprawdź, czy dołączyłeś do Grupy Google i kliknąłeś \"Become a tester\" kontem z Play Store, odczekaj kilka minut i odśwież stronę testów. Jeśli problem trwa, wyślij zrzut komunikatu, bez danych płatniczych, na adres",
+    "unavailableHelp": "Sprawdź, czy konto z Play Store należy do Grupy Google i czy kliknięto na nim \"Become a tester\", odczekaj kilka minut i odśwież stronę testów. Jeśli problem trwa, wyślij zrzut komunikatu, bez danych płatniczych, na adres",
     "buttonsNote": "W każdym kroku używaj tego samego konta Google zalogowanego w Play Store na Androidzie. Zrzuty pokazują angielski interfejs Google, ale każdy przycisk w zielonej ramce leży w tym samym miejscu w każdym języku.",
     "step1Title": "Dołącz do grupy testerów",
     "shotGroup": "Strona Grupy Google. Kliknij \"Join group\" w zielonej ramce.",

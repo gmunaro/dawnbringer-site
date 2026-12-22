@@ -58,8 +58,8 @@
 <div class="says">
 <div class="say" data-on="ask"><h1 class="big">지갑 속 60 골드 중 18 골드를 지주가 요구한다. 낼까, 싸울까?</h1><p>어떤 적이든 소지품부터 보고 결정할 수 있다. 전투는 자동으로 진행되고, 운은 전혀 개입하지 않는다.</p></div>
 <div class="say" data-on="run"><p class="big">전투는 자동으로 진행된다.</p><p>승패는 서로가 지닌 장비에서 갈린다.</p></div>
-<div class="say" data-on="loss"><p class="big">졌다. 지주의 체력은 9 남아 있었다.</p><p>첫 공격이 나오기도 전에 장비에서 이미 졌다. 하나만 바꾸면 결말도 바뀐다.</p></div>
-<div class="say" data-on="win"><p class="big">체력을 1 남기고 이겼다.</p><p>딱 하나 바꿨다. 녹슨 건틀릿 대신 붉은 반지. 60 골드는 이제 78 골드가 됐다.</p></div>
+<div class="say" data-on="loss"><p class="big">졌다. 지주의 체력은 9 남아 있었다.</p><p>하나만 바꾸면 결말도 바뀐다. 붉은 반지: 체력이 절반 아래로 내려가면 공격 +2.</p></div>
+<div class="say" data-on="win"><p class="big">체력을 1 남기고 이겼다.</p><p>딱 하나 바꿨다. 녹슨 건틀릿 → 붉은 반지. 게임에서는 네가 고른다.</p></div>
 <div class="say" data-on="paid"><p class="big">상납금을 냈다. 남은 42 골드로 길을 이어 간다.</p><p>상납금은 2주차까지만 통한다. 3주차에는 싸우는 수밖에 없다.</p></div>
 </div>
 </div>
@@ -77,29 +77,29 @@
 <section class="sheet" id="hunter">
 <h2>네 사냥꾼</h2>
 <p class="who states"><span data-on="ask run">60 골드</span><span data-on="loss">0 골드</span><span data-on="win">78 골드</span><span data-on="paid">42 골드</span></p>
-<p class="hp"><i></i><i></i><span>체력 <b class="now">47</b><span class="atk-in">공격력 <b>6</b></span></span></p>
-<p class="atk">공격력 <b>6</b></p>
-<div class="gears"><ul class="gear gear-loss"><li><b>녹슨 건틀릿</b> <span>세 번째 공격마다 방패를 조금 얻는다</span></li><li class="rest">검은 검 · 연기 나는 채찍 · 관 뚜껑</li></ul><ul class="gear gear-win"><li><b>붉은 반지</b> <span>체력이 절반 아래로 내려가면 공격 +2</span></li><li class="rest">검은 검 · 연기 나는 채찍 · 관 뚜껑</li></ul></div>
+<p class="hp"><i></i><i></i><span>체력 <b class="now">47</b><span class="atk-in">공격력 <b class="hits">6</b></span></span></p>
+<p class="atk">공격력 <b class="hits">6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>녹슨 건틀릿</b> <span>세 번째 공격마다 방패 +2</span></li><li class="rest">검은 검 · 연기 나는 채찍 · 관 뚜껑</li></ul><ul class="gear gear-win"><li><b>붉은 반지</b> <span>체력이 절반 아래로 내려가면 공격 +2</span></li><li class="rest">검은 검 · 연기 나는 채찍 · 관 뚜껑</li></ul></div>
 </section>
 <section class="sheet foe" id="landlord">
-<h2>과수원 포식자</h2>
-<p class="who">지주, 이 지역의 보스</p>
-<p class="hp"><i></i><i></i><span>체력 <b class="now">185</b><span class="atk-in">공격력 <b>9</b></span></span></p>
-<p class="atk">공격력 <b>9</b></p>
+<h2>지주</h2>
+<p class="who">과수원 포식자, 이 지역의 보스</p>
+<p class="hp"><i></i><i></i><span>체력 <b class="now">185</b><span class="atk-in">공격력 <b class="hits">9</b></span></span></p>
+<p class="atk">공격력 <b class="hits">9</b></p>
 <div class="gears"><ul class="gear"><li><b>쇠몽둥이</b> <span>세 번째 공격마다 더 세게 친다</span></li></ul></div>
 </section>
 </div>
 <div class="forks">
-<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>18 골드 상납</b><small>42 골드로 계속 간다</small></button><button type="button" class="go" data-go="loss"><b>싸우기</b><small>이기면 +18, 죽으면 무일푼</small></button></div>
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>18 골드 상납</b><small>42 골드로 계속 간다</small></button><button type="button" class="go" data-go="loss"><b>싸우기</b><small>이기면 +18, 지면 죽음</small></button></div>
 <div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>결말로 건너뛰기</b></button></div>
-<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>그냥 상납금 내기</b><small>42 골드로 계속 간다</small></button><button type="button" class="go" data-go="win"><b>장비 교체</b><small>녹슨 건틀릿 대신 붉은 반지</small></button></div>
-<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>그냥 상납금 내기</b><small>42 골드로 계속 간다</small></button><button type="button" class="go" data-go="loss"><b>원래 장비로 다시</b><small>붉은 반지 대신 녹슨 건틀릿</small></button></div>
-<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>차라리 싸우기</b><small>이기면 +18, 죽으면 무일푼</small></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>그냥 상납금 내기</b><small>42 골드로 계속 간다</small></button><button type="button" class="go" data-go="win"><b>장비 교체</b><small>녹슨 건틀릿 → 붉은 반지</small></button></div>
+<div class="fork solo" data-on="win"><button type="button" class="pay" data-go="loss"><b>원래 장비로 다시</b><small>붉은 반지 → 녹슨 건틀릿</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>차라리 싸우기</b><small>이기면 +18, 지면 죽음</small></button></div>
 <p class="nojs">지금 장비로 싸우면 11라운드에 진다. 녹슨 건틀릿 대신 붉은 반지 하나만 챙겨도 이긴다. 상납금을 내면 남은 42 골드로 계속 간다.</p>
 </div>
 <p class="sr" id="fight-status" role="status"></p>
 </div>
-<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"attack":{"loss":6,"win":6},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[1.89,3,30,137,8],[2.07,3,35,137,8],[2.29,3,40,137,8],[2.5,3,45,137,8],[3,3,45,132,8],[3.13,9,8,17,8],[3.89,9,1,17,8],[4.7,9,1,12,8],[4.91,10,1,12,8],[5.34,10,1,4,8],[5.8,10,1,0,8]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
 <div class="way-in">
 <p class="note">무료 데모에서 런 한 판을 처음부터 끝까지 시간 제한 없이 즐길 수 있다.</p>
 <div class="get">
@@ -109,7 +109,7 @@
 <a class="cta on-any" href="/ko/download/"><b>무료 데모 다운로드</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/ko/download/">macOS, Linux</a><a class="second on-mac" href="/ko/download/">Windows, Linux</a><a class="second on-linux" href="/ko/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/ko/beta/"><b>Android에서 무료 플레이</b><small>Google Play 테스트, 3단계</small></a>
-<p class="steps on-droid on-any">1 그룹 가입 · 2 테스터 되기 · 3 설치</p>
+<p class="steps on-droid on-any">1 그룹 가입 · 2 테스트 수락 · 3 설치</p>
 <button class="cta on-ios" type="button" data-send="/ko/download/" data-title="무료 PC 데모 · Dawnbringer" data-copied="링크를 복사했습니다"><b>PC 데모 링크를 나에게 보내기</b><small>공유하거나 링크 복사</small></button>
 <button class="btn on-droid" type="button" data-send="/ko/download/" data-title="무료 PC 데모 · Dawnbringer" data-copied="링크를 복사했습니다"><b>PC 데모 링크를 나에게 보내기</b><small>공유하거나 링크 복사</small></button>
 <p class="ios on-ios">iPhone과 iPad 버전은 예정되어 있으며 아직 출시되지 않았습니다.</p>
@@ -143,7 +143,7 @@
 <a class="cta on-any" href="/ko/download/"><b>무료 데모 다운로드</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/ko/download/">macOS, Linux</a><a class="second on-mac" href="/ko/download/">Windows, Linux</a><a class="second on-linux" href="/ko/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/ko/beta/"><b>Android에서 무료 플레이</b><small>Google Play 테스트, 3단계</small></a>
-<p class="steps on-droid on-any">1 그룹 가입 · 2 테스터 되기 · 3 설치</p>
+<p class="steps on-droid on-any">1 그룹 가입 · 2 테스트 수락 · 3 설치</p>
 <button class="cta on-ios" type="button" data-send="/ko/download/" data-title="무료 PC 데모 · Dawnbringer" data-copied="링크를 복사했습니다"><b>PC 데모 링크를 나에게 보내기</b><small>공유하거나 링크 복사</small></button>
 <button class="btn on-droid" type="button" data-send="/ko/download/" data-title="무료 PC 데모 · Dawnbringer" data-copied="링크를 복사했습니다"><b>PC 데모 링크를 나에게 보내기</b><small>공유하거나 링크 복사</small></button>
 <p class="ios on-ios">iPhone과 iPad 버전은 예정되어 있으며 아직 출시되지 않았습니다.</p>

@@ -59,8 +59,8 @@
 <div class="says">
 <div class="say" data-on="ask"><h1 class="big">Der Hausherr will 18 von deinen 60 Gold. Zahlen oder kämpfen?</h1><p>Sieh, was jeder Gegner trägt, und entscheide. Der Kampf läuft von selbst, Glück spielt keine Rolle.</p></div>
 <div class="say" data-on="run"><p class="big">Der Kampf läuft von selbst.</p><p>Es zählt nur, was beide Seiten tragen.</p></div>
-<div class="say" data-on="loss"><p class="big">Du hast verloren. Der Hausherr hatte noch 9 LP.</p><p>Mit dieser Ausrüstung war es vor dem ersten Schlag verloren. Tausch ein Teil, und der Kampf endet anders.</p></div>
-<div class="say" data-on="win"><p class="big">Sieg mit 1 LP übrig.</p><p>Nur ein Tausch: „Roter Ring“ statt „Rostige Panzerhand“. Aus deinen 60 Gold sind 78 geworden.</p></div>
+<div class="say" data-on="loss"><p class="big">Du hast verloren. Der Hausherr hatte noch 9 LP.</p><p>Tausch ein Teil, und der Kampf endet anders. Roter Ring: +2 Angriff, sobald deine LP unter die Hälfte fallen.</p></div>
+<div class="say" data-on="win"><p class="big">Du hast gewonnen und noch 1 LP übrig.</p><p>Nur ein Tausch: Rostige Panzerhand → Roter Ring. Im Spiel entscheidest du.</p></div>
 <div class="say" data-on="paid"><p class="big">Bezahlt. Du ziehst mit 42 Gold weiter.</p><p>In den ersten zwei Wochen kannst du zahlen. In der dritten bleibt nur der Kampf.</p></div>
 </div>
 </div>
@@ -78,29 +78,29 @@
 <section class="sheet" id="hunter">
 <h2>Dein Jäger</h2>
 <p class="who states"><span data-on="ask run">60 Gold</span><span data-on="loss">0 Gold</span><span data-on="win">78 Gold</span><span data-on="paid">42 Gold</span></p>
-<p class="hp"><i></i><i></i><span>Leben <b class="now">47</b><span class="atk-in">Angriff <b>6</b></span></span></p>
-<p class="atk">Angriff <b>6</b></p>
-<div class="gears"><ul class="gear gear-loss"><li><b>Rostige Panzerhand</b> <span>jeder dritte Schlag gibt etwas Schild</span></li><li class="rest">Schwarzes Schwert · Rauchende Peitsche · Sargdeckel</li></ul><ul class="gear gear-win"><li><b>Roter Ring</b> <span>+2 Angriff unter der Hälfte deiner LP</span></li><li class="rest">Schwarzes Schwert · Rauchende Peitsche · Sargdeckel</li></ul></div>
+<p class="hp"><i></i><i></i><span>Leben <b class="now">47</b><span class="atk-in">Angriff <b class="hits">6</b></span></span></p>
+<p class="atk">Angriff <b class="hits">6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>Rostige Panzerhand</b> <span>jeder dritte Schlag gibt 2 Schild</span></li><li class="rest">Schwarzes Schwert · Rauchende Peitsche · Sargdeckel</li></ul><ul class="gear gear-win"><li><b>Roter Ring</b> <span>+2 Angriff, sobald deine LP unter die Hälfte fallen</span></li><li class="rest">Schwarzes Schwert · Rauchende Peitsche · Sargdeckel</li></ul></div>
 </section>
 <section class="sheet foe" id="landlord">
-<h2>Der Obstgartenfresser</h2>
-<p class="who">Hausherr, Boss der Region</p>
-<p class="hp"><i></i><i></i><span>Leben <b class="now">185</b><span class="atk-in">Angriff <b>9</b></span></span></p>
-<p class="atk">Angriff <b>9</b></p>
+<h2>Hausherr</h2>
+<p class="who">Der Obstgartenfresser, Boss der Region</p>
+<p class="hp"><i></i><i></i><span>Leben <b class="now">185</b><span class="atk-in">Angriff <b class="hits">9</b></span></span></p>
+<p class="atk">Angriff <b class="hits">9</b></p>
 <div class="gears"><ul class="gear"><li><b>Eisenkeule</b> <span>jeder dritte Schlag trifft härter</span></li></ul></div>
 </section>
 </div>
 <div class="forks">
-<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>18 Gold zahlen</b><small>mit 42 weiterziehen</small></button><button type="button" class="go" data-go="loss"><b>Kämpfen</b><small>+18 Gold oder tot und pleite</small></button></div>
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>18 Gold zahlen</b><small>mit 42 weiterziehen</small></button><button type="button" class="go" data-go="loss"><b>Kämpfen</b><small>+18 Gold oder der Tod</small></button></div>
 <div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>Zum Ende springen</b></button></div>
-<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Doch zahlen</b><small>mit 42 weiterziehen</small></button><button type="button" class="go" data-go="win"><b>Teil tauschen</b><small>„Roter Ring“ statt „Rostige Panzerhand“</small></button></div>
-<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>Doch zahlen</b><small>mit 42 weiterziehen</small></button><button type="button" class="go" data-go="loss"><b>Alte Ausrüstung</b><small>„Rostige Panzerhand“ statt „Roter Ring“</small></button></div>
-<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Doch kämpfen</b><small>+18 Gold oder tot und pleite</small></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Doch zahlen</b><small>mit 42 weiterziehen</small></button><button type="button" class="go" data-go="win"><b>Teil tauschen</b><small>Rostige Panzerhand → Roter Ring</small></button></div>
+<div class="fork solo" data-on="win"><button type="button" class="pay" data-go="loss"><b>Alte Ausrüstung</b><small>Roter Ring → Rostige Panzerhand</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Doch kämpfen</b><small>+18 Gold oder der Tod</small></button></div>
 <p class="nojs">So wie jetzt verlierst du in Runde 11. „Roter Ring“ statt „Rostige Panzerhand“, und du gewinnst. Zahlst du, ziehst du mit 42 Gold weiter.</p>
 </div>
 <p class="sr" id="fight-status" role="status"></p>
 </div>
-<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"attack":{"loss":6,"win":6},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[1.89,3,30,137,8],[2.07,3,35,137,8],[2.29,3,40,137,8],[2.5,3,45,137,8],[3,3,45,132,8],[3.13,9,8,17,8],[3.89,9,1,17,8],[4.7,9,1,12,8],[4.91,10,1,12,8],[5.34,10,1,4,8],[5.8,10,1,0,8]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
 <div class="way-in">
 <p class="note">Die kostenlose Demo ist ein ganzer Lauf, von Anfang bis Ende, ohne Zeitlimit.</p>
 <div class="get">
@@ -110,7 +110,7 @@
 <a class="cta on-any" href="/de/download/"><b>Kostenlose Demo laden</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/de/download/">macOS, Linux</a><a class="second on-mac" href="/de/download/">Windows, Linux</a><a class="second on-linux" href="/de/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/de/beta/"><b>Gratis auf Android spielen</b><small>Google-Play-Test, 3 Schritte</small></a>
-<p class="steps on-droid on-any">1 Gruppe beitreten · 2 Tester werden · 3 Installieren</p>
+<p class="steps on-droid on-any">1 Gruppe beitreten · 2 Test annehmen · 3 Installieren</p>
 <button class="cta on-ios" type="button" data-send="/de/download/" data-title="Kostenlose PC-Demo · Dawnbringer" data-copied="Link kopiert"><b>Schick dir die PC-Demo</b><small>Link teilen oder kopieren</small></button>
 <button class="btn on-droid" type="button" data-send="/de/download/" data-title="Kostenlose PC-Demo · Dawnbringer" data-copied="Link kopiert"><b>Schick dir die PC-Demo</b><small>Link teilen oder kopieren</small></button>
 <p class="ios on-ios">iPhone und iPad sind geplant und noch nicht verfügbar.</p>
@@ -144,7 +144,7 @@
 <a class="cta on-any" href="/de/download/"><b>Kostenlose Demo laden</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/de/download/">macOS, Linux</a><a class="second on-mac" href="/de/download/">Windows, Linux</a><a class="second on-linux" href="/de/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/de/beta/"><b>Gratis auf Android spielen</b><small>Google-Play-Test, 3 Schritte</small></a>
-<p class="steps on-droid on-any">1 Gruppe beitreten · 2 Tester werden · 3 Installieren</p>
+<p class="steps on-droid on-any">1 Gruppe beitreten · 2 Test annehmen · 3 Installieren</p>
 <button class="cta on-ios" type="button" data-send="/de/download/" data-title="Kostenlose PC-Demo · Dawnbringer" data-copied="Link kopiert"><b>Schick dir die PC-Demo</b><small>Link teilen oder kopieren</small></button>
 <button class="btn on-droid" type="button" data-send="/de/download/" data-title="Kostenlose PC-Demo · Dawnbringer" data-copied="Link kopiert"><b>Schick dir die PC-Demo</b><small>Link teilen oder kopieren</small></button>
 <p class="ios on-ios">iPhone und iPad sind geplant und noch nicht verfügbar.</p>
@@ -152,7 +152,7 @@
 </div>
 <p class="version">Version 0.8.3. <time datetime="2026-12-08">8. Dezember 2026</time> · <a href="/de/changelog/">Komplettes Änderungsprotokoll</a></p>
 </div>
-<div class="no"><h2>Nicht heute?</h2><a class="btn" href="https://discord.gg/vHQMuzdb7J" rel="me noopener"><b>Discord beitreten</b></a></div>
+<div class="no"><h2>Heute nicht?</h2><a class="btn" href="https://discord.gg/vHQMuzdb7J" rel="me noopener"><b>Discord beitreten</b></a></div>
 </section>
 </main>
 <footer class="foot">

@@ -6,8 +6,8 @@ import data from "../src/fight.json";
 /** One side of the fight as its sheet shows it; `items` are the game's item ids, named in the locales (fight.items). */
 export interface Fighter { health: number; attack: number; items: string[] }
 
-/** What a recording shows from `second` on: the round and each side's health. */
-export type Beat = [second: number, round: number, hunter: number, landlord: number];
+/** What a recording shows from `second` on: the round, each side's health and, once an item changes it, the hunter's attack. */
+export type Beat = [second: number, round: number, hunter: number, landlord: number, attack?: number];
 
 /** One recording, assets/fight/<name>.mp4: where it starts, when its outcome is clear and its beats. */
 export interface Scene { from: number; verdict: number; beats: Beat[] }

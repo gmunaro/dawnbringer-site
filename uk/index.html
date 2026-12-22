@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dawnbringer · Рогалик-автобатлер у темному фентезі</title>
-<meta name="description" content="Рогалик у темному фентезі. Погляньте, що несе кожен ворог, а тоді бийтеся, платіть або тікайте. Бій іде сам, везіння тут ні до чого. Безкоштовне демо для Windows, macOS, Linux та Android.">
+<meta name="description" content="Рогалик у світі темного фентезі. Погляньте, яке спорядження має ворог, а тоді бийтеся, платіть або тікайте. Бій іде сам, везіння тут ні до чого. Безкоштовне демо для Windows, macOS, Linux та Android.">
 <link rel="canonical" href="https://dawnbringergame.com/uk/">
 <link rel="alternate" hreflang="en" href="https://dawnbringergame.com/">
 <link rel="alternate" hreflang="pt-BR" href="https://dawnbringergame.com/pt-br/">
@@ -25,7 +25,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dawnbringer">
 <meta property="og:title" content="Dawnbringer · Рогалик-автобатлер у темному фентезі">
-<meta property="og:description" content="Рогалик у темному фентезі. Погляньте, що несе кожен ворог, а тоді бийтеся, платіть або тікайте. Бій іде сам, везіння тут ні до чого. Безкоштовне демо для Windows, macOS, Linux та Android.">
+<meta property="og:description" content="Рогалик у світі темного фентезі. Погляньте, яке спорядження має ворог, а тоді бийтеся, платіть або тікайте. Бій іде сам, везіння тут ні до чого. Безкоштовне демо для Windows, macOS, Linux та Android.">
 <meta property="og:url" content="https://dawnbringergame.com/uk/">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:image" content="https://dawnbringergame.com/assets/img/og.png">
@@ -58,10 +58,10 @@
 <div class="tell">
 <p class="genre">Гра-рогалик у світі темного фентезі</p>
 <div class="says">
-<div class="say" data-on="ask"><h1 class="big">Лихвар хоче 18 золота з ваших 60. Платити чи битися?</h1><p>Погляньте, що несе кожен ворог, і вирішуйте. Бій іде сам, везіння тут ні до чого.</p></div>
+<div class="say" data-on="ask"><h1 class="big">Лихвар хоче 18 золота з ваших 60. Платити чи битися?</h1><p>Погляньте, яке спорядження має кожен ворог, і вирішуйте. Бій іде сам, везіння тут ні до чого.</p></div>
 <div class="say" data-on="run"><p class="big">Далі бій іде сам.</p><p>Усе вирішує спорядження обох сторін.</p></div>
-<div class="say" data-on="loss"><p class="big">Ви програли. Здоров'я в Лихваря лишалося 9.</p><p>Із цим спорядженням бій було програно ще до першого удару. Змініть один предмет, і розв'язка зміниться.</p></div>
-<div class="say" data-on="win"><p class="big">Ви перемогли. Здоров'я лишилося 1.</p><p>Лише одна заміна: Червоне кільце, а не Іржава рукавиця. Золота було 60, стало 78.</p></div>
+<div class="say" data-on="loss"><p class="big">Ви програли. Здоров'я в Лихваря лишалося 9.</p><p>Змініть один предмет, і розв'язка зміниться. Червоне кільце: +2 до атаки, коли здоров'я впаде нижче половини.</p></div>
+<div class="say" data-on="win"><p class="big">Ви перемогли. Здоров'я лишилося 1.</p><p>Лише одна заміна: Іржава рукавиця → Червоне кільце. У грі обираєте ви.</p></div>
 <div class="say" data-on="paid"><p class="big">Ви заплатили і йдете далі. Золота лишилося 42.</p><p>Відкупитися можна в перші два тижні. На третьому лишається тільки битися.</p></div>
 </div>
 </div>
@@ -79,29 +79,29 @@
 <section class="sheet" id="hunter">
 <h2>Ваш мисливець</h2>
 <p class="who states"><span data-on="ask run">Золото: 60</span><span data-on="loss">Золото: 0</span><span data-on="win">Золото: 78</span><span data-on="paid">Золото: 42</span></p>
-<p class="hp"><i></i><i></i><span>Здоров'я <b class="now">47</b><span class="atk-in">Атака <b>6</b></span></span></p>
-<p class="atk">Атака <b>6</b></p>
-<div class="gears"><ul class="gear gear-loss"><li><b>Іржава рукавиця</b> <span>кожен третій удар дає трохи щита</span></li><li class="rest">Чорний меч · Димний батіг · Кришка труни</li></ul><ul class="gear gear-win"><li><b>Червоне кільце</b> <span>+2 до атаки, коли здоров'я менше половини</span></li><li class="rest">Чорний меч · Димний батіг · Кришка труни</li></ul></div>
+<p class="hp"><i></i><i></i><span>Здоров'я <b class="now">47</b><span class="atk-in">Атака <b class="hits">6</b></span></span></p>
+<p class="atk">Атака <b class="hits">6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>Іржава рукавиця</b> <span>кожен третій удар дає +2 до щита</span></li><li class="rest">Чорний меч · Димний батіг · Кришка труни</li></ul><ul class="gear gear-win"><li><b>Червоне кільце</b> <span>+2 до атаки, коли здоров'я впаде нижче половини</span></li><li class="rest">Чорний меч · Димний батіг · Кришка труни</li></ul></div>
 </section>
 <section class="sheet foe" id="landlord">
-<h2>Пожирач садів</h2>
-<p class="who">Лихвар, бос регіону</p>
-<p class="hp"><i></i><i></i><span>Здоров'я <b class="now">185</b><span class="atk-in">Атака <b>9</b></span></span></p>
-<p class="atk">Атака <b>9</b></p>
+<h2>Лихвар</h2>
+<p class="who">Пожирач садів, бос регіону</p>
+<p class="hp"><i></i><i></i><span>Здоров'я <b class="now">185</b><span class="atk-in">Атака <b class="hits">9</b></span></span></p>
+<p class="atk">Атака <b class="hits">9</b></p>
 <div class="gears"><ul class="gear"><li><b>Залізна дубина</b> <span>кожен третій удар сильніший</span></li></ul></div>
 </section>
 </div>
 <div class="forks">
-<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Заплатити 18</b><small>золота лишиться 42</small></button><button type="button" class="go" data-go="loss"><b>Бій</b><small>+18 або смерть без гроша</small></button></div>
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Заплатити 18</b><small>золота лишиться 42</small></button><button type="button" class="go" data-go="loss"><b>Бій</b><small>+18 або смерть</small></button></div>
 <div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>Одразу до розв'язки</b></button></div>
-<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Краще заплатити</b><small>золота лишиться 42</small></button><button type="button" class="go" data-go="win"><b>Змінити спорядження</b><small>Червоне кільце, а не Іржава рукавиця</small></button></div>
-<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>Краще заплатити</b><small>золота лишиться 42</small></button><button type="button" class="go" data-go="loss"><b>Повернути старе</b><small>Іржава рукавиця, а не Червоне кільце</small></button></div>
-<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Краще битися</b><small>+18 або смерть без гроша</small></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Краще заплатити</b><small>золота лишиться 42</small></button><button type="button" class="go" data-go="win"><b>Змінити предмет</b><small>Іржава рукавиця → Червоне кільце</small></button></div>
+<div class="fork solo" data-on="win"><button type="button" class="pay" data-go="loss"><b>Повернути старе</b><small>Червоне кільце → Іржава рукавиця</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Краще битися</b><small>+18 або смерть</small></button></div>
 <p class="nojs">З предметом «Іржава рукавиця» ви програєте в раунді 11. З предметом «Червоне кільце» переможете. Якщо заплатити, ви підете далі й золота лишиться 42.</p>
 </div>
 <p class="sr" id="fight-status" role="status"></p>
 </div>
-<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"attack":{"loss":6,"win":6},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[1.89,3,30,137,8],[2.07,3,35,137,8],[2.29,3,40,137,8],[2.5,3,45,137,8],[3,3,45,132,8],[3.13,9,8,17,8],[3.89,9,1,17,8],[4.7,9,1,12,8],[4.91,10,1,12,8],[5.34,10,1,4,8],[5.8,10,1,0,8]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
 <div class="way-in">
 <p class="note">У безкоштовному демо цілий забіг, від початку до кінця, без обмеження в часі.</p>
 <div class="get">
@@ -111,7 +111,7 @@
 <a class="cta on-any" href="/uk/download/"><b>Завантажити безкоштовне демо</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/uk/download/">macOS, Linux</a><a class="second on-mac" href="/uk/download/">Windows, Linux</a><a class="second on-linux" href="/uk/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/uk/beta/"><b>Грати безкоштовно на Android</b><small>Тест у Google Play, 3 кроки</small></a>
-<p class="steps on-droid on-any">1 Вступити до групи · 2 Стати тестером · 3 Встановити</p>
+<p class="steps on-droid on-any">1 Вступити до групи · 2 Взяти участь · 3 Встановити</p>
 <button class="cta on-ios" type="button" data-send="/uk/download/" data-title="Безкоштовна демоверсія для ПК · Dawnbringer" data-copied="Посилання скопійовано"><b>Надіслати собі демо для ПК</b><small>поділитися або скопіювати посилання</small></button>
 <button class="btn on-droid" type="button" data-send="/uk/download/" data-title="Безкоштовна демоверсія для ПК · Dawnbringer" data-copied="Посилання скопійовано"><b>Надіслати собі демо для ПК</b><small>поділитися або скопіювати посилання</small></button>
 <p class="ios on-ios">Версії для iPhone та iPad у планах і поки недоступні.</p>
@@ -145,7 +145,7 @@
 <a class="cta on-any" href="/uk/download/"><b>Завантажити безкоштовне демо</b><small>Windows, macOS, Linux</small></a>
 <a class="second on-win" href="/uk/download/">macOS, Linux</a><a class="second on-mac" href="/uk/download/">Windows, Linux</a><a class="second on-linux" href="/uk/download/">Windows, macOS</a>
 <a class="cta on-droid on-any" href="/uk/beta/"><b>Грати безкоштовно на Android</b><small>Тест у Google Play, 3 кроки</small></a>
-<p class="steps on-droid on-any">1 Вступити до групи · 2 Стати тестером · 3 Встановити</p>
+<p class="steps on-droid on-any">1 Вступити до групи · 2 Взяти участь · 3 Встановити</p>
 <button class="cta on-ios" type="button" data-send="/uk/download/" data-title="Безкоштовна демоверсія для ПК · Dawnbringer" data-copied="Посилання скопійовано"><b>Надіслати собі демо для ПК</b><small>поділитися або скопіювати посилання</small></button>
 <button class="btn on-droid" type="button" data-send="/uk/download/" data-title="Безкоштовна демоверсія для ПК · Dawnbringer" data-copied="Посилання скопійовано"><b>Надіслати собі демо для ПК</b><small>поділитися або скопіювати посилання</small></button>
 <p class="ios on-ios">Версії для iPhone та iPad у планах і поки недоступні.</p>

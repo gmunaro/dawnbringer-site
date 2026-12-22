@@ -22,6 +22,7 @@ function itemList(t: Strings, ids: string[], main: string, cls = ""): string {
 /** The recordings' numbers for src/site.js, which plays them and keeps the sheets in step. */
 const script = () => `<script type="application/json" id="fight-data">${JSON.stringify({
   health: { loss: FIGHT.hunter.loss.health, win: FIGHT.hunter.win.health, landlord: FIGHT.landlord.health },
+  attack: { loss: FIGHT.hunter.loss.attack, win: FIGHT.hunter.win.attack },
   scenes: Object.fromEntries((Object.keys(FIGHT.scenes) as SceneName[]).map((n) => [n, { ...FIGHT.scenes[n], src: asset(`fight/${n}.mp4`), still: asset(`fight/${n}.webp`) }])),
   standoff: asset("fight/standoff.mp4"),
 })}</script>`;
@@ -33,15 +34,15 @@ const script = () => `<script type="application/json" id="fight-data">${JSON.str
  */
 function fightSection(c: Ctx): string {
   const { t } = c, f = t.fight, n = facts(FIGHT);
-  const names = { in: item(t, n.inId).name, out: item(t, n.outId).name };
+  const names = { in: item(t, n.inId).name, out: item(t, n.outId).name, inDoes: item(t, n.inId).does ?? "" };
   const v = { ...n, ...names };
   const say = (on: string, title: string, text: string, tag = "p") => `<div class="say" data-on="${on}"><${tag} class="big">${fill(title, v)}</${tag}><p>${fill(text, v)}</p></div>`;
   const button = (cls: string, go: string, name: string, sub = "", values: Record<string, string | number> = v) =>
     `<button type="button" class="${cls}" data-go="${go}"><b>${fill(name, values)}</b>${sub ? `<small>${fill(sub, values)}</small>` : ""}</button>`;
   const fork = (on: string, ...buttons: string[]) => `<div class="fork${buttons.length === 1 ? " solo" : ""}" data-on="${on}">${buttons.join("")}</div>`;
   const crop = (p: string, [x, y, w, h]: Focus) => `--${p}x:${x};--${p}y:${y};--${p}w:${w};--${p}h:${h}`;
-  const bar = (who: Fighter) => `<p class="hp"><i></i><i></i><span>${esc(f.health)} <b class="now">${who.health}</b><span class="atk-in">${esc(f.attack)} <b>${who.attack}</b></span></span></p>`;
-  const attack = (who: Fighter) => `<p class="atk">${esc(f.attack)} <b>${who.attack}</b></p>`;
+  const bar = (who: Fighter) => `<p class="hp"><i></i><i></i><span>${esc(f.health)} <b class="now">${who.health}</b><span class="atk-in">${esc(f.attack)} <b class="hits">${who.attack}</b></span></span></p>`;
+  const attack = (who: Fighter) => `<p class="atk">${esc(f.attack)} <b class="hits">${who.attack}</b></p>`;
   const gold = (amount: number, on: string) => `<span data-on="${on}">${fill(f.gold, { n: amount })}</span>`;
   return `<section class="decide" id="fight" data-state="ask" data-gear="loss">
 <div class="tell">
@@ -73,7 +74,7 @@ ${attack(FIGHT.hunter.loss)}
 <div class="gears">${itemList(t, FIGHT.hunter.loss.items, n.outId, " gear-loss")}${itemList(t, FIGHT.hunter.win.items, n.inId, " gear-win")}</div>
 </section>
 <section class="sheet foe" id="landlord">
-<h2>${esc(f.landlord)}</h2>
+<h2>${esc(f.landlordTerm)}</h2>
 <p class="who">${esc(f.landlordIs)}</p>
 ${bar(FIGHT.landlord)}
 ${attack(FIGHT.landlord)}
@@ -84,7 +85,7 @@ ${attack(FIGHT.landlord)}
 ${fork("ask", button("pay", "paid", f.pay, f.paySub), button("go", "loss", f.fight, f.fightSub))}
 ${fork("run", button("pay", "skip", f.skip))}
 ${fork("loss", button("pay", "paid", f.payInstead, f.paySub), button("go", "win", f.change, f.changeSub))}
-${fork("win", button("pay", "paid", f.payInstead, f.paySub), button("go", "loss", f.again, f.changeSub, { in: names.out, out: names.in }))}
+${fork("win", button("pay", "loss", f.again, f.changeSub, { in: names.out, out: names.in }))}
 ${fork("paid", button("go", "loss", f.fightInstead, f.fightSub))}
 <p class="nojs">${fill(f.noJs, v)}</p>
 </div>

@@ -24,7 +24,7 @@
     "systems": "Windows, macOS, Linux",
     "android": "Gioca gratis su Android",
     "androidSub": "Test su Google Play, 3 passaggi",
-    "androidSteps": "1 Iscriviti al gruppo · 2 Diventa tester · 3 Installa",
+    "androidSteps": "1 Iscriviti al gruppo · 2 Accetta il test · 3 Installa",
     "send": "Inviati la demo per PC",
     "copied": "Link copiato",
     "note": "La demo gratis è una partita intera, dall'inizio alla fine, senza limiti di tempo.",
@@ -37,20 +37,20 @@
     "runTitle": "Lo scontro si svolge da solo.",
     "runText": "A decidere è quello che ciascuno porta con sé.",
     "lossTitle": "Hai perso. Al Signore restavano {foeLeft} PV.",
-    "lossText": "La tua dotazione aveva perso prima del primo colpo. Cambia un oggetto e cambia il finale.",
-    "winTitle": "Hai vinto. Ti restano {winLeft} PV.",
-    "winText": "Un solo cambio: {in} al posto di {out}. Il tuo oro passa da {purse} a {total}.",
+    "lossText": "Cambia un oggetto e cambia il finale. {in}: {inDoes}.",
+    "winTitle": "Hai vinto con {winLeft} PV.",
+    "winText": "Un solo cambio: {out} → {in}. Nel gioco scegli tu.",
     "paidTitle": "Hai pagato. Prosegui con {rest} monete d'oro.",
     "paidText": "Nelle prime due settimane puoi pagare. Nella terza puoi solo combattere.",
     "you": "Il tuo cacciatore",
-    "landlordIs": "Signore, boss della regione",
+    "landlordIs": "Il Divoratore di Frutteti, boss della regione",
     "gold": "{n} oro",
     "pay": "Paga {tithe} oro",
     "paySub": "prosegui con {rest}",
-    "fightSub": "+{bounty} oro o muori senza un soldo",
+    "fightSub": "+{bounty} oro o la morte",
     "payInstead": "Meglio pagare",
     "change": "Cambia oggetto",
-    "changeSub": "{in} al posto di {out}",
+    "changeSub": "{out} → {in}",
     "again": "Vecchia dotazione",
     "fightInstead": "Meglio combattere",
     "skip": "Vai alla fine",
@@ -72,21 +72,21 @@
       },
       "riveted_gauntlet": {
         "name": "Guanto Arrugginito",
-        "does": "ogni terzo colpo dà un po' di scudo"
+        "does": "ogni terzo colpo dà 2 di scudo"
       },
       "bloodglass_ring": {
         "name": "Anello Rosso",
-        "does": "+2 attacco sotto metà dei PV"
+        "does": "+2 attacco quando i PV scendono sotto la metà"
       },
       "grave_iron_mace": {
         "name": "Clava di Ferro",
         "does": "ogni terzo colpo fa più male"
       }
     },
-    "landlord": "Il Divoratore di Frutteti",
     "health": "Salute",
     "attack": "Attacco",
-    "fight": "Combatti"
+    "fight": "Combatti",
+    "landlordTerm": "Signore"
   },
   "warn": {
     "title": "Questo scontro ti ucciderebbe. Ci vai lo stesso?",
@@ -110,7 +110,7 @@
   },
   "last": {
     "title": "Tocca a te.",
-    "notToday": "Non oggi?",
+    "notToday": "Oggi no?",
     "discord": "Entra nel Discord"
   },
   "demo": {
