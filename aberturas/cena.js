@@ -144,10 +144,10 @@ export async function cena(canvas, layout, { calmo = null, tempo = null, plate =
   const chama = () => { if (!roda && !desistiu && !calmo?.matches && vis && !document.hidden) roda = requestAnimationFrame(passo); };
   new IntersectionObserver(([x]) => { vis = x.isIntersecting; chama(); }).observe(canvas);
   let ult = 0;
-  // aparelho que nao acompanha: 60 quadros abaixo de 22 por segundo baixam a resolucao; mais 60, a cena fica parada
-  function ritmo(d) { soma += d; if (++n < 30) return; lentas = soma / n > 45 ? lentas + 1 : 0; n = soma = 0; if (lentas < 2) return; lentas = 0; if (dpr > 1) { teto = 1; medir(); } else desistiu = true; }
-  function passo(ms) { roda = 0; if (!vis || document.hidden || calmo?.matches) return; const passou = ms - ult; ult = ms; if (ini === null || passou > 400) ini = ms - T * 1000; else ritmo(passou); // depois de parada, retoma do mesmo instante
+  // aparelho que nao acompanha: duas janelas seguidas (30 quadros ou 1,5 s) abaixo de 22 por segundo baixam a resolucao; mais duas, a cena fica parada
+  function ritmo(d) { soma += d; if (++n < 30 && soma < 1500) return; lentas = soma / n > 45 ? lentas + 1 : 0; n = soma = 0; if (lentas < 2) return; lentas = 0; if (dpr > 1) { teto = 1; medir(); } else desistiu = true; }
+  function passo(ms) { roda = 0; if (!vis || document.hidden || calmo?.matches) { ini = null; return; } const passou = ms - ult; ult = ms; if (ini !== null) ritmo(passou); if (ini === null || passou > 400) ini = ms - T * 1000; // depois de parada, retoma do mesmo instante
     T = (ms - ini) / 1000; mouse.X += (mouse.x - mouse.X) * .04; mouse.Y += (mouse.y - mouse.Y) * .04; quadro(); chama(); }
-  document.addEventListener("visibilitychange", chama); calmo?.addEventListener("change", chama);
+  document.addEventListener("visibilitychange", () => { ini = null; chama(); }); calmo?.addEventListener("change", chama);
   return { em(t) { T = t; quadro(); }, get t() { return T; }, get estado() { return { desistiu, dpr }; } };
 }
