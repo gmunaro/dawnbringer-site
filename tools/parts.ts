@@ -150,7 +150,8 @@ ${fonts.map((f) => `<link rel="preload" href="${asset(`fonts/eb-garamond-${f}.wo
 /**
  * Top bar: the logo, which leads home, and the language menu (`langs` false drops it, on the pages that
  * exist once). src/site.js fills #suggest with a link to the page in the visitor's language. The pages
- * other than the home also carry the way to the demo; the home has its own buttons for that.
+ * other than the home also carry the way to the demo; the home, whose opening holds the big logo and the
+ * buttons, lays the bar over it with links to the Discord and the press kit.
  */
 export function topBar(c: Ctx, page: PageId | null): string {
   const { t, loc } = c;
@@ -160,10 +161,12 @@ export function topBar(c: Ctx, page: PageId | null): string {
 <summary><span class="sr">${esc(t.nav.language)}: </span>${esc(loc.name.replace(/ \(.*\)$/, ""))}</summary>
 <ul>${LOCALES.map((l) => `<li><a href="${hrefOf(l, page)}" hreflang="${l.code}" lang="${l.code}" data-lang="${l.code}"${l.code === loc.code ? ' aria-current="true"' : ""}>${esc(l.name)}</a></li>`).join("")}</ul>
 </details>`;
+  const discord = page === "" && SOCIALS.find((s) => s.name === "Discord");
+  const links = page === "" ? `${discord ? `<a class="top-link" href="${discord.url}" rel="me noopener">Discord</a>` : ""}<a class="top-link wide" href="${hrefOf(loc, "presskit/")}">${esc(t.nav.press)}</a>` : "";
   return `<a class="skip" href="#main">${esc(t.nav.skip)}</a>
 <header class="top">
-<a class="brand" href="${hrefOf(loc, "")}"><img src="${asset("img/logo.webp")}" width="640" height="180" alt="Dawnbringer"></a>
-${get}${langs}
+${page === "" ? "" : `<a class="brand" href="${hrefOf(loc, "")}"><img src="${asset("img/logo.webp")}" width="640" height="180" alt="Dawnbringer"></a>
+`}${get}${links}${langs}
 </header>`;
 }
 
@@ -230,8 +233,8 @@ export function getBlock(c: Ctx, o: { all?: boolean } = {}): string {
   const { t, loc, demo } = c;
   const big = (b: string, small: string) => `<b>${esc(b)}</b><small>${esc(small)}</small>`;
   const files = demo ? SYSTEMS.map((s) => `<a class="cta on-${s.os}" href="${esc(demo.files[s.key].url)}" data-os="${s.os}" download>${big(t.play.demo, `${s.name} · ${c.mb(demo.files[s.key].bytes)}`)}</a>`).join("\n") : "";
-  const pages = demo && !o.all ? `\n<a class="cta on-any" href="${hrefOf(loc, "download/")}">${big(t.play.demo, t.play.systems)}</a>\n${SYSTEMS.map((s) => `<a class="second on-${s.os}" href="${hrefOf(loc, "download/")}">${SYSTEMS.filter((o) => o !== s).map((o) => o.name).join(", ")}</a>`).join("")}` : "";
   const droid = androidHref(loc);
+  const pages = demo && !o.all ? `\n<a class="cta on-any" href="${hrefOf(loc, "download/")}">${big(t.play.demo, t.play.systems)}</a>\n${SYSTEMS.map((s) => `<a class="second on-${s.os}" href="${hrefOf(loc, "download/")}">${[...SYSTEMS.filter((o) => o !== s).map((o) => o.name), ...(droid ? ["Android"] : [])].join(", ")}</a>`).join("")}` : "";
   const android = droid ? `\n<a class="cta on-droid on-any" href="${esc(droid)}">${big(t.play.android, t.play.androidSub)}</a>\n<p class="steps on-droid on-any">${esc(t.play.androidSteps)}</p>` : "";
   const send = (cls: string) => `<button class="${cls}" type="button" data-send="${esc(hrefOf(loc, "download/"))}" data-title="${esc(t.meta.downloadTitle)}" data-copied="${esc(t.play.copied)}">${big(t.play.send, t.play.sendSub)}</button>`;
   // On the download page the phone's first need is the file on the computer; everywhere else, playing right there.

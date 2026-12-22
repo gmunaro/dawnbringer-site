@@ -1,5 +1,5 @@
-// The home page: the first screen, where the visitor pays the Landlord or fights and sees the outcome in
-// recordings of the game (src/fight.json, src/assets/fight), then the game's other choices and the way in.
+// The home page: the opening, a living painting with the name, the pitch and the way in; then the Landlord,
+// whom the visitor pays or fights in recordings of the game (src/fight.json, src/assets/fight).
 import { SOCIALS } from "./config.ts";
 import { facts, FIGHT, type Fighter, type Focus, type SceneName } from "./fight.ts";
 import { asset, dateOf, esc, fill, frame, getBlock, hrefOf, type Ctx, type Page, type Strings } from "./parts.ts";
@@ -48,7 +48,7 @@ function fightSection(c: Ctx): string {
 <div class="tell">
 <p class="genre">${esc(f.genre)}</p>
 <div class="says">
-${say("ask", f.title, f.text, "h1")}
+${say("ask", f.title, f.text, "h2")}
 ${say("run", f.runTitle, f.runText)}
 ${say("loss", f.lossTitle, f.lossText)}
 ${say("win", f.winTitle, f.winText)}
@@ -92,10 +92,6 @@ ${fork("paid", button("go", "loss", f.fightInstead, f.fightSub))}
 <p class="sr" id="fight-status" role="status"></p>
 </div>
 ${script()}
-<div class="way-in">
-<p class="note">${esc(t.play.note)}</p>
-${getBlock(c)}
-</div>
 </section>`;
 }
 
@@ -103,12 +99,35 @@ ${getBlock(c)}
 const picture = (c: Ctx, id: string, alt: string) =>
   `<div class="crop c-${id}"><img src="${c.shot(id)}" width="1280" height="720" loading="lazy" decoding="async" alt="${esc(alt)}"></div>`;
 
-/** The home page: the fight, the warning, home or onward, the hunter that comes back, and the last call. */
+/**
+ * The first screen: the game's title painting with the name, what the game is and the button that gets it.
+ * The painting is a picture (a framing per window shape) and src/scene.js lays the moving one over it once
+ * the page is ready. The pause button stops everything that moves on its own in the page.
+ */
+function openSection(c: Ctx): string {
+  const { t } = c, o = t.open;
+  return `<section class="open" id="open">
+<picture class="art"><source media="(max-width: 760px), (max-aspect-ratio: 1/1)" srcset="${asset("scene/still-tall.webp")}"><source media="(max-height: 520px)" srcset="${asset("scene/still-low.webp")}"><img src="${asset("scene/still.webp")}" width="1440" height="900" alt="${esc(o.alt)}" fetchpriority="high"></picture>
+<canvas id="scene" data-src="${asset("scene.js")}" aria-hidden="true"></canvas>
+<div class="over">
+<h1><img src="${asset("img/logo-large.webp")}" width="1268" height="352" alt="Dawnbringer"></h1>
+<p class="kind">${esc(o.kind)}</p>
+<div class="base">
+<p class="pitch"><span>${esc(o.choose)}</span> <span>${esc(o.death)}</span></p>
+${getBlock(c)}
+</div>
+</div>
+<button class="halt" type="button" data-pause="${esc(o.pause)}" data-play="${esc(o.resume)}" aria-label="${esc(o.pause)}" hidden></button>
+</section>`;
+}
+
+/** The home page: the opening, the fight, the warning, home or onward, the hunter that comes back, and the last call. */
 export function homePage(c: Ctx): Page {
   const { t, loc } = c;
   const discord = SOCIALS.find((s) => s.name === "Discord");
   const version = c.demo ? `<p class="version">${fill(t.demo.version, { version: c.demo.version })} ${dateOf(loc, c.demo.date)}${c.changelog ? ` · <a href="${hrefOf(loc, "changelog/")}">${esc(t.changelog.more)}</a>` : ""}</p>` : "";
-  const main = `${fightSection(c)}
+  const main = `${openSection(c)}
+${fightSection(c)}
 <section class="ask">
 ${picture(c, "card", t.warn.alt)}
 <div class="text"><h2>${esc(t.warn.title)}</h2><p>${esc(t.warn.text)}</p></div>

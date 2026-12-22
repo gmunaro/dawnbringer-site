@@ -30,6 +30,14 @@
     "note": "Die kostenlose Demo ist ein ganzer Lauf, von Anfang bis Ende, ohne Zeitlimit.",
     "sendSub": "Link teilen oder kopieren"
   },
+  "open": {
+    "kind": "Dark-Fantasy-Roguelike-Autobattler",
+    "choose": "Wähle deine Kämpfe.",
+    "death": "Der Tod nimmt alles, was du trägst.",
+    "alt": "Ein gepanzerter Jäger mit rotem Umhang hält eine Laterne auf einem Felsen über überfluteten gotischen Ruinen, gegenüber einer riesigen Steinkreatur unter einer zerbrochenen Sonnenfinsternis.",
+    "pause": "Animation pausieren",
+    "resume": "Animation fortsetzen"
+  },
   "fight": {
     "genre": "Ein Dark-Fantasy-Roguelike-Spiel",
     "title": "Der Hausherr will {tithe} von deinen {purse} Gold. Zahlen oder kämpfen?",

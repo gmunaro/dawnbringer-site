@@ -30,6 +30,14 @@
     "note": "A demo grátis é uma partida inteira, do começo ao fim, sem limite de tempo.",
     "sendSub": "compartilhe ou copie o link"
   },
+  "open": {
+    "kind": "Roguelike auto-battler de fantasia sombria",
+    "choose": "Escolha suas lutas.",
+    "death": "A morte leva tudo o que você carrega.",
+    "alt": "Um caçador de armadura com capa vermelha ergue uma lanterna numa rocha sobre ruínas góticas alagadas, encarando uma criatura gigante de pedra sob um eclipse solar partido.",
+    "pause": "Pausar a animação",
+    "resume": "Retomar a animação"
+  },
   "fight": {
     "genre": "Um jogo roguelike de fantasia sombria",
     "title": "O Senhorio quer {tithe} das suas {purse} moedas. Pagar ou lutar?",

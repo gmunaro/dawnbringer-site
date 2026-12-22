@@ -84,7 +84,9 @@ for (const rel of pages) {
 const css = await Bun.file(join(ROOT, "assets/site.css")).text();
 for (const u of attr(css, /url\(([^)]+)\)/g)) urls.set(BASE + "assets/" + u.replace(/["']/g, ""), "assets/site.css");
 for (const f of ["standoff", ...Object.keys(FIGHT.scenes)]) for (const x of ["mp4", "webp"]) urls.set(`${BASE}assets/fight/${f}.${x}`, "src/fight.json");
-urls.set(BASE + "sitemap.xml", "-"); urls.set(BASE + "robots.txt", "-"); urls.set(BASE + "privacy.html", "-");
+for (const n of ["plate2", "mid2", "mid4", "near", "cape_w", "face_lo", "face_detail"]) for (const s of n === "mid2" ? [""] : ["", "_m"]) urls.set(`${BASE}assets/scene/${n}${s}.webp`, "src/scene.js");
+for (const n of ["up", "mid", "down"]) urls.set(`${BASE}assets/scene/crow_${n}.svg`, "src/scene.js");
+urls.set(BASE + "assets/scene.js", "-"); urls.set(BASE + "sitemap.xml", "-"); urls.set(BASE + "robots.txt", "-"); urls.set(BASE + "privacy.html", "-");
 
 // 3. Fetch everything.
 let fetched = 0;

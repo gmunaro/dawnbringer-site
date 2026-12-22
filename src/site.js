@@ -1,6 +1,6 @@
 // Dawnbringer site script. Sends old #beta and #download links to their pages; carries a link's origin
-// (?s=, ?c=...) to the site's other pages; offers the visitor's language (never redirects); plays the home
-// page's fight; opens the right "how to open it" after a download; shares or copies the demo's address;
+// (?s=, ?c=...) to the site's other pages; offers the visitor's language (never redirects); moves the home
+// page's opening and plays its fight; opens the right "how to open it" after a download; shares or copies the demo's address;
 // shows and copies a duel code; opens the QR codes beside the phone links; counts visits and clicks.
 // tools/build.ts fills in LANGS (every locale's code and "read in this language" text).
 (() => {
@@ -75,6 +75,33 @@
     offer.addEventListener("click", () => store(want.code));
     offer.hidden = false;
     langLinks.push(offer);
+  }
+
+  // The opening's living painting (src/scene.js) comes after the page is ready and fades in over the still
+  // one. Reduced motion or data saving keeps the still. The pause button holds everything that moves by itself.
+  const art = document.getElementById("scene");
+  if (art) {
+    const calm = matchMedia("(prefers-reduced-motion: reduce)"), halt = document.querySelector(".halt");
+    let run = null, asked = false, held = false;
+    const go = () => {
+      run?.go(!held && !calm.matches);
+      halt.hidden = !run || calm.matches;
+      halt.classList.toggle("is-paused", held);
+      halt.setAttribute("aria-label", held ? halt.dataset.play : halt.dataset.pause);
+    };
+    const start = async () => {
+      if (asked || calm.matches || navigator.connection?.saveData) return go();
+      asked = true;
+      try {
+        const { scene } = await import(art.dataset.src);
+        run = await scene(art, { light: innerWidth <= 480 });
+        if (run) art.classList.add("on");
+      } catch { /* the still picture stays */ }
+      go();
+    };
+    halt.addEventListener("click", () => { held = !held; go(); });
+    calm.addEventListener("change", start);
+    if (document.readyState === "complete") start(); else addEventListener("load", start);
   }
 
   // The home page's fight (tools/home.ts, src/fight.json). A choice sets data-state on the section, which

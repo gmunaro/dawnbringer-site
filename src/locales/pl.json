@@ -30,6 +30,14 @@
     "note": "Darmowe demo to cała wyprawa, od początku do końca, bez limitu czasu.",
     "sendSub": "udostępnij lub skopiuj link"
   },
+  "open": {
+    "kind": "Roguelike auto-battler dark fantasy",
+    "choose": "Wybieraj swoje walki.",
+    "death": "Śmierć zabiera wszystko, co niesiesz.",
+    "alt": "Opancerzony łowca w czerwonym płaszczu trzyma latarnię na skale nad zalanymi gotyckimi ruinami, naprzeciw olbrzymiej kamiennej istoty pod rozbitym zaćmieniem słońca.",
+    "pause": "Wstrzymaj animację",
+    "resume": "Wznów animację"
+  },
   "fight": {
     "genre": "Gra roguelike w klimacie dark fantasy",
     "title": "Właściciel chce {tithe} złota z twoich {purse}. Płacisz czy walczysz?",

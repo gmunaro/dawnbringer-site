@@ -30,6 +30,14 @@
     "note": "La démo gratuite est une partie entière, du début à la fin, sans limite de temps.",
     "sendSub": "partager ou copier le lien"
   },
+  "open": {
+    "kind": "Roguelike auto-battler de dark fantasy",
+    "choose": "Choisissez vos combats.",
+    "death": "La mort prend tout ce que vous portez.",
+    "alt": "Un chasseur en armure à cape rouge lève une lanterne sur un rocher au-dessus de ruines gothiques inondées, face à une créature géante de pierre sous une éclipse solaire brisée.",
+    "pause": "Mettre l'animation en pause",
+    "resume": "Reprendre l'animation"
+  },
   "fight": {
     "genre": "Un jeu roguelike de dark fantasy",
     "title": "Le Seigneur réclame {tithe} de vos {purse} pièces d'or. Payer ou combattre ?",

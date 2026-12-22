@@ -30,6 +30,14 @@
     "note": "Ücretsiz demoda bir koşuyu baştan sona oynarsın, süre sınırı yok.",
     "sendSub": "bağlantıyı paylaş ya da kopyala"
   },
+  "open": {
+    "kind": "Karanlık fantezi roguelike auto-battler",
+    "choose": "Savaşlarını seç.",
+    "death": "Ölüm taşıdığın her şeyi alır.",
+    "alt": "Kırmızı pelerinli zırhlı bir avcı, sular altında kalmış gotik yıkıntıların üzerindeki bir kayada fener kaldırarak parçalanmış güneş tutulması altındaki dev taş yaratığa bakıyor.",
+    "pause": "Animasyonu duraklat",
+    "resume": "Animasyonu sürdür"
+  },
   "fight": {
     "genre": "Karanlık fantezi roguelike oyunu",
     "title": "Ev sahibi {tithe} altın istiyor, kesende {purse} var. Öder misin, savaşır mısın?",

@@ -30,6 +30,14 @@
     "note": "The free demo is a whole run, start to finish, with no time limit.",
     "sendSub": "share or copy it"
   },
+  "open": {
+    "kind": "A dark fantasy roguelike auto-battler",
+    "choose": "Choose your fights.",
+    "death": "Death takes everything you carry.",
+    "alt": "An armored hunter with a red cloak holds a lantern on a rock above flooded gothic ruins, facing a giant stone creature under a shattered solar eclipse.",
+    "pause": "Pause the animation",
+    "resume": "Play the animation"
+  },
   "fight": {
     "genre": "A dark fantasy roguelike game",
     "title": "The Landlord wants {tithe} of your {purse} gold. Pay, or fight?",

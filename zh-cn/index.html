@@ -131,6 +131,61 @@ top: clamp(100cqh - var(--full) * 0.5625, 50cqh - var(--full) * (var(--y) + var(
 .lang ul { position: absolute; right: 0; z-index: 11; columns: 2; column-gap: 28px; width: max-content; max-width: calc(100vw - 2 * var(--gut)); padding: 10px 18px; background: var(--ink-3); box-shadow: 0 0 0 1px var(--stone), 0 12px 24px rgb(0 0 0 / 0.5); }
 .lang li a { display: block; padding: 9px 0; text-decoration: none; }
 .lang [aria-current] { color: var(--muted); }
+.top-link { font-size: 15px; text-decoration: none; text-shadow: 0 1px 6px var(--ink); }
+.top-link:hover { text-decoration: underline; }
+[data-page=""] .top { position: absolute; z-index: 5; inset: 0 0 auto; justify-content: flex-end; gap: 24px; height: auto; padding: 10px var(--edge) 0; }
+:root { --edge: clamp(40px, 5vw, 110px); }
+.open { position: relative; height: 100vh; height: 100svh; min-height: 600px; overflow: hidden; isolation: isolate; background: #08040B; }
+.open .art, .open canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.open .art img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.open canvas { opacity: 0; }
+.open canvas.on { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) { .open canvas { transition: opacity 0.9s; } }
+.over { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: flex-start; padding: clamp(44px, 7.4vh, 96px) var(--edge) clamp(30px, 5.2vh, 62px); background: radial-gradient(58% 40% at 24% 12%, rgb(8 4 11 / 0.5), transparent), linear-gradient(transparent 76%, rgb(8 4 11 / 0.88) 92%); }
+.over h1 { --logo: min(54vw, 1040px, 90vh); width: var(--logo); margin-bottom: calc(var(--logo) * -0.055); transform: translateX(-7.8%); }
+.over h1 img { width: 100%; filter: drop-shadow(0 6px 26px rgb(8 4 11 / 0.75)); }
+.kind { font: 600 clamp(25px, 2vw, 36px)/1.2 var(--title); color: #F0D8A6; text-shadow: 0 1px 8px #08040B; }
+.base { margin-top: auto; width: 100%; display: flex; align-items: center; gap: clamp(28px, 3.2vw, 60px); }
+.pitch { font: 600 clamp(22px, 2.3vw, 40px)/1.18 var(--title); color: #F7EAD0; text-shadow: 0 2px 14px rgb(8 4 11 / 0.9), 0 0 2px rgb(8 4 11 / 0.8); text-wrap: balance; }
+.pitch span { display: inline-block; }
+.open .get { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 10px 26px; }
+.open .get .cta { width: auto; }
+.open .cta { padding: 11px 34px 13px; border-radius: 3px; color: #1A0E08; background: linear-gradient(#FFE09A, #F5BE58 46%, #DE9434); box-shadow: inset 0 1px 0 #FFF3CF, inset 0 -2px 0 #A9601F, 0 0 0 1px #3A1C10, 0 10px 34px rgb(8 4 11 / 0.6), 0 0 44px rgb(245 178 80 / 0.28); }
+.open .cta:hover { filter: brightness(1.08); }
+.open .cta b { font: 600 27px/1.15 var(--title); }
+.open .cta small { line-height: 1.3; color: #3A1C10; }
+.open .second, .open .steps, .open .ios, .open .how { text-shadow: 0 1px 8px #08040B; }
+.open .hows { flex-basis: 100%; }
+.halt { position: absolute; z-index: 4; right: calc(var(--edge) - 12px); bottom: 10px; width: 44px; height: 44px; display: grid; place-items: center; opacity: 0.62; }
+.halt[hidden] { display: none; }
+.halt:hover, .halt:focus-visible { opacity: 1; }
+.halt::before { content: ""; width: 12px; height: 14px; border: solid var(--bone); border-width: 0 4px; filter: drop-shadow(0 0 3px #08040B); }
+.halt.is-paused::before { width: 0; height: 0; border-width: 7px 0 7px 12px; border-color: transparent transparent transparent var(--bone); }
+@media (max-width: 760px), (max-aspect-ratio: 1/1) {
+:root { --edge: 20px; }
+[data-page=""] .top { gap: 18px; padding-top: 4px; }
+.top-link.wide { display: none; }
+.over { align-items: center; padding: 44px var(--edge) 22px; text-align: center; background: linear-gradient(rgb(8 4 11 / 0.55), transparent 26%), linear-gradient(transparent 56%, rgb(8 4 11 / 0.82) 76%, rgb(8 4 11 / 0.97)); }
+.over h1 { width: 100%; max-width: max(440px, 62vw); margin-bottom: -12px; transform: none; }
+.kind { font-size: max(19px, min(2.7vw, 26px)); line-height: 1.3; }
+.base { flex-direction: column; gap: 14px; }
+.pitch { font-size: max(min(6.1vw, 26px), min(3.6vw, 36px)); }
+.open .get { flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 9px; width: 100%; max-width: 440px; }
+.open .get .cta { width: 100%; padding: 10px 10px 12px; }
+.halt { right: auto; left: 8px; top: 2px; bottom: auto; }
+}
+@media (max-height: 520px) and (min-aspect-ratio: 1/1) {
+.open { min-height: 300px; }
+.over { justify-content: center; padding: 26px var(--edge) 12px; background: linear-gradient(90deg, rgb(8 4 11 / 0.78), rgb(8 4 11 / 0.5) 34%, transparent 56%), linear-gradient(transparent 84%, rgb(8 4 11 / 0.6)); }
+.over h1 { --logo: min(44vw, 96vh); }
+.kind { font-size: 19px; }
+.base { margin-top: 12px; flex-direction: column; align-items: flex-start; gap: 12px; }
+.pitch { font-size: 21px; }
+.pitch span { display: block; }
+.open .get { gap: 4px 20px; }
+.open .get .cta { padding: 7px 24px 8px; }
+.open .cta b { font-size: 22px; }
+}
 .decide { display: flex; flex-direction: column; min-height: calc(100vh - var(--top)); min-height: calc(100svh - var(--top)); }
 .tell { padding: 0 var(--gut) 10px; }
 .genre { font-size: 14px; line-height: 1.3; color: var(--muted); }
@@ -474,19 +529,43 @@ h1 { font-size: 56px; }
 <body data-page="">
 <a class="skip" href="#main">跳至正文</a>
 <header class="top">
-<a class="brand" href="/zh-cn/"><img src="/assets/img/logo.webp" width="640" height="180" alt="Dawnbringer"></a>
-<a class="suggest" id="suggest" hidden></a>
+<a class="top-link" href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a><a class="top-link wide" href="/zh-cn/presskit/">媒体资料包</a><a class="suggest" id="suggest" hidden></a>
 <details class="lang">
 <summary><span class="sr">语言: </span>简体中文</summary>
 <ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN" aria-current="true">简体中文</a></li><li><a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a></li></ul>
 </details>
 </header>
 <main id="main">
+<section class="open" id="open">
+<picture class="art"><source media="(max-width: 760px), (max-aspect-ratio: 1/1)" srcset="/assets/scene/still-tall.webp"><source media="(max-height: 520px)" srcset="/assets/scene/still-low.webp"><img src="/assets/scene/still.webp" width="1440" height="900" alt="身披红斗篷与铠甲的猎人在淹没的哥特废墟岩石上高举灯笼，在破碎日食下直面巨大的石质巨兽。" fetchpriority="high"></picture>
+<canvas id="scene" data-src="/assets/scene.js" aria-hidden="true"></canvas>
+<div class="over">
+<h1><img src="/assets/img/logo-large.webp" width="1268" height="352" alt="Dawnbringer"></h1>
+<p class="kind">暗黑奇幻 Roguelike 自走棋</p>
+<div class="base">
+<p class="pitch"><span>每一战由你选择。</span> <span>战死会带走你身上携带的一切。</span></p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>下载免费试玩版</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>下载免费试玩版</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>下载免费试玩版</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/zh-cn/download/"><b>下载免费试玩版</b><small>Windows、macOS、Linux</small></a>
+<a class="second on-win" href="/zh-cn/download/">macOS, Linux, Android</a><a class="second on-mac" href="/zh-cn/download/">Windows, Linux, Android</a><a class="second on-linux" href="/zh-cn/download/">Windows, macOS, Android</a>
+<a class="cta on-droid on-any" href="/zh-cn/beta/"><b>在 Android 上免费玩</b><small>Google Play 测试，共3步</small></a>
+<p class="steps on-droid on-any">1 加入群组 · 2 接受测试 · 3 安装</p>
+<button class="cta on-ios" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>获取电脑试玩版链接</b><small>分享或复制链接</small></button>
+<button class="btn on-droid" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>获取电脑试玩版链接</b><small>分享或复制链接</small></button>
+<p class="ios on-ios">iPhone 与 iPad 版本正在计划中，暂未推出。</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 或 11，64位。下载 .zip 压缩包解压后直接运行 DawnbringerDemo.exe，无需安装。由于文件尚未进行代码签名，Windows SmartScreen 可能会提示一次。点击「更多信息」，再点击「仍要运行」。</p><p class="how" data-os="mac" hidden>支持 Apple silicon 与 Intel Mac 的通用应用。解压后将 Dawnbringer 拖入「应用程序」。 Apple 尚未对该应用进行公证，因此 macOS 会拦截首次启动。请右键或按住 Control 点击应用并选择「打开」。若未看到「打开」，请前往系统设置 &gt; 隐私与安全性，点击「仍要打开」。</p><p class="how" data-os="linux" hidden>x86_64 压缩包。解压并运行 DawnbringerDemo.x86_64。需要支持 OpenGL 3.3 的显卡驱动。</p></div>
+</div>
+</div>
+</div>
+<button class="halt" type="button" data-pause="暂停动画" data-play="播放动画" aria-label="暂停动画" hidden></button>
+</section>
 <section class="decide" id="fight" data-state="ask" data-gear="loss">
 <div class="tell">
 <p class="genre">暗黑奇幻 Roguelike 游戏</p>
 <div class="says">
-<div class="say" data-on="ask"><h1 class="big">你有60金币，地主要收走18。交钱，还是开打？</h1><p>先看清每个敌人带了什么，再做决定。战斗自动进行，胜负不靠运气。</p></div>
+<div class="say" data-on="ask"><h2 class="big">你有60金币，地主要收走18。交钱，还是开打？</h2><p>先看清每个敌人带了什么，再做决定。战斗自动进行，胜负不靠运气。</p></div>
 <div class="say" data-on="run"><p class="big">战斗自动进行。</p><p>胜负只看双方带了什么。</p></div>
 <div class="say" data-on="loss"><p class="big">你输了。地主只剩9点生命。</p><p>换一件，结局就会不同。红戒指：生命低于一半时，攻击+2。</p></div>
 <div class="say" data-on="win"><p class="big">你赢了，还剩1点生命。</p><p>只换了一件：生锈护手 → 红戒指。在游戏里，由你来选。</p></div>
@@ -530,22 +609,6 @@ h1 { font-size: 56px; }
 <p class="sr" id="fight-status" role="status"></p>
 </div>
 <script type="application/json" id="fight-data">{"max":{"loss":62,"win":62,"landlord":185},"attack":{"loss":6,"win":6},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[1.89,3,30,137,8],[2.07,3,35,137,8],[2.29,3,40,137,8],[2.5,3,45,137,8],[3,3,45,132,8],[3.13,9,8,17,8],[3.89,9,1,17,8],[4.7,9,1,12,8],[4.91,10,1,12,8],[5.34,10,1,4,8],[5.8,10,1,0,8]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
-<div class="way-in">
-<p class="note">免费试玩版可以玩完整的一局，从头到尾，不限时间。</p>
-<div class="get">
-<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>下载免费试玩版</b><small>Windows · 379 MB</small></a>
-<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>下载免费试玩版</b><small>macOS · 411 MB</small></a>
-<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>下载免费试玩版</b><small>Linux · 375 MB</small></a>
-<a class="cta on-any" href="/zh-cn/download/"><b>下载免费试玩版</b><small>Windows、macOS、Linux</small></a>
-<a class="second on-win" href="/zh-cn/download/">macOS, Linux</a><a class="second on-mac" href="/zh-cn/download/">Windows, Linux</a><a class="second on-linux" href="/zh-cn/download/">Windows, macOS</a>
-<a class="cta on-droid on-any" href="/zh-cn/beta/"><b>在 Android 上免费玩</b><small>Google Play 测试，共3步</small></a>
-<p class="steps on-droid on-any">1 加入群组 · 2 接受测试 · 3 安装</p>
-<button class="cta on-ios" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>获取电脑试玩版链接</b><small>分享或复制链接</small></button>
-<button class="btn on-droid" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>获取电脑试玩版链接</b><small>分享或复制链接</small></button>
-<p class="ios on-ios">iPhone 与 iPad 版本正在计划中，暂未推出。</p>
-<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 或 11，64位。下载 .zip 压缩包解压后直接运行 DawnbringerDemo.exe，无需安装。由于文件尚未进行代码签名，Windows SmartScreen 可能会提示一次。点击「更多信息」，再点击「仍要运行」。</p><p class="how" data-os="mac" hidden>支持 Apple silicon 与 Intel Mac 的通用应用。解压后将 Dawnbringer 拖入「应用程序」。 Apple 尚未对该应用进行公证，因此 macOS 会拦截首次启动。请右键或按住 Control 点击应用并选择「打开」。若未看到「打开」，请前往系统设置 &gt; 隐私与安全性，点击「仍要打开」。</p><p class="how" data-os="linux" hidden>x86_64 压缩包。解压并运行 DawnbringerDemo.x86_64。需要支持 OpenGL 3.3 的显卡驱动。</p></div>
-</div>
-</div>
 </section>
 <section class="ask">
 <div class="crop c-card"><img src="/assets/home/card.zh-CN.webp" width="1280" height="720" loading="lazy" decoding="async" alt="游戏中的敌人资料卡。长茧修枝人：31点生命，4点攻击，携带弯钉和另一件物品。红色骷髅旁写着：这场战斗会杀死你。它会对你的58点生命造成59点伤害。"></div>
@@ -571,7 +634,7 @@ h1 { font-size: 56px; }
 <a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>下载免费试玩版</b><small>macOS · 411 MB</small></a>
 <a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>下载免费试玩版</b><small>Linux · 375 MB</small></a>
 <a class="cta on-any" href="/zh-cn/download/"><b>下载免费试玩版</b><small>Windows、macOS、Linux</small></a>
-<a class="second on-win" href="/zh-cn/download/">macOS, Linux</a><a class="second on-mac" href="/zh-cn/download/">Windows, Linux</a><a class="second on-linux" href="/zh-cn/download/">Windows, macOS</a>
+<a class="second on-win" href="/zh-cn/download/">macOS, Linux, Android</a><a class="second on-mac" href="/zh-cn/download/">Windows, Linux, Android</a><a class="second on-linux" href="/zh-cn/download/">Windows, macOS, Android</a>
 <a class="cta on-droid on-any" href="/zh-cn/beta/"><b>在 Android 上免费玩</b><small>Google Play 测试，共3步</small></a>
 <p class="steps on-droid on-any">1 加入群组 · 2 接受测试 · 3 安装</p>
 <button class="cta on-ios" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>获取电脑试玩版链接</b><small>分享或复制链接</small></button>

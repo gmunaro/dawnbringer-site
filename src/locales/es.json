@@ -30,6 +30,14 @@
     "note": "La demo gratis es una partida entera, de principio a fin, sin límite de tiempo.",
     "sendSub": "comparte o copia el enlace"
   },
+  "open": {
+    "kind": "Roguelike auto-battler de fantasía oscura",
+    "choose": "Elige tus combates.",
+    "death": "Morir te quita todo lo que llevas.",
+    "alt": "Un cazador con armadura y capa roja sostiene una linterna sobre una roca ante ruinas góticas inundadas, frente a una criatura gigante de piedra bajo un eclipse solar partido.",
+    "pause": "Pausar la animación",
+    "resume": "Reanudar la animación"
+  },
   "fight": {
     "genre": "Un juego roguelike de fantasía oscura",
     "title": "El Terrateniente quiere {tithe} de tus {purse} monedas. ¿Pagar o luchar?",

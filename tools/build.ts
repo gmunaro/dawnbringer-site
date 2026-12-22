@@ -107,6 +107,7 @@ async function main(): Promise<void> {
 
   cpSync(join(SRC, "assets"), out("assets"), { recursive: true });
   cpSync(join(SRC, "site.css"), out("assets/site.css"));
+  cpSync(join(SRC, "scene.js"), out("assets/scene.js"));
   write("assets/site.js", await buildScript(strings));
   const privacyMd = await Bun.file(join(SRC, "privacy.md")).text();
   copyFonts();
