@@ -4,7 +4,7 @@
 // moves faster than 3 Hz. A new painting needs new layers and the numbers in LAYERS and frame().
 
 /** A standing window (phone, tablet) gets the tall framing; a phone on its side, the low one. */
-const tall = (w, h) => w <= 760 || w <= h, low = (w, h) => h <= 520 && w > h;
+const tall = (w, h) => (w <= 760 && h > 520) || w <= h, low = (w, h) => h <= 520 && w > h;
 /** Where the painting falls in a window of w by h: screen pixels per painting pixel (z), its corner (ox, oy)
  * and the hunter's own scale and corner (near). The still pictures are captures of this same framing. */
 function frame(w, h) { if(tall(w, h)){const u = Math.min(w / 390, h / 744), z=.60*u,s=.56*u;return{z,ox:w*.72-1424*z,oy:186*u-232*z+Math.max(0, h - 744 * u) * .45,near:{s,x:-46*u,y:h-Math.max(246,h*.32)-256*s},haze:.6,core:.5}}

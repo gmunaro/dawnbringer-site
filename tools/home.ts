@@ -32,7 +32,7 @@ const landlord = (id: string, cls = "") => `<canvas class="body${cls}" data-land
 function openSection(c: Ctx): string {
   const { t } = c, o = t.open;
   return `<section class="open" id="open">
-<picture class="art"><source media="(max-width: 760px), (max-aspect-ratio: 1/1)" srcset="${asset("scene/still-tall.webp")}"><source media="(max-height: 520px)" srcset="${asset("scene/still-low.webp")}"><img src="${asset("scene/still.webp")}" width="1440" height="900" alt="${esc(o.alt)}" fetchpriority="high"></picture>
+<picture class="art"><source media="(max-width: 760px) and (min-height: 521px), (max-aspect-ratio: 1/1)" srcset="${asset("scene/still-tall.webp")}"><source media="(max-height: 520px)" srcset="${asset("scene/still-low.webp")}"><img src="${asset("scene/still.webp")}" width="1440" height="900" alt="${esc(o.alt)}" fetchpriority="high"></picture>
 <canvas id="scene" aria-hidden="true"></canvas>
 <div class="over">
 <h1><img src="${asset("img/logo-large.webp")}" srcset="${asset("img/logo-medium.webp")} 760w, ${asset("img/logo-large.webp")} 1268w" sizes="(max-width: 760px) 96vw, 54vw" width="1268" height="352" alt="Dawnbringer" fetchpriority="high"></h1>

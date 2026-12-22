@@ -165,24 +165,28 @@ if (scrollY > 0) load(); else addEventListener("scroll", load, { once: true, pas
 const art = $("#scene");
 let opening = null, asked = false, openSeen = true;
 async function open() {
-  if (asked) return;
-  if (calm.matches || saving) return load();
+  await Promise.allSettled($$("#open img").map((im) => im.decode()));
+  if (asked || calm.matches || saving) return load();
   asked = true;
   try {
-    await Promise.allSettled($$("#open img").map((im) => im.decode()));
     const { scene } = await import(here("scene.js"));
     opening = await scene(art, { light: innerWidth <= 480 });
     if (opening) art.classList.add("on");
+    art.addEventListener("webglcontextlost", () => art.classList.remove("on")); // the still picture again
   } catch { /* the still picture stays */ }
   load();
   sync();
 }
+
+/** The buttons and links a person can see and reach inside `el`. */
+const inSight = (el) => $$("button, a[href]", el).filter((b) => b.getClientRects().length && getComputedStyle(b).visibility === "visible");
 
 // ---- The pause buttons, one in each scene, all of them for the whole page.
 const halts = $$(".halt");
 function sync() {
   opening?.go(!still() && openSeen);
   for (const b of halts) {
+    if (calm.matches && b === document.activeElement) inSight(b.parentElement).find((x) => x !== b)?.focus({ preventScroll: true });
     b.hidden = calm.matches;
     b.classList.toggle("is-paused", held);
     b.setAttribute("aria-label", held ? b.dataset.play : b.dataset.pause);
@@ -200,7 +204,7 @@ calm.addEventListener("change", () => { open(); if (calm.matches && name && !tol
 // With reduced motion or data saving a choice goes straight to the outcome's last picture.
 const fight = $("#fight"), film = $("#film"), end = $("#end"), round = $("#round"), status = $("#fight-status");
 const { max, scenes } = JSON.parse($("#fight-data").textContent);
-const stands = matchMedia("(max-width: 760px), (max-aspect-ratio: 1/1)");
+const stands = matchMedia("(max-width: 760px) and (min-height: 521px), (max-aspect-ratio: 1/1)");
 const src = (kind) => here(`fight/${name}${stands.matches ? "-tall" : ""}.${kind}`);
 let name = "", told = false, filmSeen = true;
 
@@ -217,7 +221,7 @@ function show(t) {
 function state(next) {
   const had = fight.contains(document.activeElement) && document.activeElement.closest("[data-on]");
   fight.dataset.state = next;
-  if (had && !had.matches(`[data-on~="${next}"]`)) $$(`[data-on~="${next}"] :is(button, a[href])`, fight).find((b) => b.getClientRects().length)?.focus({ preventScroll: true });
+  if (had && !had.matches(`[data-on~="${next}"]`)) $$(`[data-on~="${next}"]`, fight).flatMap(inSight)[0]?.focus({ preventScroll: true });
 }
 function tell() {
   told = true;

@@ -42,8 +42,8 @@ bun run typecheck
 
 ## Home page
 
-The opening is the game's title painting: a still picture first, the moving one over it once the page has
-loaded. Then the Landlord, whom the visitor pays or fights: "Fight" plays a recording that ends in defeat, and
+The opening is the game's title painting: a still picture first, the moving one over it once its
+layers have loaded. Then the Landlord, whom the visitor pays or fights: "Fight" plays a recording that ends in defeat, and
 one item swapped wins the same fight. Then the lands with who rules each one, the dead hunter that comes back,
 and the last call. The button that gets the game is the one for the visitor's system (a script in the head picks
 it before the first paint; without JavaScript every option shows).
