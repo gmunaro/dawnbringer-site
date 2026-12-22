@@ -1,6 +1,8 @@
 // What every page shares: the escaping and link helpers, <head>, the top bar, the footer, the page frame,
 // the QR button and the "get the game" buttons. Every text comes from a locale's JSON and goes through
 // esc(); every link starts with BASE so the site also works under a sub-path.
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { ANDROID_PLAY, BASE, BETA, CONTACT, LOCALES, SITE, SOCIALS, STUDIO, type Locale } from "./config.ts";
 import type en from "../src/locales/en.json";
 import { qrSvg, qrUrl } from "./qr.ts";
@@ -106,6 +108,10 @@ export function dateOf(loc: Locale, date: string): string {
  * from the start. Without it, or on a system it does not know, the page shows the links for all. */
 const DEVICE = `<script>(function(d,n){var u=n.userAgent,o=/Android/.test(u)?"droid":/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1?"ios":/CrOS/.test(u)?"":/Windows/.test(u)?"win":/Macintosh/.test(u)?"mac":/Linux/.test(u)?"linux":"";d.className="js"+(o?" known is-"+o+(/droid|ios/.test(o)?" is-phone":" is-pc"):"")})(document.documentElement,navigator)</script>`;
 
+/** The stylesheet inside the page, for the home pages: most visitors start there, and it saves the wait
+ * for a second file before the first paint. The other pages link the file, which the browser keeps. */
+const CSS_INLINE = `<style>${readFileSync(join(import.meta.dir, "../src/site.css"), "utf8").replace(/\r/g, "").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\n\s*/g, "\n").replace(/url\(fonts\//g, `url(${asset("fonts/")}`)}</style>`;
+
 /** <head> shared by every page. `alternates` lists the same page in every language (hreflang). */
 export function head(o: { loc: Locale; title: string; description: string; path: string; ogAlt?: string; alternates?: { loc: Locale; path: string }[]; noindex?: boolean }): string {
   const url = SITE + o.path;
@@ -136,7 +142,7 @@ ${o.ogAlt ? `<meta property="og:image:alt" content="${esc(o.ogAlt)}">\n` : ""}<m
 <link rel="apple-touch-icon" href="${asset("icons/apple-touch-icon.png")}">
 <link rel="manifest" href="${BASE}site.webmanifest">
 ${DEVICE}
-${fonts.map((f) => `<link rel="preload" href="${asset(`fonts/eb-garamond-${f}.woff2`)}" as="font" type="font/woff2" crossorigin>\n`).join("")}<link rel="stylesheet" href="${asset("site.css")}">
+${fonts.map((f) => `<link rel="preload" href="${asset(`fonts/eb-garamond-${f}.woff2`)}" as="font" type="font/woff2" crossorigin>\n`).join("")}${o.path === o.loc.dir ? CSS_INLINE : `<link rel="stylesheet" href="${asset("site.css")}">`}
 <script src="${asset("site.js")}" defer></script>
 </head>`;
 }

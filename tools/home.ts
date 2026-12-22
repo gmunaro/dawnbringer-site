@@ -21,7 +21,7 @@ function itemList(t: Strings, ids: string[], main: string, cls = ""): string {
 
 /** The recordings' numbers for src/site.js, which plays them and keeps the sheets in step. */
 const script = () => `<script type="application/json" id="fight-data">${JSON.stringify({
-  health: { loss: FIGHT.hunter.loss.health, win: FIGHT.hunter.win.health, landlord: FIGHT.landlord.health },
+  max: { loss: FIGHT.hunter.loss.max, win: FIGHT.hunter.win.max, landlord: FIGHT.landlord.max },
   attack: { loss: FIGHT.hunter.loss.attack, win: FIGHT.hunter.win.attack },
   scenes: Object.fromEntries((Object.keys(FIGHT.scenes) as SceneName[]).map((n) => [n, { ...FIGHT.scenes[n], src: asset(`fight/${n}.mp4`), still: asset(`fight/${n}.webp`) }])),
   standoff: asset("fight/standoff.mp4"),
@@ -41,7 +41,7 @@ function fightSection(c: Ctx): string {
     `<button type="button" class="${cls}" data-go="${go}"><b>${fill(name, values)}</b>${sub ? `<small>${fill(sub, values)}</small>` : ""}</button>`;
   const fork = (on: string, ...buttons: string[]) => `<div class="fork${buttons.length === 1 ? " solo" : ""}" data-on="${on}">${buttons.join("")}</div>`;
   const crop = (p: string, [x, y, w, h]: Focus) => `--${p}x:${x};--${p}y:${y};--${p}w:${w};--${p}h:${h}`;
-  const bar = (who: Fighter) => `<p class="hp"><i></i><i></i><span>${esc(f.health)} <b class="now">${who.health}</b><span class="atk-in">${esc(f.attack)} <b class="hits">${who.attack}</b></span></span></p>`;
+  const bar = (who: Fighter) => `<p class="hp" style="--v:${(who.health / who.max).toFixed(3)}"><i></i><i></i><span>${esc(f.health)} <span class="of"><b class="now">${who.health}</b>${who.health < who.max ? `/${who.max}` : ""}</span><span class="atk-in">${esc(f.attack)} <b class="hits">${who.attack}</b></span></span></p>`;
   const attack = (who: Fighter) => `<p class="atk">${esc(f.attack)} <b class="hits">${who.attack}</b></p>`;
   const gold = (amount: number, on: string) => `<span data-on="${on}">${fill(f.gold, { n: amount })}</span>`;
   return `<section class="decide" id="fight" data-state="ask" data-gear="loss">

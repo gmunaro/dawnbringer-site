@@ -23,7 +23,7 @@ bun run typecheck
 | `src/locales/<lang>.json` | All page text, one file per language (`en.json` is the reference). Game terms follow the game's catalogs (`game/i18n` in the game repo). |
 | `src/fight.json` | The fight on the home page: gold, gear, health and the timeline of each recording (see "Changing the fight"). |
 | `src/privacy.md` | Privacy policy (English, `---`, Portuguese), published as `privacy.html` (the Google Play listing links to it). |
-| `src/site.css`, `src/site.js` | Style, and the script: the fight, the origin of links (`?s=`, `?c=`), the language link, sharing the demo's address, duel codes, QR codes, the visit counter. |
+| `src/site.css`, `src/site.js` | Style (the home pages carry it inside the HTML, so they paint sooner), and the script: the fight, the origin of links (`?s=`, `?c=`), the language link, sharing the demo's address, duel codes, QR codes, the visit counter. |
 | `src/assets/fight/` | The fight's clips and stills. |
 | `src/assets/home/` | The home page's other pictures, 1280x720 captures of the game. |
 | `src/assets/` (the rest) | Gallery, press kit clip, news pictures, key art, logo and icons, copied as they are. |

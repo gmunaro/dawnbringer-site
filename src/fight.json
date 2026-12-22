@@ -3,10 +3,10 @@
   "gold": {"purse": 60, "tithe": 18, "bounty": 18},
   "focus": {"narrow": [340, 158, 730, 458], "wide": [0, 157, 1280, 480]},
   "hunter": {
-    "loss": {"health": 47, "attack": 6, "items": ["emberbrand", "cinder_lash", "ashen_warplate", "riveted_gauntlet"]},
-    "win": {"health": 47, "attack": 6, "items": ["emberbrand", "cinder_lash", "ashen_warplate", "bloodglass_ring"]}
+    "loss": {"health": 47, "max": 62, "attack": 6, "items": ["emberbrand", "cinder_lash", "ashen_warplate", "riveted_gauntlet"]},
+    "win": {"health": 47, "max": 62, "attack": 6, "items": ["emberbrand", "cinder_lash", "ashen_warplate", "bloodglass_ring"]}
   },
-  "landlord": {"health": 185, "attack": 9, "items": ["grave_iron_mace"]},
+  "landlord": {"health": 185, "max": 185, "attack": 9, "items": ["grave_iron_mace"]},
   "scenes": {
     "loss": {
       "from": 0,

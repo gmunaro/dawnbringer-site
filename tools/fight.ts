@@ -3,8 +3,8 @@
 // the files in src/assets/fight, never the templates, the script or the 14 locales.
 import data from "../src/fight.json";
 
-/** One side of the fight as its sheet shows it; `items` are the game's item ids, named in the locales (fight.items). */
-export interface Fighter { health: number; attack: number; items: string[] }
+/** One side of the fight as its sheet shows it: `health` is what it brings to the fight, `max` its full bar; `items` are the game's item ids, named in the locales (fight.items). */
+export interface Fighter { health: number; max: number; attack: number; items: string[] }
 
 /** What a recording shows from `second` on: the round, each side's health and, once an item changes it, the hunter's attack. */
 export type Beat = [second: number, round: number, hunter: number, landlord: number, attack?: number];
@@ -36,6 +36,7 @@ export function facts(f: Fight) {
   const last = f.scenes.loss.beats.at(-1), won = f.scenes.win.beats.at(-1);
   if (!last || last[2] !== 0) throw new Error("fight.json: the last beat of scenes.loss must leave the hunter at 0 health");
   if (!won || won[3] !== 0 || won[2] <= 0) throw new Error("fight.json: the last beat of scenes.win must leave the Landlord at 0 health and the hunter alive");
+  for (const w of [f.hunter.loss, f.hunter.win, f.landlord]) if (!(w.max >= w.health)) throw new Error("fight.json: every fighter needs `max`, the full health bar, at or above `health`");
   const [out, ...moreOut] = f.hunter.loss.items.filter((i) => !f.hunter.win.items.includes(i));
   const [into, ...moreIn] = f.hunter.win.items.filter((i) => !f.hunter.loss.items.includes(i));
   if (!out || !into || moreOut.length || moreIn.length) throw new Error("fight.json: hunter.loss and hunter.win must differ by exactly one item");

@@ -137,13 +137,14 @@ h1, h2, h3, .big { font-family: var(--title); font-weight: 600; color: var(--bon
 .sheet + .sheet { box-shadow: -1px 0 var(--stone); }
 .sheet h2 { font-size: 18px; line-height: 1.15; }
 .who { font-size: 13px; line-height: 1.3; color: var(--muted); }
-.hp { position: relative; height: 21px; margin: 5px 0 6px; background: var(--ink); overflow: hidden; }
+.hp { position: relative; height: 21px; margin: 5px 0 6px; background: var(--stone); overflow: hidden; }
 .hp i { position: absolute; inset: 0; background: var(--blood); transform: scaleX(var(--v, 1)); transform-origin: 0 0; }
 .hp i:first-child { background: var(--glow); transition: transform 0.7s 0.25s ease-out; }
 .hp span { position: relative; display: block; padding: 0 8px; font-size: 13px; line-height: 21px; color: var(--bone); white-space: nowrap; }
 .hp span:has(.now) { display: flex; gap: 0.35em; }
 .hp .atk-in { margin-left: auto; padding: 0; }
-@media (max-width: 359px) { .hp span { padding: 0 5px; font-size: 12px; } }
+.hp span.of { display: block; padding: 0; }
+@media (max-width: 359px) { .hp span { font-size: 12px; } .hp > span { padding: 0 5px; } }
 .atk { display: none; }
 .gear li { font-size: 14px; line-height: 1.3; }
 .gear b, .gear span { display: block; text-wrap: balance; }
@@ -306,6 +307,7 @@ h1 { font-size: 34px; }
 /* Press kit. */
 .facts { width: 100%; border-collapse: collapse; margin-top: 14px; }
 .facts th, .facts td { text-align: left; vertical-align: top; padding: 10px 0; border-bottom: 1px solid var(--stone); }
+.facts th, .facts td { overflow-wrap: anywhere; }
 .facts th { color: var(--muted); font-weight: normal; width: 8.5em; padding-right: 16px; }
 .downloads { display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 14px 0; }
 .downloads a { display: block; padding: 8px 0; }

@@ -83,7 +83,7 @@
   // by itself: a choice shows the outcome and its last picture, and the play button still runs the clip.
   const fight = document.getElementById("fight");
   if (fight) {
-    const { health, attack, scenes, standoff } = JSON.parse(document.getElementById("fight-data").textContent);
+    const { max, attack, scenes, standoff } = JSON.parse(document.getElementById("fight-data").textContent);
     const $ = (s) => fight.querySelector(s);
     const idle = $("#idle"), act = $("#act"), pause = $("#pause"), round = $("#round"), forks = $(".forks");
     const saving = navigator.connection?.saveData === true;
@@ -99,10 +99,10 @@
       pause.classList.toggle("is-paused", stopped);
       pause.setAttribute("aria-label", stopped ? pause.dataset.play : pause.dataset.pause);
     };
-    const setHealth = (id, now, max) => {
+    const setHealth = (id, now, full) => {
       const side = $(id);
       side.querySelector(".hp .now").textContent = now;
-      for (const i of side.querySelectorAll(".hp i")) i.style.setProperty("--v", now / max);
+      side.querySelector(".hp").style.setProperty("--v", now / full);
       side.classList.toggle("fell", now === 0);
     };
     const sync = (t) => {
@@ -110,8 +110,8 @@
       const [, n, hunter, landlord, hits] = beats.findLast((b) => b[0] <= t + 0.02) || beats[0];
       round.hidden = !n;
       round.textContent = round.dataset.text.replace("{n}", n);
-      setHealth("#hunter", hunter, health[fight.dataset.gear]);
-      setHealth("#landlord", landlord, health.landlord);
+      setHealth("#hunter", hunter, max[fight.dataset.gear]);
+      setHealth("#landlord", landlord, max.landlord);
       for (const b of fight.querySelectorAll("#hunter .hits")) b.textContent = hits ?? attack[fight.dataset.gear];
     };
     // The buttons of the old state go away: keyboard focus moves to the new state's last one.
@@ -150,6 +150,7 @@
     const choose = (next) => {
       name = next;
       told = held = false;
+      $("#fight-status").textContent = "";
       const mine = ++turn;
       fight.dataset.gear = next === "win" ? "win" : "loss";
       idle.pause();
@@ -168,6 +169,7 @@
       if (go !== "skip") return choose(go);
       if (act.readyState < 2) { turn++; act.pause(); return showEnd(); }
       act.currentTime = scenes[name].verdict + 0.6;
+      sync(scenes[name].verdict + 0.6); // a paused clip has no frame loop to do it
       if (!told) finish();
     });
 
