@@ -116,6 +116,7 @@ ${halt(t)}
 <section class="act" id="last" data-weather="motes">
 <div class="set">${land("gate-dawn")}<canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
 <div class="say low"><h2>${esc(t.last.title)}</h2>
+<p class="note">${esc(t.last.text)}</p>
 ${getBlock(c)}
 ${discord ? `<p class="more"><a href="${discord.url}" rel="me noopener">${esc(t.last.discord)}</a></p>` : ""}
 ${version}</div>

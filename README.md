@@ -127,3 +127,5 @@ Only needed when the game's look changes. The pictures come from the game repo:
 2. Key art: `$G --path game res://tools/capture/promo05/site_key_art.tscn -- --out=<art dir>` draws it
    with the game's SVG characters (needs a window), then here `tools/media.sh <art dir> <game repo>`
    writes `src/assets/img`, the icons and the press kit's key art (needs ffmpeg).
+
+`logo-medium.webp` is `logo-large.webp` at 760 px wide, for phones; make it again when the logo changes.

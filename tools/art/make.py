@@ -72,6 +72,9 @@ def lands() -> None:
         im.save(OUT / f"lands/{name}.webp", quality=84, method=6)
 
 
+DAY_SUN = 582, 186, 53  # where the gate's day backdrop has its sun: x, y, radius
+
+
 def dawn(day: Image.Image) -> Image.Image:
     """The gate by day under the sky of the rest of the page: violet above, embers at the horizon."""
     a = np.asarray(day).astype(np.float32) / 255
@@ -81,8 +84,13 @@ def dawn(day: Image.Image) -> Image.Image:
     sky = (sky * (1 - np.clip((a[..., 0] - a[..., 2] - .30) / .12, 0, 1)))[..., None]  # the lit windows stay
     stops = [(0, (.10, .05, .16)), (.18, (.24, .11, .31)), (.33, (.50, .21, .36)), (.45, (.86, .45, .27)), (.55, (1., .68, .36))]
     hue = np.stack([np.interp(y[:, 0], [s[0] for s in stops], [s[1][c] for s in stops]) for c in range(3)], -1)[:, None, :]
-    a = a * (1 - sky) + hue * (.55 + .55 * lum[..., None]) * sky
-    a *= (1 - .12 * (1 - y))[..., None]
+    lit = np.clip((a[..., 0] - a[..., 2] - .22) / .14, 0, 1)  # windows and coins keep their light, the stone is against it
+    stone = 1 - (1 - lit) * np.interp(y, [0, .3, .5, 1], [.62, .5, .3, .2])
+    a = a * stone[..., None] * (1 - sky) + hue * (.78 + .5 * lum[..., None]) * sky
+    # The eclipse of the other lands over the day's sun.
+    X, Y = np.meshgrid(np.arange(a.shape[1]), np.arange(a.shape[0])); r = np.hypot(X - DAY_SUN[0], Y - DAY_SUN[1]) / DAY_SUN[2]
+    a += (np.exp(-np.clip(r - 1, 0, None) * 2.6) * (r > 1) * .55)[..., None] * np.array([1, .62, .28]) * sky
+    a = np.where((r <= 1.04)[..., None], np.array([.045, .025, .065]) + np.exp(-((r - 1) / .035) ** 2)[..., None] * np.array([1, .72, .36]), a)
     return Image.fromarray((np.clip(a, 0, 1) * 255).astype(np.uint8))
 
 
