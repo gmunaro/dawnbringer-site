@@ -1,0 +1,67 @@
+@font-face{font-family:T;src:url(img/eb-garamond-latin.woff2);font-weight:600}
+*{box-sizing:border-box;margin:0}
+html,body{background:#08040B;color:#F7EAD0;font:18px/1.45 "Segoe UI",Roboto,sans-serif}
+body{overflow-x:hidden}
+.abre{height:100vh;background:url(img/a_pc.png) center/cover}
+.cena{--m:clamp(40px,5vw,110px);position:relative;height:100vh;min-height:620px;overflow:hidden;isolation:isolate}
+.palco,.palco>*{position:absolute}
+.palco,.fundo,.clima,.filme,.veu{inset:0}
+.fundo{width:100%;height:100%;object-fit:cover;object-position:var(--fx,50%) 60%}
+/* o canvas vale 760 unidades do boneco; o corpo do chefe ocupa cerca de 80% disso */
+.boneco{--t:min(112vh,74vw);width:var(--t);height:var(--t);right:calc(var(--t)*-.05);bottom:calc(var(--t)*-.045)}
+.boneco.grande{--t:min(116vh,78vw);right:calc(var(--t)*-.09)}
+.clima{width:100%;height:100%;pointer-events:none}
+.veu{background:linear-gradient(#08040B,rgba(8,4,11,0) 17%),linear-gradient(rgba(8,4,11,0) 66%,rgba(8,4,11,.72) 88%,#08040B),linear-gradient(90deg,rgba(8,4,11,.62),rgba(8,4,11,0) 52%)}
+.txt{position:absolute;z-index:3;left:var(--m);top:50%;transform:translateY(-54%);width:min(44vw,760px)}
+h2,.fala{font:600 clamp(40px,4.3vw,82px)/1.06 T,Georgia,serif;text-shadow:0 2px 20px rgba(8,4,11,.9),0 0 3px rgba(8,4,11,.8);text-wrap:balance}
+.quem{font:600 clamp(23px,1.9vw,34px)/1.3 T,Georgia,serif;color:#F0D8A6;text-shadow:0 1px 10px #08040B;margin-top:.7em}
+.linha{font-size:clamp(17px,1.35vw,22px);color:#EBDDC0;text-shadow:0 1px 10px #08040B,0 0 2px #08040B;margin-top:1.1em;text-wrap:balance}
+.acao{display:flex;flex-wrap:wrap;gap:18px;margin-top:clamp(22px,3.4vh,38px);align-items:center}
+.b{font:600 clamp(23px,1.8vw,30px)/1.15 T,Georgia,serif;padding:14px 38px 17px;border:0;border-radius:3px;color:#1A0E08;white-space:nowrap;cursor:pointer;text-decoration:none;background:linear-gradient(#FFE09A,#F5BE58 46%,#DE9434);box-shadow:inset 0 1px 0 #FFF3CF,inset 0 -2px 0 #A9601F,0 0 0 1px #3A1C10,0 10px 34px rgba(8,4,11,.6)}
+.b.v{color:#F7EAD0;background:rgba(14,8,18,.66);box-shadow:inset 0 0 0 1.5px #D9B778,0 10px 34px rgba(8,4,11,.5)}
+
+/* a luta: um palco, quatro estados */
+[data-estado=luta] .boneco,[data-estado=perdeu] .boneco,[data-estado=ganhou] .boneco,[data-estado=luta] .clima{visibility:hidden}
+.barras i{transition:background .2s}
+[data-em]{visibility:hidden;opacity:0}
+[data-estado=pede] [data-em~=pede],[data-estado=luta] [data-em~=luta],[data-estado=perdeu] [data-em~=perdeu],[data-estado=ganhou] [data-em~=ganhou]{visibility:visible;opacity:1}
+.filme{width:100%;height:100%;object-fit:cover;object-position:50% 55%;opacity:0;transform:scale(1.22);transform-origin:50% 66%}
+[data-estado=luta] .filme,[data-estado=perdeu] .filme,[data-estado=ganhou] .filme{opacity:1}
+[data-estado=perdeu] .veu,[data-estado=ganhou] .veu{background:linear-gradient(#08040B,rgba(8,4,11,.25) 17%),linear-gradient(rgba(8,4,11,.2) 30%,rgba(8,4,11,.86) 78%,#08040B)}
+[data-estado=luta] .veu{background:linear-gradient(#08040B,rgba(8,4,11,0) 20%),linear-gradient(rgba(8,4,11,0) 74%,#08040B)}
+.txt.meio{left:50%;top:auto;bottom:9vh;transform:translateX(-50%);width:min(92vw,1000px);text-align:center}.meio .acao{justify-content:center}
+.barras{position:absolute;z-index:3;top:8.5vh;left:var(--m);right:var(--m);display:flex;justify-content:space-between;font:600 clamp(21px,1.6vw,27px)/1.2 T,Georgia,serif;text-shadow:0 1px 10px #08040B}
+.barras p{width:min(34%,470px)}.barras p+p{text-align:right}
+.barras i{display:block;height:7px;margin-top:9px;border-radius:4px;background:linear-gradient(90deg,#E2503E calc(var(--v)*100%),rgba(247,234,208,.2) 0)}.barras p+p i{background:linear-gradient(270deg,#E2503E calc(var(--v)*100%),rgba(247,234,208,.2) 0)}
+
+/* as terras: rolagem nativa de lado, uma cena por tela */
+.terras{position:relative}
+.trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.trilho>.cena{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always}
+.lugares{position:absolute;z-index:4;left:0;right:0;bottom:clamp(22px,4vh,44px);display:flex;justify-content:center;gap:clamp(14px,2.6vw,46px)}
+.lugares button{background:none;border:0;border-bottom:2px solid transparent;padding:8px 2px 9px;font:600 clamp(18px,1.45vw,24px)/1 T,Georgia,serif;color:#CDBB98;text-shadow:0 1px 8px #08040B,0 0 2px #08040B;cursor:pointer}
+.lugares button[aria-current]{color:#FFE09A;border-color:#F5BE58}
+
+.morto{right:11vw;bottom:5vh;height:80vh;width:auto}
+#fim .txt{left:50%;top:auto;bottom:8vh;transform:translateX(-50%);width:92vw;text-align:center}#fim .acao{justify-content:center}
+#fim .veu{background:linear-gradient(#08040B,rgba(8,4,11,0) 13%),linear-gradient(rgba(8,4,11,0) 46%,rgba(8,4,11,.82) 76%,#08040B)}
+#fim .fundo{object-position:50% 20%}
+
+@media (max-width:760px),(max-aspect-ratio:1/1){
+ .filme{height:66%;top:14%;transform:none;object-position:52% 50%;-webkit-mask:linear-gradient(transparent,#000 16%,#000 84%,transparent);mask:linear-gradient(transparent,#000 16%,#000 84%,transparent)}
+ [data-estado=luta] .fundo,[data-estado=perdeu] .fundo,[data-estado=ganhou] .fundo{opacity:.35}
+ .abre{background-image:url(img/a_cel.png)}
+ .cena{--m:20px}
+ .txt,#volta .txt{left:20px;right:20px;width:auto;top:clamp(46px,8vh,90px);transform:none;text-align:center}
+ h2,.fala{font-size:clamp(32px,8.7vw,64px)}.quem{font-size:max(20px,3vw);margin-top:.5em}.linha{font-size:max(16px,2.2vw);margin-top:.8em}
+ .acao{justify-content:center;gap:12px;margin-top:18px}.b{font-size:max(22px,2.8vw);padding:12px 26px 15px}
+ .boneco{--t:min(136vw,82vh);right:calc(50% - var(--t)*.5);bottom:calc(var(--t)*-.03)}
+ .boneco.grande{--t:min(150vw,84vh);right:calc(50% - var(--t)*.54)}
+ .trilho .boneco{bottom:calc(var(--t)*.02)}
+ .veu{background:linear-gradient(#08040B,rgba(8,4,11,.5) 22%,rgba(8,4,11,0) 46%),linear-gradient(rgba(8,4,11,0) 74%,#08040B)}
+ .txt.meio{top:auto;bottom:5vh;left:16px;right:16px;transform:none;width:auto}.meio .b{width:100%;max-width:440px}
+ .barras{top:7vh}.barras p{width:46%}
+ .lugares{gap:4px;bottom:16px}.lugares button{font-size:0;width:34px;height:34px;padding:0;border:0;display:grid;place-items:center}.lugares button::after{content:"";width:9px;height:9px;border-radius:9px;background:#9b8a72}.lugares button[aria-current]::after{width:26px;background:#F5BE58}
+ .morto{right:auto;left:50%;transform:translateX(-50%);height:62vh;bottom:3vh}
+ #fim .txt{left:20px;right:20px;top:auto;bottom:5vh;width:auto;transform:none}#fim .b{width:100%;max-width:440px;text-align:center}#fim .fundo{object-position:50% 0}
+}
