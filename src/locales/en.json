@@ -1,58 +1,236 @@
 {
   "meta": {
     "title": "Dawnbringer · Dark-fantasy roguelike auto-battler",
-    "description": "A dark-fantasy roguelike auto-battler with no dice. Build a hunter for a three-week run, inspect every enemy's real gear, pay or fight the weekly boss, then bank your purse or risk it deeper.",
     "pressTitle": "Dawnbringer press kit",
     "pressDescription": "Fact sheet, game overview, feature list, logos, key art, and screenshots for Dawnbringer, a roguelike auto-battler by PraiseTC and gmunaro.",
     "notFoundTitle": "Page not found",
     "ogAlt": "The gold Dawnbringer logo above an armored hunter holding a lantern on a rock over flooded ruins, facing a massive stone creature under a shattered solar eclipse.",
-    "betaTitle": "Android closed test · Dawnbringer",
-    "betaDescription": "Join the free Dawnbringer closed test on Google Play in four steps with screenshots, covering the full game and a separate free demo.",
     "downloadTitle": "Free desktop demo · Dawnbringer",
     "downloadDescription": "Download the free Dawnbringer demo for Windows, macOS, and Linux. Play a full three-week run with no time limit.",
     "duelTitle": "Duel code · Dawnbringer",
-    "duelDescription": "Copy the duel code a friend sent you and paste it into Dawnbringer to fight their hunter offline."
+    "duelDescription": "Copy the duel code a friend sent you and paste it into Dawnbringer to fight their hunter offline.",
+    "description": "A dark fantasy roguelike. See what every enemy carries, then fight, pay or run. Fights play out on their own, with no luck. Free demo for Windows, macOS, Linux and Android.",
+    "betaTitle": "Play free on Android · Dawnbringer",
+    "betaDescription": "Install the free Dawnbringer Demo from Google Play in three steps, or get the full game free as a tester."
   },
   "nav": {
     "skip": "Skip to content",
-    "home": "Home",
     "demo": "Desktop demo",
-    "beta": "Android test",
     "press": "Press kit",
     "language": "Language"
   },
-  "hero": {
-    "pitch": "A dark-fantasy roguelike auto-battler with no dice. Each run lasts three weeks. Inspect every enemy's real gear before automatic fights, pay or fight the weekly boss, then walk home to bank your purse or risk it in a harder week. Death takes everything you carry.",
-    "artAlt": "An armored hunter with a red cloak holds a lantern on a rock above flooded gothic ruins, facing a giant stone creature under a shattered solar eclipse.",
+  "play": {
+    "demo": "Download the free demo",
+    "systems": "Windows, macOS, Linux",
+    "android": "Play free on Android",
+    "androidSub": "Google Play test, 3 steps",
+    "androidSteps": "1 Join the group · 2 Become a tester · 3 Install",
+    "send": "Send the PC demo to yourself",
+    "copied": "Link copied",
+    "note": "The free demo is a whole run, start to finish, with no time limit.",
+    "sendSub": "share or copy the link"
+  },
+  "fight": {
+    "genre": "A dark fantasy roguelike game",
+    "title": "The Landlord wants {tithe} of your {purse} gold. Pay, or fight?",
+    "text": "See what every enemy carries, then decide. The fight plays out on its own, and luck plays no part.",
+    "runTitle": "The fight plays out on its own.",
+    "runText": "What each side carries decides it.",
+    "lossTitle": "You lost. The Landlord had {foeLeft} health left.",
+    "lossText": "Your gear lost this before the first blow. Change one item, and the ending changes.",
+    "winTitle": "You won with {winLeft} health left.",
+    "winText": "One change: {in} for {out}. Your {purse} gold is now {total}.",
+    "paidTitle": "You paid. You walk on with {rest} gold.",
+    "paidText": "You can pay in the first two weeks. In the third, you can only fight.",
+    "you": "Your hunter",
+    "landlordIs": "Landlord, the region's boss",
+    "gold": "{n} gold",
+    "pay": "Pay {tithe} gold",
+    "paySub": "walk on with {rest}",
+    "fightSub": "win {bounty} more, or die broke",
+    "payInstead": "Pay instead",
+    "change": "Change gear",
+    "changeSub": "{in} for {out}",
+    "again": "Old gear again",
+    "fightInstead": "Fight instead",
+    "skip": "Skip to the end",
+    "round": "Round {n}",
+    "noJs": "Fight as you are, and you lose in round {round}. Swap {out} for {in}, and you win. Pay, and you walk on with {rest} gold.",
+    "alt": "Your hunter, sword in hand, faces the Landlord: a giant of snow-covered wood with embers glowing in its chest.",
+    "clip": "The fight, recorded in the game",
+    "playVideo": "Play video",
+    "pauseVideo": "Pause video",
+    "items": {
+      "emberbrand": {
+        "name": "Black Sword"
+      },
+      "cinder_lash": {
+        "name": "Smoking Whip"
+      },
+      "ashen_warplate": {
+        "name": "Coffin Lid"
+      },
+      "riveted_gauntlet": {
+        "name": "Rusty Gauntlet",
+        "does": "every third strike adds a little shield"
+      },
+      "bloodglass_ring": {
+        "name": "Red Ring",
+        "does": "+2 attack once your health drops below half"
+      },
+      "grave_iron_mace": {
+        "name": "Iron Club",
+        "does": "every third strike hits harder"
+      }
+    },
+    "landlord": "The Orchard Eater",
+    "health": "Health",
+    "attack": "Attack",
+    "fight": "Fight"
+  },
+  "warn": {
+    "title": "This fight would kill you. Still going in?",
+    "text": "The Stone of Despair darkens before a fight you would lose. It stays quiet about Landlords.",
+    "alt": "An enemy's sheet in the game. Callused Pruner: 31 health, 4 attack, carries Bent Nail and one more item. A red skull says: this fight would kill you. It would deal 59 damage to your 58 health."
+  },
+  "road": {
+    "title": "You beat the Landlord. Home, or onward?",
+    "home": "Go home",
+    "homeText": "Bank your gold. Death can't touch it there.",
+    "homeAlt": "At the House: you carry 30 gold, 30 at risk and 110 safe.",
+    "on": "Go on",
+    "onText": "Another week, with everything you carry at stake.",
+    "onAlt": "A hunter alone on the map at night, beside a chest, with fog all around."
+  },
+  "risen": {
+    "title": "Your dead hunter is back. Take the gold?",
+    "titleLost": "The hunter you just lost is back. Take the gold?",
+    "text": "Hunters you lose return in later runs, wearing what they died in. Beat one to recover part of the gold.",
+    "alt": "A dead hunter standing on the map. Its sheet reads: Gallows Marksman, risen from an earlier run. It carries 24 gold of the purse it lost, Old Crossbow, Dark Hood and Burnt Coat."
+  },
+  "last": {
+    "title": "Your turn.",
+    "notToday": "Not today?",
+    "discord": "Join the Discord"
+  },
+  "demo": {
+    "title": "Download the free desktop demo",
+    "intro": "Try Dawnbringer free on Windows, macOS, or Linux, with no time limit. You play the full three-week run with a starter selection of hunter options, while the 22 permanent upgrade rooms of your House stay closed.",
+    "version": "Version {version}.",
+    "includesTitle": "What is included in the demo",
+    "includes": [
+      "2 starting bonuses, Riposte and First Blood, and 2 starting weapons, Iron Club and Old Crossbow.",
+      "2 first classes, Swordsman and Archer, and their 4 second classes: Crusader, Knight, Hunter, and Bard.",
+      "The complete three-week run across all regions, with road events, slot-specific shops, optional Vows that trade harder rules for extra gold, and weekly Landlord bosses.",
+      "A separate save file from the full game. The 22 permanent rooms of the House, which unlock 4 more bonuses, 4 weapons, 4 first classes, 6 item families, and larger starting gold purses, are in the full game."
+    ],
+    "windowsNote": "Windows 10 or 11, 64-bit. Download the .zip archive, extract it, and run DawnbringerDemo.exe with no installer. Because the file is not code-signed yet, Windows SmartScreen may warn you once. Click More info, then Run anyway.",
+    "macosNote": "Universal app for Apple silicon and Intel Macs. Unzip the file and drag Dawnbringer into Applications.",
+    "macosOpen": "Apple has not notarized the app yet, so macOS blocks the first launch. Right-click or Control-click the app and choose Open. If Open does not appear, go to System Settings > Privacy & Security and click Open Anyway.",
+    "linuxNote": "x86_64 archive. Extract it and run DawnbringerDemo.x86_64. Requires graphics drivers supporting OpenGL 3.3.",
+    "checksums": "Verify downloads with SHA-256 checksums",
+    "android": "Want to play on Android? Both the full game, free for testers, and a separate free demo app are open in our Google Play closed test.",
+    "androidLink": "Open the Android guide",
+    "ios": "iPhone and iPad are planned and not available yet.",
+    "openOn": "Open it on {os}",
+    "phonesTitle": "On a phone or tablet"
+  },
+  "beta": {
+    "testCardCaption": "Annotated Google Play test payment screen. The red X crosses out the simulated price. Green boxes highlight \"Test card, always approves\" and Google's confirmation that you will not be charged.",
+    "paymentNoticeTitle": "Zero cost for testers. Confirm that the payment method says \"Test card, always approves\".",
+    "paymentNoticeText": "Google Play simulates a purchase for paid apps in closed testing, so a placeholder price, like R$9.99 in the screenshot below, still appears on screen even though nothing is charged. If you see your real card or another real payment method instead, stop and do NOT confirm. Email us and we will enable your tester account:",
+    "step1Link": "Open testers group",
+    "step2": "Using the same Google account, open the Google Play testing page and click \"Become a tester\". Wait until the page displays \"You are a tester.\"",
+    "step2Link": "Open testing page",
+    "step3": "Open the game on your Android phone or tablet in Google Play, listed as \"Dawnbringer (Early Access)\", and tap the blue price button. If Google Play says the page is not found, check that you finished step 2 with the same Google account and wait a few minutes.",
+    "step3Link": "Open in Google Play",
+    "note": "Free tester access ends when the game launches publicly. Joining the closed test does not grant a paid copy of the final release.",
+    "helpTitle": "Troubleshooting",
+    "accountHelp": "Use one Google account in every step, across the Google Group, the testing page, and the Google Play Store app on your phone. Check the profile icon on each screen if you use multiple accounts.",
+    "paymentTitle": "Why does Google Play show a price if testing is free?",
+    "paymentHelp": "Paid apps in Google Play closed testing still go through store checkout using \"Test card, always approves\". When that test card is selected, the purchase is simulated and no money is taken. If you see a real payment method, cancel and verify you used the same account in every step, or email us for help:",
+    "unavailableTitle": "Google Play says the app is unavailable or not found",
+    "unavailableHelp": "Verify that you joined the Google Group and clicked \"Become a tester\" with your Play Store account, wait a few minutes, and reload the testing page. If access still fails, email a screenshot of the error, without payment details, to",
+    "buttonsNote": "Use the same Google account signed in to your Android Play Store in every step. Screenshots show Google's English interface, and each button outlined in green sits in the same position in every language.",
+    "step1Title": "Join the testers group",
+    "shotGroup": "Google Group page. Click \"Join group\", outlined in green.",
+    "shotJoin": "Confirmation window. Click \"Join group\" at the bottom and leave the display name as is.",
+    "step2Title": "Opt in as a tester",
+    "shotOptin": "Testing opt-in page. Click \"Become a tester\".",
+    "shotTester": "Confirmed. The page now says \"You are a tester.\"",
+    "step3Title": "Open the store page on Android",
+    "shotStore": "Google Play on Android. Tap the blue price button to open the test checkout.",
+    "step4Title": "Install free with the test card",
+    "step4": "On Google Play's checkout sheet, verify that the payment method says \"Test card, always approves\" and that Google marks it as a test order. Tap \"1-tap buy\" to install the game with no charge.",
+    "demoTestLink": "Open demo testing page",
+    "demoInstallLink": "Install Android demo",
+    "intro": "You will install Dawnbringer Demo, a free Google Play app with no payment screen. It is in a closed test, so there are three steps.",
+    "sameAccount": "Use the same Google account in all three steps.",
+    "do1": "Tap \"Join group\", then confirm in the pop-up. Opening the page is not enough.",
+    "do2": "Tap \"Become a tester\" on the demo's page.",
+    "do3Title": "Install Dawnbringer Demo",
+    "do3": "If Google Play says it was not found, wait a few minutes and try again.",
+    "newTab": "Each button opens in a new tab, so this guide stays here.",
+    "screensTitle": "What Google shows you",
+    "fullTitle": "Get the full game free as a tester",
+    "fullText": "The full Android game has its own closed test, with the same testers group. If you already joined the group, start at step 2."
+  },
+  "duel": {
+    "title": "Duel code",
+    "lead": "A friend challenged you to an offline duel in Dawnbringer. Copy the code below and paste it inside the game.",
+    "copy": "Copy code",
+    "copied": "Code copied.",
+    "copyFailed": "Automatic copy failed. The code is selected so you can copy it manually.",
+    "steps": "Open Dawnbringer, choose Duel, and paste the code to fight their hunter.",
+    "noGame": "Do not have Dawnbringer yet?",
+    "noCodeTitle": "No duel code found in this link",
+    "noCode": "This link does not contain a valid duel code. Part of the address may have been cut off when it was copied or sent.",
+    "howTo": "Ask your friend to open Dawnbringer, select Duel, tap Share, and send you a fresh link.",
+    "needsJs": "Turn on JavaScript in your browser to view and copy the duel code."
+  },
+  "press": {
+    "title": "Press kit",
+    "intro": "Fact sheet, logos, key art, and 1920x1080 screenshots cleared for articles, streams, and videos.",
+    "factsTitle": "Fact sheet",
+    "developer": "Developer",
+    "developerValue": "PraiseTC, made by gmunaro in Brazil",
+    "release": "Release date",
+    "releaseValue": "To be announced",
+    "platforms": "Platforms",
+    "platformsValue": "Free desktop demo available now on Windows, macOS, and Linux. Full game and separate free demo in Google Play closed testing on Android. Steam Early Access on Windows and Apple App Store are planned. If an update breaks saves, the patch notes will say so before it ships.",
+    "price": "Price",
+    "priceValue": "Free demo on PC and in Android closed testing. Android closed test of the full game is free for testers. Planned Steam Early Access price: US$ 8.99.",
+    "languages": "Languages",
+    "languagesValue": "14 UI and subtitle languages: English, Portuguese (Brazil), Spanish, French, German, Italian, Russian, Ukrainian, Polish, Turkish, Japanese, Korean, Simplified Chinese, Traditional Chinese. Synthetic voice audio in English and Portuguese (Brazil).",
+    "engine": "Engine",
+    "website": "Website",
+    "contact": "Contact",
+    "social": "Social media",
+    "descriptionTitle": "About Dawnbringer",
+    "mediaTitle": "Logo, key art, and screenshots",
+    "zip": "Download full press kit (.zip, {size})",
+    "logo": "Logo (PNG, transparent)",
+    "icon": "Icon (PNG, 512x512)",
+    "keyart": "Key art with logo (PNG, 1920x1080)",
+    "keyartNoLogo": "Key art without logo (PNG, 1920x1080)",
+    "screensNote": "All screenshots are 1920x1080 PNG captures from version 0.8.3.",
+    "creditsTitle": "Credits",
+    "credits": [
+      "Design, code, and direction: gmunaro, PraiseTC",
+      "Art: vector characters, gear, hair, outfits, effects, and four UI pieces drawn as SVG code with Anthropic Claude under gmunaro's direction; playable hunter base bodies traced from Google Gemini 3 Pro Image; 18 battle backdrops, 16 Oddity icons, and 17 map markers made with OpenAI GPT Image and reduced to the game palette; map tiles and remaining pixel art generated by scripts written with AI coding assistants.",
+      "Music: Juhani Junkala (CC0); Landlord night score and NPC themes composed as code with Anthropic Claude, rendered from VSCO 2 Community Edition samples (CC0).",
+      "Sound effects: Kenney, StarNinjas, Oiboo (CC0), and original synthesized sounds.",
+      "Ambient and creature audio: field recordings from freesound.org (CC0).",
+      "Voices: synthetic speech from ElevenLabs Eleven v4 and Google Gemini 3.8 Flash TTS. No human voice was recorded or cloned.",
+      "Fonts: Kenney Pixel and Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans, and Noto Sans CJK (SIL Open Font License 1.1).",
+      "Text and translations: English text drafted with AI language models and edited by gmunaro; 13 translations produced with AI language models, checked by automated tests, and not yet reviewed by native speakers."
+    ],
+    "contactTitle": "Contact",
+    "contactText": "For press inquiries, review access, or creator keys, email",
     "clipTitle": "Gameplay",
     "clipAlt": "Gameplay clip showing a geared hunter fighting a group of monsters automatically.",
     "clipFallback": "Your browser cannot play this video.",
-    "stateNote": "Key art shows the planned v0.9 visual style. Version 0.8.3 uses vector characters, gear, and mounts, layered battle backdrops with weather, basalt UI panels, and pixel-art map tiles, with partial controller support.",
-    "play": "Join Android test",
-    "playSub": "Google Play, free for testers",
-    "demo": "Download free demo",
-    "demoSub": "Windows, macOS, Linux"
-  },
-  "loop": {
-    "title": "How a run works",
-    "steps": [
-      {
-        "title": "1. Stake gold from your bank",
-        "text": "The sun broke, its glowing shards became money, and your House is your permanent base between runs. Before leaving, create a hunter, pick a starting bonus and weapon, and move gold from your safe bank into your purse, up to your purse limit. Purse gold buys gear, consumables, forge upgrades, and shrine blessings on the road, so carrying more makes you stronger early and raises what you lose on death. Death takes your purse, never your bank."
-      },
-      {
-        "title": "2. Explore three weeks and read every fight",
-        "text": "Walk a fogged tile map through days and dangerous nights. Every enemy carries visible gear and stats. Fights play out automatically with zero dice, so you inspect each foe and compare its build against yours before committing."
-      },
-      {
-        "title": "3. Pay the Landlord or fight, then cash out",
-        "text": "At the end of each week, the region's boss, called a Landlord, comes to collect taxes. In weeks 1 and 2 you can fight for the bounty or pay the tithe, which is 30% of your purse or a weekly minimum, whichever is higher. Week 3 has no tithe. After surviving a Landlord, walk home to bank your purse or carry everything into the next week."
-      },
-      {
-        "title": "4. Grow your hunter and unlock the House",
-        "text": "Learn a first class after week 1 and a second class after week 2, spend points on a single-map skill tree, assemble item family sets, and upgrade gear at the forge. Between runs, spend banked gold on 22 permanent House rooms."
-      }
-    ]
+    "description": "Dawnbringer is a dark-fantasy roguelike auto-battler with no luck in its fights. The sun broke and the world froze, leaving glowing shards of sun metal as the only warmth and currency. Every week, a regional boss called a Landlord arrives to collect taxes.\n\nEach run lasts three weeks across fog-covered regions. Fights resolve automatically, the result comes from what each side wears, and the game never shows win odds. Every enemy carries real, visible gear you inspect before walking in. Your only warning is the Stone of Despair, a sun shard set under glass that turns dark only before a fight that would kill you, and stays silent against Landlords. At the end of weeks 1 and 2 you can fight for the bounty or pay the tithe, which is 30% of your purse or a weekly minimum, whichever is higher. Week 3 accepts no tithe.\n\nBefore leaving your House, you move safe banked gold into your purse to fund gear, upgrades, and services on the road. Death takes your purse, never your bank, and after each Landlord you decide whether to walk home and bank your gold or push into a harder week. Past runs also leave marks on the world: fallen hunters rise with their old builds to hunt you, a hunter lost in week 2 or 3 can claim a Landlord's seat as a heretic, and optional online boards let other players' hunters wait in lairs as rivals alongside offline code duels."
   },
   "screens": {
     "items": {
@@ -118,127 +296,16 @@
       "35 enemy types including patrols, packs, ambushers, guardians, and mimics, plus 31 fixed road events, 4 guilds with contracts, and 9 optional Vows, handicaps that add 10% victory gold each.",
       "Fallen hunters rise and hunt you in later runs, a hunter lost in week 2 or 3 can claim a Landlord's seat as a heretic, and you can fight or kill 11 mortal NPCs.",
       "A shared weekly challenge verified by server replay with an optional online board by city, region, or country, online lair rivals, and offline duels by code or on one device.",
-      "Vector SVG art for hunters, monsters, Landlords, mounts, and equipped gear in 0.8.3, with layered battle backdrops and weather. Map tiles still use pixel art, combat effects mix vector shapes and pixel sprites, and v0.9 is planned to unify them in vector art.",
-      "Synthetic voices for every character and monster plus a narrator called the Margin, in English and Portuguese (Brazil), alongside colorblind palettes, shape marks on every color cue, on-device Android voice control, adjustable text duration, and live option diagrams.",
+      "Synthetic voices for Landlords and characters, in English and Portuguese (Brazil), alongside colorblind palettes, shape marks on every color cue, on-device Android voice control, adjustable text duration, and live option diagrams.",
       "A 12-entry herbarium and bestiary, 24 rule-bending Oddities, and 15 in-game feats on PC, plus 1 Android-only postcard feat for 16 on Android.",
       "Play with mouse, keyboard, touch, or partial controller support, with full controller support planned for 0.9. Interface and subtitles cover 14 languages."
     ]
   },
-  "demo": {
-    "title": "Download the free desktop demo",
-    "intro": "Try Dawnbringer free on Windows, macOS, or Linux, with no time limit. You play the full three-week run with a starter selection of hunter options, while the 22 permanent upgrade rooms of your House stay closed.",
-    "version": "Version {version}.",
-    "includesTitle": "What is included in the demo",
-    "includes": [
-      "Full hunter customization before each run, including sex, skin, eyes, hair, outfit, and name.",
-      "2 starting bonuses, Riposte and First Blood, and 2 starting weapons, Iron Club and Old Crossbow.",
-      "2 first classes, Swordsman and Archer, and their 4 second classes: Crusader, Knight, Hunter, and Bard.",
-      "The complete three-week run across all regions, with road events, slot-specific shops, optional Vows that trade harder rules for extra gold, and weekly Landlord bosses.",
-      "The 4 starting item families, themed gear groups that unlock set bonuses at 2, 4, or 6 pieces.",
-      "A separate save file from the full game. The 22 permanent rooms of the House, which unlock 4 more bonuses, 4 weapons, 4 first classes, 6 item families, and larger starting gold purses, are in the full game."
-    ],
-    "windows": "Windows",
-    "windowsNote": "Windows 10 or 11, 64-bit. Download the .zip archive, extract it, and run DawnbringerDemo.exe with no installer. Because the file is not code-signed yet, Windows SmartScreen may warn you once. Click More info, then Run anyway.",
-    "macos": "macOS",
-    "macosNote": "Universal app for Apple silicon and Intel Macs. Unzip the file and drag Dawnbringer into Applications.",
-    "macosOpen": "Apple has not notarized the app yet, so macOS blocks the first launch. Right-click or Control-click the app and choose Open. If Open does not appear, go to System Settings > Privacy & Security and click Open Anyway.",
-    "linux": "Linux",
-    "linuxNote": "x86_64 archive. Extract it and run DawnbringerDemo.x86_64. Requires graphics drivers supporting OpenGL 3.3.",
-    "download": "Download ({size})",
-    "checksums": "Verify downloads with SHA-256 checksums",
-    "android": "Want to play on Android? Both the full game, free for testers, and a separate free demo app are open in our Google Play closed test.",
-    "androidLink": "Open the Android guide",
-    "ios": "iPhone and iPad are planned and not available yet."
-  },
-  "beta": {
-    "title": "Join the Android closed test",
-    "testCardCaption": "Annotated Google Play test payment screen. The red X crosses out the simulated price. Green boxes highlight \"Test card, always approves\" and Google's confirmation that you will not be charged.",
-    "paymentNoticeTitle": "Zero cost for testers. Confirm that the payment method says \"Test card, always approves\".",
-    "paymentNoticeText": "Google Play simulates a purchase for paid apps in closed testing, so a placeholder price, like R$9.99 in the screenshot below, still appears on screen even though nothing is charged. If you see your real card or another real payment method instead, stop and do NOT confirm. Email us and we will enable your tester account:",
-    "intro": "Play the full Android version before release at no cost. Setup takes four quick steps, or you can install the separate free Android demo below with no payment screen.",
-    "step1": "Open the testers Google Group and click \"Join group\". In the pop-up window, click \"Join group\" again at the bottom until the page says \"Successfully joined the group\". Opening the page alone does not add you.",
-    "step1Link": "Open testers group",
-    "step2": "Using the same Google account, open the Google Play testing page and click \"Become a tester\". Wait until the page displays \"You are a tester.\"",
-    "step2Link": "Open testing page",
-    "step3": "Open the game on your Android phone or tablet in Google Play, listed as \"Dawnbringer (Early Access)\", and tap the blue price button. If Google Play says the page is not found, check that you finished step 2 with the same Google account and wait a few minutes.",
-    "step3Link": "Open in Google Play",
-    "note": "Free tester access ends when the game launches publicly. Joining the closed test does not grant a paid copy of the final release.",
-    "helpTitle": "Troubleshooting",
-    "accountHelp": "Use one Google account in every step, across the Google Group, the testing page, and the Google Play Store app on your phone. Check the profile icon on each screen if you use multiple accounts.",
-    "paymentTitle": "Why does Google Play show a price if testing is free?",
-    "paymentHelp": "Paid apps in Google Play closed testing still go through store checkout using \"Test card, always approves\". When that test card is selected, the purchase is simulated and no money is taken. If you see a real payment method, cancel and verify you used the same account in every step, or email us for help:",
-    "unavailableTitle": "Google Play says the app is unavailable or not found",
-    "unavailableHelp": "Verify that you joined the Google Group and clicked \"Become a tester\" with your Play Store account, wait a few minutes, and reload the testing page. If access still fails, email a screenshot of the error, without payment details, to",
-    "buttonsNote": "Use the same Google account signed in to your Android Play Store in every step. Screenshots show Google's English interface, and each button outlined in green sits in the same position in every language.",
-    "step1Title": "Join the testers group",
-    "shotGroup": "Google Group page. Click \"Join group\", outlined in green.",
-    "shotJoin": "Confirmation window. Click \"Join group\" at the bottom and leave the display name as is.",
-    "step2Title": "Opt in as a tester",
-    "shotOptin": "Testing opt-in page. Click \"Become a tester\".",
-    "shotTester": "Confirmed. The page now says \"You are a tester.\"",
-    "step3Title": "Open the store page on Android",
-    "shotStore": "Google Play on Android. Tap the blue price button to open the test checkout.",
-    "step4Title": "Install free with the test card",
-    "step4": "On Google Play's checkout sheet, verify that the payment method says \"Test card, always approves\" and that Google marks it as a test order. Tap \"1-tap buy\" to install the game with no charge.",
-    "demoTitle": "Prefer the free Android demo with no checkout screen?",
-    "demoText": "Dawnbringer Demo is a separate free app with no test payment step. After completing step 1 above, opt in on the demo testing page with the same Google account and install it from Google Play.",
-    "demoTestLink": "Open demo testing page",
-    "demoInstallLink": "Install Android demo"
-  },
-  "duel": {
-    "title": "Duel code",
-    "lead": "A friend challenged you to an offline duel in Dawnbringer. Copy the code below and paste it inside the game.",
-    "copy": "Copy code",
-    "copied": "Code copied.",
-    "copyFailed": "Automatic copy failed. The code is selected so you can copy it manually.",
-    "steps": "Open Dawnbringer, choose Duel, and paste the code to fight their hunter.",
-    "noGame": "Do not have Dawnbringer yet?",
-    "get": "Get the free demo",
-    "noCodeTitle": "No duel code found in this link",
-    "noCode": "This link does not contain a valid duel code. Part of the address may have been cut off when it was copied or sent.",
-    "howTo": "Ask your friend to open Dawnbringer, select Duel, tap Share, and send you a fresh link.",
-    "needsJs": "Turn on JavaScript in your browser to view and copy the duel code."
-  },
-  "press": {
-    "title": "Press kit",
-    "intro": "Fact sheet, logos, key art, and 1920x1080 screenshots cleared for articles, streams, and videos.",
-    "factsTitle": "Fact sheet",
-    "developer": "Developer",
-    "developerValue": "PraiseTC, made by gmunaro in Brazil",
-    "release": "Release date",
-    "releaseValue": "To be announced",
-    "platforms": "Platforms",
-    "platformsValue": "Free desktop demo available now on Windows, macOS, and Linux. Full game and separate free demo in Google Play closed testing on Android. Steam Early Access on Windows and Apple App Store are planned. If an update breaks saves, the patch notes will say so before it ships.",
-    "price": "Price",
-    "priceValue": "Free demo on PC and in Android closed testing. Android closed test of the full game is free for testers. Planned Steam Early Access price: US$ 8.99.",
-    "languages": "Languages",
-    "languagesValue": "14 UI and subtitle languages: English, Portuguese (Brazil), Spanish, French, German, Italian, Russian, Ukrainian, Polish, Turkish, Japanese, Korean, Simplified Chinese, Traditional Chinese. Synthetic voice audio in English and Portuguese (Brazil).",
-    "engine": "Engine",
-    "website": "Website",
-    "contact": "Contact",
-    "social": "Social media",
-    "descriptionTitle": "About Dawnbringer",
-    "description": "Dawnbringer is a dark-fantasy roguelike auto-battler with zero randomness. The sun broke and the world froze, leaving glowing shards of sun metal as the only warmth and currency. Every week, a regional boss called a Landlord arrives to collect taxes.\n\nEach run lasts three weeks across fog-covered regions. Fights resolve automatically with no dice, and the game never shows win odds. Every enemy carries real, visible gear you inspect before walking in. Your only warning is the Stone of Despair, a sun shard set under glass that turns dark only before a fight that would kill you, and stays silent against Landlords. At the end of weeks 1 and 2 you can fight for the bounty or pay the tithe, which is 30% of your purse or a weekly minimum, whichever is higher. Week 3 accepts no tithe.\n\nBefore leaving your House, you move safe banked gold into your purse to fund gear, upgrades, and services on the road. Death takes your purse, never your bank, and after each Landlord you decide whether to walk home and bank your gold or push into a harder week. Past runs also leave marks on the world: fallen hunters rise with their old builds to hunt you, a hunter lost in week 2 or 3 can claim a Landlord's seat as a heretic, and optional online boards let other players' hunters wait in lairs as rivals alongside offline code duels.",
-    "mediaTitle": "Logo, key art, and screenshots",
-    "zip": "Download full press kit (.zip, {size})",
-    "logo": "Logo (PNG, transparent)",
-    "icon": "Icon (PNG, 512x512)",
-    "keyart": "Key art with logo (PNG, 1920x1080)",
-    "keyartNoLogo": "Key art without logo (PNG, 1920x1080)",
-    "screensNote": "All screenshots are 1920x1080 PNG captures from version 0.8.3.",
-    "creditsTitle": "Credits",
-    "credits": [
-      "Design, code, and direction: gmunaro, PraiseTC",
-      "Art: vector characters, gear, hair, outfits, effects, and four UI pieces drawn as SVG code with Anthropic Claude under gmunaro's direction; playable hunter base bodies traced from Google Gemini 3 Pro Image; 18 battle backdrops, 16 Oddity icons, and 17 map markers made with OpenAI GPT Image and reduced to the game palette; map tiles and remaining pixel art generated by scripts written with AI coding assistants.",
-      "Music: Juhani Junkala (CC0); Landlord night score and NPC themes composed as code with Anthropic Claude, rendered from VSCO 2 Community Edition samples (CC0).",
-      "Sound effects: Kenney, StarNinjas, Oiboo (CC0), and original synthesized sounds.",
-      "Ambient and creature audio: field recordings from freesound.org (CC0).",
-      "Voices: synthetic speech from ElevenLabs Eleven v4, and Google Gemini 3.8 Flash TTS for the narrator. No human voice was recorded or cloned.",
-      "Fonts: Kenney Pixel and Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, GNU Unifont, Noto Sans, and Noto Sans CJK (SIL Open Font License 1.1).",
-      "Text and translations: English text drafted with AI language models and edited by gmunaro; 13 translations produced with AI language models, checked by automated tests, and not yet reviewed by native speakers."
-    ],
-    "contactTitle": "Contact",
-    "contactText": "For press inquiries, review access, or creator keys, email"
+  "changelog": {
+    "title": "Changelog",
+    "description": "Every Dawnbringer update and what changed in each release.",
+    "demoSuffix": "{os} demo",
+    "more": "See full changelog"
   },
   "footer": {
     "privacy": "Privacy policy",
@@ -247,59 +314,14 @@
     "changelog": "Changelog"
   },
   "suggest": {
-    "text": "This page is also available in English.",
-    "go": "Read in English",
-    "dismiss": "Close"
-  },
-  "notFound": {
-    "text": "This page does not exist.",
-    "back": "Back to the home page"
-  },
-  "changelog": {
-    "title": "Changelog",
-    "description": "Every Dawnbringer update and what changed in each release.",
-    "demoSuffix": "{os} demo"
-  },
-  "why": {
-    "title": "What makes it different",
-    "items": {
-      "read": {
-        "title": "Read the enemy, not the dice",
-        "text": "Combat runs on its own with zero luck. Every foe shows its real gear before you step in, and the Stone of Despair, your lethal-fight warning, darkens only if that battle would kill you.",
-        "alt": "The Stone of Despair's dark warning mark over an enemy group on the map."
-      },
-      "build": {
-        "title": "Deep builds every run",
-        "text": "Pick your starting bonus and weapon, advance through two class tiers after each weekly boss, map out active skills, and combine 105 items across 10 set families with no-fail forge upgrades and monster cards.",
-        "alt": "The class master Abel Tarrow offering the first two classes, Swordsman and Archer."
-      },
-      "return": {
-        "title": "Your past runs hunt you",
-        "text": "Hunters who die rise in future runs with their old gear, and one can even claim a Landlord's seat as a heretic. Join the optional weekly board and other players' verified hunters can wait in lairs as your rivals.",
-        "alt": "On the map, the card of a fallen hunter risen from an earlier run, carrying part of the gold it lost."
-      }
-    }
-  },
-  "whatsnew": {
-    "title": "New in 0.8",
-    "items": [
-      "Vector SVG art for hunters, monsters, Landlords, mounts, and equipped gear, with layered battle backdrops and weather. Map tiles still use pixel art in 0.8.3, combat effects mix vector shapes and pixel sprites, and v0.9 is planned to unify them in vector art.",
-      "Weekly challenge and online leaderboard. Everyone plays the same map layout, and a server replays runs to verify scores. You choose whether to share your city, your country only, or no place, which keeps your runs off public boards, and other players' hunters can appear in lairs as rivals.",
-      "Offline duels. Trade a hunter code with a friend or pit two saved hunters against each other on one device.",
-      "8 active skills that recharge by rounds and 18 rule-changing nodes in the skill tree, plus slot-specific specialist shops.",
-      "Voiced hunter lines matching your chosen sex, a narrator called the Margin who comments on your run, and full Portuguese (Brazil) voice dubbing.",
-      "Accessibility upgrades including protanopia, deuteranopia, and tritanopia palettes, shape marks on every color cue, on-device Android voice control, and live option diagrams.",
-      "A separate free Android demo app in Google Play closed testing."
-    ],
-    "more": "See full changelog"
-  },
-  "community": {
-    "title": "Press and community",
-    "press": "Logos, key art, 1920x1080 screenshots, and fact sheet for coverage and videos.",
-    "follow": "Follow Dawnbringer"
+    "go": "Read in English"
   },
   "qr": {
     "show": "Show QR code",
     "scan": "Scan with your phone"
+  },
+  "notFound": {
+    "text": "This page does not exist.",
+    "back": "Back to the home page"
   }
 }

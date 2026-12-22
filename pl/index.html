@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dawnbringer · Roguelike auto-battler dark fantasy</title>
-<meta name="description" content="Roguelike auto-battler w świecie dark fantasy bez kości. Zbuduj łowcę na trzytygodniową wyprawę, sprawdź prawdziwy ekwipunek każdego wroga, zapłać bossowi tygodnia albo walcz, a potem schowaj sakiewkę w banku lub zaryzykuj dalej.">
+<meta name="description" content="Roguelike dark fantasy. Sprawdź, co niesie każdy wróg, a potem walcz, płać albo uciekaj. Walka toczy się sama, a szczęście nie gra roli. Darmowe demo na Windows, macOS, Linux i Androida.">
 <link rel="canonical" href="https://dawnbringergame.com/pl/">
 <link rel="alternate" hreflang="en" href="https://dawnbringergame.com/">
 <link rel="alternate" hreflang="pt-BR" href="https://dawnbringergame.com/pt-br/">
@@ -25,112 +25,141 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dawnbringer">
 <meta property="og:title" content="Dawnbringer · Roguelike auto-battler dark fantasy">
-<meta property="og:description" content="Roguelike auto-battler w świecie dark fantasy bez kości. Zbuduj łowcę na trzytygodniową wyprawę, sprawdź prawdziwy ekwipunek każdego wroga, zapłać bossowi tygodnia albo walcz, a potem schowaj sakiewkę w banku lub zaryzykuj dalej.">
+<meta property="og:description" content="Roguelike dark fantasy. Sprawdź, co niesie każdy wróg, a potem walcz, płać albo uciekaj. Walka toczy się sama, a szczęście nie gra roli. Darmowe demo na Windows, macOS, Linux i Androida.">
 <meta property="og:url" content="https://dawnbringergame.com/pl/">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:image" content="https://dawnbringergame.com/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Złote logo Dawnbringer nad opancerzonym łowcą z latarnią na skale przed zalanymi ruinami, naprzeciw potężnej kamiennej istoty pod rozbitym zaćmieniem słońca.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/kenney-pixel.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/jacquarda-logo.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d,n){var u=n.userAgent,o=/Android/.test(u)?"droid":/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1?"ios":/CrOS/.test(u)?"":/Windows/.test(u)?"win":/Macintosh/.test(u)?"mac":/Linux/.test(u)?"linux":"";d.className="js"+(o?" known is-"+o+(/droid|ios/.test(o)?" is-phone":" is-pc"):"")})(document.documentElement,navigator)</script>
+<link rel="preload" href="/assets/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 </head>
-<meta property="og:image:alt" content="Złote logo Dawnbringer nad opancerzonym łowcą z latarnią na skale przed zalanymi ruinami, naprzeciw potężnej kamiennej istoty pod rozbitym zaćmieniem słońca.">
 <body data-page="">
 <a class="skip" href="#main">Przejdź do treści</a>
 <header class="top">
-<a class="brand" href="/pl/"><img src="/assets/img/logo.png" width="128" height="36" alt="Dawnbringer"></a>
-<nav class="sections"><ul><li><a href="/pl/download/">Demo na PC</a></li><li><a href="/pl/beta/">Testy Android</a></li><li><a href="/pl/presskit/">Dla prasy</a></li></ul></nav>
+<a class="brand" href="/pl/"><img src="/assets/img/logo.webp" width="640" height="180" alt="Dawnbringer"></a>
+<a class="suggest" id="suggest" hidden></a>
 <details class="lang">
 <summary><span class="sr">Język: </span>Polski</summary>
 <ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl" aria-current="true">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li><li><a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a></li></ul>
 </details>
 </header>
-<div class="suggest" id="suggest" hidden></div>
 <main id="main">
-<section class="hero">
-<picture class="hero-art">
-<source media="(min-width: 1280px)" srcset="/assets/img/hero-3x.webp" width="1920" height="1080">
-<source media="(min-width: 720px)" srcset="/assets/img/hero-2x.webp" width="1280" height="720">
-<img src="/assets/img/hero-narrow.webp" width="864" height="640" alt="Opancerzony łowca w czerwonym płaszczu trzyma latarnię na skale nad zalanymi gotyckimi ruinami, naprzeciw olbrzymiej kamiennej istoty pod rozbitym zaćmieniem słońca." fetchpriority="high">
-</picture>
-<div class="hero-text">
-<h1 class="logo"><img src="/assets/img/logo.png" width="1280" height="360" alt="Dawnbringer"></h1>
-<p class="pitch">Roguelike auto-battler dark fantasy bez kości. Każda wyprawa trwa trzy tygodnie. Sprawdź prawdziwy ekwipunek każdego wroga przed automatyczną walką, zapłać bossowi tygodnia albo walcz, a potem wróć do domu schować sakiewkę w banku lub zaryzykuj ją w trudniejszym tygodniu. Śmierć zabiera wszystko, co niesiesz.</p>
-<ul class="stores"><li id="download"><a class="btn store" href="/pl/download/">Pobierz darmowe demo<small>Windows, macOS, Linux</small></a></li><li id="beta"><a class="btn store" href="/pl/beta/">Dołącz do testów Android<small>Google Play, za darmo dla testerów</small></a><span class="qr"><button type="button" class="qr-btn" aria-expanded="false" aria-label="Pokaż kod QR: Dołącz do testów Android"><svg class="qr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path fill="currentColor" fill-rule="evenodd" d="M3 3h8v8H3zm2 2v4h4V5zm1 1h2v2H6zm7-3h8v8h-8zm2 2v4h4V5zm1 1h2v2h-2zM3 13h8v8H3zm2 2v4h4v-4zm1 1h2v2H6zm7-3h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-6 2h2v2h-2zm4 0h2v2h-2zm2 2h2v2h-2zm-4 0h2v2h-2z"/></svg></button><span class="qr-pop"><svg class="qr-code" width="205" height="205" viewBox="0 0 41 41" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><rect width="41" height="41" fill="#fff"/><path d="M4 4h7v1h-7zM13 4h3v1h-3zM17 4h1v1h-1zM20 4h5v1h-5zM26 4h2v1h-2zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM16 5h4v1h-4zM21 5h1v1h-1zM24 5h3v1h-3zM28 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h2v1h-2zM16 6h2v1h-2zM19 6h1v1h-1zM21 6h2v1h-2zM25 6h4v1h-4zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM14 7h1v1h-1zM16 7h1v1h-1zM18 7h3v1h-3zM24 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h2v1h-2zM17 8h1v1h-1zM19 8h1v1h-1zM21 8h2v1h-2zM25 8h3v1h-3zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h4v1h-4zM18 9h3v1h-3zM24 9h1v1h-1zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h1v1h-1zM16 11h1v1h-1zM19 11h1v1h-1zM25 11h1v1h-1zM27 11h1v1h-1zM4 12h1v1h-1zM6 12h5v1h-5zM17 12h1v1h-1zM19 12h3v1h-3zM26 12h1v1h-1zM28 12h1v1h-1zM30 12h5v1h-5zM4 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM12 13h5v1h-5zM20 13h1v1h-1zM22 13h3v1h-3zM27 13h1v1h-1zM30 13h2v1h-2zM33 13h4v1h-4zM6 14h2v1h-2zM9 14h2v1h-2zM12 14h2v1h-2zM19 14h2v1h-2zM22 14h1v1h-1zM24 14h3v1h-3zM28 14h3v1h-3zM32 14h1v1h-1zM34 14h2v1h-2zM4 15h1v1h-1zM8 15h2v1h-2zM15 15h1v1h-1zM18 15h1v1h-1zM20 15h1v1h-1zM23 15h5v1h-5zM29 15h1v1h-1zM32 15h4v1h-4zM6 16h6v1h-6zM13 16h4v1h-4zM22 16h1v1h-1zM26 16h4v1h-4zM32 16h2v1h-2zM35 16h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM9 17h1v1h-1zM11 17h2v1h-2zM14 17h2v1h-2zM17 17h4v1h-4zM24 17h1v1h-1zM26 17h6v1h-6zM33 17h4v1h-4zM4 18h1v1h-1zM6 18h2v1h-2zM10 18h2v1h-2zM16 18h3v1h-3zM23 18h1v1h-1zM25 18h1v1h-1zM29 18h2v1h-2zM32 18h1v1h-1zM34 18h2v1h-2zM8 19h2v1h-2zM13 19h3v1h-3zM17 19h2v1h-2zM20 19h1v1h-1zM23 19h4v1h-4zM29 19h3v1h-3zM33 19h2v1h-2zM4 20h4v1h-4zM9 20h4v1h-4zM14 20h5v1h-5zM21 20h3v1h-3zM26 20h1v1h-1zM28 20h2v1h-2zM31 20h2v1h-2zM36 20h1v1h-1zM4 21h1v1h-1zM6 21h3v1h-3zM12 21h1v1h-1zM14 21h1v1h-1zM18 21h1v1h-1zM21 21h5v1h-5zM27 21h1v1h-1zM30 21h2v1h-2zM33 21h2v1h-2zM36 21h1v1h-1zM5 22h2v1h-2zM10 22h4v1h-4zM15 22h1v1h-1zM17 22h5v1h-5zM25 22h1v1h-1zM31 22h2v1h-2zM34 22h2v1h-2zM5 23h3v1h-3zM12 23h1v1h-1zM15 23h3v1h-3zM19 23h5v1h-5zM25 23h3v1h-3zM29 23h6v1h-6zM36 23h1v1h-1zM4 24h2v1h-2zM8 24h3v1h-3zM14 24h4v1h-4zM20 24h1v1h-1zM24 24h1v1h-1zM26 24h1v1h-1zM28 24h2v1h-2zM32 24h2v1h-2zM4 25h4v1h-4zM9 25h1v1h-1zM12 25h1v1h-1zM14 25h1v1h-1zM17 25h1v1h-1zM19 25h1v1h-1zM21 25h2v1h-2zM26 25h2v1h-2zM30 25h1v1h-1zM34 25h1v1h-1zM36 25h1v1h-1zM4 26h1v1h-1zM8 26h4v1h-4zM14 26h3v1h-3zM18 26h4v1h-4zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h2v1h-2zM32 26h4v1h-4zM4 27h1v1h-1zM6 27h1v1h-1zM8 27h2v1h-2zM11 27h1v1h-1zM13 27h1v1h-1zM16 27h1v1h-1zM18 27h2v1h-2zM22 27h1v1h-1zM25 27h1v1h-1zM32 27h1v1h-1zM34 27h1v1h-1zM4 28h1v1h-1zM9 28h2v1h-2zM12 28h1v1h-1zM14 28h1v1h-1zM16 28h2v1h-2zM19 28h1v1h-1zM21 28h1v1h-1zM24 28h1v1h-1zM26 28h1v1h-1zM28 28h5v1h-5zM12 29h1v1h-1zM14 29h2v1h-2zM18 29h1v1h-1zM20 29h1v1h-1zM22 29h4v1h-4zM27 29h2v1h-2zM32 29h1v1h-1zM34 29h1v1h-1zM36 29h1v1h-1zM4 30h7v1h-7zM13 30h4v1h-4zM19 30h2v1h-2zM22 30h1v1h-1zM24 30h1v1h-1zM27 30h2v1h-2zM30 30h1v1h-1zM32 30h1v1h-1zM34 30h2v1h-2zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM15 31h3v1h-3zM20 31h1v1h-1zM24 31h2v1h-2zM27 31h2v1h-2zM32 31h5v1h-5zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h2v1h-2zM15 32h4v1h-4zM22 32h1v1h-1zM25 32h1v1h-1zM28 32h6v1h-6zM35 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h1v1h-1zM14 33h2v1h-2zM19 33h2v1h-2zM24 33h2v1h-2zM27 33h3v1h-3zM32 33h2v1h-2zM35 33h2v1h-2zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h1v1h-1zM14 34h4v1h-4zM21 34h3v1h-3zM26 34h1v1h-1zM28 34h1v1h-1zM30 34h2v1h-2zM33 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM15 35h1v1h-1zM17 35h1v1h-1zM20 35h1v1h-1zM23 35h5v1h-5zM30 35h1v1h-1zM32 35h1v1h-1zM34 35h1v1h-1zM4 36h7v1h-7zM12 36h2v1h-2zM17 36h1v1h-1zM21 36h1v1h-1zM23 36h1v1h-1zM26 36h4v1h-4zM31 36h1v1h-1zM33 36h1v1h-1zM35 36h1v1h-1z" fill="#000"/></svg><span class="qr-cap">Zeskanuj telefonem</span></span></span></li></ul>
+<section class="decide" id="fight" data-state="ask" data-gear="loss">
+<div class="tell">
+<p class="genre">Gra roguelike w klimacie dark fantasy</p>
+<div class="says">
+<div class="say" data-on="ask"><h1 class="big">Właściciel chce 18 złota z twoich 60. Płacisz czy walczysz?</h1><p>Sprawdź, co niesie każdy wróg, i zdecyduj. Walka toczy się sama, a szczęście nie gra roli.</p></div>
+<div class="say" data-on="run"><p class="big">Walka toczy się sama.</p><p>Decyduje to, co niosą obie strony.</p></div>
+<div class="say" data-on="loss"><p class="big">Przegrana. Właścicielowi zostało 9 zdrowia.</p><p>Z tym ekwipunkiem walka była przegrana przed pierwszym ciosem. Zmień jeden przedmiot, a skończy się inaczej.</p></div>
+<div class="say" data-on="win"><p class="big">Wygrana. Zostało ci 1 zdrowia.</p><p>Jedna zmiana: Zardzewiała Rękawica → Czerwony Pierścień. Złota było 60, jest 78.</p></div>
+<div class="say" data-on="paid"><p class="big">Zapłacone. Idziesz dalej, zostało ci 42 złota.</p><p>Przez pierwsze dwa tygodnie możesz płacić. W trzecim zostaje tylko walka.</p></div>
+</div>
+</div>
+<div class="play">
+<div class="stage">
+<div class="film" style="--nx:340;--ny:158;--nw:730;--nh:458;--wx:0;--wy:157;--ww:1280;--wh:480">
+<img src="/assets/fight/standoff.webp" width="1280" height="720" fetchpriority="high" alt="Twój łowca z mieczem w dłoni staje przed Właścicielem: to olbrzym z ośnieżonych bali, z żarem w piersi.">
+<video id="idle" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video>
+<video id="act" muted playsinline preload="none" width="1280" height="720" aria-label="Walka nagrana w grze"></video>
+</div>
+<p class="round" id="round" data-text="Runda {n}" aria-hidden="true" hidden></p>
+<button class="pause is-paused" id="pause" type="button" data-play="Odtwórz wideo" data-pause="Wstrzymaj wideo" aria-label="Odtwórz wideo"></button>
+</div>
+<div class="sheets">
+<section class="sheet" id="hunter">
+<h2>Twój łowca</h2>
+<p class="who states"><span data-on="ask run">Złoto: 60</span><span data-on="loss">Złoto: 0</span><span data-on="win">Złoto: 78</span><span data-on="paid">Złoto: 42</span></p>
+<p class="hp"><i></i><i></i><span>Zdrowie <b class="now">47</b><span class="atk-in">Atak <b>6</b></span></span></p>
+<p class="atk">Atak <b>6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>Zardzewiała Rękawica</b> <span>co trzeci cios daje trochę tarczy</span></li><li class="rest">Czarny Miecz · Dymiący Bicz · Wieko Trumny</li></ul><ul class="gear gear-win"><li><b>Czerwony Pierścień</b> <span>+2 do ataku, gdy masz mniej niż połowę zdrowia</span></li><li class="rest">Czarny Miecz · Dymiący Bicz · Wieko Trumny</li></ul></div>
+</section>
+<section class="sheet foe" id="landlord">
+<h2>Pożeracz Sadów</h2>
+<p class="who">Właściciel, boss regionu</p>
+<p class="hp"><i></i><i></i><span>Zdrowie <b class="now">185</b><span class="atk-in">Atak <b>9</b></span></span></p>
+<p class="atk">Atak <b>9</b></p>
+<div class="gears"><ul class="gear"><li><b>Żelazna Maczuga</b> <span>co trzeci cios jest mocniejszy</span></li></ul></div>
+</section>
+</div>
+<div class="forks">
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Zapłać 18 złota</b><small>idziesz dalej, masz 42</small></button><button type="button" class="go" data-go="loss"><b>Walcz</b><small>zyskaj 18 albo zgiń bez grosza</small></button></div>
+<div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>Przejdź do końca</b></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Wolę zapłacić</b><small>idziesz dalej, masz 42</small></button><button type="button" class="go" data-go="win"><b>Zmień ekwipunek</b><small>Zardzewiała Rękawica → Czerwony Pierścień</small></button></div>
+<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>Wolę zapłacić</b><small>idziesz dalej, masz 42</small></button><button type="button" class="go" data-go="loss"><b>Stary ekwipunek</b><small>Czerwony Pierścień → Zardzewiała Rękawica</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Wolę walczyć</b><small>zyskaj 18 albo zgiń bez grosza</small></button></div>
+<p class="nojs">Walcz tak jak teraz, a przegrasz w rundzie 11. Jedna zmiana (Zardzewiała Rękawica → Czerwony Pierścień) i wygrywasz. Zapłać, a pójdziesz dalej i zostanie ci 42 złota.</p>
+</div>
+<p class="sr" id="fight-status" role="status"></p>
+</div>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<div class="way-in">
+<p class="note">Darmowe demo to cała wyprawa, od początku do końca, bez limitu czasu.</p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Pobierz darmowe demo</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Pobierz darmowe demo</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Pobierz darmowe demo</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/pl/download/"><b>Pobierz darmowe demo</b><small>Windows, macOS, Linux</small></a>
+<a class="second on-win" href="/pl/download/">macOS, Linux</a><a class="second on-mac" href="/pl/download/">Windows, Linux</a><a class="second on-linux" href="/pl/download/">Windows, macOS</a>
+<a class="cta on-droid on-any" href="/pl/beta/"><b>Graj za darmo na Androidzie</b><small>Testy w Google Play, 3 kroki</small></a>
+<p class="steps on-droid on-any">1 Dołącz do grupy · 2 Zostań testerem · 3 Zainstaluj</p>
+<button class="cta on-ios" type="button" data-send="/pl/download/" data-title="Darmowe demo na komputer · Dawnbringer" data-copied="Link skopiowany"><b>Wyślij sobie demo na PC</b><small>udostępnij lub skopiuj link</small></button>
+<button class="btn on-droid" type="button" data-send="/pl/download/" data-title="Darmowe demo na komputer · Dawnbringer" data-copied="Link skopiowany"><b>Wyślij sobie demo na PC</b><small>udostępnij lub skopiuj link</small></button>
+<p class="ios on-ios">Wersje na iPhone i iPad są w planach i nie są jeszcze dostępne.</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 lub 11, 64 bity. Pobierz archiwum .zip, rozpakuj je i uruchom DawnbringerDemo.exe bez instalatora. Ponieważ plik nie ma jeszcze podpisu cyfrowego, Windows SmartScreen może ostrzec cię raz. Kliknij Więcej informacji, a potem Uruchom mimo to.</p><p class="how" data-os="mac" hidden>Uniwersalna aplikacja dla komputerów Mac z Apple silicon i Intel. Rozpakuj plik i przeciągnij Dawnbringer do folderu Aplikacje. Apple nie poświadczyło jeszcze aplikacji, więc macOS blokuje pierwsze uruchomienie. Kliknij ją prawym przyciskiem lub z Control i wybierz Otwórz. Jeśli nie widać przycisku Otwórz, wejdź w Ustawienia systemowe &gt; Prywatność i ochrona i kliknij Otwórz mimo to.</p><p class="how" data-os="linux" hidden>Archiwum x86_64. Rozpakuj je i uruchom DawnbringerDemo.x86_64. Wymaga sterowników graficznych obsługujących OpenGL 3.3.</p></div>
+</div>
 </div>
 </section>
-<section class="clip wrap" aria-labelledby="clip-title">
-<h2 id="clip-title" class="sr">Rozgrywka</h2>
-<div class="panel video">
-<video controls muted loop playsinline preload="none" width="1280" height="720" poster="/assets/video/clip-poster.webp" aria-label="Nagranie z rozgrywki pokazujące wyposażonego łowcę walczącego automatycznie z grupą potworów.">
-<source src="/assets/video/clip.webm" type="video/webm">
-<source src="/assets/video/clip.mp4" type="video/mp4">
-Twoja przeglądarka nie potrafi odtworzyć tego filmu.
-</video>
+<section class="ask">
+<div class="crop c-card"><img src="/assets/home/card.pl.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Karta wroga w grze. Stwardniały Przycinacz: zdrowie 31, atak 4, niesie Krzywy Gwóźdź i jeszcze jeden przedmiot. Czerwona czaszka ostrzega: ta walka by cię zabiła. Wróg zadałby 59 obrażeń, a masz 58 zdrowia."></div>
+<div class="text"><h2>Ta walka by cię zabiła. Wchodzisz mimo to?</h2><p>Kamień Rozpaczy ciemnieje przed walką, z której nie wyjdziesz z życiem. O Właścicielach milczy.</p></div>
+</section>
+<section class="road">
+<h2>Właściciel pokonany. Do domu czy dalej?</h2>
+<div class="ways">
+<div class="way home"><div class="crop c-camp"><img src="/assets/home/camp.pl.webp" width="1280" height="720" loading="lazy" decoding="async" alt="W Domu: zabierasz 30 złota, 30 na szali i 110 bezpieczne."></div><h3>Wróć do domu</h3><p>Schowaj złoto w banku. Tam śmierć go nie ruszy.</p></div>
+<div class="way on"><div class="crop c-night"><img src="/assets/home/night.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Samotny łowca nocą na mapie, przy skrzyni, wokół mgła."></div><h3>Idź dalej</h3><p>Kolejny tydzień, a na szali wszystko, co niesiesz.</p></div>
 </div>
-<p class="state-note">Główna grafika pokazuje planowany styl wersji 0.9. Wersja 0.8.3 łączy wektorowe postacie, sprzęt i wierzchowce, warstwowe tła bitew z pogodą, bazaltowe panele i kafelki mapy w pixel arcie oraz oferuje częściową obsługę kontrolera.</p>
 </section>
-<section id="loop" class="wrap" aria-labelledby="loop-title">
-<h2 id="loop-title">Jak przebiega wyprawa</h2>
-<ol class="cards">
-<li class="card"><h3>1. Postaw złoto z banku</h3><p>Słońce pękło, jego świecące odłamki stały się pieniędzmi, a Dom to twoja stała baza między wyprawami. Przed wyjściem stwórz łowcę, wybierz premię na start i broń oraz przenieś złoto z bezpiecznego banku do sakiewki w ramach jej limitu. Złoto z sakiewki kupuje w drodze sprzęt, przedmioty jednorazowe, ulepszenia w kuźni i błogosławieństwa kapliczek, więc większa stawka wzmacnia start i zwiększa stratę po śmierci. Śmierć zabiera sakiewkę, nigdy bank.</p></li>
-<li class="card"><h3>2. Zwiedzaj trzy tygodnie i czytaj każdą walkę</h3><p>Przemierzaj spowitą mgłą mapę przez dni i groźne noce. Każdy wróg ma widoczny ekwipunek i statystyki. Walki rozgrywają się automatycznie bez losowości, więc przed starciem porównujesz zestaw wroga ze swoim.</p></li>
-<li class="card"><h3>3. Zapłać Właścicielowi albo walcz, a potem wróć</h3><p>Na koniec każdego tygodnia przybywa boss regionu zwany Właścicielem, aby zebrać daninę. W tygodniu 1 i 2 możesz walczyć o nagrodę albo zapłacić dziesięcinę, wynoszącą 30% sakiewki lub tygodniowe minimum, zależnie od tego, która kwota jest wyższa. W tygodniu 3 nie ma dziesięciny. Po przetrwaniu spotkania z Właścicielem wróć do domu schować sakiewkę w banku albo zabierz wszystko w kolejny tydzień.</p></li>
-<li class="card"><h3>4. Rozwijaj łowcę i odblokowuj Dom</h3><p>Poznaj pierwszą klasę po tygodniu 1 i drugą po tygodniu 2, wydawaj punkty na jednej mapie drzewa umiejętności, składaj zestawy rodów przedmiotów i ulepszaj sprzęt w kuźni. Między wyprawami złoto z banku otwiera 22 stałe izby Domu.</p></li>
-</ol>
+<section class="ask flip">
+<div class="crop c-risen"><img src="/assets/home/risen.pl.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Martwy łowca stoi na mapie. Na karcie: Strzelczyni Szubienicy, powstała z wcześniejszej wyprawy. Ma przy sobie 24 złota z utraconej sakiewki. Ekwipunek: Stara Kusza, Ciemny Kaptur, Spalony Płaszcz."></div>
+<div class="text"><h2 id="risen" data-lost="Twój poległy przed chwilą łowca wrócił. Zabierzesz mu złoto?">Twój martwy łowca wrócił. Zabierzesz mu złoto?</h2><p>Polegli łowcy wracają w kolejnych wyprawach, w tym samym ekwipunku, w którym zginęli. Pokonaj takiego, a odzyskasz część złota.</p></div>
 </section>
-<section id="why" class="wrap" aria-labelledby="why-title">
-<h2 id="why-title">Co ją wyróżnia</h2>
-<ul class="why">
-<li class="why-item"><img src="/assets/shots/stone.webp" width="640" height="360" loading="lazy" decoding="async" alt="Ciemny znak ostrzegawczy Kamienia Rozpaczy nad grupą wrogów na mapie."><h3>Czytaj wroga, nie kości</h3><p>Walka toczy się sama i bez szczęścia. Każdy wróg ujawnia swój prawdziwy ekwipunek przed starciem, a Kamień Rozpaczy, twoje ostrzeżenie przed śmiertelną walką, ciemnieje tylko wtedy, gdy ta bitwa by cię zabiła.</p></li>
-<li class="why-item"><img src="/assets/news/classes.webp" width="640" height="360" loading="lazy" decoding="async" alt="Mistrz klas Abel Tarrow oferujący dwie pierwsze klasy, Szermierz i Łucznik."><h3>Głębokie buildy w każdej wyprawie</h3><p>Wybierz premię startową i broń, awansuj przez dwa szczeble klas po każdym tygodniowym bossie, rozplanuj aktywne umiejętności na mapie i łącz 105 przedmiotów z 10 rodów z bezawaryjną kuźnią oraz kartami potworów.</p></li>
-<li class="why-item"><img src="/assets/news/risen.webp" width="640" height="360" loading="lazy" decoding="async" alt="Na mapie karta poległego łowcy z wcześniejszej wyprawy z częścią utraconego złota."><h3>Dawne wyprawy polują na ciebie</h3><p>Łowcy, którzy zginą, powstają w przyszłych wyprawach ze starym sprzętem, a jeden może nawet zająć miejsce Właściciela jako heretyk. Dołącz do opcjonalnej tablicy tygodnia, a zweryfikowani łowcy innych graczy mogą czekać w legowiskach jako twoi rywale.</p></li>
-</ul>
-</section>
-<section id="new" class="wrap" aria-labelledby="new-title">
-<h2 id="new-title">Nowości w 0.8</h2>
-<ul class="features panel">
-<li>Grafika wektorowa SVG dla łowców, potworów, Właścicieli, wierzchowców i noszonego sprzętu, z warstwowymi tłami bitew i pogodą. Kafelki mapy wciąż używają pixel artu w 0.8.3, efekty walki łączą wektor i piksele, a wersja 0.9 planuje ujednolicić je w wektorze.</li>
-<li>Wyzwanie tygodnia i tablica online. Wszyscy grają ten sam układ mapy, a serwer odtwarza wyprawy, by zweryfikować wyniki. Wybierasz, czy podać miasto, tylko kraj czy brak lokalizacji, co utrzymuje twoje wyprawy poza publicznymi tablicami, a łowcy innych graczy mogą czekać w legowiskach jako rywale.</li>
-<li>Pojedynki offline. Wymień się kodem łowcy ze znajomym albo wystaw dwóch zapisanych łowców przeciw sobie na jednym urządzeniu.</li>
-<li>8 aktywnych umiejętności odnawiających się co rundy i 18 węzłów zmieniających zasady w drzewie umiejętności oraz specjalistyczne sklepy według gniazd sprzętu.</li>
-<li>Kwestie łowcy w głosie dopasowanym do wybranej płci, narratorka Margines komentująca wyprawę oraz pełny dubbing w portugalskim brazylijskim.</li>
-<li>Ułatwienia dostępu z paletami dla protanopii, deuteranopii i tritanopii, znakami kształtu przy każdym sygnale barwnym, lokalnym sterowaniem głosem na Androidzie i schematami na żywo.</li>
-<li>Osobna darmowa aplikacja demo na Androida w zamkniętych testach Google Play.</li>
-</ul>
-<p><a href="/pl/changelog/">Zobacz pełną listę zmian</a></p>
-</section>
-<section id="community" class="wrap" aria-labelledby="community-title">
-<h2 id="community-title">Prasa i społeczność</h2>
-<p><a class="btn" href="/pl/presskit/">Dla prasy</a> Logo, główna grafika, zrzuty ekranu 1920x1080 i karta faktów do artykułów oraz filmów.</p>
-<p>Śledź Dawnbringer:</p>
-<ul class="socials">
-<li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li>
-<li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li>
-<li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li>
-<li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li>
-<li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li>
-<li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li>
-<li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li>
-</ul>
+<section class="last">
+<div class="yes">
+<h2>Twoja kolej.</h2>
+<p class="note">Darmowe demo to cała wyprawa, od początku do końca, bez limitu czasu.</p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Pobierz darmowe demo</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Pobierz darmowe demo</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Pobierz darmowe demo</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/pl/download/"><b>Pobierz darmowe demo</b><small>Windows, macOS, Linux</small></a>
+<a class="second on-win" href="/pl/download/">macOS, Linux</a><a class="second on-mac" href="/pl/download/">Windows, Linux</a><a class="second on-linux" href="/pl/download/">Windows, macOS</a>
+<a class="cta on-droid on-any" href="/pl/beta/"><b>Graj za darmo na Androidzie</b><small>Testy w Google Play, 3 kroki</small></a>
+<p class="steps on-droid on-any">1 Dołącz do grupy · 2 Zostań testerem · 3 Zainstaluj</p>
+<button class="cta on-ios" type="button" data-send="/pl/download/" data-title="Darmowe demo na komputer · Dawnbringer" data-copied="Link skopiowany"><b>Wyślij sobie demo na PC</b><small>udostępnij lub skopiuj link</small></button>
+<button class="btn on-droid" type="button" data-send="/pl/download/" data-title="Darmowe demo na komputer · Dawnbringer" data-copied="Link skopiowany"><b>Wyślij sobie demo na PC</b><small>udostępnij lub skopiuj link</small></button>
+<p class="ios on-ios">Wersje na iPhone i iPad są w planach i nie są jeszcze dostępne.</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 lub 11, 64 bity. Pobierz archiwum .zip, rozpakuj je i uruchom DawnbringerDemo.exe bez instalatora. Ponieważ plik nie ma jeszcze podpisu cyfrowego, Windows SmartScreen może ostrzec cię raz. Kliknij Więcej informacji, a potem Uruchom mimo to.</p><p class="how" data-os="mac" hidden>Uniwersalna aplikacja dla komputerów Mac z Apple silicon i Intel. Rozpakuj plik i przeciągnij Dawnbringer do folderu Aplikacje. Apple nie poświadczyło jeszcze aplikacji, więc macOS blokuje pierwsze uruchomienie. Kliknij ją prawym przyciskiem lub z Control i wybierz Otwórz. Jeśli nie widać przycisku Otwórz, wejdź w Ustawienia systemowe &gt; Prywatność i ochrona i kliknij Otwórz mimo to.</p><p class="how" data-os="linux" hidden>Archiwum x86_64. Rozpakuj je i uruchom DawnbringerDemo.x86_64. Wymaga sterowników graficznych obsługujących OpenGL 3.3.</p></div>
+</div>
+<p class="version">Wersja 0.8.3. <time datetime="2026-12-08">8 grudnia 2026</time> · <a href="/pl/changelog/">Zobacz pełną listę zmian</a></p>
+</div>
+<div class="no"><h2>Nie dzisiaj?</h2><a class="btn" href="https://discord.gg/vHQMuzdb7J" rel="me noopener"><b>Dołącz do Discorda</b></a></div>
 </section>
 </main>
 <footer class="foot">
-<ul>
-<li><a href="/privacy.html">Polityka prywatności</a></li>
-<li><a href="/pl/presskit/">Dla prasy</a></li>
-<li><a href="/pl/changelog/">Zmiany</a></li>
-</ul>
-<p>Znalazłeś błąd? Użyj Zgłoś błąd w grze, naciśnij F8 lub napisz na <a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
-
-<p>Stworzone w Brazylii przez gmunaro w <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>. © 2026 gmunaro.</p>
+<ul><li><a href="/pl/download/">Demo na PC</a></li><li><a href="/pl/beta/">Android</a></li><li><a href="/pl/presskit/">Dla prasy</a></li><li><a href="/pl/changelog/">Zmiany</a></li><li><a href="/privacy.html">Polityka prywatności</a></li></ul>
+<ul><li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li><li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li><li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li><li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li><li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li><li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li><li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li></ul>
+<p><a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
+<p>Stworzone w Brazylii przez gmunaro w <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>. © 2026 gmunaro.</p>
 </footer>
 </body>
 </html>

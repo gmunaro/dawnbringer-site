@@ -1,58 +1,236 @@
 {
   "meta": {
     "title": "Dawnbringer · 暗黑奇幻 Roguelike 自走棋",
-    "description": "一款沒有骰子的暗黑奇幻 Roguelike 自走棋。打造獵人踏上三週出征，檢視每個敵人的真實裝備，向每週首領繳稅或開戰，再把錢包存回錢莊或押上一切繼續深入。",
     "pressTitle": "Dawnbringer 媒體資料包",
     "pressDescription": "PraiseTC 與 gmunaro 開發的 Roguelike 自走棋 Dawnbringer 的資料表、遊戲簡介、特色清單、標誌、主視覺與截圖。",
     "notFoundTitle": "找不到頁面",
     "ogAlt": "金色 Dawnbringer 標誌下方，身披鎧甲手提燈籠的獵人立於淹沒廢墟前的岩石上，在破碎日食下面對巨大的石質巨獸。",
-    "betaTitle": "Android 封閉測試 · Dawnbringer",
-    "betaDescription": "透過四步圖文指南免費加入 Google Play 上的 Dawnbringer 封閉測試，包含完整版與獨立的免費試玩版。",
     "downloadTitle": "免費電腦試玩版 · Dawnbringer",
     "downloadDescription": "下載適用於 Windows、macOS 與 Linux 的 Dawnbringer 免費試玩版，無時間限制遊玩完整三週出征。",
     "duelTitle": "決鬥代碼 · Dawnbringer",
-    "duelDescription": "複製好友傳來的決鬥代碼，貼進 Dawnbringer 即可離線挑戰對方的獵人。"
+    "duelDescription": "複製好友傳來的決鬥代碼，貼進 Dawnbringer 即可離線挑戰對方的獵人。",
+    "description": "暗黑奇幻 Roguelike 遊戲。先看清楚每個敵人身上帶了什麼，再決定要打、要繳錢，還是要逃。戰鬥自動進行，勝負不靠運氣。免費試玩版現已推出，支援 Windows、macOS、Linux 和 Android。",
+    "betaTitle": "在 Android 免費玩 · Dawnbringer",
+    "betaDescription": "只要三個步驟，就能從 Google Play 安裝免費的 Dawnbringer Demo。也可以當測試員，免費玩完整版。"
   },
   "nav": {
     "skip": "跳至正文",
-    "home": "首頁",
     "demo": "電腦試玩版",
-    "beta": "Android 測試",
     "press": "媒體資料包",
     "language": "語言"
   },
-  "hero": {
-    "pitch": "一款沒有骰子的暗黑奇幻 Roguelike 自走棋。每次出征歷時三週。在自動戰鬥前檢視每個敵人的真實裝備，向每週首領繳稅或迎戰，過關後再決定回家把錢包存進錢莊，還是押上一切闖入更險的一週。戰死會帶走你身上攜帶的一切。",
-    "artAlt": "身披紅斗篷與鎧甲的獵人在淹沒的哥德廢墟岩石上高舉燈籠，在破碎日食下直面巨大的石質巨獸。",
+  "play": {
+    "demo": "下載免費試玩版",
+    "systems": "Windows、macOS、Linux",
+    "android": "在 Android 免費玩",
+    "androidSub": "Google Play 測試，共3步驟",
+    "androidSteps": "1 加入群組 · 2 成為測試員 · 3 安裝",
+    "send": "把電腦試玩版傳給自己",
+    "copied": "已複製連結",
+    "note": "免費試玩版能玩完整的一局，從頭到尾，沒有時間限制。",
+    "sendSub": "分享或複製連結"
+  },
+  "fight": {
+    "genre": "暗黑奇幻 Roguelike 遊戲",
+    "title": "你有{purse}金幣，地主要收走{tithe}。繳錢，還是開打？",
+    "text": "先看清楚每個敵人帶了什麼，再做決定。戰鬥自動進行，勝負不靠運氣。",
+    "runTitle": "戰鬥會自動進行。",
+    "runText": "誰輸誰贏，就看雙方帶了什麼。",
+    "lossTitle": "你輸了。地主只剩{foeLeft}點生命。",
+    "lossText": "還沒挨第一下，這身裝備就已經輸了。換掉一件，結局就不一樣。",
+    "winTitle": "你贏了，還剩{winLeft}點生命。",
+    "winText": "只換了一件裝備：{out}換成{in}。你的{purse}金幣變成了{total}。",
+    "paidTitle": "繳了錢，帶著{rest}金幣繼續趕路。",
+    "paidText": "前兩週可以繳錢了事。到了第三週，就只能打。",
+    "you": "你的獵人",
+    "landlordIs": "地主，地區首領",
+    "gold": "{n}金幣",
+    "pay": "繳交{tithe}金幣",
+    "paySub": "帶著{rest}金幣繼續趕路",
+    "fightSub": "贏了再拿{bounty}金，輸了人財兩失",
+    "payInstead": "還是繳錢",
+    "change": "換裝備",
+    "changeSub": "{out}換成{in}",
+    "again": "換回舊裝備",
+    "fightInstead": "還是開打",
+    "skip": "直接看結局",
+    "round": "第{n}回合",
+    "noJs": "就這樣開打，你會在第{round}回合輸掉。把{out}換成{in}，你就會贏。繳錢的話，你會帶著{rest}金幣繼續趕路。",
+    "alt": "你的獵人手持長劍，面對地主：一個由覆雪原木構成的巨人，胸口燃著餘燼。",
+    "clip": "這場戰鬥的遊戲實錄",
+    "playVideo": "播放影片",
+    "pauseVideo": "暫停影片",
+    "items": {
+      "emberbrand": {
+        "name": "黑劍"
+      },
+      "cinder_lash": {
+        "name": "冒煙鞭"
+      },
+      "ashen_warplate": {
+        "name": "棺蓋"
+      },
+      "riveted_gauntlet": {
+        "name": "生鏽護手",
+        "does": "每第三次攻擊獲得少量護盾"
+      },
+      "bloodglass_ring": {
+        "name": "紅戒指",
+        "does": "生命低於一半時，攻擊+2"
+      },
+      "grave_iron_mace": {
+        "name": "鐵棍",
+        "does": "每第三次攻擊更重"
+      }
+    },
+    "landlord": "果園吞噬者",
+    "health": "生命",
+    "attack": "攻擊",
+    "fight": "戰鬥"
+  },
+  "warn": {
+    "title": "這場戰鬥會要你的命。還是要打嗎？",
+    "text": "遇到你打不贏的戰鬥，絕望之石會在開打前變暗。面對地主，它默不作聲。",
+    "alt": "遊戲中的敵人資料卡。長繭修枝人：31點生命，4點攻擊，攜帶彎釘和另一件物品。紅色骷髏旁寫著：這場戰鬥會要你的命。它會對你的58點生命造成59點傷害。"
+  },
+  "road": {
+    "title": "你打敗了地主。回家，還是繼續？",
+    "home": "回家",
+    "homeText": "把金幣存進錢莊，就算死了也還在。",
+    "homeAlt": "在宅子裡：你帶上30金幣，風險30，安全110。",
+    "on": "繼續前進",
+    "onText": "再闖一週，賭上你帶著的一切。",
+    "onAlt": "夜裡，一名獵人獨自站在地圖上，身旁有個寶箱，四周全是迷霧。"
+  },
+  "risen": {
+    "title": "你死去的獵人回來了。那些金幣，拿不拿？",
+    "titleLost": "你剛失去的獵人回來了。那些金幣，拿不拿？",
+    "text": "你失去的獵人會在之後的出征中回來，穿著死時的那身裝備。打敗一個，就能拿回一部分金幣。",
+    "alt": "一名死去的獵人站在地圖上。資料卡寫著：絞架神射手，以往出征中復起。身上帶著24金幣，來自它失去的錢包，另有舊弩、暗色兜帽和燒焦外套。"
+  },
+  "last": {
+    "title": "換你了。",
+    "notToday": "今天先不玩？",
+    "discord": "加入 Discord"
+  },
+  "demo": {
+    "title": "下載免費電腦試玩版",
+    "intro": "在 Windows、macOS 或 Linux 上無時間限制免費試玩 Dawnbringer。你可以用初始獵人選項玩完整個三週出征，宅子的22個永久升級房間保持關閉。",
+    "version": "目前版本 {version}。",
+    "includesTitle": "試玩版包含內容",
+    "includes": [
+      "2個初始加成，還擊與初血，以及2件初始武器，鐵棍與舊弩。",
+      "2個初階職業，劍士與弓箭手，及其4個進階職業：十字軍、騎士、獵人與詩人。",
+      "涵蓋全部地區的完整三週出征，包含道路事件、依裝備欄位細分的專賣商店、以更嚴苛規則換取額外金幣的可選誓願，以及每週登場的地主首領。",
+      "獨立於完整版的存檔檔案。解鎖另外4個加成、4件武器、4個初階職業、6個物品系列與更大初始金幣錢包的22個宅子房間屬於完整版。"
+    ],
+    "windowsNote": "Windows 10 或 11，64位元。下載 .zip 壓縮檔解壓縮後直接執行 DawnbringerDemo.exe，無需安裝。由於檔案尚未進行程式碼簽章，Windows SmartScreen 可能會提示一次。點選「其他資訊」，再點選「仍要執行」。",
+    "macosNote": "支援 Apple silicon 與 Intel Mac 的通用應用程式。解壓縮後將 Dawnbringer 拖進「應用程式」。",
+    "macosOpen": "Apple 尚未對該應用程式進行公證，因此 macOS 會阻擋首次啟動。請右鍵或按住 Control 點擊應用程式並選擇「打開」。若未看到「打開」，請前往系統設定 > 隱私權與安全性，點擊「強制打開」。",
+    "linuxNote": "x86_64 壓縮檔。解壓縮並執行 DawnbringerDemo.x86_64。需要支援 OpenGL 3.3 的顯示卡驅動程式。",
+    "checksums": "透過 SHA-256 校驗碼驗證下載檔案",
+    "android": "想在 Android 上遊玩？面向測試員免費的完整版與獨立的免費試玩應用程式皆已在 Google Play 封閉測試開放。",
+    "androidLink": "開啟 Android 指南",
+    "ios": "iPhone 與 iPad 版本正在計畫中，尚未推出。",
+    "openOn": "在 {os} 上開啟",
+    "phonesTitle": "用手機或平板玩"
+  },
+  "beta": {
+    "testCardCaption": "附標註的 Google Play 測試付款畫面。紅叉劃掉了模擬金額，綠框標出了 \"Test card, always approves\" 以及 Google 確認不會扣款的提示。",
+    "paymentNoticeTitle": "測試員零費用。請確認付款方式顯示為 \"Test card, always approves\"。",
+    "paymentNoticeText": "Google Play 會對封閉測試中的付費應用程式模擬購買流程，因此即使完全不會扣款，畫面上仍可能顯示如下方截圖中的 R$9.99 等占位價格。如果顯示的卻是你的真實信用卡或其他真實付款方式，請立刻停止，切勿確認。寄信給我們，我們會為你的測試帳號開通權限：",
+    "step1Link": "開啟測試員群組",
+    "step2": "使用同一個 Google 帳號開啟 Google Play 測試頁面並點擊 \"Become a tester\"。等待頁面顯示 \"You are a tester.\"",
+    "step2Link": "開啟測試頁面",
+    "step3": "在 Android 手機或平板上的 Google Play 開啟名為 \"Dawnbringer (Early Access)\" 的遊戲頁面，點擊藍色價格按鈕。若 Google Play 提示找不到頁面，請確認已用同一 Google 帳號完成第2步並等待幾分鐘。",
+    "step3Link": "在 Google Play 開啟",
+    "note": "免費測試資格將於遊戲公開發售時結束。參與封閉測試不包含正式版的付費複本。",
+    "helpTitle": "常見問題",
+    "accountHelp": "每一步都請使用同一個 Google 帳號，包括 Google 群組、測試頁面和手機上的 Google Play 商店應用程式。如果你有多個帳號，請核對每個頁面的頭像。",
+    "paymentTitle": "既然測試免費，為什麼 Google Play 仍顯示價格？",
+    "paymentHelp": "Google Play 封閉測試中的付費應用程式仍須透過商店結帳，並使用 \"Test card, always approves\"。選中該測試卡時僅模擬購買，不會扣除任何款項。若看到真實付款方式，請取消並檢查每一步使用的帳號，或聯繫我們：",
+    "unavailableTitle": "Google Play 顯示應用程式無法使用或找不到",
+    "unavailableHelp": "請確認你已用 Play 商店帳號加入 Google 群組並點擊了 \"Become a tester\"，等待幾分鐘後重新整理測試頁面。若仍無法存取，請將不含付款資訊的錯誤截圖寄至",
+    "buttonsNote": "每一步都請使用登入你 Android Play 商店的同一 Google 帳號。截圖展示的是 Google 英文介面，綠框標出的按鈕在任何語言中都位於同一位置。",
+    "step1Title": "加入測試員群組",
+    "shotGroup": "Google 群組頁面。點擊綠框標出的 \"Join group\"。",
+    "shotJoin": "確認視窗。點擊底部的 \"Join group\"，顯示名稱維持預設即可。",
+    "step2Title": "成為測試員",
+    "shotOptin": "測試報名頁。點擊 \"Become a tester\"。",
+    "shotTester": "已確認。頁面現在顯示 \"You are a tester.\"",
+    "step3Title": "在 Android 開啟商店頁面",
+    "shotStore": "Android 上的 Google Play。點擊藍色價格按鈕開啟測試付款視窗。",
+    "step4Title": "用測試卡免費安裝",
+    "step4": "在 Google Play 付款畫面確認付款方式為 \"Test card, always approves\" 且 Google 註明這是測試訂單。點擊 \"1-tap buy\" 即可免費安裝。",
+    "demoTestLink": "開啟試玩版測試頁",
+    "demoInstallLink": "安裝 Android 試玩版",
+    "intro": "你要安裝的是 Dawnbringer Demo，Google Play 上的免費應用程式，沒有付款畫面。目前還在封閉測試，所以要分三個步驟。",
+    "sameAccount": "三個步驟都要用同一個 Google 帳號。",
+    "do1": "點一下「加入群組」（Join group），再到彈出視窗按確認。只開啟頁面不算加入。",
+    "do2": "在試玩版的測試頁面點一下「成為測試人員」（Become a tester）。",
+    "do3Title": "安裝 Dawnbringer Demo",
+    "do3": "如果 Google Play 顯示找不到，請等幾分鐘再試一次。",
+    "newTab": "每個按鈕都會開啟新分頁，這份指南會一直留在這裡。",
+    "screensTitle": "Google 的畫面長這樣",
+    "fullTitle": "當測試員，免費玩完整版",
+    "fullText": "Android 完整版有自己的封閉測試，用的是同一個測試員群組。如果你已經加入群組，直接從第2步開始就好。"
+  },
+  "duel": {
+    "title": "決鬥代碼",
+    "lead": "一位好友向你發起了 Dawnbringer 離線決鬥挑戰。複製下方代碼並貼進遊戲中。",
+    "copy": "複製代碼",
+    "copied": "已複製代碼。",
+    "copyFailed": "自動複製失敗。代碼已選取，請手動複製。",
+    "steps": "開啟 Dawnbringer，選擇決鬥並貼上代碼即可迎戰對方的獵人。",
+    "noGame": "還沒有 Dawnbringer？",
+    "noCodeTitle": "此連結中沒有決鬥代碼",
+    "noCode": "此連結不含有效的決鬥代碼。複製或傳送時網址可能被截斷。",
+    "howTo": "請讓好友開啟 Dawnbringer，進入決鬥，點擊分享並傳送新連結。",
+    "needsJs": "請在瀏覽器中啟用 JavaScript 以檢視並複製決鬥代碼。"
+  },
+  "press": {
+    "title": "媒體資料包",
+    "intro": "可供文章、直播與影片自由使用的資料表、標誌、主視覺和 1920x1080 截圖。",
+    "factsTitle": "資料表",
+    "developer": "開發者",
+    "developerValue": "PraiseTC，由巴西獨立開發者 gmunaro 製作",
+    "release": "發售日期",
+    "releaseValue": "待定",
+    "platforms": "平台",
+    "platformsValue": "Windows、macOS 與 Linux 現已提供免費電腦試玩版。Android 完整版與獨立免費試玩版正於 Google Play 進行封閉測試。計畫登上 Windows 版 Steam Early Access 與 Apple App Store。若某次更新會影響存檔相容，更新說明會在發布前提前註明。",
+    "price": "價格",
+    "priceValue": "電腦端與 Android 封閉測試試玩版免費。完整版 Android 封閉測試對測試員免費。Steam Early Access 計畫定價：US$ 8.99。",
+    "languages": "語言",
+    "languagesValue": "14種介面與字幕語言：英語、葡萄牙語（巴西）、西班牙語、法語、德語、義大利語、俄語、烏克蘭語、波蘭語、土耳其語、日語、韓語、簡體中文、繁體中文。英語及葡萄牙語（巴西）合成語音。",
+    "engine": "引擎",
+    "website": "官網",
+    "contact": "聯絡",
+    "social": "社群媒體",
+    "descriptionTitle": "關於 Dawnbringer",
+    "mediaTitle": "標誌、主視覺與截圖",
+    "zip": "下載完整媒體資料包 (.zip, {size})",
+    "logo": "標誌 (PNG，透明)",
+    "icon": "圖示 (PNG，512x512)",
+    "keyart": "帶標誌主視覺 (PNG，1920x1080)",
+    "keyartNoLogo": "無標誌主視覺 (PNG，1920x1080)",
+    "screensNote": "所有截圖均為 0.8.3 版本的 1920x1080 PNG 畫面。",
+    "creditsTitle": "製作名單",
+    "credits": [
+      "設計、程式與導演：gmunaro、PraiseTC",
+      "美術：向量角色、裝備、髮型、服裝、特效及四件介面元件在 gmunaro 指導下使用 Anthropic Claude 以 SVG 程式碼繪製；可玩獵人基礎體型由 Google Gemini 3 Pro Image 圖像向量化而來；18張戰鬥背景、16枚奇物圖示與17個地圖標記由 OpenAI GPT Image 生成並降至遊戲調色盤；地圖地磚與其餘像素美術由借助 AI 程式助手編寫的腳本生成。",
+      "音樂：Juhani Junkala (CC0)；地主之夜配樂與 NPC 主題曲使用 Anthropic Claude 以程式碼作曲，並由 VSCO 2 Community Edition 取樣 (CC0) 算繪。",
+      "音效：Kenney、StarNinjas、Oiboo (CC0) 及原創合成音效。",
+      "環境與生物音：freesound.org 實地錄音 (CC0)。",
+      "語音：ElevenLabs Eleven v4 與 Google Gemini 3.8 Flash TTS 合成語音。未錄製或複製任何真人聲音。",
+      "字型：Kenney Pixel 與 Kenney Mini (CC0)；Jacquarda Bastarda 9、Fusion Pixel Font、EB Garamond, GNU Unifont、Noto Sans 與 Noto Sans CJK (SIL Open Font License 1.1)。",
+      "文字與翻譯：英文文字由 AI 語言模型起草並經 gmunaro 編輯；13種語言翻譯由 AI 語言模型完成並透過自動化測試校驗，尚未經母語者審校。"
+    ],
+    "contactTitle": "聯絡方式",
+    "contactText": "媒體詢問、評測權限或創作者序號請聯繫",
     "clipTitle": "實機畫面",
     "clipAlt": "展示全副武裝的獵人與一群怪物自動戰鬥的實機片段。",
     "clipFallback": "你的瀏覽器無法播放此影片。",
-    "stateNote": "主視覺展示的是 0.9 計畫採用的視覺風格。0.8.3 版本使用向量角色、裝備和坐騎，帶天氣的分層戰鬥背景，玄武岩介面面板，以及像素風地圖地磚，控制器支援目前為部分支援。",
-    "play": "加入 Android 測試",
-    "playSub": "Google Play，測試員免費",
-    "demo": "下載免費試玩版",
-    "demoSub": "Windows, macOS, Linux"
-  },
-  "loop": {
-    "title": "一次出征如何進行",
-    "steps": [
-      {
-        "title": "1. 從錢莊押注金幣出發",
-        "text": "太陽碎裂，發光碎片成了貨幣，宅子是你在出征之間的永久基地。出發前建立獵人，挑選初始加成與武器，並在錢包上限內從安全錢莊取出金幣放進錢包。錢包裡的金幣用於在途中購買裝備、消耗品、鐵匠鋪強化和神龕祝福，帶得越多前期越強，但戰死時的損失也更大。戰死只會失去錢包，絕不會動到錢莊。"
-      },
-      {
-        "title": "2. 探索三週並讀懂每場戰鬥",
-        "text": "在迷霧籠罩的格子地圖上度過白晝與危險黑夜。每個敵人攜帶的裝備與屬性全部可見。戰鬥自動結算且沒有骰子，開戰前你可以把對手構築與自己逐項比對。"
-      },
-      {
-        "title": "3. 向地主繳稅或開戰，再決定去留",
-        "text": "每週結束時，統治該地區的首領地主會前來收稅。第1週和第2週你可以開戰贏取賞金，或繳納供奉，數額為錢包的30%與該週最低額中的較高者。第3週不收供奉。撐過地主後，你決定回家把錢包存進錢莊，還是帶著全部家當進入下一週。"
-      },
-      {
-        "title": "4. 培養獵人並解鎖宅子",
-        "text": "第1週後學習初階職業，第2週後學習進階職業，在單張技能樹地圖上分配點數，湊齊物品系列套裝並在鐵匠鋪強化裝備。出征之間，用錢莊金幣解鎖宅子的22個永久房間。"
-      }
-    ]
+    "description": "Dawnbringer 是一款暗黑奇幻 Roguelike 自走棋，戰鬥勝負不靠運氣。太陽碎裂後世界陷入嚴寒，發光的太陽金屬碎片成為唯一的熱源與貨幣。每週都有一位稱為地主的地區首領前來徵稅。\n\n每次出征橫跨三週的迷霧地帶。戰鬥自動進行，結果取決於雙方身上的裝備，遊戲從不顯示勝率。每個敵人都帶著真實可見的裝備，開戰前由你親自審視。唯一的警告是玻璃下的太陽碎片「絕望之石」，它只會在戰鬥致命時變暗，面對地主時則保持沉默。第1週與第2週末你可以開戰贏取賞金，或繳納供奉，數額為錢包的30%與該週最低額中的較高者。第3週不收供奉。\n\n離開宅子前，你從安全錢莊取出金幣放進錢包，用於路上的裝備、強化和服務。死亡只會帶走錢包，絕不影響錢莊，擊敗每位地主後你可以帶錢回家存入錢莊，也可以繼續挑戰更險的一週。過去的出征也會在世界留下痕跡：陣亡獵人帶著舊構築復起追獵你，第2或第3週失利的獵人可能以異端身分坐上地主之位，而可選線上榜單與離線代碼決鬥並行，讓其他玩家的獵人在巢穴化身對手等候你。"
   },
   "screens": {
     "items": {
@@ -118,127 +296,16 @@
       "含巡邏、敵群、伏擊者、守衛與寶箱怪共35種敵人、31個固定道路事件、4個帶合約的公會，以及9個增加難度的可選誓願，每項提高10%勝利金幣。",
       "陣亡獵人會在日後出征復起追獵你，第2或第3週陣亡的獵人可能以異端身分坐上地主之位，你還可以與11位凡人 NPC 交戰甚至擊殺他們。",
       "伺服器重播驗證的共同每週挑戰、依城市、地區或國家排名的可選線上榜單、巢穴線上對手，以及代碼或同機離線決鬥。",
-      "0.8.3 中獵人、怪物、地主、坐騎與已穿戴裝備採用 SVG 向量美術，戰鬥背景為帶天氣的分層畫面。地圖地磚仍使用像素風，戰鬥特效混合向量與像素，0.9 計畫將其統一為向量美術。",
-      "全角色與怪物均配合成語音並附旁白「頁邊」，支援英語及巴西葡萄牙語；同時提供色覺輔助配色、形狀標記、Android 本機語音控制、可調文字時長與即時選項圖解。",
+      "地主與角色配有合成語音，支援英語及巴西葡萄牙語；同時提供色覺輔助配色、每處顏色提示的形狀標記、Android 本機語音控制、可調文字時長與即時選項圖解。",
       "12項植物與動物圖鑑、24件改寫規則的奇物，以及電腦版15項成就、Android 版含明信片成就共16項。",
       "支援滑鼠、鍵盤、觸控或部分控制器操作，計畫於0.9提供完整控制器支援。介面與字幕涵蓋14種語言。"
     ]
   },
-  "demo": {
-    "title": "下載免費電腦試玩版",
-    "intro": "在 Windows、macOS 或 Linux 上無時間限制免費試玩 Dawnbringer。你可以用初始獵人選項玩完整個三週出征，宅子的22個永久升級房間保持關閉。",
-    "version": "目前版本 {version}。",
-    "includesTitle": "試玩版包含內容",
-    "includes": [
-      "每次出征前完整自訂獵人，包括性別、膚色、眼睛、髮型、服裝和姓名。",
-      "2個初始加成，還擊與初血，以及2件初始武器，鐵棍與舊弩。",
-      "2個初階職業，劍士與弓箭手，及其4個進階職業：十字軍、騎士、獵人與詩人。",
-      "涵蓋全部地區的完整三週出征，包含道路事件、依裝備欄位細分的專賣商店、以更嚴苛規則換取額外金幣的可選誓願，以及每週登場的地主首領。",
-      "4個初始物品系列，穿戴2、4或6件同系列裝備即可啟動套裝加成。",
-      "獨立於完整版的存檔檔案。解鎖另外4個加成、4件武器、4個初階職業、6個物品系列與更大初始金幣錢包的22個宅子房間屬於完整版。"
-    ],
-    "windows": "Windows",
-    "windowsNote": "Windows 10 或 11，64位元。下載 .zip 壓縮檔解壓縮後直接執行 DawnbringerDemo.exe，無需安裝。由於檔案尚未進行程式碼簽章，Windows SmartScreen 可能會提示一次。點選「其他資訊」，再點選「仍要執行」。",
-    "macos": "macOS",
-    "macosNote": "支援 Apple silicon 與 Intel Mac 的通用應用程式。解壓縮後將 Dawnbringer 拖進「應用程式」。",
-    "macosOpen": "Apple 尚未對該應用程式進行公證，因此 macOS 會阻擋首次啟動。請右鍵或按住 Control 點擊應用程式並選擇「打開」。若未看到「打開」，請前往系統設定 > 隱私權與安全性，點擊「強制打開」。",
-    "linux": "Linux",
-    "linuxNote": "x86_64 壓縮檔。解壓縮並執行 DawnbringerDemo.x86_64。需要支援 OpenGL 3.3 的顯示卡驅動程式。",
-    "download": "下載 ({size})",
-    "checksums": "透過 SHA-256 校驗碼驗證下載檔案",
-    "android": "想在 Android 上遊玩？面向測試員免費的完整版與獨立的免費試玩應用程式皆已在 Google Play 封閉測試開放。",
-    "androidLink": "開啟 Android 指南",
-    "ios": "iPhone 與 iPad 版本正在計畫中，尚未推出。"
-  },
-  "beta": {
-    "title": "加入 Android 封閉測試",
-    "testCardCaption": "附標註的 Google Play 測試付款畫面。紅叉劃掉了模擬金額，綠框標出了 \"Test card, always approves\" 以及 Google 確認不會扣款的提示。",
-    "paymentNoticeTitle": "測試員零費用。請確認付款方式顯示為 \"Test card, always approves\"。",
-    "paymentNoticeText": "Google Play 會對封閉測試中的付費應用程式模擬購買流程，因此即使完全不會扣款，畫面上仍可能顯示如下方截圖中的 R$9.99 等占位價格。如果顯示的卻是你的真實信用卡或其他真實付款方式，請立刻停止，切勿確認。寄信給我們，我們會為你的測試帳號開通權限：",
-    "intro": "在正式發售前免費遊玩 Android 完整版。只需簡單四步即可完成，你也可以直接在下方安裝無需付款畫面的獨立免費 Android 試玩版。",
-    "step1": "開啟測試員 Google 群組並點擊 \"Join group\"。在彈出視窗底部再次點擊 \"Join group\"，直到頁面顯示 \"Successfully joined the group\"。只開啟頁面不會加入。",
-    "step1Link": "開啟測試員群組",
-    "step2": "使用同一個 Google 帳號開啟 Google Play 測試頁面並點擊 \"Become a tester\"。等待頁面顯示 \"You are a tester.\"",
-    "step2Link": "開啟測試頁面",
-    "step3": "在 Android 手機或平板上的 Google Play 開啟名為 \"Dawnbringer (Early Access)\" 的遊戲頁面，點擊藍色價格按鈕。若 Google Play 提示找不到頁面，請確認已用同一 Google 帳號完成第2步並等待幾分鐘。",
-    "step3Link": "在 Google Play 開啟",
-    "note": "免費測試資格將於遊戲公開發售時結束。參與封閉測試不包含正式版的付費複本。",
-    "helpTitle": "常見問題",
-    "accountHelp": "每一步都請使用同一個 Google 帳號，包括 Google 群組、測試頁面和手機上的 Google Play 商店應用程式。如果你有多個帳號，請核對每個頁面的頭像。",
-    "paymentTitle": "既然測試免費，為什麼 Google Play 仍顯示價格？",
-    "paymentHelp": "Google Play 封閉測試中的付費應用程式仍須透過商店結帳，並使用 \"Test card, always approves\"。選中該測試卡時僅模擬購買，不會扣除任何款項。若看到真實付款方式，請取消並檢查每一步使用的帳號，或聯繫我們：",
-    "unavailableTitle": "Google Play 顯示應用程式無法使用或找不到",
-    "unavailableHelp": "請確認你已用 Play 商店帳號加入 Google 群組並點擊了 \"Become a tester\"，等待幾分鐘後重新整理測試頁面。若仍無法存取，請將不含付款資訊的錯誤截圖寄至",
-    "buttonsNote": "每一步都請使用登入你 Android Play 商店的同一 Google 帳號。截圖展示的是 Google 英文介面，綠框標出的按鈕在任何語言中都位於同一位置。",
-    "step1Title": "加入測試員群組",
-    "shotGroup": "Google 群組頁面。點擊綠框標出的 \"Join group\"。",
-    "shotJoin": "確認視窗。點擊底部的 \"Join group\"，顯示名稱維持預設即可。",
-    "step2Title": "成為測試員",
-    "shotOptin": "測試報名頁。點擊 \"Become a tester\"。",
-    "shotTester": "已確認。頁面現在顯示 \"You are a tester.\"",
-    "step3Title": "在 Android 開啟商店頁面",
-    "shotStore": "Android 上的 Google Play。點擊藍色價格按鈕開啟測試付款視窗。",
-    "step4Title": "用測試卡免費安裝",
-    "step4": "在 Google Play 付款畫面確認付款方式為 \"Test card, always approves\" 且 Google 註明這是測試訂單。點擊 \"1-tap buy\" 即可免費安裝。",
-    "demoTitle": "想要沒有結帳畫面的免費 Android 試玩版？",
-    "demoText": "Dawnbringer Demo 是獨立的免費應用程式，沒有測試付款步驟。完成上面第1步後，用同一個 Google 帳號在試玩版測試頁報名，再從 Google Play 安裝即可。",
-    "demoTestLink": "開啟試玩版測試頁",
-    "demoInstallLink": "安裝 Android 試玩版"
-  },
-  "duel": {
-    "title": "決鬥代碼",
-    "lead": "一位好友向你發起了 Dawnbringer 離線決鬥挑戰。複製下方代碼並貼進遊戲中。",
-    "copy": "複製代碼",
-    "copied": "已複製代碼。",
-    "copyFailed": "自動複製失敗。代碼已選取，請手動複製。",
-    "steps": "開啟 Dawnbringer，選擇決鬥並貼上代碼即可迎戰對方的獵人。",
-    "noGame": "還沒有 Dawnbringer？",
-    "get": "取得免費試玩版",
-    "noCodeTitle": "此連結中沒有決鬥代碼",
-    "noCode": "此連結不含有效的決鬥代碼。複製或傳送時網址可能被截斷。",
-    "howTo": "請讓好友開啟 Dawnbringer，進入決鬥，點擊分享並傳送新連結。",
-    "needsJs": "請在瀏覽器中啟用 JavaScript 以檢視並複製決鬥代碼。"
-  },
-  "press": {
-    "title": "媒體資料包",
-    "intro": "可供文章、直播與影片自由使用的資料表、標誌、主視覺和 1920x1080 截圖。",
-    "factsTitle": "資料表",
-    "developer": "開發者",
-    "developerValue": "PraiseTC，由巴西獨立開發者 gmunaro 製作",
-    "release": "發售日期",
-    "releaseValue": "待定",
-    "platforms": "平台",
-    "platformsValue": "Windows、macOS 與 Linux 現已提供免費電腦試玩版。Android 完整版與獨立免費試玩版正於 Google Play 進行封閉測試。計畫登上 Windows 版 Steam Early Access 與 Apple App Store。若某次更新會影響存檔相容，更新說明會在發布前提前註明。",
-    "price": "價格",
-    "priceValue": "電腦端與 Android 封閉測試試玩版免費。完整版 Android 封閉測試對測試員免費。Steam Early Access 計畫定價：US$ 8.99。",
-    "languages": "語言",
-    "languagesValue": "14種介面與字幕語言：英語、葡萄牙語（巴西）、西班牙語、法語、德語、義大利語、俄語、烏克蘭語、波蘭語、土耳其語、日語、韓語、簡體中文、繁體中文。英語及葡萄牙語（巴西）合成語音。",
-    "engine": "引擎",
-    "website": "官網",
-    "contact": "聯絡",
-    "social": "社群媒體",
-    "descriptionTitle": "關於 Dawnbringer",
-    "description": "Dawnbringer 是一款零隨機性的暗黑奇幻 Roguelike 自走棋。太陽碎裂後世界陷入嚴寒，發光的太陽金屬碎片成為唯一的熱源與貨幣。每週都有一位稱為地主的地區首領前來徵稅。\n\n每次出征橫跨三週的迷霧地帶。戰鬥沒有骰子且自動進行，遊戲從不顯示勝率預測。每個敵人都帶著真實可見的裝備，開戰前由你親自審視。唯一的警告是玻璃下的太陽碎片「絕望之石」，它只會在戰鬥致命時變暗，面對地主時則保持沉默。第1週與第2週末你可以開戰贏取賞金，或繳納供奉，數額為錢包的30%與該週最低額中的較高者。第3週不收供奉。\n\n離開宅子前，你從安全錢莊取出金幣放進錢包，用於路上的裝備、強化和服務。死亡只會帶走錢包，絕不影響錢莊，擊敗每位地主後你可以帶錢回家存入錢莊，也可以繼續挑戰更險的一週。過去的出征也會在世界留下痕跡：陣亡獵人帶著舊構築復起追獵你，第2或第3週失利的獵人可能以異端身分坐上地主之位，而可選線上榜單與離線代碼決鬥並行，讓其他玩家的獵人在巢穴化身對手等候你。",
-    "mediaTitle": "標誌、主視覺與截圖",
-    "zip": "下載完整媒體資料包 (.zip, {size})",
-    "logo": "標誌 (PNG，透明)",
-    "icon": "圖示 (PNG，512x512)",
-    "keyart": "帶標誌主視覺 (PNG，1920x1080)",
-    "keyartNoLogo": "無標誌主視覺 (PNG，1920x1080)",
-    "screensNote": "所有截圖均為 0.8.3 版本的 1920x1080 PNG 畫面。",
-    "creditsTitle": "製作名單",
-    "credits": [
-      "設計、程式與導演：gmunaro、PraiseTC",
-      "美術：向量角色、裝備、髮型、服裝、特效及四件介面元件在 gmunaro 指導下使用 Anthropic Claude 以 SVG 程式碼繪製；可玩獵人基礎體型由 Google Gemini 3 Pro Image 圖像向量化而來；18張戰鬥背景、16枚奇物圖示與17個地圖標記由 OpenAI GPT Image 生成並降至遊戲調色盤；地圖地磚與其餘像素美術由借助 AI 程式助手編寫的腳本生成。",
-      "音樂：Juhani Junkala (CC0)；地主之夜配樂與 NPC 主題曲使用 Anthropic Claude 以程式碼作曲，並由 VSCO 2 Community Edition 取樣 (CC0) 算繪。",
-      "音效：Kenney、StarNinjas、Oiboo (CC0) 及原創合成音效。",
-      "環境與生物音：freesound.org 實地錄音 (CC0)。",
-      "語音：ElevenLabs Eleven v4 合成語音，以及用於旁白的 Google Gemini 3.8 Flash TTS。未錄製或複製任何真人聲音。",
-      "字型：Kenney Pixel 與 Kenney Mini (CC0)；Jacquarda Bastarda 9、Fusion Pixel Font、GNU Unifont、Noto Sans 與 Noto Sans CJK (SIL Open Font License 1.1)。",
-      "文字與翻譯：英文文字由 AI 語言模型起草並經 gmunaro 編輯；13種語言翻譯由 AI 語言模型完成並透過自動化測試校驗，尚未經母語者審校。"
-    ],
-    "contactTitle": "聯絡方式",
-    "contactText": "媒體詢問、評測權限或創作者序號請聯繫"
+  "changelog": {
+    "title": "更新日誌",
+    "description": "Dawnbringer 的每次更新及各版本變動詳情。",
+    "demoSuffix": "{os} 試玩版",
+    "more": "檢視完整更新日誌"
   },
   "footer": {
     "privacy": "隱私權政策",
@@ -247,59 +314,14 @@
     "changelog": "更新日誌"
   },
   "suggest": {
-    "text": "本頁面也提供繁體中文版。",
-    "go": "閱讀繁體中文版",
-    "dismiss": "關閉"
-  },
-  "notFound": {
-    "text": "此頁面不存在。",
-    "back": "返回首頁"
-  },
-  "changelog": {
-    "title": "更新日誌",
-    "description": "Dawnbringer 的每次更新及各版本變動詳情。",
-    "demoSuffix": "{os} 試玩版"
-  },
-  "why": {
-    "title": "獨特之處",
-    "items": {
-      "read": {
-        "title": "讀懂敵人，而非看骰子",
-        "text": "戰鬥自動進行且零運氣成分。每個敵人在開戰前都展示真實裝備，你的致命預警絕望之石只會在該場戰鬥會要你命時才變暗。",
-        "alt": "地圖上一群敵人上方亮起的絕望之石暗色警告標記。"
-      },
-      "build": {
-        "title": "每局都有深度構築",
-        "text": "選擇初始加成與武器，在每位週首領後晉升兩階職業，在技能地圖規劃主動技能，並將10個套裝系列的105件物品與零失敗鐵匠鋪和怪物卡自由組合。",
-        "alt": "職業大師阿貝爾·塔羅提供劍士與弓箭手兩個初階職業。"
-      },
-      "return": {
-        "title": "過往出征會回來追獵你",
-        "text": "戰死的獵人會在未來出征中帶著舊裝備復起，其中一人甚至可能以異端身分坐上地主之位。加入可選每週排行榜後，其他玩家經驗證的獵人還會在巢穴作為對手等待你。",
-        "alt": "地圖上一名自過往出征復起、帶著部分失落金幣的陣亡獵人卡牌。"
-      }
-    }
-  },
-  "whatsnew": {
-    "title": "0.8 新內容",
-    "items": [
-      "獵人、怪物、地主、坐騎與已穿戴裝備採用 SVG 向量美術，戰鬥背景為帶天氣的分層畫面。0.8.3 中的地圖地磚仍為像素風，戰鬥特效混合向量與像素，0.9 計畫將其統一為向量美術。",
-      "每週挑戰與線上排行榜。所有玩家遊玩相同地圖配置，伺服器重播每局以驗證分數。你可以選擇共享城市、僅共享國家或不公開地點（不登上公開榜單），其他玩家的獵人也可能在巢穴作為對手現身。",
-      "離線決鬥。與好友交換獵人代碼，或在同一裝置上讓兩名已儲存的獵人對戰。",
-      "技能樹新增8個按回合充能的主動技能與18個改變規則的節點，並依裝備欄位細分專賣商店。",
-      "符合所選性別的獵人配音、解說出征的旁白「頁邊」，以及完整的巴西葡萄牙語配音。",
-      "輔助功能升級，包括紅盲、綠盲與藍盲配色、每處顏色提示附帶形狀標記、Android 本機語音控制與即時選項圖解。",
-      "在 Google Play 封閉測試中推出獨立的免費 Android 試玩應用程式。"
-    ],
-    "more": "檢視完整更新日誌"
-  },
-  "community": {
-    "title": "媒體與社群",
-    "press": "用於報導與影片的標誌、主視覺、1920x1080 截圖與資料表。",
-    "follow": "追蹤 Dawnbringer"
+    "go": "閱讀繁體中文版"
   },
   "qr": {
     "show": "顯示 QR 碼",
     "scan": "用手機掃描"
+  },
+  "notFound": {
+    "text": "此頁面不存在。",
+    "back": "返回首頁"
   }
 }

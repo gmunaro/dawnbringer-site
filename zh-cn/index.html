@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dawnbringer · 暗黑奇幻 Roguelike 自走棋</title>
-<meta name="description" content="一款没有骰子的暗黑奇幻 Roguelike 自走棋。打造猎人踏上三周出征，查看每个敌人的真实装备，向每周首领缴税或开战，再把钱袋存回钱庄或押上一切继续深入。">
+<meta name="description" content="暗黑奇幻 Roguelike 游戏。先看清每个敌人身上带了什么，再决定开打、交钱还是逃跑。战斗自动进行，胜负不靠运气。免费试玩版现已推出，支持 Windows、macOS、Linux 和 Android。">
 <link rel="canonical" href="https://dawnbringergame.com/zh-cn/">
 <link rel="alternate" hreflang="en" href="https://dawnbringergame.com/">
 <link rel="alternate" hreflang="pt-BR" href="https://dawnbringergame.com/pt-br/">
@@ -25,112 +25,140 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dawnbringer">
 <meta property="og:title" content="Dawnbringer · 暗黑奇幻 Roguelike 自走棋">
-<meta property="og:description" content="一款没有骰子的暗黑奇幻 Roguelike 自走棋。打造猎人踏上三周出征，查看每个敌人的真实装备，向每周首领缴税或开战，再把钱袋存回钱庄或押上一切继续深入。">
+<meta property="og:description" content="暗黑奇幻 Roguelike 游戏。先看清每个敌人身上带了什么，再决定开打、交钱还是逃跑。战斗自动进行，胜负不靠运气。免费试玩版现已推出，支持 Windows、macOS、Linux 和 Android。">
 <meta property="og:url" content="https://dawnbringergame.com/zh-cn/">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://dawnbringergame.com/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="金色 Dawnbringer 标志下方，身披铠甲手提灯笼的猎人立于淹没废墟前的岩石上，在破碎日食下面对巨大的石质巨兽。">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/fusion-zh_hans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/jacquarda-logo.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d,n){var u=n.userAgent,o=/Android/.test(u)?"droid":/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1?"ios":/CrOS/.test(u)?"":/Windows/.test(u)?"win":/Macintosh/.test(u)?"mac":/Linux/.test(u)?"linux":"";d.className="js"+(o?" known is-"+o+(/droid|ios/.test(o)?" is-phone":" is-pc"):"")})(document.documentElement,navigator)</script>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 </head>
-<meta property="og:image:alt" content="金色 Dawnbringer 标志下方，身披铠甲手提灯笼的猎人立于淹没废墟前的岩石上，在破碎日食下面对巨大的石质巨兽。">
 <body data-page="">
 <a class="skip" href="#main">跳至正文</a>
 <header class="top">
-<a class="brand" href="/zh-cn/"><img src="/assets/img/logo.png" width="128" height="36" alt="Dawnbringer"></a>
-<nav class="sections"><ul><li><a href="/zh-cn/download/">电脑试玩版</a></li><li><a href="/zh-cn/beta/">Android 测试</a></li><li><a href="/zh-cn/presskit/">媒体资料包</a></li></ul></nav>
+<a class="brand" href="/zh-cn/"><img src="/assets/img/logo.webp" width="640" height="180" alt="Dawnbringer"></a>
+<a class="suggest" id="suggest" hidden></a>
 <details class="lang">
 <summary><span class="sr">语言: </span>简体中文</summary>
 <ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN" aria-current="true">简体中文</a></li><li><a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a></li></ul>
 </details>
 </header>
-<div class="suggest" id="suggest" hidden></div>
 <main id="main">
-<section class="hero">
-<picture class="hero-art">
-<source media="(min-width: 1280px)" srcset="/assets/img/hero-3x.webp" width="1920" height="1080">
-<source media="(min-width: 720px)" srcset="/assets/img/hero-2x.webp" width="1280" height="720">
-<img src="/assets/img/hero-narrow.webp" width="864" height="640" alt="身披红斗篷与铠甲的猎人在淹没的哥特废墟岩石上高举灯笼，在破碎日食下直面巨大的石质巨兽。" fetchpriority="high">
-</picture>
-<div class="hero-text">
-<h1 class="logo"><img src="/assets/img/logo.png" width="1280" height="360" alt="Dawnbringer"></h1>
-<p class="pitch">一款没有骰子的暗黑奇幻 Roguelike 自走棋。每次出征历时三周。在自动战斗前查看每个敌人的真实装备，向每周首领缴税或迎战，过关后再决定回家把钱袋存进钱庄，还是押上一切闯入更险的一周。战死会带走你身上携带的一切。</p>
-<ul class="stores"><li id="download"><a class="btn store" href="/zh-cn/download/">下载免费试玩版<small>Windows, macOS, Linux</small></a></li><li id="beta"><a class="btn store" href="/zh-cn/beta/">加入 Android 测试<small>Google Play，测试员免费</small></a><span class="qr"><button type="button" class="qr-btn" aria-expanded="false" aria-label="显示二维码: 加入 Android 测试"><svg class="qr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path fill="currentColor" fill-rule="evenodd" d="M3 3h8v8H3zm2 2v4h4V5zm1 1h2v2H6zm7-3h8v8h-8zm2 2v4h4V5zm1 1h2v2h-2zM3 13h8v8H3zm2 2v4h4v-4zm1 1h2v2H6zm7-3h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-6 2h2v2h-2zm4 0h2v2h-2zm2 2h2v2h-2zm-4 0h2v2h-2z"/></svg></button><span class="qr-pop"><svg class="qr-code" width="205" height="205" viewBox="0 0 41 41" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><rect width="41" height="41" fill="#fff"/><path d="M4 4h7v1h-7zM12 4h1v1h-1zM20 4h1v1h-1zM22 4h6v1h-6zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM16 5h1v1h-1zM18 5h1v1h-1zM21 5h1v1h-1zM26 5h2v1h-2zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM13 6h1v1h-1zM16 6h5v1h-5zM22 6h2v1h-2zM26 6h2v1h-2zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM15 7h2v1h-2zM22 7h1v1h-1zM26 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM14 8h2v1h-2zM17 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM28 8h1v1h-1zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM19 9h2v1h-2zM22 9h1v1h-1zM25 9h2v1h-2zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h1v1h-1zM14 11h1v1h-1zM18 11h6v1h-6zM27 11h1v1h-1zM4 12h1v1h-1zM6 12h2v1h-2zM9 12h3v1h-3zM13 12h2v1h-2zM19 12h1v1h-1zM21 12h2v1h-2zM25 12h1v1h-1zM27 12h1v1h-1zM30 12h1v1h-1zM33 12h1v1h-1zM35 12h2v1h-2zM4 13h2v1h-2zM8 13h2v1h-2zM15 13h3v1h-3zM20 13h6v1h-6zM27 13h1v1h-1zM30 13h2v1h-2zM33 13h2v1h-2zM36 13h1v1h-1zM5 14h1v1h-1zM10 14h1v1h-1zM15 14h3v1h-3zM20 14h1v1h-1zM22 14h1v1h-1zM26 14h2v1h-2zM29 14h1v1h-1zM31 14h3v1h-3zM36 14h1v1h-1zM4 15h2v1h-2zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h4v1h-4zM16 15h1v1h-1zM19 15h1v1h-1zM21 15h1v1h-1zM24 15h1v1h-1zM27 15h2v1h-2zM30 15h2v1h-2zM33 15h1v1h-1zM35 15h2v1h-2zM6 16h1v1h-1zM8 16h1v1h-1zM10 16h2v1h-2zM14 16h3v1h-3zM18 16h1v1h-1zM20 16h1v1h-1zM27 16h2v1h-2zM31 16h3v1h-3zM35 16h2v1h-2zM5 17h1v1h-1zM13 17h3v1h-3zM18 17h1v1h-1zM21 17h1v1h-1zM24 17h2v1h-2zM28 17h2v1h-2zM34 17h2v1h-2zM6 18h1v1h-1zM9 18h2v1h-2zM12 18h2v1h-2zM16 18h1v1h-1zM22 18h2v1h-2zM26 18h1v1h-1zM28 18h1v1h-1zM30 18h5v1h-5zM4 19h1v1h-1zM6 19h4v1h-4zM12 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM18 19h2v1h-2zM23 19h1v1h-1zM25 19h7v1h-7zM33 19h2v1h-2zM6 20h1v1h-1zM10 20h1v1h-1zM13 20h1v1h-1zM16 20h3v1h-3zM24 20h4v1h-4zM29 20h2v1h-2zM32 20h3v1h-3zM11 21h3v1h-3zM15 21h1v1h-1zM19 21h2v1h-2zM24 21h1v1h-1zM26 21h5v1h-5zM32 21h2v1h-2zM35 21h2v1h-2zM4 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM10 22h6v1h-6zM17 22h4v1h-4zM22 22h1v1h-1zM26 22h1v1h-1zM29 22h4v1h-4zM34 22h2v1h-2zM4 23h3v1h-3zM12 23h1v1h-1zM15 23h1v1h-1zM18 23h1v1h-1zM20 23h5v1h-5zM28 23h2v1h-2zM32 23h1v1h-1zM35 23h1v1h-1zM5 24h2v1h-2zM10 24h1v1h-1zM13 24h2v1h-2zM18 24h3v1h-3zM23 24h3v1h-3zM28 24h1v1h-1zM33 24h3v1h-3zM4 25h1v1h-1zM7 25h3v1h-3zM11 25h2v1h-2zM15 25h1v1h-1zM19 25h3v1h-3zM23 25h2v1h-2zM27 25h1v1h-1zM29 25h2v1h-2zM34 25h1v1h-1zM36 25h1v1h-1zM7 26h2v1h-2zM10 26h1v1h-1zM13 26h2v1h-2zM16 26h4v1h-4zM22 26h1v1h-1zM25 26h6v1h-6zM33 26h4v1h-4zM5 27h1v1h-1zM8 27h2v1h-2zM11 27h1v1h-1zM13 27h2v1h-2zM16 27h2v1h-2zM19 27h1v1h-1zM23 27h1v1h-1zM26 27h1v1h-1zM28 27h2v1h-2zM31 27h3v1h-3zM36 27h1v1h-1zM4 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM13 28h4v1h-4zM21 28h1v1h-1zM24 28h1v1h-1zM26 28h7v1h-7zM12 29h1v1h-1zM14 29h1v1h-1zM16 29h1v1h-1zM18 29h3v1h-3zM23 29h1v1h-1zM25 29h1v1h-1zM28 29h1v1h-1zM32 29h2v1h-2zM4 30h7v1h-7zM12 30h4v1h-4zM17 30h1v1h-1zM21 30h4v1h-4zM27 30h2v1h-2zM30 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h5v1h-5zM20 31h3v1h-3zM24 31h5v1h-5zM32 31h4v1h-4zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM14 32h1v1h-1zM19 32h4v1h-4zM25 32h1v1h-1zM27 32h6v1h-6zM34 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h3v1h-3zM16 33h1v1h-1zM20 33h1v1h-1zM24 33h1v1h-1zM27 33h1v1h-1zM31 33h1v1h-1zM33 33h1v1h-1zM36 33h1v1h-1zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h3v1h-3zM16 34h1v1h-1zM18 34h5v1h-5zM24 34h1v1h-1zM26 34h1v1h-1zM28 34h1v1h-1zM30 34h2v1h-2zM33 34h2v1h-2zM4 35h1v1h-1zM10 35h1v1h-1zM14 35h1v1h-1zM16 35h2v1h-2zM21 35h2v1h-2zM26 35h1v1h-1zM28 35h1v1h-1zM30 35h3v1h-3zM36 35h1v1h-1zM4 36h7v1h-7zM12 36h2v1h-2zM15 36h1v1h-1zM17 36h1v1h-1zM20 36h3v1h-3zM25 36h1v1h-1zM30 36h1v1h-1zM32 36h3v1h-3z" fill="#000"/></svg><span class="qr-cap">用手机扫码</span></span></span></li></ul>
+<section class="decide" id="fight" data-state="ask" data-gear="loss">
+<div class="tell">
+<p class="genre">暗黑奇幻 Roguelike 游戏</p>
+<div class="says">
+<div class="say" data-on="ask"><h1 class="big">你有60金币，地主要收走18。交钱，还是开打？</h1><p>先看清每个敌人带了什么，再做决定。战斗自动进行，胜负不靠运气。</p></div>
+<div class="say" data-on="run"><p class="big">战斗自动进行。</p><p>胜负只看双方带了什么。</p></div>
+<div class="say" data-on="loss"><p class="big">你输了。地主只剩9点生命。</p><p>第一击还没落下，这身装备就已经输了。换一件，结局就会不同。</p></div>
+<div class="say" data-on="win"><p class="big">你赢了，还剩1点生命。</p><p>只换了一件装备：生锈护手换成红戒指。你的60金币变成了78。</p></div>
+<div class="say" data-on="paid"><p class="big">交了钱，带着42金币继续赶路。</p><p>前两周可以交钱。到了第三周，就只能打。</p></div>
+</div>
+</div>
+<div class="play">
+<div class="stage">
+<div class="film" style="--nx:340;--ny:158;--nw:730;--nh:458;--wx:0;--wy:157;--ww:1280;--wh:480">
+<img src="/assets/fight/standoff.webp" width="1280" height="720" fetchpriority="high" alt="你的猎人手持长剑，面对地主：一个由覆雪原木构成的巨人，胸口燃着余烬。">
+<video id="idle" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video>
+<video id="act" muted playsinline preload="none" width="1280" height="720" aria-label="这场战斗的游戏实录"></video>
+</div>
+<p class="round" id="round" data-text="第{n}回合" aria-hidden="true" hidden></p>
+<button class="pause is-paused" id="pause" type="button" data-play="播放视频" data-pause="暂停视频" aria-label="播放视频"></button>
+</div>
+<div class="sheets">
+<section class="sheet" id="hunter">
+<h2>你的猎人</h2>
+<p class="who states"><span data-on="ask run">60金币</span><span data-on="loss">0金币</span><span data-on="win">78金币</span><span data-on="paid">42金币</span></p>
+<p class="hp"><i></i><i></i><span>生命 <b class="now">47</b><span class="atk-in">攻击 <b>6</b></span></span></p>
+<p class="atk">攻击 <b>6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>生锈护手</b> <span>每第三次攻击获得少量护盾</span></li><li class="rest">黑剑 · 冒烟鞭 · 棺盖</li></ul><ul class="gear gear-win"><li><b>红戒指</b> <span>生命低于一半时，攻击+2</span></li><li class="rest">黑剑 · 冒烟鞭 · 棺盖</li></ul></div>
+</section>
+<section class="sheet foe" id="landlord">
+<h2>果园吞噬者</h2>
+<p class="who">地主，地区首领</p>
+<p class="hp"><i></i><i></i><span>生命 <b class="now">185</b><span class="atk-in">攻击 <b>9</b></span></span></p>
+<p class="atk">攻击 <b>9</b></p>
+<div class="gears"><ul class="gear"><li><b>铁棍</b> <span>每第三次攻击更重</span></li></ul></div>
+</section>
+</div>
+<div class="forks">
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>交出18金币</b><small>带着42金币继续赶路</small></button><button type="button" class="go" data-go="loss"><b>战斗</b><small>赢了再得18金，输了人财两空</small></button></div>
+<div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>直接看结局</b></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>还是交钱</b><small>带着42金币继续赶路</small></button><button type="button" class="go" data-go="win"><b>换装备</b><small>生锈护手换成红戒指</small></button></div>
+<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>还是交钱</b><small>带着42金币继续赶路</small></button><button type="button" class="go" data-go="loss"><b>换回旧装备</b><small>红戒指换成生锈护手</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>还是开打</b><small>赢了再得18金，输了人财两空</small></button></div>
+<p class="nojs">就这样开打，你会在第11回合输掉。把生锈护手换成红戒指，你就能赢。交钱的话，你会带着42金币继续赶路。</p>
+</div>
+<p class="sr" id="fight-status" role="status"></p>
+</div>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<div class="way-in">
+<p class="note">免费试玩版可以玩完整的一局，从头到尾，不限时间。</p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>下载免费试玩版</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>下载免费试玩版</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>下载免费试玩版</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/zh-cn/download/"><b>下载免费试玩版</b><small>Windows、macOS、Linux</small></a>
+<a class="second on-win" href="/zh-cn/download/">macOS, Linux</a><a class="second on-mac" href="/zh-cn/download/">Windows, Linux</a><a class="second on-linux" href="/zh-cn/download/">Windows, macOS</a>
+<a class="cta on-droid on-any" href="/zh-cn/beta/"><b>在 Android 上免费玩</b><small>Google Play 测试，共3步</small></a>
+<p class="steps on-droid on-any">1 加入群组 · 2 成为测试员 · 3 安装</p>
+<button class="cta on-ios" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>把电脑试玩版发给自己</b><small>分享或复制链接</small></button>
+<button class="btn on-droid" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>把电脑试玩版发给自己</b><small>分享或复制链接</small></button>
+<p class="ios on-ios">iPhone 与 iPad 版本正在计划中，暂未推出。</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 或 11，64位。下载 .zip 压缩包解压后直接运行 DawnbringerDemo.exe，无需安装。由于文件尚未进行代码签名，Windows SmartScreen 可能会提示一次。点击「更多信息」，再点击「仍要运行」。</p><p class="how" data-os="mac" hidden>支持 Apple silicon 与 Intel Mac 的通用应用。解压后将 Dawnbringer 拖入「应用程序」。 Apple 尚未对该应用进行公证，因此 macOS 会拦截首次启动。请右键或按住 Control 点击应用并选择「打开」。若未看到「打开」，请前往系统设置 &gt; 隐私与安全性，点击「仍要打开」。</p><p class="how" data-os="linux" hidden>x86_64 压缩包。解压并运行 DawnbringerDemo.x86_64。需要支持 OpenGL 3.3 的显卡驱动。</p></div>
+</div>
 </div>
 </section>
-<section class="clip wrap" aria-labelledby="clip-title">
-<h2 id="clip-title" class="sr">实机画面</h2>
-<div class="panel video">
-<video controls muted loop playsinline preload="none" width="1280" height="720" poster="/assets/video/clip-poster.webp" aria-label="展示全副武装的猎人与一群怪物自动战斗的实机片段。">
-<source src="/assets/video/clip.webm" type="video/webm">
-<source src="/assets/video/clip.mp4" type="video/mp4">
-你的浏览器无法播放此视频。
-</video>
+<section class="ask">
+<div class="crop c-card"><img src="/assets/home/card.zh-CN.webp" width="1280" height="720" loading="lazy" decoding="async" alt="游戏中的敌人资料卡。长茧修枝人：31点生命，4点攻击，携带弯钉和另一件物品。红色骷髅旁写着：这场战斗会杀死你。它会对你的58点生命造成59点伤害。"></div>
+<div class="text"><h2>这场战斗会杀死你。还要上吗？</h2><p>碰上你打不赢的战斗，绝望之石会在开打前变暗。面对地主，它默不作声。</p></div>
+</section>
+<section class="road">
+<h2>你打败了地主。回家，还是继续？</h2>
+<div class="ways">
+<div class="way home"><div class="crop c-camp"><img src="/assets/home/camp.zh-CN.webp" width="1280" height="720" loading="lazy" decoding="async" alt="在宅子里：你带上30金币，风险30，安全110。"></div><h3>回家</h3><p>把金币存进钱庄，死了也不会丢。</p></div>
+<div class="way on"><div class="crop c-night"><img src="/assets/home/night.webp" width="1280" height="720" loading="lazy" decoding="async" alt="夜里，一名猎人独自站在地图上，身旁有个宝箱，四周全是迷雾。"></div><h3>继续前进</h3><p>再闯一周，赌上你带着的一切。</p></div>
 </div>
-<p class="state-note">主视觉展示的是 0.9 计划采用的视觉风格。0.8.3 版本使用矢量角色、装备和坐骑，带天气的分层战斗背景，玄武岩界面面板，以及像素风地图地砖，手柄支持目前为部分支持。</p>
 </section>
-<section id="loop" class="wrap" aria-labelledby="loop-title">
-<h2 id="loop-title">一次出征如何进行</h2>
-<ol class="cards">
-<li class="card"><h3>1. 从钱庄押注金币出发</h3><p>太阳碎裂，发光碎片成了货币，宅子是你在出征之间的永久基地。出发前创建猎人，挑选初始加成和武器，并在钱袋上限内从安全钱庄取出金币放进钱袋。钱袋里的金币用于在途中购买装备、消耗品、铁匠铺强化和神龛祝福，带得越多前期越强，但战死时的损失也更大。战死只会失去钱袋，绝不会动到钱庄。</p></li>
-<li class="card"><h3>2. 探索三周并读懂每场战斗</h3><p>在迷雾笼罩的格子地图上度过白昼与危险黑夜。每个敌人携带的装备与属性全部可见。战斗自动结算且没有骰子，开战前你可以把对手构筑与自己逐项对比。</p></li>
-<li class="card"><h3>3. 向地主缴税或开战，再决定去留</h3><p>每周结束时，统治该地区的首领地主会前来收税。第1周和第2周你可以开战赢取赏金，或缴纳供奉，数额为钱袋的30%与该周最低额中的较高者。第3周不收供奉。撑过地主后，你决定回家把钱袋存进钱庄，还是带着全部家当进入下一周。</p></li>
-<li class="card"><h3>4. 培养猎人并解锁宅子</h3><p>第1周后学习初阶职业，第2周后学习进阶职业，在单张技能树地图上分配点数，凑齐物品系列套装并在铁匠铺强化装备。出征之间，用钱庄金币解锁宅子的22个永久房间。</p></li>
-</ol>
+<section class="ask flip">
+<div class="crop c-risen"><img src="/assets/home/risen.zh-CN.webp" width="1280" height="720" loading="lazy" decoding="async" alt="一名死去的猎人站在地图上。资料卡写着：绞架神射手，以往出征中复起。身上带着24金币，来自它失去的钱袋，另有旧弩、暗色兜帽和烧焦外套。"></div>
+<div class="text"><h2 id="risen" data-lost="你刚失去的猎人回来了。那些金币，拿不拿？">你战死的猎人回来了。那些金币，拿不拿？</h2><p>你失去的猎人会在以后的出征中回来，穿着死时的那身装备。打败一个，就能拿回一部分金币。</p></div>
 </section>
-<section id="why" class="wrap" aria-labelledby="why-title">
-<h2 id="why-title">独特之处</h2>
-<ul class="why">
-<li class="why-item"><img src="/assets/shots/stone.webp" width="640" height="360" loading="lazy" decoding="async" alt="地图上一群敌人上方亮起的绝望之石暗色警告标记。"><h3>读懂敌人，而非看骰子</h3><p>战斗自动进行且零运气成分。每个敌人在开战前都展示真实装备，你的致命预警绝望之石只会在该场战斗会杀死你时才变暗。</p></li>
-<li class="why-item"><img src="/assets/news/classes.webp" width="640" height="360" loading="lazy" decoding="async" alt="职业大师阿贝尔·塔罗提供剑士与弓箭手两个初阶职业。"><h3>每局都有深度构筑</h3><p>选择初始加成与武器，在每位周首领后晋升两阶职业，在技能地图规划主动技能，并将10个套装系列的105件物品与零失败铁匠铺和怪物卡自由组合。</p></li>
-<li class="why-item"><img src="/assets/news/risen.webp" width="640" height="360" loading="lazy" decoding="async" alt="地图上一名自过往出征复起、带着部分失落金币的阵亡猎人卡牌。"><h3>过往出征会回来追猎你</h3><p>战死的猎人会在未来出征中带着旧装备复起，其中一人甚至可能以异端身份坐上地主之位。加入可选每周排行榜后，其他玩家经验证的猎人还会在巢穴作为对手等待你。</p></li>
-</ul>
-</section>
-<section id="new" class="wrap" aria-labelledby="new-title">
-<h2 id="new-title">0.8 新内容</h2>
-<ul class="features panel">
-<li>猎人、怪物、地主、坐骑与已穿戴装备采用 SVG 矢量美术，战斗背景为带天气的分层画面。0.8.3 中的地图地砖仍为像素风，战斗特效混合矢量与像素，0.9 计划将其统一为矢量美术。</li>
-<li>每周挑战与在线排行榜。所有玩家游玩相同地图布局，服务器重放每局以验证分数。你可以选择共享城市、仅共享国家或不公开地点（不登上公开榜单），其他玩家的猎人也可能在巢穴作为对手现身。</li>
-<li>离线决斗。与好友交换猎人代码，或在同一设备上让两名已保存的猎人对战。</li>
-<li>技能树新增8个按回合充能的主动技能与18个改变规则的节点，并按装备栏位细分专卖商店。</li>
-<li>匹配所选性别的猎人配音、解说出征的旁白「页边」，以及完整的巴西葡萄牙语配音。</li>
-<li>辅助功能升级，包括红盲、绿盲与蓝盲配色、每处颜色提示附带形状标记、Android 本地语音控制与实时选项图解。</li>
-<li>在 Google Play 封闭测试中推出独立的免费 Android 试玩应用。</li>
-</ul>
-<p><a href="/zh-cn/changelog/">查看完整更新日志</a></p>
-</section>
-<section id="community" class="wrap" aria-labelledby="community-title">
-<h2 id="community-title">媒体与社区</h2>
-<p><a class="btn" href="/zh-cn/presskit/">媒体资料包</a> 用于报道与视频的标志、主视觉、1920x1080 截图与资料表。</p>
-<p>关注 Dawnbringer:</p>
-<ul class="socials">
-<li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li>
-<li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li>
-<li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li>
-<li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li>
-<li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li>
-<li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li>
-<li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li>
-</ul>
+<section class="last">
+<div class="yes">
+<h2>轮到你了。</h2>
+<p class="note">免费试玩版可以玩完整的一局，从头到尾，不限时间。</p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>下载免费试玩版</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>下载免费试玩版</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>下载免费试玩版</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/zh-cn/download/"><b>下载免费试玩版</b><small>Windows、macOS、Linux</small></a>
+<a class="second on-win" href="/zh-cn/download/">macOS, Linux</a><a class="second on-mac" href="/zh-cn/download/">Windows, Linux</a><a class="second on-linux" href="/zh-cn/download/">Windows, macOS</a>
+<a class="cta on-droid on-any" href="/zh-cn/beta/"><b>在 Android 上免费玩</b><small>Google Play 测试，共3步</small></a>
+<p class="steps on-droid on-any">1 加入群组 · 2 成为测试员 · 3 安装</p>
+<button class="cta on-ios" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>把电脑试玩版发给自己</b><small>分享或复制链接</small></button>
+<button class="btn on-droid" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>把电脑试玩版发给自己</b><small>分享或复制链接</small></button>
+<p class="ios on-ios">iPhone 与 iPad 版本正在计划中，暂未推出。</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 或 11，64位。下载 .zip 压缩包解压后直接运行 DawnbringerDemo.exe，无需安装。由于文件尚未进行代码签名，Windows SmartScreen 可能会提示一次。点击「更多信息」，再点击「仍要运行」。</p><p class="how" data-os="mac" hidden>支持 Apple silicon 与 Intel Mac 的通用应用。解压后将 Dawnbringer 拖入「应用程序」。 Apple 尚未对该应用进行公证，因此 macOS 会拦截首次启动。请右键或按住 Control 点击应用并选择「打开」。若未看到「打开」，请前往系统设置 &gt; 隐私与安全性，点击「仍要打开」。</p><p class="how" data-os="linux" hidden>x86_64 压缩包。解压并运行 DawnbringerDemo.x86_64。需要支持 OpenGL 3.3 的显卡驱动。</p></div>
+</div>
+<p class="version">当前版本 0.8.3。 <time datetime="2026-12-08">2026年12月8日</time> · <a href="/zh-cn/changelog/">查看完整更新日志</a></p>
+</div>
+<div class="no"><h2>今天先不玩？</h2><a class="btn" href="https://discord.gg/vHQMuzdb7J" rel="me noopener"><b>加入 Discord</b></a></div>
 </section>
 </main>
 <footer class="foot">
-<ul>
-<li><a href="/privacy.html">隐私政策</a></li>
-<li><a href="/zh-cn/presskit/">媒体资料包</a></li>
-<li><a href="/zh-cn/changelog/">更新日志</a></li>
-</ul>
-<p>发现问题？请在游戏内使用报告错误、按 F8，或发邮件至 <a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
-
-<p>由巴西 <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a> 的 gmunaro 制作。 © 2026 gmunaro.</p>
+<ul><li><a href="/zh-cn/download/">电脑试玩版</a></li><li><a href="/zh-cn/beta/">Android</a></li><li><a href="/zh-cn/presskit/">媒体资料包</a></li><li><a href="/zh-cn/changelog/">更新日志</a></li><li><a href="/privacy.html">隐私政策</a></li></ul>
+<ul><li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li><li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li><li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li><li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li><li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li><li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li><li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li></ul>
+<p><a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
+<p>由巴西 <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a> 的 gmunaro 制作。 © 2026 gmunaro.</p>
 </footer>
 </body>
 </html>

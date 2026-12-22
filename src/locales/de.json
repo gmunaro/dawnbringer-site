@@ -1,58 +1,236 @@
 {
   "meta": {
     "title": "Dawnbringer · Dark-Fantasy-Roguelike-Autobattler",
-    "description": "Ein Dark-Fantasy-Roguelike-Autobattler ohne Würfel. Baue einen Jäger für einen Drei-Wochen-Lauf, prüfe die echte Ausrüstung jedes Gegners, zahle den Wochenboss aus oder kämpfe, und sichere danach deine Börse daheim oder riskiere alles weiter.",
     "pressTitle": "Dawnbringer Pressekit",
     "pressDescription": "Faktenblatt, Spielübersicht, Funktionsliste, Logos, Key-Art und Screenshots von Dawnbringer, einem Roguelike-Autobattler von PraiseTC und gmunaro.",
     "notFoundTitle": "Seite nicht gefunden",
     "ogAlt": "Das goldene Dawnbringer-Logo über einem gepanzerten Jäger mit Laterne auf einem Felsen über überfluteten Ruinen, gegenüber einer riesigen Steinkreatur unter einer zerbrochenen Sonnenfinsternis.",
-    "betaTitle": "Geschlossener Android-Test · Dawnbringer",
-    "betaDescription": "Tritt dem kostenlosen geschlossenen Test von Dawnbringer auf Google Play in vier Schritten mit Screenshots bei, inklusive Vollspiel und separater Gratis-Demo.",
     "downloadTitle": "Kostenlose PC-Demo · Dawnbringer",
     "downloadDescription": "Lade die kostenlose Dawnbringer-Demo für Windows, macOS und Linux herunter. Spiele einen kompletten Drei-Wochen-Lauf ohne Zeitlimit.",
     "duelTitle": "Duell-Code · Dawnbringer",
-    "duelDescription": "Kopiere den Duell-Code eines Freundes und füge ihn in Dawnbringer ein, um offline gegen seinen Jäger zu kämpfen."
+    "duelDescription": "Kopiere den Duell-Code eines Freundes und füge ihn in Dawnbringer ein, um offline gegen seinen Jäger zu kämpfen.",
+    "description": "Ein Dark-Fantasy-Roguelike. Sieh, was jeder Gegner trägt, dann kämpfe, zahle oder flieh. Der Kampf läuft von selbst, Glück spielt keine Rolle. Kostenlose Demo für Windows, macOS, Linux und Android.",
+    "betaTitle": "Gratis auf Android spielen · Dawnbringer",
+    "betaDescription": "Installiere die kostenlose Dawnbringer Demo in drei Schritten über Google Play oder hol dir als Tester kostenlos das Vollspiel."
   },
   "nav": {
     "skip": "Zum Inhalt springen",
-    "home": "Start",
     "demo": "PC-Demo",
-    "beta": "Android-Test",
     "press": "Pressekit",
     "language": "Sprache"
   },
-  "hero": {
-    "pitch": "Ein Dark-Fantasy-Roguelike-Autobattler ganz ohne Würfel. Jeder Lauf dauert drei Wochen. Prüfe vor automatischen Kämpfen die echte Ausrüstung jedes Gegners, zahle den Wochenboss oder kämpfe, und entscheide dann, ob du deine Börse sicher nach Hause bringst oder in eine härtere Woche mitnimmst. Der Tod nimmt alles, was du trägst.",
-    "artAlt": "Ein gepanzerter Jäger mit rotem Umhang hält eine Laterne auf einem Felsen über überfluteten gotischen Ruinen, gegenüber einer riesigen Steinkreatur unter einer zerbrochenen Sonnenfinsternis.",
+  "play": {
+    "demo": "Kostenlose Demo laden",
+    "systems": "Windows, macOS, Linux",
+    "android": "Gratis auf Android spielen",
+    "androidSub": "Google-Play-Test, 3 Schritte",
+    "androidSteps": "1 Gruppe beitreten · 2 Tester werden · 3 Installieren",
+    "send": "Schick dir die PC-Demo",
+    "copied": "Link kopiert",
+    "note": "Die kostenlose Demo ist ein ganzer Lauf, von Anfang bis Ende, ohne Zeitlimit.",
+    "sendSub": "Link teilen oder kopieren"
+  },
+  "fight": {
+    "genre": "Ein Dark-Fantasy-Roguelike-Spiel",
+    "title": "Der Hausherr will {tithe} von deinen {purse} Gold. Zahlen oder kämpfen?",
+    "text": "Sieh, was jeder Gegner trägt, und entscheide. Der Kampf läuft von selbst, Glück spielt keine Rolle.",
+    "runTitle": "Der Kampf läuft von selbst.",
+    "runText": "Es zählt nur, was beide Seiten tragen.",
+    "lossTitle": "Du hast verloren. Der Hausherr hatte noch {foeLeft} LP.",
+    "lossText": "Mit dieser Ausrüstung war es vor dem ersten Schlag verloren. Tausch ein Teil, und der Kampf endet anders.",
+    "winTitle": "Sieg mit {winLeft} LP übrig.",
+    "winText": "Nur ein Tausch: „{in}“ statt „{out}“. Aus deinen {purse} Gold sind {total} geworden.",
+    "paidTitle": "Bezahlt. Du ziehst mit {rest} Gold weiter.",
+    "paidText": "In den ersten zwei Wochen kannst du zahlen. In der dritten bleibt nur der Kampf.",
+    "you": "Dein Jäger",
+    "landlordIs": "Hausherr, Boss der Region",
+    "gold": "{n} Gold",
+    "pay": "{tithe} Gold zahlen",
+    "paySub": "mit {rest} weiterziehen",
+    "fightSub": "+{bounty} Gold oder tot und pleite",
+    "payInstead": "Doch zahlen",
+    "change": "Teil tauschen",
+    "changeSub": "„{in}“ statt „{out}“",
+    "again": "Alte Ausrüstung",
+    "fightInstead": "Doch kämpfen",
+    "skip": "Zum Ende springen",
+    "round": "Runde {n}",
+    "noJs": "So wie jetzt verlierst du in Runde {round}. „{in}“ statt „{out}“, und du gewinnst. Zahlst du, ziehst du mit {rest} Gold weiter.",
+    "alt": "Dein Jäger steht mit gezogenem Schwert vor dem Hausherrn: einem Riesen aus verschneitem Holz mit Glut in der Brust.",
+    "clip": "Der Kampf, im Spiel aufgenommen",
+    "playVideo": "Video abspielen",
+    "pauseVideo": "Video pausieren",
+    "items": {
+      "emberbrand": {
+        "name": "Schwarzes Schwert"
+      },
+      "cinder_lash": {
+        "name": "Rauchende Peitsche"
+      },
+      "ashen_warplate": {
+        "name": "Sargdeckel"
+      },
+      "riveted_gauntlet": {
+        "name": "Rostige Panzerhand",
+        "does": "jeder dritte Schlag gibt etwas Schild"
+      },
+      "bloodglass_ring": {
+        "name": "Roter Ring",
+        "does": "+2 Angriff unter der Hälfte deiner LP"
+      },
+      "grave_iron_mace": {
+        "name": "Eisenkeule",
+        "does": "jeder dritte Schlag trifft härter"
+      }
+    },
+    "landlord": "Der Obstgartenfresser",
+    "health": "Leben",
+    "attack": "Angriff",
+    "fight": "Kämpfen"
+  },
+  "warn": {
+    "title": "Dieser Kampf würde dich töten. Gehst du trotzdem rein?",
+    "text": "Der Verzweiflungsstein verdunkelt sich vor einem Kampf, den du verlieren würdest. Bei Hausherren schweigt er.",
+    "alt": "Die Karte eines Gegners im Spiel. Schwieliger Beschneider: 31 Lebenspunkte, 4 Angriff, trägt „Krummer Nagel“ und einen weiteren Gegenstand. Ein roter Totenkopf warnt: Dieser Kampf würde dich töten. 59 Schaden gegen deine 58 LP."
+  },
+  "road": {
+    "title": "Der Hausherr ist besiegt. Heim oder weiter?",
+    "home": "Heimkehren",
+    "homeText": "Bring dein Gold auf die Bank. Dort kommt der Tod nicht ran.",
+    "homeAlt": "Im Haus: Du nimmst 30 Gold mit, 30 riskiert und 110 sicher.",
+    "on": "Weiterziehen",
+    "onText": "Noch eine Woche, und alles, was du trägst, steht auf dem Spiel.",
+    "onAlt": "Ein Jäger nachts allein auf der Karte, neben einer Truhe, ringsum Nebel."
+  },
+  "risen": {
+    "title": "Dein toter Jäger ist zurück. Holst du dir das Gold?",
+    "titleLost": "Dein eben gefallener Jäger ist zurück. Holst du dir das Gold?",
+    "text": "Gefallene Jäger kehren in späteren Läufen zurück, mit der Ausrüstung, in der sie starben. Besieg einen und hol dir einen Teil des Goldes.",
+    "alt": "Ein toter Jäger steht auf der Karte. In seinem Infofeld: Galgenschützin, auferstanden aus einem früheren Lauf. Sie trägt 24 Gold der Börse, die sie verlor. Ausrüstung: Alte Armbrust, Dunkle Kapuze, Verbrannter Mantel."
+  },
+  "last": {
+    "title": "Du bist dran.",
+    "notToday": "Nicht heute?",
+    "discord": "Discord beitreten"
+  },
+  "demo": {
+    "title": "Kostenlose PC-Demo herunterladen",
+    "intro": "Teste Dawnbringer kostenlos auf Windows, macOS oder Linux, ohne Zeitbegrenzung. Du spielst den kompletten Drei-Wochen-Lauf mit einer Startauswahl für deinen Jäger, während die 22 dauerhaften Räume deines Hauses geschlossen bleiben.",
+    "version": "Version {version}.",
+    "includesTitle": "Das steckt in der Demo",
+    "includes": [
+      "2 Startboni, Riposte und Erstes Blut, sowie 2 Startwaffen, Eisenkeule und Alte Armbrust.",
+      "2 erste Klassen, Schwertkämpfer und Bogenschütze, samt ihren 4 zweiten Klassen: Kreuzritter, Ritter, Jäger und Barde.",
+      "Der komplette Drei-Wochen-Lauf durch alle Regionen, mit Weg-Ereignissen, Läden nach Ausrüstungsplatz, optionalen Gelübden, die härtere Regeln gegen mehr Gold tauschen, und wöchentlichen Hausherr-Bossen.",
+      "Ein eigener Spielstand getrennt vom Vollspiel. Die 22 dauerhaften Räume des Hauses, die 4 weitere Boni, 4 Waffen, 4 erste Klassen, 6 Gegenstandsfamilien und größere Start-Goldbörsen freischalten, gehören zum Vollspiel."
+    ],
+    "windowsNote": "Windows 10 oder 11, 64-Bit. Lade das .zip-Archiv herunter, entpacke es und starte DawnbringerDemo.exe ohne Installation. Da die Datei noch nicht signiert ist, warnt Windows SmartScreen eventuell einmal. Klicke auf Weitere Informationen und dann auf Trotzdem ausführen.",
+    "macosNote": "Universelle App für Apple-Silicon- und Intel-Macs. Entpacke die Datei und ziehe Dawnbringer in den Ordner Programme.",
+    "macosOpen": "Apple hat die App noch nicht notarisiert, weshalb macOS den ersten Start blockiert. Klicke mit der rechten Maustaste oder mit Control-Klick auf die App und wähle Öffnen. Falls Öffnen nicht erscheint, öffne Systemeinstellungen > Datenschutz & Sicherheit und klicke auf Dennoch öffnen.",
+    "linuxNote": "x86_64-Archiv. Entpacke es und starte DawnbringerDemo.x86_64. Benötigt Grafiktreiber mit OpenGL 3.3.",
+    "checksums": "Downloads mit SHA-256-Prüfsummen verifizieren",
+    "android": "Du willst auf Android spielen? Sowohl das Vollspiel, kostenlos für Tester, als auch eine separate kostenlose Demo-App sind im geschlossenen Google-Play-Test offen.",
+    "androidLink": "Android-Anleitung öffnen",
+    "ios": "iPhone und iPad sind geplant und noch nicht verfügbar.",
+    "openOn": "Unter {os} öffnen",
+    "phonesTitle": "Auf Handy oder Tablet"
+  },
+  "beta": {
+    "testCardCaption": "Beschrifteter Bildschirm der Google-Play-Testzahlung. Das rote X streicht den simulierten Betrag durch. Grüne Rahmen heben \"Test card, always approves\" und Googles Hinweis hervor, dass nichts berechnet wird.",
+    "paymentNoticeTitle": "Keine Kosten für Tester. Prüfe, dass als Zahlungsmethode \"Test card, always approves\" angezeigt wird.",
+    "paymentNoticeText": "Google Play simuliert bei kostenpflichtigen Apps im geschlossenen Test einen Kauf, weshalb ein Platzhalterpreis, wie R$9.99 im Screenshot unten, erscheint, obwohl nichts abgebucht wird. Falls deine echte Karte oder eine echte Zahlungsmethode angezeigt wird, brich ab und bestätige NICHT. Schreib uns, dann schalten wir dein Testerkonto frei:",
+    "step1Link": "Testergruppe öffnen",
+    "step2": "Öffne mit demselben Google-Konto die Google-Play-Testseite und klicke auf \"Become a tester\". Warte, bis dort \"You are a tester.\" steht.",
+    "step2Link": "Testseite öffnen",
+    "step3": "Öffne das Spiel auf deinem Android-Handy oder Tablet in Google Play, dort gelistet als \"Dawnbringer (Early Access)\", und tippe auf die blaue Preis-Schaltfläche. Falls Google Play die Seite nicht findet, prüfe, ob Schritt 2 mit demselben Google-Konto abgeschlossen wurde, und warte einige Minuten.",
+    "step3Link": "In Google Play öffnen",
+    "note": "Der kostenlose Testerzugang endet mit dem öffentlichen Start. Die Teilnahme am geschlossenen Test beinhaltet keinen Kauf der Vollversion.",
+    "helpTitle": "Hilfe bei Problemen",
+    "accountHelp": "Nutze in jedem Schritt dasselbe Google-Konto, in der Google-Gruppe, auf der Testseite und in der Google-Play-Store-App auf deinem Gerät. Prüfe bei mehreren Konten jeweils das Profilbild.",
+    "paymentTitle": "Warum zeigt Google Play einen Preis, wenn der Test kostenlos ist?",
+    "paymentHelp": "Kostenpflichtige Apps im geschlossenen Google-Play-Test durchlaufen den Kaufbildschirm mit \"Test card, always approves\". Ist diese Testkarte gewählt, wird der Kauf nur simuliert und kein Geld abgebucht. Siehst du eine echte Zahlungsmethode, brich ab und prüfe dein Konto in allen Schritten oder schreib uns:",
+    "unavailableTitle": "Google Play meldet, die App sei nicht verfügbar oder nicht gefunden",
+    "unavailableHelp": "Prüfe, ob du der Google-Gruppe beigetreten bist und mit deinem Play-Store-Konto auf \"Become a tester\" geklickt hast, warte ein paar Minuten und lade die Testseite neu. Klappt es weiterhin nicht, sende einen Screenshot der Meldung, ohne Zahlungsdaten, an",
+    "buttonsNote": "Nutze in jedem Schritt dasselbe Google-Konto, das im Play Store deines Android-Geräts angemeldet ist. Die Screenshots zeigen Googles englische Oberfläche, aber jeder grün umrandete Knopf sitzt in jeder Sprache an derselben Stelle.",
+    "step1Title": "Der Testergruppe beitreten",
+    "shotGroup": "Seite der Google-Gruppe. Klicke auf \"Join group\", grün umrandet.",
+    "shotJoin": "Bestätigungsfenster. Klicke unten auf \"Join group\" und lasse den Namen unverändert.",
+    "step2Title": "Als Tester anmelden",
+    "shotOptin": "Anmeldeseite für den Test. Klicke auf \"Become a tester\".",
+    "shotTester": "Bestätigt. Die Seite zeigt jetzt \"You are a tester.\"",
+    "step3Title": "Store-Seite auf Android öffnen",
+    "shotStore": "Google Play auf Android. Tippe auf den blauen Preis-Knopf für die Testkasse.",
+    "step4Title": "Kostenlos mit der Testkarte installieren",
+    "step4": "Prüfe auf dem Google-Play-Kaufbildschirm, dass \"Test card, always approves\" gewählt ist und Google den Vorgang als Testbestellung markiert. Tippe auf \"1-tap buy\", um kostenlos zu installieren.",
+    "demoTestLink": "Demo-Testseite öffnen",
+    "demoInstallLink": "Android-Demo installieren",
+    "intro": "Du installierst Dawnbringer Demo, eine kostenlose App aus Google Play ohne Zahlungsbildschirm. Sie ist noch im geschlossenen Test, daher die drei Schritte.",
+    "sameAccount": "Nimm für alle drei Schritte dasselbe Google-Konto.",
+    "do1": "Tippe auf „Gruppe beitreten“ (Join group) und bestätige im Fenster. Die Seite nur zu öffnen reicht nicht.",
+    "do2": "Tippe auf der Seite der Demo auf „Tester werden“ (Become a tester).",
+    "do3Title": "Dawnbringer Demo installieren",
+    "do3": "Falls Google Play die App nicht findet, warte ein paar Minuten und versuch es noch einmal.",
+    "newTab": "Jeder Knopf öffnet einen neuen Tab, diese Anleitung bleibt also offen.",
+    "screensTitle": "Das zeigt dir Google",
+    "fullTitle": "Als Tester kostenlos zum Vollspiel",
+    "fullText": "Das Vollspiel für Android hat einen eigenen geschlossenen Test, mit derselben Testergruppe. Bist du schon in der Gruppe, fang bei Schritt 2 an."
+  },
+  "duel": {
+    "title": "Duell-Code",
+    "lead": "Ein Freund fordert dich zu einem Offline-Duell in Dawnbringer heraus. Kopiere den Code unten und füge ihn im Spiel ein.",
+    "copy": "Code kopieren",
+    "copied": "Code kopiert.",
+    "copyFailed": "Automatisches Kopieren fehlgeschlagen. Der Code ist markiert, damit du ihn manuell kopieren kannst.",
+    "steps": "Öffne Dawnbringer, wähle Duell und füge den Code ein, um gegen seinen Jäger zu kämpfen.",
+    "noGame": "Hast du Dawnbringer noch nicht?",
+    "noCodeTitle": "Kein Duell-Code in diesem Link",
+    "noCode": "Dieser Link enthält keinen gültigen Duell-Code. Möglicherweise wurde ein Teil der Adresse beim Kopieren oder Senden abgeschnitten.",
+    "howTo": "Bitte deinen Freund, Dawnbringer zu öffnen, Duell zu wählen, Teilen anzutippen und dir einen neuen Link zu schicken.",
+    "needsJs": "Aktiviere JavaScript im Browser, um den Duell-Code anzuzeigen und zu kopieren."
+  },
+  "press": {
+    "title": "Pressekit",
+    "intro": "Faktenblatt, Logos, Key-Art und 1920x1080-Screenshots frei verwendbar für Artikel, Streams und Videos.",
+    "factsTitle": "Faktenblatt",
+    "developer": "Entwickler",
+    "developerValue": "PraiseTC, entwickelt von gmunaro in Brasilien",
+    "release": "Veröffentlichung",
+    "releaseValue": "Noch offen",
+    "platforms": "Plattformen",
+    "platformsValue": "Kostenlose PC-Demo jetzt für Windows, macOS und Linux. Vollspiel und separate kostenlose Demo im geschlossenen Google-Play-Test auf Android. Steam Early Access für Windows und Apple App Store sind geplant. Falls ein Update Spielstände ungültig macht, weisen die Patchnotes vor Veröffentlichung darauf hin.",
+    "price": "Preis",
+    "priceValue": "Kostenlose Demo auf PC und im geschlossenen Android-Test. Geschlossener Android-Test des Vollspiels kostenlos für Tester. Geplanter Steam-Early-Access-Preis: US$ 8.99.",
+    "languages": "Sprachen",
+    "languagesValue": "14 Oberflächen- und Untertitelsprachen: Englisch, Portugiesisch (Brasilien), Spanisch, Französisch, Deutsch, Italienisch, Russisch, Ukrainisch, Polnisch, Türkisch, Japanisch, Koreanisch, Chinesisch (vereinfacht), Chinesisch (traditionell). Synthetische Sprachausgabe auf Englisch und Portugiesisch (Brasilien).",
+    "engine": "Engine",
+    "website": "Website",
+    "contact": "Kontakt",
+    "social": "Soziale Medien",
+    "descriptionTitle": "Über Dawnbringer",
+    "mediaTitle": "Logo, Key-Art und Screenshots",
+    "zip": "Komplettes Pressekit herunterladen (.zip, {size})",
+    "logo": "Logo (PNG, transparent)",
+    "icon": "Icon (PNG, 512x512)",
+    "keyart": "Key-Art mit Logo (PNG, 1920x1080)",
+    "keyartNoLogo": "Key-Art ohne Logo (PNG, 1920x1080)",
+    "screensNote": "Alle Screenshots sind 1920x1080-PNG-Aufnahmen aus Version 0.8.3.",
+    "creditsTitle": "Credits",
+    "credits": [
+      "Design, Code und Leitung: gmunaro, PraiseTC",
+      "Grafik: Vektor-Figuren, Ausrüstung, Haare, Outfits, Effekte und vier UI-Teile als SVG-Code mit Anthropic Claude unter Leitung von gmunaro erstellt; Basis-Körper der spielbaren Jäger aus Google Gemini 3 Pro Image nachgezeichnet; 18 Kampfhintergründe, 16 Kuriosa-Symbole und 17 Kartenmarker mit OpenAI GPT Image erstellt und auf die Spielpalette reduziert; Kartenkacheln und übrige Pixel-Art durch Skripte mit KI-Programmierassistenten erzeugt.",
+      "Musik: Juhani Junkala (CC0); Nachtmusik des Hausherrn und NPC-Themen als Code mit Anthropic Claude komponiert und aus Samples der VSCO 2 Community Edition (CC0) gerendert.",
+      "Soundeffekte: Kenney, StarNinjas, Oiboo (CC0) und eigene synthetisierte Klänge.",
+      "Umgebungs- und Kreaturenaudio: Feldaufnahmen von freesound.org (CC0).",
+      "Stimmen: synthetische Sprachausgabe über ElevenLabs Eleven v4 und Google Gemini 3.8 Flash TTS. Keine menschliche Stimme wurde aufgenommen oder geklont.",
+      "Schriften: Kenney Pixel und Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans und Noto Sans CJK (SIL Open Font License 1.1).",
+      "Text und Übersetzungen: englische Texte mit KI-Sprachmodellen entworfen und von gmunaro redigiert; 13 Übersetzungen mit KI-Sprachmodellen erstellt, durch automatisierte Tests geprüft und noch nicht von Muttersprachlern gegengelesen."
+    ],
+    "contactTitle": "Kontakt",
+    "contactText": "Für Presseanfragen, Review-Zugänge oder Creator-Keys schreibe an",
     "clipTitle": "Gameplay",
     "clipAlt": "Gameplay-Clip, in dem ein ausgerüsteter Jäger automatisch gegen eine Monstergruppe kämpft.",
     "clipFallback": "Dein Browser kann dieses Video nicht abspielen.",
-    "stateNote": "Das Key-Art zeigt den geplanten Stil für 0.9. Version 0.8.3 nutzt Vektor-Figuren, -Ausrüstung und -Reittiere, Kampfhintergründe in Ebenen mit Wetter, Basalt-Panels und Kartenkacheln in Pixel-Art, mit teilweiser Controller-Unterstützung.",
-    "play": "Android-Test beitreten",
-    "playSub": "Google Play, kostenlos für Tester",
-    "demo": "Kostenlose Demo laden",
-    "demoSub": "Windows, macOS, Linux"
-  },
-  "loop": {
-    "title": "So läuft eine Runde ab",
-    "steps": [
-      {
-        "title": "1. Setze Gold aus deiner Bank",
-        "text": "Die Sonne zerbrach, ihre leuchtenden Splitter wurden zu Geld und dein Haus ist deine dauerhafte Basis zwischen Läufen. Vor dem Aufbruch erstellst du einen Jäger, wählst Startbonus und Waffe und legst Gold aus der sicheren Bank in deine Börse, bis zum Börsenlimit. Gold in der Börse kauft Ausrüstung, Verbrauchsgüter, Schmiede-Upgrades und Schreinsegen unterwegs, sodass ein höherer Einsatz dich früh stärker macht und dein Todesrisiko erhöht. Der Tod nimmt deine Börse, niemals deine Bank."
-      },
-      {
-        "title": "2. Erkunde drei Wochen und lies jeden Kampf",
-        "text": "Durchquere eine nebelverhangene Kachelkarte durch Tage und gefährliche Nächte. Jeder Gegner trägt sichtbare Ausrüstung und Werte. Kämpfe laufen automatisch ohne Würfel ab, sodass du jeden Feind prüfst und seinen Build mit deinem vergleichst, bevor du angreifst."
-      },
-      {
-        "title": "3. Zahle den Hausherrn oder kämpfe, dann sichere dein Gold",
-        "text": "Am Ende jeder Woche erscheint der Boss der Region, der Hausherr, und treibt Abgaben ein. In Woche 1 und 2 kannst du um das Kopfgeld kämpfen oder den Zehnt zahlen, also 30% deiner Börse oder ein Wochenminimum, je nachdem, was höher ist. In Woche 3 gibt es keinen Zehnt. Nach jedem überlebten Hausherrn gehst du mit deiner Börse heim oder nimmst alles in die nächste Woche mit."
-      },
-      {
-        "title": "4. Entwickle deinen Jäger und baue das Haus aus",
-        "text": "Lerne nach Woche 1 eine erste Klasse und nach Woche 2 eine zweite, verteile Punkte auf einer einzigen Fertigkeitskarte, bilde Familiensets und verbessere Ausrüstung in der Schmiede. Zwischen Läufen schaltet dein Bankgold 22 dauerhafte Räume im Haus frei."
-      }
-    ]
+    "description": "Dawnbringer ist ein Dark-Fantasy-Roguelike-Autobattler, in dessen Kämpfen Glück keine Rolle spielt. Die Sonne zerbrach und die Welt fror ein, sodass leuchtende Splitter aus Sonnenmetall zur einzigen Wärme und Währung wurden. Jede Woche erscheint ein Regionsboss, der Hausherr, um Abgaben einzutreiben.\n\nJeder Lauf dauert drei Wochen durch nebelverhangene Regionen. Kämpfe laufen automatisch ab, das Ergebnis hängt davon ab, was beide Seiten tragen, und das Spiel zeigt niemals Gewinnchancen. Jeder Gegner trägt echte, sichtbare Ausrüstung, die du vor dem Kampf prüfst. Deine einzige Warnung ist der Verzweiflungsstein, ein Sonnensplitter unter Glas, der sich nur vor einem tödlichen Kampf verdunkelt und bei Hausherren schweigt. Am Ende von Woche 1 und 2 kannst du um das Kopfgeld kämpfen oder den Zehnt zahlen, also 30% deiner Börse oder ein Wochenminimum, je nachdem, was höher ist. In Woche 3 gibt es keinen Zehnt.\n\nVor jedem Lauf überträgst du sicheres Bankgold aus deinem Haus in deine Börse, um Ausrüstung, Upgrades und Dienste unterwegs zu bezahlen. Der Tod nimmt die Börse, niemals die Bank, und nach jedem Hausherrn wählst du zwischen Heimkehr zum Sichern deines Goldes oder dem Aufbruch in eine härtere Woche. Vergangene Läufe hinterlassen Spuren in der Welt: Gefallene Jäger stehen mit ihren alten Builds auf und jagen dich, ein in Woche 2 oder 3 verlorener Jäger kann als Ketzer den Sitz eines Hausherrn einnehmen, und optionale Online-Bestenlisten lassen Jäger anderer Spieler neben Offline-Code-Duellen als Rivalen in Höhlen warten."
   },
   "screens": {
     "items": {
@@ -118,127 +296,16 @@
       "35 Gegnertypen samt Patrouillen, Rudeln, Hinterhalten, Wächtern und Mimiks, 31 feste Weg-Ereignisse, 4 Gilden mit Verträgen und 9 optionale Gelübde, Nachteile mit je 10% mehr Siegesgold.",
       "Gefallene Jäger stehen in späteren Läufen auf und jagen dich, ein in Woche 2 oder 3 gefallener Jäger kann als Ketzer den Sitz eines Hausherrn einnehmen, und du kannst 11 sterbliche NPCs bekämpfen oder töten.",
       "Eine gemeinsame Wochen-Challenge mit servergeprüfter Online-Bestenliste nach Stadt, Region oder Land, Online-Rivalen in Höhlen und Offline-Duellen per Code oder an einem Gerät.",
-      "Vektorgrafik im SVG-Format für Jäger, Monster, Hausherren, Reittiere und getragene Ausrüstung in 0.8.3, mit Kampfhintergründen in Ebenen und Wetter. Kartenkacheln nutzen noch Pixel-Art, Kampfeffekte mischen Vektor und Pixel, und 0.9 soll alles als Vektorgrafik vereinen.",
-      "Synthetische Stimmen für alle Figuren und Monster plus die Erzählerin Die Randschrift auf Englisch und brasilianischem Portugiesisch, zusammen mit Farbenblind-Paletten, Formmarkierungen, lokaler Android-Sprachsteuerung, einstellbarer Textdauer und Live-Diagrammen.",
+      "Synthetische Stimmen für Hausherren und Figuren auf Englisch und brasilianischem Portugiesisch, zusammen mit Farbenblind-Paletten, Formmarkierungen auf jedem Farbhinweis, lokaler Android-Sprachsteuerung, einstellbarer Textdauer und Live-Diagrammen der Optionen.",
       "Herbarium und Bestiarium mit 12 Pflanzen und Tieren, 24 regeländernde Kuriosa und 15 Erfolge auf PC sowie 1 exklusiver Postkarten-Erfolg auf Android für insgesamt 16.",
       "Spiele mit Maus, Tastatur, Touch oder teilweiser Controller-Unterstützung, mit voller Controller-Unterstützung geplant für 0.9. Oberfläche und Untertitel decken 14 Sprachen ab."
     ]
   },
-  "demo": {
-    "title": "Kostenlose PC-Demo herunterladen",
-    "intro": "Teste Dawnbringer kostenlos auf Windows, macOS oder Linux, ohne Zeitbegrenzung. Du spielst den kompletten Drei-Wochen-Lauf mit einer Startauswahl für deinen Jäger, während die 22 dauerhaften Räume deines Hauses geschlossen bleiben.",
-    "version": "Version {version}.",
-    "includesTitle": "Das steckt in der Demo",
-    "includes": [
-      "Vollständige Jäger-Anpassung vor jedem Lauf, inklusive Geschlecht, Haut, Augen, Haare, Outfit und Name.",
-      "2 Startboni, Riposte und Erstes Blut, sowie 2 Startwaffen, Eisenkeule und Alte Armbrust.",
-      "2 erste Klassen, Schwertkämpfer und Bogenschütze, samt ihren 4 zweiten Klassen: Kreuzritter, Ritter, Jäger und Barde.",
-      "Der komplette Drei-Wochen-Lauf durch alle Regionen, mit Weg-Ereignissen, Läden nach Ausrüstungsplatz, optionalen Gelübden, die härtere Regeln gegen mehr Gold tauschen, und wöchentlichen Hausherr-Bossen.",
-      "Die 4 ersten Gegenstandsfamilien, thematische Ausrüstungsgruppen, die bei 2, 4 oder 6 Teilen Set-Boni aktivieren.",
-      "Ein eigener Spielstand getrennt vom Vollspiel. Die 22 dauerhaften Räume des Hauses, die 4 weitere Boni, 4 Waffen, 4 erste Klassen, 6 Gegenstandsfamilien und größere Start-Goldbörsen freischalten, gehören zum Vollspiel."
-    ],
-    "windows": "Windows",
-    "windowsNote": "Windows 10 oder 11, 64-Bit. Lade das .zip-Archiv herunter, entpacke es und starte DawnbringerDemo.exe ohne Installation. Da die Datei noch nicht signiert ist, warnt Windows SmartScreen eventuell einmal. Klicke auf Weitere Informationen und dann auf Trotzdem ausführen.",
-    "macos": "macOS",
-    "macosNote": "Universelle App für Apple-Silicon- und Intel-Macs. Entpacke die Datei und ziehe Dawnbringer in den Ordner Programme.",
-    "macosOpen": "Apple hat die App noch nicht notarisiert, weshalb macOS den ersten Start blockiert. Klicke mit der rechten Maustaste oder mit Control-Klick auf die App und wähle Öffnen. Falls Öffnen nicht erscheint, öffne Systemeinstellungen > Datenschutz & Sicherheit und klicke auf Dennoch öffnen.",
-    "linux": "Linux",
-    "linuxNote": "x86_64-Archiv. Entpacke es und starte DawnbringerDemo.x86_64. Benötigt Grafiktreiber mit OpenGL 3.3.",
-    "download": "Herunterladen ({size})",
-    "checksums": "Downloads mit SHA-256-Prüfsummen verifizieren",
-    "android": "Du willst auf Android spielen? Sowohl das Vollspiel, kostenlos für Tester, als auch eine separate kostenlose Demo-App sind im geschlossenen Google-Play-Test offen.",
-    "androidLink": "Android-Anleitung öffnen",
-    "ios": "iPhone und iPad sind geplant und noch nicht verfügbar."
-  },
-  "beta": {
-    "title": "Dem geschlossenen Android-Test beitreten",
-    "testCardCaption": "Beschrifteter Bildschirm der Google-Play-Testzahlung. Das rote X streicht den simulierten Betrag durch. Grüne Rahmen heben \"Test card, always approves\" und Googles Hinweis hervor, dass nichts berechnet wird.",
-    "paymentNoticeTitle": "Keine Kosten für Tester. Prüfe, dass als Zahlungsmethode \"Test card, always approves\" angezeigt wird.",
-    "paymentNoticeText": "Google Play simuliert bei kostenpflichtigen Apps im geschlossenen Test einen Kauf, weshalb ein Platzhalterpreis, wie R$9.99 im Screenshot unten, erscheint, obwohl nichts abgebucht wird. Falls deine echte Karte oder eine echte Zahlungsmethode angezeigt wird, brich ab und bestätige NICHT. Schreib uns, dann schalten wir dein Testerkonto frei:",
-    "intro": "Spiele die volle Android-Version schon vor dem Start völlig kostenlos. Die Einrichtung dauert vier kurze Schritte, oder du installierst unten die separate kostenlose Android-Demo ohne Zahlungsbildschirm.",
-    "step1": "Öffne die Google-Gruppe für Tester und klicke auf \"Join group\". Klicke im geöffneten Fenster unten erneut auf \"Join group\", bis auf der Seite \"Successfully joined the group\" steht. Nur die Seite zu öffnen reicht nicht.",
-    "step1Link": "Testergruppe öffnen",
-    "step2": "Öffne mit demselben Google-Konto die Google-Play-Testseite und klicke auf \"Become a tester\". Warte, bis dort \"You are a tester.\" steht.",
-    "step2Link": "Testseite öffnen",
-    "step3": "Öffne das Spiel auf deinem Android-Handy oder Tablet in Google Play, dort gelistet als \"Dawnbringer (Early Access)\", und tippe auf die blaue Preis-Schaltfläche. Falls Google Play die Seite nicht findet, prüfe, ob Schritt 2 mit demselben Google-Konto abgeschlossen wurde, und warte einige Minuten.",
-    "step3Link": "In Google Play öffnen",
-    "note": "Der kostenlose Testerzugang endet mit dem öffentlichen Start. Die Teilnahme am geschlossenen Test beinhaltet keinen Kauf der Vollversion.",
-    "helpTitle": "Hilfe bei Problemen",
-    "accountHelp": "Nutze in jedem Schritt dasselbe Google-Konto, in der Google-Gruppe, auf der Testseite und in der Google-Play-Store-App auf deinem Gerät. Prüfe bei mehreren Konten jeweils das Profilbild.",
-    "paymentTitle": "Warum zeigt Google Play einen Preis, wenn der Test kostenlos ist?",
-    "paymentHelp": "Kostenpflichtige Apps im geschlossenen Google-Play-Test durchlaufen den Kaufbildschirm mit \"Test card, always approves\". Ist diese Testkarte gewählt, wird der Kauf nur simuliert und kein Geld abgebucht. Siehst du eine echte Zahlungsmethode, brich ab und prüfe dein Konto in allen Schritten oder schreib uns:",
-    "unavailableTitle": "Google Play meldet, die App sei nicht verfügbar oder nicht gefunden",
-    "unavailableHelp": "Prüfe, ob du der Google-Gruppe beigetreten bist und mit deinem Play-Store-Konto auf \"Become a tester\" geklickt hast, warte ein paar Minuten und lade die Testseite neu. Klappt es weiterhin nicht, sende einen Screenshot der Meldung, ohne Zahlungsdaten, an",
-    "buttonsNote": "Nutze in jedem Schritt dasselbe Google-Konto, das im Play Store deines Android-Geräts angemeldet ist. Die Screenshots zeigen Googles englische Oberfläche, aber jeder grün umrandete Knopf sitzt in jeder Sprache an derselben Stelle.",
-    "step1Title": "Der Testergruppe beitreten",
-    "shotGroup": "Seite der Google-Gruppe. Klicke auf \"Join group\", grün umrandet.",
-    "shotJoin": "Bestätigungsfenster. Klicke unten auf \"Join group\" und lasse den Namen unverändert.",
-    "step2Title": "Als Tester anmelden",
-    "shotOptin": "Anmeldeseite für den Test. Klicke auf \"Become a tester\".",
-    "shotTester": "Bestätigt. Die Seite zeigt jetzt \"You are a tester.\"",
-    "step3Title": "Store-Seite auf Android öffnen",
-    "shotStore": "Google Play auf Android. Tippe auf den blauen Preis-Knopf für die Testkasse.",
-    "step4Title": "Kostenlos mit der Testkarte installieren",
-    "step4": "Prüfe auf dem Google-Play-Kaufbildschirm, dass \"Test card, always approves\" gewählt ist und Google den Vorgang als Testbestellung markiert. Tippe auf \"1-tap buy\", um kostenlos zu installieren.",
-    "demoTitle": "Lieber die kostenlose Android-Demo ohne Kaufbildschirm?",
-    "demoText": "Dawnbringer Demo ist eine eigene kostenlose App ohne Testzahlung. Melde dich nach Schritt 1 oben mit demselben Google-Konto auf der Demo-Testseite an und installiere sie über Google Play.",
-    "demoTestLink": "Demo-Testseite öffnen",
-    "demoInstallLink": "Android-Demo installieren"
-  },
-  "duel": {
-    "title": "Duell-Code",
-    "lead": "Ein Freund fordert dich zu einem Offline-Duell in Dawnbringer heraus. Kopiere den Code unten und füge ihn im Spiel ein.",
-    "copy": "Code kopieren",
-    "copied": "Code kopiert.",
-    "copyFailed": "Automatisches Kopieren fehlgeschlagen. Der Code ist markiert, damit du ihn manuell kopieren kannst.",
-    "steps": "Öffne Dawnbringer, wähle Duell und füge den Code ein, um gegen seinen Jäger zu kämpfen.",
-    "noGame": "Hast du Dawnbringer noch nicht?",
-    "get": "Kostenlose Demo laden",
-    "noCodeTitle": "Kein Duell-Code in diesem Link",
-    "noCode": "Dieser Link enthält keinen gültigen Duell-Code. Möglicherweise wurde ein Teil der Adresse beim Kopieren oder Senden abgeschnitten.",
-    "howTo": "Bitte deinen Freund, Dawnbringer zu öffnen, Duell zu wählen, Teilen anzutippen und dir einen neuen Link zu schicken.",
-    "needsJs": "Aktiviere JavaScript im Browser, um den Duell-Code anzuzeigen und zu kopieren."
-  },
-  "press": {
-    "title": "Pressekit",
-    "intro": "Faktenblatt, Logos, Key-Art und 1920x1080-Screenshots frei verwendbar für Artikel, Streams und Videos.",
-    "factsTitle": "Faktenblatt",
-    "developer": "Entwickler",
-    "developerValue": "PraiseTC, entwickelt von gmunaro in Brasilien",
-    "release": "Veröffentlichung",
-    "releaseValue": "Noch offen",
-    "platforms": "Plattformen",
-    "platformsValue": "Kostenlose PC-Demo jetzt für Windows, macOS und Linux. Vollspiel und separate kostenlose Demo im geschlossenen Google-Play-Test auf Android. Steam Early Access für Windows und Apple App Store sind geplant. Falls ein Update Spielstände ungültig macht, weisen die Patchnotes vor Veröffentlichung darauf hin.",
-    "price": "Preis",
-    "priceValue": "Kostenlose Demo auf PC und im geschlossenen Android-Test. Geschlossener Android-Test des Vollspiels kostenlos für Tester. Geplanter Steam-Early-Access-Preis: US$ 8.99.",
-    "languages": "Sprachen",
-    "languagesValue": "14 Oberflächen- und Untertitelsprachen: Englisch, Portugiesisch (Brasilien), Spanisch, Französisch, Deutsch, Italienisch, Russisch, Ukrainisch, Polnisch, Türkisch, Japanisch, Koreanisch, Chinesisch (vereinfacht), Chinesisch (traditionell). Synthetische Sprachausgabe auf Englisch und Portugiesisch (Brasilien).",
-    "engine": "Engine",
-    "website": "Website",
-    "contact": "Kontakt",
-    "social": "Soziale Medien",
-    "descriptionTitle": "Über Dawnbringer",
-    "description": "Dawnbringer ist ein Dark-Fantasy-Roguelike-Autobattler ganz ohne Zufall. Die Sonne zerbrach und die Welt fror ein, sodass leuchtende Splitter aus Sonnenmetall zur einzigen Wärme und Währung wurden. Jede Woche erscheint ein Regionsboss, der Hausherr, um Abgaben einzutreiben.\n\nJeder Lauf dauert drei Wochen durch nebelverhangene Regionen. Kämpfe laufen automatisch ohne Würfel ab, und das Spiel zeigt niemals Gewinnchancen. Jeder Gegner trägt echte, sichtbare Ausrüstung, die du vor dem Kampf prüfst. Deine einzige Warnung ist der Verzweiflungsstein, ein Sonnensplitter unter Glas, der sich nur vor einem tödlichen Kampf verdunkelt und bei Hausherren schweigt. Am Ende von Woche 1 und 2 kannst du um das Kopfgeld kämpfen oder den Zehnt zahlen, also 30% deiner Börse oder ein Wochenminimum, je nachdem, was höher ist. In Woche 3 gibt es keinen Zehnt.\n\nVor jedem Lauf überträgst du sicheres Bankgold aus deinem Haus in deine Börse, um Ausrüstung, Upgrades und Dienste unterwegs zu bezahlen. Der Tod nimmt die Börse, niemals die Bank, und nach jedem Hausherrn wählst du zwischen Heimkehr zum Sichern deines Goldes oder dem Aufbruch in eine härtere Woche. Vergangene Läufe hinterlassen Spuren in der Welt: Gefallene Jäger stehen mit ihren alten Builds auf und jagen dich, ein in Woche 2 oder 3 verlorener Jäger kann als Ketzer den Sitz eines Hausherrn einnehmen, und optionale Online-Bestenlisten lassen Jäger anderer Spieler neben Offline-Code-Duellen als Rivalen in Höhlen warten.",
-    "mediaTitle": "Logo, Key-Art und Screenshots",
-    "zip": "Komplettes Pressekit herunterladen (.zip, {size})",
-    "logo": "Logo (PNG, transparent)",
-    "icon": "Icon (PNG, 512x512)",
-    "keyart": "Key-Art mit Logo (PNG, 1920x1080)",
-    "keyartNoLogo": "Key-Art ohne Logo (PNG, 1920x1080)",
-    "screensNote": "Alle Screenshots sind 1920x1080-PNG-Aufnahmen aus Version 0.8.3.",
-    "creditsTitle": "Credits",
-    "credits": [
-      "Design, Code und Leitung: gmunaro, PraiseTC",
-      "Grafik: Vektor-Figuren, Ausrüstung, Haare, Outfits, Effekte und vier UI-Teile als SVG-Code mit Anthropic Claude unter Leitung von gmunaro erstellt; Basis-Körper der spielbaren Jäger aus Google Gemini 3 Pro Image nachgezeichnet; 18 Kampfhintergründe, 16 Kuriosa-Symbole und 17 Kartenmarker mit OpenAI GPT Image erstellt und auf die Spielpalette reduziert; Kartenkacheln und übrige Pixel-Art durch Skripte mit KI-Programmierassistenten erzeugt.",
-      "Musik: Juhani Junkala (CC0); Nachtmusik des Hausherrn und NPC-Themen als Code mit Anthropic Claude komponiert und aus Samples der VSCO 2 Community Edition (CC0) gerendert.",
-      "Soundeffekte: Kenney, StarNinjas, Oiboo (CC0) und eigene synthetisierte Klänge.",
-      "Umgebungs- und Kreaturenaudio: Feldaufnahmen von freesound.org (CC0).",
-      "Stimmen: synthetische Sprachausgabe über ElevenLabs Eleven v4 sowie Google Gemini 3.8 Flash TTS für die Erzählerin. Keine menschliche Stimme wurde aufgenommen oder geklont.",
-      "Schriften: Kenney Pixel und Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, GNU Unifont, Noto Sans und Noto Sans CJK (SIL Open Font License 1.1).",
-      "Text und Übersetzungen: englische Texte mit KI-Sprachmodellen entworfen und von gmunaro redigiert; 13 Übersetzungen mit KI-Sprachmodellen erstellt, durch automatisierte Tests geprüft und noch nicht von Muttersprachlern gegengelesen."
-    ],
-    "contactTitle": "Kontakt",
-    "contactText": "Für Presseanfragen, Review-Zugänge oder Creator-Keys schreibe an"
+  "changelog": {
+    "title": "Änderungen",
+    "description": "Jedes Update von Dawnbringer und was sich in jeder Version geändert hat.",
+    "demoSuffix": "{os}-Demo",
+    "more": "Komplettes Änderungsprotokoll"
   },
   "footer": {
     "privacy": "Datenschutz",
@@ -247,59 +314,14 @@
     "changelog": "Änderungen"
   },
   "suggest": {
-    "text": "Diese Seite gibt es auch auf Deutsch.",
-    "go": "Auf Deutsch lesen",
-    "dismiss": "Schließen"
-  },
-  "notFound": {
-    "text": "Diese Seite existiert nicht.",
-    "back": "Zur Startseite"
-  },
-  "changelog": {
-    "title": "Änderungen",
-    "description": "Jedes Update von Dawnbringer und was sich in jeder Version geändert hat.",
-    "demoSuffix": "{os}-Demo"
-  },
-  "why": {
-    "title": "Was es anders macht",
-    "items": {
-      "read": {
-        "title": "Lies den Gegner, nicht die Würfel",
-        "text": "Kämpfe laufen ohne Glück von selbst ab. Jeder Gegner zeigt seine echte Ausrüstung vor dem Kampf, und der Verzweiflungsstein, deine Warnung vor tödlichen Kämpfen, verdunkelt sich nur, wenn diese Schlacht dich töten würde.",
-        "alt": "Die dunkle Warnmarkierung des Verzweiflungssteins über einer Gegnergruppe auf der Karte."
-      },
-      "build": {
-        "title": "Tiefe Builds in jedem Lauf",
-        "text": "Wähle Startbonus und Waffe, steige nach jedem Wochenboss über zwei Klassenstufen auf, plane aktive Fertigkeiten auf der Karte und kombiniere 105 Gegenstände aus 10 Set-Familien mit fehlschlagfreier Schmiede und Monsterkarten.",
-        "alt": "Der Klassenmeister Abel Tarrow bietet die ersten beiden Klassen an, Schwertkämpfer und Bogenschütze."
-      },
-      "return": {
-        "title": "Deine früheren Läufe jagen dich",
-        "text": "Gefallene Jäger stehen in späteren Läufen mit ihrer alten Ausrüstung wieder auf, und einer kann sogar als Ketzer den Sitz eines Hausherrn einnehmen. Tritt der optionalen Wochen-Bestenliste bei, dann können geprüfte Jäger anderer Spieler in Höhlen als deine Rivalen warten.",
-        "alt": "Auf der Karte die Ansicht eines aus einem früheren Lauf auferstandenen Jägers mit einem Teil des verlorenen Goldes."
-      }
-    }
-  },
-  "whatsnew": {
-    "title": "Neu in 0.8",
-    "items": [
-      "SVG-Vektorgrafik für Jäger, Monster, Hausherren, Reittiere und getragene Ausrüstung, mit Kampfhintergründen in Ebenen und Wetter. Kartenkacheln nutzen in 0.8.3 noch Pixel-Art, Kampfeffekte mischen Vektor und Pixel, und 0.9 soll alles als Vektorgrafik vereinen.",
-      "Wochen-Challenge und Online-Bestenliste. Alle spielen denselben Kartenaufbau, und ein Server spielt Läufe zur Prüfung nach. Du wählst Stadt, nur dein Land oder keinen Ort, wodurch deine Läufe auf keiner öffentlichen Liste erscheinen, und Jäger anderer Spieler können als Rivalen in Höhlen warten.",
-      "Offline-Duelle. Tausche einen Jäger-Code mit einem Freund oder lasse zwei gespeicherte Jäger auf einem Gerät gegeneinander antreten.",
-      "8 aktive Fertigkeiten mit Rundenabklingzeit und 18 regeländernde Knoten im Fertigkeitsbaum sowie Fachläden sortiert nach Ausrüstungsplatz.",
-      "Jägerstimmen passend zum gewählten Geschlecht, eine Erzählerin namens Die Randschrift für deinen Lauf und vollständige Sprachausgabe auf brasilianischem Portugiesisch.",
-      "Barrierefreiheits-Upgrades mit Paletten für Protanopie, Deuteranopie und Tritanopie, Formmarkierungen auf jedem Farbhinweis, lokaler Android-Sprachsteuerung und Live-Diagrammen.",
-      "Eine separate kostenlose Android-Demo-App im geschlossenen Google-Play-Test."
-    ],
-    "more": "Komplettes Änderungsprotokoll"
-  },
-  "community": {
-    "title": "Presse und Community",
-    "press": "Logos, Key-Art, 1920x1080-Screenshots und Faktenblatt für Berichte und Videos.",
-    "follow": "Dawnbringer folgen"
+    "go": "Auf Deutsch lesen"
   },
   "qr": {
     "show": "QR-Code anzeigen",
     "scan": "Mit dem Handy scannen"
+  },
+  "notFound": {
+    "text": "Diese Seite existiert nicht.",
+    "back": "Zur Startseite"
   }
 }

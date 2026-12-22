@@ -1,5 +1,5 @@
-// Site-wide settings: where the site lives, its languages, its social links and the pictures of the
-// home page and the press kit.
+// Site-wide settings: where the site lives, its languages, its social links, where the Android button
+// leads and the press kit's pictures.
 
 /** Public URL of the site (GitHub Pages with the custom domain in CNAME) and the path every link starts with. */
 export const SITE = "https://dawnbringergame.com/";
@@ -24,8 +24,9 @@ export const SOCIALS: { name: string; url: string }[] = [
 /** The studio behind the game, linked in the footer ("Made by"). */
 export const STUDIO = { name: "PraiseTC", url: "https://praisetc.com/" };
 
-/** Which pixel font sets the headings: Kenney Pixel (Latin and Cyrillic) or a Fusion Pixel variant. */
-export type PixelFont = "latin" | "ja" | "ko" | "zh_hans" | "zh_tw";
+/** The alphabet of a language's headings, which decides the title font files a page preloads: EB Garamond
+ * for Latin and Cyrillic; Chinese, Japanese and Korean use the system's serif (src/site.css). */
+export type Script = "latin" | "cyrillic" | "cjk";
 
 export interface Locale {
   /** File name in src/locales and the html lang / hreflang value. */
@@ -36,30 +37,30 @@ export interface Locale {
   name: string;
   /** Open Graph locale. */
   og: string;
-  font: PixelFont;
+  script: Script;
 }
 
 /** The game's 14 UI languages, in the game's order. English is the default (site root, x-default). */
 export const LOCALES: Locale[] = [
-  { code: "en", dir: "", name: "English", og: "en_US", font: "latin" },
-  { code: "pt-BR", dir: "pt-br/", name: "Português (Brasil)", og: "pt_BR", font: "latin" },
-  { code: "es", dir: "es/", name: "Español", og: "es_ES", font: "latin" },
-  { code: "fr", dir: "fr/", name: "Français", og: "fr_FR", font: "latin" },
-  { code: "de", dir: "de/", name: "Deutsch", og: "de_DE", font: "latin" },
-  { code: "it", dir: "it/", name: "Italiano", og: "it_IT", font: "latin" },
-  { code: "ru", dir: "ru/", name: "Русский", og: "ru_RU", font: "latin" },
-  { code: "uk", dir: "uk/", name: "Українська", og: "uk_UA", font: "latin" },
-  { code: "pl", dir: "pl/", name: "Polski", og: "pl_PL", font: "latin" },
-  { code: "tr", dir: "tr/", name: "Türkçe", og: "tr_TR", font: "latin" },
-  { code: "ja", dir: "ja/", name: "日本語", og: "ja_JP", font: "ja" },
-  { code: "ko", dir: "ko/", name: "한국어", og: "ko_KR", font: "ko" },
-  { code: "zh-CN", dir: "zh-cn/", name: "简体中文", og: "zh_CN", font: "zh_hans" },
-  { code: "zh-TW", dir: "zh-tw/", name: "繁體中文", og: "zh_TW", font: "zh_tw" },
+  { code: "en", dir: "", name: "English", og: "en_US", script: "latin" },
+  { code: "pt-BR", dir: "pt-br/", name: "Português (Brasil)", og: "pt_BR", script: "latin" },
+  { code: "es", dir: "es/", name: "Español", og: "es_ES", script: "latin" },
+  { code: "fr", dir: "fr/", name: "Français", og: "fr_FR", script: "latin" },
+  { code: "de", dir: "de/", name: "Deutsch", og: "de_DE", script: "latin" },
+  { code: "it", dir: "it/", name: "Italiano", og: "it_IT", script: "latin" },
+  { code: "ru", dir: "ru/", name: "Русский", og: "ru_RU", script: "cyrillic" },
+  { code: "uk", dir: "uk/", name: "Українська", og: "uk_UA", script: "cyrillic" },
+  { code: "pl", dir: "pl/", name: "Polski", og: "pl_PL", script: "latin" },
+  { code: "tr", dir: "tr/", name: "Türkçe", og: "tr_TR", script: "latin" },
+  { code: "ja", dir: "ja/", name: "日本語", og: "ja_JP", script: "cjk" },
+  { code: "ko", dir: "ko/", name: "한국어", og: "ko_KR", script: "cjk" },
+  { code: "zh-CN", dir: "zh-cn/", name: "简体中文", og: "zh_CN", script: "cjk" },
+  { code: "zh-TW", dir: "zh-tw/", name: "繁體中文", og: "zh_TW", script: "cjk" },
 ];
 
 /**
- * Closed beta on Google Play: testers join the Google Group, then opt in on the test page. Set to
- * null when the beta closes and the home page drops its beta section and button.
+ * Closed tests on Google Play: testers join the Google Group, then opt in on each app's test page. Set
+ * to null when they close: the site drops the beta page and every link to it.
  */
 export const BETA: { group: string; test: string; install: string; demoTest: string; demoInstall: string } | null = {
   group: "https://groups.google.com/g/dawnbringer-testers",
@@ -79,11 +80,8 @@ export const SHOTS = ["night", "landlord", "battle", "stone", "risen", "rival", 
 export type ShotId = (typeof SHOTS)[number];
 
 /**
- * "What makes it different" on the home page, in order: the locale's why.items.<id> title, text and
- * alt text, and its picture under src/assets (640x360 or 1280x720, shown at 640x360).
+ * Where every "Play free on Android" button leads: a page of this site ("beta/", in the visitor's
+ * language) while the demo is a closed test, or a full address (an .apk, the store) once it installs in
+ * one step. What the button says is in the locales: play.android, play.androidSub and play.androidSteps.
  */
-export const WHY: { id: "read" | "build" | "return"; img: string }[] = [
-  { id: "read", img: "shots/stone.webp" },
-  { id: "build", img: "news/classes.webp" },
-  { id: "return", img: "news/risen.webp" },
-];
+export const ANDROID_PLAY: string = "beta/";

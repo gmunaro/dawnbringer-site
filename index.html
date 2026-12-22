@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dawnbringer · Dark-fantasy roguelike auto-battler</title>
-<meta name="description" content="A dark-fantasy roguelike auto-battler with no dice. Build a hunter for a three-week run, inspect every enemy's real gear, pay or fight the weekly boss, then bank your purse or risk it deeper.">
+<meta name="description" content="A dark fantasy roguelike. See what every enemy carries, then fight, pay or run. Fights play out on their own, with no luck. Free demo for Windows, macOS, Linux and Android.">
 <link rel="canonical" href="https://dawnbringergame.com/">
 <link rel="alternate" hreflang="en" href="https://dawnbringergame.com/">
 <link rel="alternate" hreflang="pt-BR" href="https://dawnbringergame.com/pt-br/">
@@ -25,112 +25,141 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dawnbringer">
 <meta property="og:title" content="Dawnbringer · Dark-fantasy roguelike auto-battler">
-<meta property="og:description" content="A dark-fantasy roguelike auto-battler with no dice. Build a hunter for a three-week run, inspect every enemy's real gear, pay or fight the weekly boss, then bank your purse or risk it deeper.">
+<meta property="og:description" content="A dark fantasy roguelike. See what every enemy carries, then fight, pay or run. Fights play out on their own, with no luck. Free demo for Windows, macOS, Linux and Android.">
 <meta property="og:url" content="https://dawnbringergame.com/">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://dawnbringergame.com/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The gold Dawnbringer logo above an armored hunter holding a lantern on a rock over flooded ruins, facing a massive stone creature under a shattered solar eclipse.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/kenney-pixel.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/jacquarda-logo.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d,n){var u=n.userAgent,o=/Android/.test(u)?"droid":/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1?"ios":/CrOS/.test(u)?"":/Windows/.test(u)?"win":/Macintosh/.test(u)?"mac":/Linux/.test(u)?"linux":"";d.className="js"+(o?" known is-"+o+(/droid|ios/.test(o)?" is-phone":" is-pc"):"")})(document.documentElement,navigator)</script>
+<link rel="preload" href="/assets/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 </head>
-<meta property="og:image:alt" content="The gold Dawnbringer logo above an armored hunter holding a lantern on a rock over flooded ruins, facing a massive stone creature under a shattered solar eclipse.">
 <body data-page="">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-<a class="brand" href="/"><img src="/assets/img/logo.png" width="128" height="36" alt="Dawnbringer"></a>
-<nav class="sections"><ul><li><a href="/download/">Desktop demo</a></li><li><a href="/beta/">Android test</a></li><li><a href="/presskit/">Press kit</a></li></ul></nav>
+<a class="brand" href="/"><img src="/assets/img/logo.webp" width="640" height="180" alt="Dawnbringer"></a>
+<a class="suggest" id="suggest" hidden></a>
 <details class="lang">
 <summary><span class="sr">Language: </span>English</summary>
 <ul><li><a href="/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li><li><a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a></li></ul>
 </details>
 </header>
-<div class="suggest" id="suggest" hidden></div>
 <main id="main">
-<section class="hero">
-<picture class="hero-art">
-<source media="(min-width: 1280px)" srcset="/assets/img/hero-3x.webp" width="1920" height="1080">
-<source media="(min-width: 720px)" srcset="/assets/img/hero-2x.webp" width="1280" height="720">
-<img src="/assets/img/hero-narrow.webp" width="864" height="640" alt="An armored hunter with a red cloak holds a lantern on a rock above flooded gothic ruins, facing a giant stone creature under a shattered solar eclipse." fetchpriority="high">
-</picture>
-<div class="hero-text">
-<h1 class="logo"><img src="/assets/img/logo.png" width="1280" height="360" alt="Dawnbringer"></h1>
-<p class="pitch">A dark-fantasy roguelike auto-battler with no dice. Each run lasts three weeks. Inspect every enemy's real gear before automatic fights, pay or fight the weekly boss, then walk home to bank your purse or risk it in a harder week. Death takes everything you carry.</p>
-<ul class="stores"><li id="download"><a class="btn store" href="/download/">Download free demo<small>Windows, macOS, Linux</small></a></li><li id="beta"><a class="btn store" href="/beta/">Join Android test<small>Google Play, free for testers</small></a><span class="qr"><button type="button" class="qr-btn" aria-expanded="false" aria-label="Show QR code: Join Android test"><svg class="qr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path fill="currentColor" fill-rule="evenodd" d="M3 3h8v8H3zm2 2v4h4V5zm1 1h2v2H6zm7-3h8v8h-8zm2 2v4h4V5zm1 1h2v2h-2zM3 13h8v8H3zm2 2v4h4v-4zm1 1h2v2H6zm7-3h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-6 2h2v2h-2zm4 0h2v2h-2zm2 2h2v2h-2zm-4 0h2v2h-2z"/></svg></button><span class="qr-pop"><svg class="qr-code" width="205" height="205" viewBox="0 0 41 41" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><rect width="41" height="41" fill="#fff"/><path d="M4 4h7v1h-7zM15 4h1v1h-1zM20 4h1v1h-1zM22 4h6v1h-6zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM15 5h2v1h-2zM19 5h1v1h-1zM22 5h1v1h-1zM24 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h2v1h-2zM18 6h1v1h-1zM25 6h1v1h-1zM27 6h2v1h-2zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h3v1h-3zM19 7h1v1h-1zM22 7h1v1h-1zM25 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h3v1h-3zM18 8h4v1h-4zM24 8h2v1h-2zM27 8h1v1h-1zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM14 9h2v1h-2zM18 9h1v1h-1zM23 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h1v1h-1zM14 11h2v1h-2zM18 11h1v1h-1zM20 11h1v1h-1zM23 11h3v1h-3zM28 11h1v1h-1zM4 12h1v1h-1zM6 12h5v1h-5zM15 12h1v1h-1zM17 12h2v1h-2zM21 12h1v1h-1zM23 12h1v1h-1zM26 12h1v1h-1zM28 12h1v1h-1zM30 12h5v1h-5zM4 13h2v1h-2zM11 13h5v1h-5zM17 13h2v1h-2zM20 13h5v1h-5zM27 13h1v1h-1zM30 13h2v1h-2zM33 13h4v1h-4zM4 14h1v1h-1zM6 14h1v1h-1zM10 14h1v1h-1zM16 14h6v1h-6zM24 14h1v1h-1zM26 14h1v1h-1zM28 14h2v1h-2zM32 14h1v1h-1zM34 14h1v1h-1zM5 15h2v1h-2zM11 15h2v1h-2zM15 15h3v1h-3zM20 15h5v1h-5zM27 15h1v1h-1zM32 15h5v1h-5zM4 16h2v1h-2zM9 16h2v1h-2zM13 16h1v1h-1zM18 16h1v1h-1zM20 16h1v1h-1zM24 16h4v1h-4zM29 16h1v1h-1zM32 16h2v1h-2zM35 16h2v1h-2zM4 17h2v1h-2zM7 17h1v1h-1zM11 17h5v1h-5zM17 17h1v1h-1zM19 17h1v1h-1zM22 17h1v1h-1zM27 17h1v1h-1zM30 17h1v1h-1zM33 17h1v1h-1zM35 17h2v1h-2zM5 18h2v1h-2zM8 18h1v1h-1zM10 18h1v1h-1zM12 18h1v1h-1zM14 18h1v1h-1zM19 18h2v1h-2zM24 18h2v1h-2zM29 18h2v1h-2zM33 18h1v1h-1zM35 18h1v1h-1zM4 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM19 19h1v1h-1zM25 19h2v1h-2zM29 19h6v1h-6zM4 20h1v1h-1zM7 20h1v1h-1zM10 20h1v1h-1zM13 20h1v1h-1zM15 20h1v1h-1zM19 20h1v1h-1zM21 20h2v1h-2zM26 20h4v1h-4zM31 20h3v1h-3zM36 20h1v1h-1zM4 21h1v1h-1zM8 21h1v1h-1zM14 21h1v1h-1zM16 21h3v1h-3zM22 21h4v1h-4zM27 21h1v1h-1zM30 21h2v1h-2zM33 21h2v1h-2zM36 21h1v1h-1zM4 22h1v1h-1zM7 22h1v1h-1zM10 22h1v1h-1zM12 22h4v1h-4zM19 22h2v1h-2zM22 22h1v1h-1zM25 22h1v1h-1zM29 22h1v1h-1zM31 22h2v1h-2zM34 22h1v1h-1zM9 23h1v1h-1zM13 23h1v1h-1zM16 23h5v1h-5zM23 23h1v1h-1zM25 23h3v1h-3zM29 23h1v1h-1zM31 23h5v1h-5zM4 24h3v1h-3zM8 24h1v1h-1zM10 24h1v1h-1zM12 24h3v1h-3zM17 24h1v1h-1zM22 24h1v1h-1zM25 24h1v1h-1zM31 24h3v1h-3zM4 25h3v1h-3zM8 25h2v1h-2zM16 25h6v1h-6zM24 25h1v1h-1zM26 25h3v1h-3zM30 25h1v1h-1zM34 25h1v1h-1zM36 25h1v1h-1zM4 26h1v1h-1zM6 26h3v1h-3zM10 26h4v1h-4zM15 26h2v1h-2zM21 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM29 26h1v1h-1zM32 26h2v1h-2zM35 26h1v1h-1zM4 27h1v1h-1zM8 27h1v1h-1zM11 27h3v1h-3zM17 27h1v1h-1zM20 27h1v1h-1zM22 27h4v1h-4zM31 27h1v1h-1zM34 27h2v1h-2zM4 28h1v1h-1zM6 28h1v1h-1zM10 28h2v1h-2zM13 28h1v1h-1zM15 28h1v1h-1zM17 28h1v1h-1zM21 28h1v1h-1zM23 28h2v1h-2zM26 28h8v1h-8zM35 28h2v1h-2zM12 29h6v1h-6zM20 29h5v1h-5zM27 29h2v1h-2zM32 29h1v1h-1zM34 29h1v1h-1zM36 29h1v1h-1zM4 30h7v1h-7zM14 30h1v1h-1zM16 30h1v1h-1zM18 30h4v1h-4zM24 30h1v1h-1zM26 30h3v1h-3zM30 30h1v1h-1zM32 30h1v1h-1zM34 30h2v1h-2zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h3v1h-3zM17 31h2v1h-2zM20 31h3v1h-3zM24 31h1v1h-1zM27 31h2v1h-2zM32 31h3v1h-3zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h1v1h-1zM14 32h1v1h-1zM17 32h1v1h-1zM20 32h1v1h-1zM24 32h3v1h-3zM28 32h6v1h-6zM35 32h1v1h-1zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h2v1h-2zM17 33h3v1h-3zM22 33h1v1h-1zM25 33h1v1h-1zM27 33h3v1h-3zM32 33h2v1h-2zM36 33h1v1h-1zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h1v1h-1zM14 34h1v1h-1zM16 34h7v1h-7zM24 34h1v1h-1zM26 34h1v1h-1zM28 34h1v1h-1zM30 34h2v1h-2zM33 34h2v1h-2zM4 35h1v1h-1zM10 35h1v1h-1zM16 35h1v1h-1zM19 35h1v1h-1zM25 35h2v1h-2zM29 35h1v1h-1zM32 35h3v1h-3zM4 36h7v1h-7zM12 36h1v1h-1zM14 36h4v1h-4zM19 36h1v1h-1zM21 36h1v1h-1zM26 36h3v1h-3zM30 36h2v1h-2zM33 36h1v1h-1zM35 36h1v1h-1z" fill="#000"/></svg><span class="qr-cap">Scan with your phone</span></span></span></li></ul>
+<section class="decide" id="fight" data-state="ask" data-gear="loss">
+<div class="tell">
+<p class="genre">A dark fantasy roguelike game</p>
+<div class="says">
+<div class="say" data-on="ask"><h1 class="big">The Landlord wants 18 of your 60 gold. Pay, or fight?</h1><p>See what every enemy carries, then decide. The fight plays out on its own, and luck plays no part.</p></div>
+<div class="say" data-on="run"><p class="big">The fight plays out on its own.</p><p>What each side carries decides it.</p></div>
+<div class="say" data-on="loss"><p class="big">You lost. The Landlord had 9 health left.</p><p>Your gear lost this before the first blow. Change one item, and the ending changes.</p></div>
+<div class="say" data-on="win"><p class="big">You won with 1 health left.</p><p>One change: Red Ring for Rusty Gauntlet. Your 60 gold is now 78.</p></div>
+<div class="say" data-on="paid"><p class="big">You paid. You walk on with 42 gold.</p><p>You can pay in the first two weeks. In the third, you can only fight.</p></div>
+</div>
+</div>
+<div class="play">
+<div class="stage">
+<div class="film" style="--nx:340;--ny:158;--nw:730;--nh:458;--wx:0;--wy:157;--ww:1280;--wh:480">
+<img src="/assets/fight/standoff.webp" width="1280" height="720" fetchpriority="high" alt="Your hunter, sword in hand, faces the Landlord: a giant of snow-covered wood with embers glowing in its chest.">
+<video id="idle" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video>
+<video id="act" muted playsinline preload="none" width="1280" height="720" aria-label="The fight, recorded in the game"></video>
+</div>
+<p class="round" id="round" data-text="Round {n}" aria-hidden="true" hidden></p>
+<button class="pause is-paused" id="pause" type="button" data-play="Play video" data-pause="Pause video" aria-label="Play video"></button>
+</div>
+<div class="sheets">
+<section class="sheet" id="hunter">
+<h2>Your hunter</h2>
+<p class="who states"><span data-on="ask run">60 gold</span><span data-on="loss">0 gold</span><span data-on="win">78 gold</span><span data-on="paid">42 gold</span></p>
+<p class="hp"><i></i><i></i><span>Health <b class="now">47</b><span class="atk-in">Attack <b>6</b></span></span></p>
+<p class="atk">Attack <b>6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>Rusty Gauntlet</b> <span>every third strike adds a little shield</span></li><li class="rest">Black Sword · Smoking Whip · Coffin Lid</li></ul><ul class="gear gear-win"><li><b>Red Ring</b> <span>+2 attack once your health drops below half</span></li><li class="rest">Black Sword · Smoking Whip · Coffin Lid</li></ul></div>
+</section>
+<section class="sheet foe" id="landlord">
+<h2>The Orchard Eater</h2>
+<p class="who">Landlord, the region's boss</p>
+<p class="hp"><i></i><i></i><span>Health <b class="now">185</b><span class="atk-in">Attack <b>9</b></span></span></p>
+<p class="atk">Attack <b>9</b></p>
+<div class="gears"><ul class="gear"><li><b>Iron Club</b> <span>every third strike hits harder</span></li></ul></div>
+</section>
+</div>
+<div class="forks">
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Pay 18 gold</b><small>walk on with 42</small></button><button type="button" class="go" data-go="loss"><b>Fight</b><small>win 18 more, or die broke</small></button></div>
+<div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>Skip to the end</b></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Pay instead</b><small>walk on with 42</small></button><button type="button" class="go" data-go="win"><b>Change gear</b><small>Red Ring for Rusty Gauntlet</small></button></div>
+<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>Pay instead</b><small>walk on with 42</small></button><button type="button" class="go" data-go="loss"><b>Old gear again</b><small>Rusty Gauntlet for Red Ring</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Fight instead</b><small>win 18 more, or die broke</small></button></div>
+<p class="nojs">Fight as you are, and you lose in round 11. Swap Rusty Gauntlet for Red Ring, and you win. Pay, and you walk on with 42 gold.</p>
+</div>
+<p class="sr" id="fight-status" role="status"></p>
+</div>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<div class="way-in">
+<p class="note">The free demo is a whole run, start to finish, with no time limit.</p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Download the free demo</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Download the free demo</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Download the free demo</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/download/"><b>Download the free demo</b><small>Windows, macOS, Linux</small></a>
+<a class="second on-win" href="/download/">macOS, Linux</a><a class="second on-mac" href="/download/">Windows, Linux</a><a class="second on-linux" href="/download/">Windows, macOS</a>
+<a class="cta on-droid on-any" href="/beta/"><b>Play free on Android</b><small>Google Play test, 3 steps</small></a>
+<p class="steps on-droid on-any">1 Join the group · 2 Become a tester · 3 Install</p>
+<button class="cta on-ios" type="button" data-send="/download/" data-title="Free desktop demo · Dawnbringer" data-copied="Link copied"><b>Send the PC demo to yourself</b><small>share or copy the link</small></button>
+<button class="btn on-droid" type="button" data-send="/download/" data-title="Free desktop demo · Dawnbringer" data-copied="Link copied"><b>Send the PC demo to yourself</b><small>share or copy the link</small></button>
+<p class="ios on-ios">iPhone and iPad are planned and not available yet.</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 or 11, 64-bit. Download the .zip archive, extract it, and run DawnbringerDemo.exe with no installer. Because the file is not code-signed yet, Windows SmartScreen may warn you once. Click More info, then Run anyway.</p><p class="how" data-os="mac" hidden>Universal app for Apple silicon and Intel Macs. Unzip the file and drag Dawnbringer into Applications. Apple has not notarized the app yet, so macOS blocks the first launch. Right-click or Control-click the app and choose Open. If Open does not appear, go to System Settings &gt; Privacy &amp; Security and click Open Anyway.</p><p class="how" data-os="linux" hidden>x86_64 archive. Extract it and run DawnbringerDemo.x86_64. Requires graphics drivers supporting OpenGL 3.3.</p></div>
+</div>
 </div>
 </section>
-<section class="clip wrap" aria-labelledby="clip-title">
-<h2 id="clip-title" class="sr">Gameplay</h2>
-<div class="panel video">
-<video controls muted loop playsinline preload="none" width="1280" height="720" poster="/assets/video/clip-poster.webp" aria-label="Gameplay clip showing a geared hunter fighting a group of monsters automatically.">
-<source src="/assets/video/clip.webm" type="video/webm">
-<source src="/assets/video/clip.mp4" type="video/mp4">
-Your browser cannot play this video.
-</video>
+<section class="ask">
+<div class="crop c-card"><img src="/assets/home/card.webp" width="1280" height="720" loading="lazy" decoding="async" alt="An enemy's sheet in the game. Callused Pruner: 31 health, 4 attack, carries Bent Nail and one more item. A red skull says: this fight would kill you. It would deal 59 damage to your 58 health."></div>
+<div class="text"><h2>This fight would kill you. Still going in?</h2><p>The Stone of Despair darkens before a fight you would lose. It stays quiet about Landlords.</p></div>
+</section>
+<section class="road">
+<h2>You beat the Landlord. Home, or onward?</h2>
+<div class="ways">
+<div class="way home"><div class="crop c-camp"><img src="/assets/home/camp.webp" width="1280" height="720" loading="lazy" decoding="async" alt="At the House: you carry 30 gold, 30 at risk and 110 safe."></div><h3>Go home</h3><p>Bank your gold. Death can't touch it there.</p></div>
+<div class="way on"><div class="crop c-night"><img src="/assets/home/night.webp" width="1280" height="720" loading="lazy" decoding="async" alt="A hunter alone on the map at night, beside a chest, with fog all around."></div><h3>Go on</h3><p>Another week, with everything you carry at stake.</p></div>
 </div>
-<p class="state-note">Key art shows the planned v0.9 visual style. Version 0.8.3 uses vector characters, gear, and mounts, layered battle backdrops with weather, basalt UI panels, and pixel-art map tiles, with partial controller support.</p>
 </section>
-<section id="loop" class="wrap" aria-labelledby="loop-title">
-<h2 id="loop-title">How a run works</h2>
-<ol class="cards">
-<li class="card"><h3>1. Stake gold from your bank</h3><p>The sun broke, its glowing shards became money, and your House is your permanent base between runs. Before leaving, create a hunter, pick a starting bonus and weapon, and move gold from your safe bank into your purse, up to your purse limit. Purse gold buys gear, consumables, forge upgrades, and shrine blessings on the road, so carrying more makes you stronger early and raises what you lose on death. Death takes your purse, never your bank.</p></li>
-<li class="card"><h3>2. Explore three weeks and read every fight</h3><p>Walk a fogged tile map through days and dangerous nights. Every enemy carries visible gear and stats. Fights play out automatically with zero dice, so you inspect each foe and compare its build against yours before committing.</p></li>
-<li class="card"><h3>3. Pay the Landlord or fight, then cash out</h3><p>At the end of each week, the region's boss, called a Landlord, comes to collect taxes. In weeks 1 and 2 you can fight for the bounty or pay the tithe, which is 30% of your purse or a weekly minimum, whichever is higher. Week 3 has no tithe. After surviving a Landlord, walk home to bank your purse or carry everything into the next week.</p></li>
-<li class="card"><h3>4. Grow your hunter and unlock the House</h3><p>Learn a first class after week 1 and a second class after week 2, spend points on a single-map skill tree, assemble item family sets, and upgrade gear at the forge. Between runs, spend banked gold on 22 permanent House rooms.</p></li>
-</ol>
+<section class="ask flip">
+<div class="crop c-risen"><img src="/assets/home/risen.webp" width="1280" height="720" loading="lazy" decoding="async" alt="A dead hunter standing on the map. Its sheet reads: Gallows Marksman, risen from an earlier run. It carries 24 gold of the purse it lost, Old Crossbow, Dark Hood and Burnt Coat."></div>
+<div class="text"><h2 id="risen" data-lost="The hunter you just lost is back. Take the gold?">Your dead hunter is back. Take the gold?</h2><p>Hunters you lose return in later runs, wearing what they died in. Beat one to recover part of the gold.</p></div>
 </section>
-<section id="why" class="wrap" aria-labelledby="why-title">
-<h2 id="why-title">What makes it different</h2>
-<ul class="why">
-<li class="why-item"><img src="/assets/shots/stone.webp" width="640" height="360" loading="lazy" decoding="async" alt="The Stone of Despair's dark warning mark over an enemy group on the map."><h3>Read the enemy, not the dice</h3><p>Combat runs on its own with zero luck. Every foe shows its real gear before you step in, and the Stone of Despair, your lethal-fight warning, darkens only if that battle would kill you.</p></li>
-<li class="why-item"><img src="/assets/news/classes.webp" width="640" height="360" loading="lazy" decoding="async" alt="The class master Abel Tarrow offering the first two classes, Swordsman and Archer."><h3>Deep builds every run</h3><p>Pick your starting bonus and weapon, advance through two class tiers after each weekly boss, map out active skills, and combine 105 items across 10 set families with no-fail forge upgrades and monster cards.</p></li>
-<li class="why-item"><img src="/assets/news/risen.webp" width="640" height="360" loading="lazy" decoding="async" alt="On the map, the card of a fallen hunter risen from an earlier run, carrying part of the gold it lost."><h3>Your past runs hunt you</h3><p>Hunters who die rise in future runs with their old gear, and one can even claim a Landlord's seat as a heretic. Join the optional weekly board and other players' verified hunters can wait in lairs as your rivals.</p></li>
-</ul>
-</section>
-<section id="new" class="wrap" aria-labelledby="new-title">
-<h2 id="new-title">New in 0.8</h2>
-<ul class="features panel">
-<li>Vector SVG art for hunters, monsters, Landlords, mounts, and equipped gear, with layered battle backdrops and weather. Map tiles still use pixel art in 0.8.3, combat effects mix vector shapes and pixel sprites, and v0.9 is planned to unify them in vector art.</li>
-<li>Weekly challenge and online leaderboard. Everyone plays the same map layout, and a server replays runs to verify scores. You choose whether to share your city, your country only, or no place, which keeps your runs off public boards, and other players' hunters can appear in lairs as rivals.</li>
-<li>Offline duels. Trade a hunter code with a friend or pit two saved hunters against each other on one device.</li>
-<li>8 active skills that recharge by rounds and 18 rule-changing nodes in the skill tree, plus slot-specific specialist shops.</li>
-<li>Voiced hunter lines matching your chosen sex, a narrator called the Margin who comments on your run, and full Portuguese (Brazil) voice dubbing.</li>
-<li>Accessibility upgrades including protanopia, deuteranopia, and tritanopia palettes, shape marks on every color cue, on-device Android voice control, and live option diagrams.</li>
-<li>A separate free Android demo app in Google Play closed testing.</li>
-</ul>
-<p><a href="/changelog/">See full changelog</a></p>
-</section>
-<section id="community" class="wrap" aria-labelledby="community-title">
-<h2 id="community-title">Press and community</h2>
-<p><a class="btn" href="/presskit/">Press kit</a> Logos, key art, 1920x1080 screenshots, and fact sheet for coverage and videos.</p>
-<p>Follow Dawnbringer:</p>
-<ul class="socials">
-<li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li>
-<li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li>
-<li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li>
-<li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li>
-<li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li>
-<li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li>
-<li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li>
-</ul>
+<section class="last">
+<div class="yes">
+<h2>Your turn.</h2>
+<p class="note">The free demo is a whole run, start to finish, with no time limit.</p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Download the free demo</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Download the free demo</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Download the free demo</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/download/"><b>Download the free demo</b><small>Windows, macOS, Linux</small></a>
+<a class="second on-win" href="/download/">macOS, Linux</a><a class="second on-mac" href="/download/">Windows, Linux</a><a class="second on-linux" href="/download/">Windows, macOS</a>
+<a class="cta on-droid on-any" href="/beta/"><b>Play free on Android</b><small>Google Play test, 3 steps</small></a>
+<p class="steps on-droid on-any">1 Join the group · 2 Become a tester · 3 Install</p>
+<button class="cta on-ios" type="button" data-send="/download/" data-title="Free desktop demo · Dawnbringer" data-copied="Link copied"><b>Send the PC demo to yourself</b><small>share or copy the link</small></button>
+<button class="btn on-droid" type="button" data-send="/download/" data-title="Free desktop demo · Dawnbringer" data-copied="Link copied"><b>Send the PC demo to yourself</b><small>share or copy the link</small></button>
+<p class="ios on-ios">iPhone and iPad are planned and not available yet.</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 or 11, 64-bit. Download the .zip archive, extract it, and run DawnbringerDemo.exe with no installer. Because the file is not code-signed yet, Windows SmartScreen may warn you once. Click More info, then Run anyway.</p><p class="how" data-os="mac" hidden>Universal app for Apple silicon and Intel Macs. Unzip the file and drag Dawnbringer into Applications. Apple has not notarized the app yet, so macOS blocks the first launch. Right-click or Control-click the app and choose Open. If Open does not appear, go to System Settings &gt; Privacy &amp; Security and click Open Anyway.</p><p class="how" data-os="linux" hidden>x86_64 archive. Extract it and run DawnbringerDemo.x86_64. Requires graphics drivers supporting OpenGL 3.3.</p></div>
+</div>
+<p class="version">Version 0.8.3. <time datetime="2026-12-08">December 8, 2026</time> · <a href="/changelog/">See full changelog</a></p>
+</div>
+<div class="no"><h2>Not today?</h2><a class="btn" href="https://discord.gg/vHQMuzdb7J" rel="me noopener"><b>Join the Discord</b></a></div>
 </section>
 </main>
 <footer class="foot">
-<ul>
-<li><a href="/privacy.html">Privacy policy</a></li>
-<li><a href="/presskit/">Press kit</a></li>
-<li><a href="/changelog/">Changelog</a></li>
-</ul>
-<p>Found a bug? Use Report a bug inside the game, press F8, or email <a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
-
-<p>Made in Brazil by gmunaro at <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>. © 2026 gmunaro.</p>
+<ul><li><a href="/download/">Desktop demo</a></li><li><a href="/beta/">Android</a></li><li><a href="/presskit/">Press kit</a></li><li><a href="/changelog/">Changelog</a></li><li><a href="/privacy.html">Privacy policy</a></li></ul>
+<ul><li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li><li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li><li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li><li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li><li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li><li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li><li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li></ul>
+<p><a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
+<p>Made in Brazil by gmunaro at <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>. © 2026 gmunaro.</p>
 </footer>
 </body>
 </html>

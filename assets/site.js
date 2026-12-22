@@ -1,20 +1,37 @@
-// Dawnbringer site script: sends old #beta and #download links to their pages, suggests the visitor's
-// language (never redirects), closes the language menu on an outside click or Escape, plays the
-// gameplay clip only while it is on screen and opens the QR codes beside the phone links. On the duel page (duelo/) it shows the code in the link's
-// fragment and copies it.
-// tools/build.ts fills in LANGS (every locale's suggestion strings) and BASE.
+// Dawnbringer site script. Sends old #beta and #download links to their pages; carries a link's origin
+// (?s=, ?c=...) to the site's other pages; offers the visitor's language (never redirects); plays the home
+// page's fight; opens the right "how to open it" after a download; shares or copies the demo's address;
+// shows and copies a duel code; opens the QR codes beside the phone links; counts visits and clicks.
+// tools/build.ts fills in LANGS (every locale's code and "read in this language" text).
 (() => {
-  const LANGS = [{"code":"en","dir":"","text":"This page is also available in English.","go":"Read in English","dismiss":"Close"},{"code":"pt-BR","dir":"pt-br/","text":"Esta página também está disponível em português.","go":"Ler em português","dismiss":"Fechar"},{"code":"es","dir":"es/","text":"Esta página también está disponible en español.","go":"Leer en español","dismiss":"Cerrar"},{"code":"fr","dir":"fr/","text":"Cette page est aussi disponible en français.","go":"Lire en français","dismiss":"Fermer"},{"code":"de","dir":"de/","text":"Diese Seite gibt es auch auf Deutsch.","go":"Auf Deutsch lesen","dismiss":"Schließen"},{"code":"it","dir":"it/","text":"Questa pagina è disponibile anche in italiano.","go":"Leggi in italiano","dismiss":"Chiudi"},{"code":"ru","dir":"ru/","text":"Эта страница есть и на русском.","go":"Читать на русском","dismiss":"Закрыть"},{"code":"uk","dir":"uk/","text":"Ця сторінка є й українською.","go":"Читати українською","dismiss":"Закрити"},{"code":"pl","dir":"pl/","text":"Ta strona jest dostępna także po polsku.","go":"Czytaj po polsku","dismiss":"Zamknij"},{"code":"tr","dir":"tr/","text":"Bu sayfa Türkçe olarak da mevcut.","go":"Türkçe oku","dismiss":"Kapat"},{"code":"ja","dir":"ja/","text":"このページは日本語でも読めます。","go":"日本語で読む","dismiss":"閉じる"},{"code":"ko","dir":"ko/","text":"이 페이지는 한국어로도 볼 수 있습니다.","go":"한국어로 보기","dismiss":"닫기"},{"code":"zh-CN","dir":"zh-cn/","text":"本页面也提供简体中文版。","go":"阅读简体中文版","dismiss":"关闭"},{"code":"zh-TW","dir":"zh-tw/","text":"本頁面也提供繁體中文版。","go":"閱讀繁體中文版","dismiss":"關閉"}];
-  const BASE = "/";
+  const LANGS = [{"code":"en","go":"Read in English"},{"code":"pt-BR","go":"Ler em português"},{"code":"es","go":"Leer en español"},{"code":"fr","go":"Lire en français"},{"code":"de","go":"Auf Deutsch lesen"},{"code":"it","go":"Leggi in italiano"},{"code":"ru","go":"Читать на русском"},{"code":"uk","go":"Читати українською"},{"code":"pl","go":"Czytaj po polsku"},{"code":"tr","go":"Türkçe oku"},{"code":"ja","go":"日本語で読む"},{"code":"ko","go":"한국어로 보기"},{"code":"zh-CN","go":"阅读简体中文版"},{"code":"zh-TW","go":"閱讀繁體中文版"}];
   const KEY = "db-lang";
   const page = document.body.dataset.page;
   const here = document.documentElement.lang;
 
+  // Where the visitor came from, as the link that brought them says (?s=network&c=post, utm_*). It goes
+  // along in the address of the site's own links, so the click that matters still knows it. Nothing is
+  // stored on the device.
+  const query = new URLSearchParams(location.search);
+  const origin = [...query].filter(([k, v]) => v && /^(s|m|c|w|who|utm_\w+)$/.test(k));
+  const carry = (href) => {
+    const u = new URL(href, location.href);
+    if (u.origin !== location.origin || !/(\/|\.html)$/.test(u.pathname)) return href;
+    for (const [k, v] of origin) if (!u.searchParams.has(k)) u.searchParams.set(k, v);
+    return u.pathname + u.search + u.hash;
+  };
+
   // Old links to the home page's #beta and #download sections (the game's update button, posts, the
   // README) go to the pages that hold them now.
   if (page === "" && (location.hash === "#beta" || location.hash === "#download")) {
-    location.replace(location.pathname.replace(/[^/]*$/, "") + location.hash.slice(1) + "/");
+    location.replace(carry(location.pathname.replace(/[^/]*$/, "") + location.hash.slice(1) + "/"));
     return;
+  }
+  if (origin.length) {
+    for (const a of document.querySelectorAll("a[href]")) {
+      const href = a.getAttribute("href");
+      if (!href.startsWith("#")) a.setAttribute("href", carry(href));
+    }
   }
 
   // Duel page: the game shares https://.../duelo/#DB1.<code>. The code stays in the fragment (browsers
@@ -31,8 +48,9 @@
   const store = (code) => { try { localStorage.setItem(KEY, code); } catch { /* storage off */ } };
   const stored = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
 
-  // A language picked in the switcher (or a dismissed suggestion) is remembered, so we stop asking.
-  for (const a of document.querySelectorAll("[data-lang]")) a.addEventListener("click", () => store(a.dataset.lang));
+  // A language picked in the menu is remembered, so the page stops offering another.
+  const langLinks = [...document.querySelectorAll("[data-lang]")];
+  for (const a of langLinks) a.addEventListener("click", () => store(a.dataset.lang));
 
   // The site language closest to the browser's: exact match, then Chinese script, then base language.
   function best() {
@@ -47,26 +65,167 @@
     return null;
   }
 
-  const bar = document.getElementById("suggest");
+  // The offer is a link in the top bar's free space, so nothing on the page moves when it appears.
+  const offer = document.getElementById("suggest");
   const want = best();
-  if (bar && (page === "" || page === "presskit/" || page === "changelog/" || page === "duelo/") && want && want.code !== here && !stored()) {
-    const p = document.createElement("p");
-    p.lang = want.code;
-    p.textContent = want.text + " ";
-    const go = document.createElement("a");
-    go.href = BASE + want.dir + page + (page === "duelo/" ? duelHash() : "");
-    go.hreflang = want.code;
-    go.textContent = want.go;
-    go.addEventListener("click", () => store(want.code));
-    const close = document.createElement("button");
-    close.type = "button";
-    close.lang = want.code;
-    close.textContent = want.dismiss;
-    close.addEventListener("click", () => { store(here); bar.hidden = true; });
-    p.append(go);
-    bar.append(p, close);
-    bar.hidden = false;
+  if (offer && want && want.code !== here && !stored()) {
+    offer.href = langLinks.find((a) => a.dataset.lang === want.code).getAttribute("href");
+    offer.lang = offer.hreflang = want.code;
+    offer.textContent = want.go;
+    offer.addEventListener("click", () => store(want.code));
+    offer.hidden = false;
+    langLinks.push(offer);
   }
+
+  // The home page's fight (tools/home.ts, src/fight.json). A choice sets data-state on the section, which
+  // shows that state's texts and buttons, and plays the recording of it while the sheets follow its beats
+  // ([second, round, hunter's health, Landlord's health]). With reduced motion or data saving nothing plays
+  // by itself: a choice shows the outcome and its last picture, and the play button still runs the clip.
+  const fight = document.getElementById("fight");
+  if (fight) {
+    const { health, scenes, standoff } = JSON.parse(document.getElementById("fight-data").textContent);
+    const $ = (s) => fight.querySelector(s);
+    const idle = $("#idle"), act = $("#act"), pause = $("#pause"), round = $("#round"), forks = $(".forks");
+    const saving = navigator.connection?.saveData === true;
+    const still = saving || matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let name = ""; // the scene on stage: "" (the standoff), "loss", "win" or "paid"
+    let told = false; // its outcome is on the page
+    let held = false; // the visitor paused the video
+    let turn = 0;
+
+    const film = () => (name ? act : idle);
+    const mark = () => {
+      const stopped = film().paused;
+      pause.classList.toggle("is-paused", stopped);
+      pause.setAttribute("aria-label", stopped ? pause.dataset.play : pause.dataset.pause);
+    };
+    const setHealth = (id, now, max) => {
+      const side = $(id);
+      side.querySelector(".hp .now").textContent = now;
+      for (const i of side.querySelectorAll(".hp i")) i.style.setProperty("--v", now / max);
+      side.classList.toggle("fell", now === 0);
+    };
+    const sync = (t) => {
+      const { beats } = scenes[name];
+      const [, n, hunter, landlord] = beats.findLast((b) => b[0] <= t + 0.02) || beats[0];
+      round.hidden = !n;
+      round.textContent = round.dataset.text.replace("{n}", n);
+      setHealth("#hunter", hunter, health[fight.dataset.gear]);
+      setHealth("#landlord", landlord, health.landlord);
+    };
+    // The buttons of the old state go away: keyboard focus moves to the new state's last one.
+    const setState = (state) => {
+      const had = forks.contains(document.activeElement);
+      fight.dataset.state = state;
+      if (had) [...forks.querySelectorAll(`[data-on="${state}"] button`)].at(-1).focus({ preventScroll: true });
+    };
+    const prefetch = (scene) => {
+      if (saving || /2g|3g/.test(navigator.connection?.effectiveType ?? "")) return;
+      document.head.append(Object.assign(document.createElement("link"), { rel: "prefetch", href: scenes[scene].src }));
+    };
+    const finish = () => {
+      told = true;
+      setState(name);
+      $("#fight-status").textContent = [...$(`.say[data-on="${name}"]`).children].map((p) => p.textContent).join(" ");
+      if (name !== "loss") return;
+      const risen = document.getElementById("risen");
+      risen.textContent = risen.dataset.lost;
+      prefetch("win");
+    };
+    /** The outcome without the clip: its last picture and final numbers. */
+    const showEnd = () => {
+      act.poster = scenes[name].still;
+      act.classList.add("on");
+      sync(Infinity);
+      if (!told) finish();
+      mark();
+    };
+    const follow = () => {
+      if (!name || act.paused) return;
+      sync(act.currentTime);
+      if (!told && act.currentTime >= scenes[name].verdict) finish();
+      requestAnimationFrame(follow);
+    };
+    const choose = (next) => {
+      name = next;
+      told = held = false;
+      const mine = ++turn;
+      fight.dataset.gear = next === "win" ? "win" : "loss";
+      idle.pause();
+      act.classList.remove("on");
+      act.removeAttribute("poster");
+      act.src = scenes[next].src;
+      if (still) return showEnd();
+      act.currentTime = scenes[next].from;
+      sync(scenes[next].from);
+      if (scenes[next].verdict) setState("run"); else finish();
+      act.play().catch(() => { if (mine === turn && act.paused && !act.ended) showEnd(); });
+    };
+    forks.addEventListener("click", (e) => {
+      const go = e.target.closest("[data-go]")?.dataset.go;
+      if (!go) return;
+      if (go !== "skip") return choose(go);
+      if (act.readyState < 2) { turn++; act.pause(); return showEnd(); }
+      act.currentTime = scenes[name].verdict + 0.6;
+      if (!told) finish();
+    });
+
+    act.addEventListener("playing", () => { act.classList.add("on"); follow(); });
+    act.addEventListener("ended", () => { sync(Infinity); if (!told) finish(); });
+    idle.addEventListener("playing", () => idle.classList.add("on"));
+    for (const v of [idle, act]) for (const e of ["play", "pause", "ended"]) v.addEventListener(e, mark);
+
+    const playIdle = () => { if (!idle.src) idle.src = standoff; idle.play().catch(mark); };
+    pause.addEventListener("click", () => {
+      const v = film();
+      held = !v.paused;
+      if (held) return v.pause();
+      if (v === idle) return playIdle();
+      if (act.ended || !act.readyState) act.currentTime = scenes[name].from;
+      act.play().catch(mark);
+    });
+    // Nothing plays while the stage is off the screen.
+    let away = false;
+    if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => {
+      away = !e.isIntersecting;
+      const v = film();
+      if (away) v.pause();
+      else if (!still && !held && v.src && !v.ended) v.play().catch(mark);
+    }).observe($(".stage"));
+    addEventListener("load", () => {
+      if (still || name) return;
+      if (!away) playIdle();
+      prefetch("loss"); // the likely next clip, ready before the tap
+    });
+  }
+
+  // After a click on a demo file: how to open it on that system, right under the button (or, on the
+  // download page, in the list below).
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest?.("a[data-os]");
+    if (!a) return;
+    const os = `[data-os="${a.dataset.os}"]`;
+    const how = a.closest(".get")?.querySelector(`.how${os}`);
+    if (how) how.hidden = false;
+    const more = document.querySelector(`details${os}`);
+    if (more) more.open = true;
+  });
+
+  // "Send the PC demo to yourself": the device's own share sheet, or a copy of the address. The address
+  // keeps the visit's origin and says it was sent.
+  for (const b of document.querySelectorAll("[data-send]")) b.addEventListener("click", async () => {
+    const u = new URL(b.dataset.send, location.href);
+    for (const [k, v] of origin) if (k !== "m" && k !== "utm_medium") u.searchParams.set(k, v);
+    if (u.searchParams.has("s") || u.searchParams.has("utm_source")) u.searchParams.set("m", "send");
+    else u.searchParams.set("s", "send");
+    const label = b.querySelector("b");
+    if (navigator.share) {
+      try { await navigator.share({ title: b.dataset.title, url: u.href }); return; }
+      catch (e) { if (e.name === "AbortError") return; }
+    }
+    try { await navigator.clipboard.writeText(u.href); label.textContent = b.dataset.copied; }
+    catch { label.textContent = u.href; }
+  });
 
   if (page === "duelo/") {
     const ok = document.getElementById("duel-ok");
@@ -75,10 +234,10 @@
     const copy = document.getElementById("duel-copy");
     const status = document.getElementById("duel-status");
     // The language links in the top bar carry the code, so switching language keeps it.
-    const langLinks = [...document.querySelectorAll("[data-lang]")].map((a) => [a, a.getAttribute("href")]);
+    const plain = langLinks.map((a) => [a, a.getAttribute("href")]);
     const show = () => {
       const hash = duelHash();
-      for (const [a, href] of langLinks) a.setAttribute("href", href + hash);
+      for (const [a, href] of plain) a.setAttribute("href", href + hash);
       ok.hidden = !hash;
       bad.hidden = !!hash;
       box.value = hash.slice(1);
@@ -107,20 +266,6 @@
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); }
     });
-  }
-
-  // The clip plays muted while at least 40% visible, unless the visitor asked for less motion or
-  // paused it; the controls stay, so it can always be paused or played by hand.
-  const video = document.querySelector(".clip video");
-  if (video && "IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    let auto = false;
-    let userPaused = false;
-    video.addEventListener("pause", () => { if (!auto) userPaused = true; auto = false; });
-    video.addEventListener("play", () => { userPaused = false; });
-    new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) { if (!userPaused) video.play().catch(() => {}); }
-      else if (!video.paused) { auto = true; video.pause(); }
-    }, { threshold: 0.4 }).observe(video);
   }
 
   // QR buttons beside links that open on a phone (tools/qr.ts; site.css shows them only with a mouse
@@ -162,7 +307,7 @@
   // Cookieless, IP-free aggregate visit and link-click counter (HTTPS only, never reads URL hash).
   if (location.protocol === "https:" && "sendBeacon" in navigator) {
     const PULSE = "https://dawnbringer-pulse.dawnbringer.workers.dev/e";
-    const q = new URLSearchParams(location.search);
+    const q = query;
     const base = {
       page: location.pathname,
       lang: here,

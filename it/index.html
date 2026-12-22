@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dawnbringer · Roguelike auto-battler dark fantasy</title>
-<meta name="description" content="Un roguelike auto-battler dark fantasy senza dadi. Crea un cacciatore per una partita di tre settimane, esamina l'equipaggiamento reale di ogni nemico, paga il boss settimanale o combatti, poi deposita la borsa a casa o rischiala più a fondo.">
+<meta name="description" content="Un roguelike dark fantasy. Guarda cosa porta ogni nemico, poi combatti, paga o scappa. Lo scontro si svolge da solo e la fortuna non c'entra. Demo gratis per Windows, macOS, Linux e Android.">
 <link rel="canonical" href="https://dawnbringergame.com/it/">
 <link rel="alternate" hreflang="en" href="https://dawnbringergame.com/">
 <link rel="alternate" hreflang="pt-BR" href="https://dawnbringergame.com/pt-br/">
@@ -25,112 +25,141 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dawnbringer">
 <meta property="og:title" content="Dawnbringer · Roguelike auto-battler dark fantasy">
-<meta property="og:description" content="Un roguelike auto-battler dark fantasy senza dadi. Crea un cacciatore per una partita di tre settimane, esamina l'equipaggiamento reale di ogni nemico, paga il boss settimanale o combatti, poi deposita la borsa a casa o rischiala più a fondo.">
+<meta property="og:description" content="Un roguelike dark fantasy. Guarda cosa porta ogni nemico, poi combatti, paga o scappa. Lo scontro si svolge da solo e la fortuna non c'entra. Demo gratis per Windows, macOS, Linux e Android.">
 <meta property="og:url" content="https://dawnbringergame.com/it/">
 <meta property="og:locale" content="it_IT">
 <meta property="og:image" content="https://dawnbringergame.com/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Il logo dorato di Dawnbringer sopra un cacciatore in armatura con lanterna su una roccia davanti a rovine allagate, di fronte a una gigantesca creatura di pietra sotto un'eclissi solare spezzata.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/kenney-pixel.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/jacquarda-logo.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d,n){var u=n.userAgent,o=/Android/.test(u)?"droid":/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1?"ios":/CrOS/.test(u)?"":/Windows/.test(u)?"win":/Macintosh/.test(u)?"mac":/Linux/.test(u)?"linux":"";d.className="js"+(o?" known is-"+o+(/droid|ios/.test(o)?" is-phone":" is-pc"):"")})(document.documentElement,navigator)</script>
+<link rel="preload" href="/assets/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 </head>
-<meta property="og:image:alt" content="Il logo dorato di Dawnbringer sopra un cacciatore in armatura con lanterna su una roccia davanti a rovine allagate, di fronte a una gigantesca creatura di pietra sotto un'eclissi solare spezzata.">
 <body data-page="">
 <a class="skip" href="#main">Vai al contenuto</a>
 <header class="top">
-<a class="brand" href="/it/"><img src="/assets/img/logo.png" width="128" height="36" alt="Dawnbringer"></a>
-<nav class="sections"><ul><li><a href="/it/download/">Demo PC</a></li><li><a href="/it/beta/">Test Android</a></li><li><a href="/it/presskit/">Press kit</a></li></ul></nav>
+<a class="brand" href="/it/"><img src="/assets/img/logo.webp" width="640" height="180" alt="Dawnbringer"></a>
+<a class="suggest" id="suggest" hidden></a>
 <details class="lang">
 <summary><span class="sr">Lingua: </span>Italiano</summary>
 <ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li><li><a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a></li></ul>
 </details>
 </header>
-<div class="suggest" id="suggest" hidden></div>
 <main id="main">
-<section class="hero">
-<picture class="hero-art">
-<source media="(min-width: 1280px)" srcset="/assets/img/hero-3x.webp" width="1920" height="1080">
-<source media="(min-width: 720px)" srcset="/assets/img/hero-2x.webp" width="1280" height="720">
-<img src="/assets/img/hero-narrow.webp" width="864" height="640" alt="Un cacciatore in armatura con mantello rosso solleva una lanterna su una roccia sopra rovine gotiche allagate, di fronte a una creatura gigante di pietra sotto un'eclissi solare spezzata." fetchpriority="high">
-</picture>
-<div class="hero-text">
-<h1 class="logo"><img src="/assets/img/logo.png" width="1280" height="360" alt="Dawnbringer"></h1>
-<p class="pitch">Un roguelike auto-battler dark fantasy senza dadi. Ogni partita dura tre settimane. Esamina l'equipaggiamento reale di ogni nemico prima dei combattimenti automatici, paga il boss settimanale o combatti, poi torna a casa a depositare la borsa o rischiala in una settimana più dura. La morte prende tutto ciò che porti.</p>
-<ul class="stores"><li id="download"><a class="btn store" href="/it/download/">Scarica la demo gratis<small>Windows, macOS, Linux</small></a></li><li id="beta"><a class="btn store" href="/it/beta/">Partecipa al test Android<small>Google Play, gratis per i tester</small></a><span class="qr"><button type="button" class="qr-btn" aria-expanded="false" aria-label="Mostra il codice QR: Partecipa al test Android"><svg class="qr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path fill="currentColor" fill-rule="evenodd" d="M3 3h8v8H3zm2 2v4h4V5zm1 1h2v2H6zm7-3h8v8h-8zm2 2v4h4V5zm1 1h2v2h-2zM3 13h8v8H3zm2 2v4h4v-4zm1 1h2v2H6zm7-3h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-6 2h2v2h-2zm4 0h2v2h-2zm2 2h2v2h-2zm-4 0h2v2h-2z"/></svg></button><span class="qr-pop"><svg class="qr-code" width="205" height="205" viewBox="0 0 41 41" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><rect width="41" height="41" fill="#fff"/><path d="M4 4h7v1h-7zM12 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM19 4h4v1h-4zM25 4h3v1h-3zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM20 5h2v1h-2zM23 5h1v1h-1zM26 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM13 6h5v1h-5zM19 6h2v1h-2zM25 6h1v1h-1zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM15 7h1v1h-1zM18 7h1v1h-1zM21 7h2v1h-2zM24 7h1v1h-1zM26 7h2v1h-2zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h2v1h-2zM17 8h2v1h-2zM21 8h4v1h-4zM26 8h2v1h-2zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM20 9h1v1h-1zM23 9h1v1h-1zM25 9h1v1h-1zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h2v1h-2zM15 11h1v1h-1zM19 11h4v1h-4zM25 11h2v1h-2zM28 11h1v1h-1zM4 12h1v1h-1zM8 12h1v1h-1zM10 12h4v1h-4zM18 12h1v1h-1zM21 12h1v1h-1zM23 12h4v1h-4zM28 12h6v1h-6zM36 12h1v1h-1zM4 13h3v1h-3zM11 13h1v1h-1zM17 13h4v1h-4zM22 13h1v1h-1zM25 13h1v1h-1zM27 13h1v1h-1zM29 13h1v1h-1zM33 13h2v1h-2zM4 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM13 14h3v1h-3zM19 14h1v1h-1zM21 14h1v1h-1zM24 14h2v1h-2zM27 14h1v1h-1zM29 14h2v1h-2zM33 14h1v1h-1zM35 14h1v1h-1zM6 15h1v1h-1zM11 15h2v1h-2zM14 15h3v1h-3zM18 15h1v1h-1zM21 15h5v1h-5zM28 15h2v1h-2zM35 15h1v1h-1zM5 16h1v1h-1zM8 16h5v1h-5zM14 16h1v1h-1zM16 16h4v1h-4zM22 16h7v1h-7zM30 16h4v1h-4zM36 16h1v1h-1zM6 17h1v1h-1zM8 17h2v1h-2zM13 17h3v1h-3zM17 17h1v1h-1zM20 17h1v1h-1zM23 17h1v1h-1zM25 17h4v1h-4zM33 17h2v1h-2zM5 18h3v1h-3zM10 18h2v1h-2zM15 18h1v1h-1zM20 18h4v1h-4zM25 18h6v1h-6zM33 18h1v1h-1zM35 18h1v1h-1zM5 19h1v1h-1zM8 19h1v1h-1zM13 19h1v1h-1zM16 19h1v1h-1zM18 19h1v1h-1zM21 19h5v1h-5zM27 19h6v1h-6zM4 20h2v1h-2zM7 20h4v1h-4zM12 20h2v1h-2zM15 20h3v1h-3zM19 20h1v1h-1zM21 20h2v1h-2zM24 20h3v1h-3zM28 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM35 20h1v1h-1zM4 21h1v1h-1zM7 21h3v1h-3zM12 21h4v1h-4zM17 21h1v1h-1zM19 21h1v1h-1zM21 21h2v1h-2zM27 21h1v1h-1zM29 21h1v1h-1zM33 21h3v1h-3zM4 22h2v1h-2zM8 22h7v1h-7zM16 22h4v1h-4zM22 22h1v1h-1zM25 22h4v1h-4zM31 22h1v1h-1zM33 22h1v1h-1zM35 22h1v1h-1zM4 23h6v1h-6zM12 23h1v1h-1zM14 23h1v1h-1zM17 23h1v1h-1zM19 23h1v1h-1zM23 23h1v1h-1zM25 23h1v1h-1zM28 23h4v1h-4zM36 23h1v1h-1zM4 24h1v1h-1zM7 24h4v1h-4zM12 24h3v1h-3zM16 24h1v1h-1zM18 24h3v1h-3zM23 24h1v1h-1zM25 24h2v1h-2zM28 24h1v1h-1zM30 24h4v1h-4zM35 24h2v1h-2zM4 25h1v1h-1zM8 25h2v1h-2zM11 25h1v1h-1zM14 25h1v1h-1zM17 25h2v1h-2zM21 25h7v1h-7zM29 25h1v1h-1zM31 25h1v1h-1zM34 25h2v1h-2zM9 26h3v1h-3zM14 26h1v1h-1zM17 26h3v1h-3zM22 26h1v1h-1zM24 26h1v1h-1zM27 26h1v1h-1zM29 26h1v1h-1zM35 26h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM11 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM19 27h3v1h-3zM25 27h4v1h-4zM33 27h1v1h-1zM4 28h5v1h-5zM10 28h2v1h-2zM14 28h1v1h-1zM18 28h1v1h-1zM21 28h1v1h-1zM23 28h1v1h-1zM25 28h2v1h-2zM28 28h5v1h-5zM35 28h2v1h-2zM12 29h3v1h-3zM17 29h4v1h-4zM22 29h1v1h-1zM27 29h2v1h-2zM32 29h1v1h-1zM34 29h2v1h-2zM4 30h7v1h-7zM12 30h2v1h-2zM15 30h2v1h-2zM19 30h1v1h-1zM21 30h1v1h-1zM24 30h1v1h-1zM26 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h2v1h-2zM35 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM14 31h1v1h-1zM16 31h2v1h-2zM21 31h2v1h-2zM24 31h3v1h-3zM28 31h1v1h-1zM32 31h1v1h-1zM35 31h2v1h-2zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h1v1h-1zM16 32h1v1h-1zM19 32h1v1h-1zM22 32h3v1h-3zM28 32h6v1h-6zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM14 33h2v1h-2zM18 33h1v1h-1zM20 33h1v1h-1zM23 33h1v1h-1zM27 33h2v1h-2zM30 33h4v1h-4zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM13 34h1v1h-1zM20 34h1v1h-1zM23 34h1v1h-1zM27 34h1v1h-1zM30 34h3v1h-3zM34 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM16 35h1v1h-1zM18 35h1v1h-1zM21 35h5v1h-5zM28 35h1v1h-1zM30 35h1v1h-1zM33 35h1v1h-1zM4 36h7v1h-7zM12 36h1v1h-1zM14 36h1v1h-1zM17 36h3v1h-3zM21 36h1v1h-1zM24 36h5v1h-5zM30 36h1v1h-1zM33 36h1v1h-1zM36 36h1v1h-1z" fill="#000"/></svg><span class="qr-cap">Inquadralo con il telefono</span></span></span></li></ul>
+<section class="decide" id="fight" data-state="ask" data-gear="loss">
+<div class="tell">
+<p class="genre">Un gioco roguelike dark fantasy</p>
+<div class="says">
+<div class="say" data-on="ask"><h1 class="big">Il Signore vuole 18 delle tue 60 monete d'oro. Paghi o combatti?</h1><p>Guarda cosa porta ogni nemico, poi decidi. Lo scontro si svolge da solo e la fortuna non c'entra.</p></div>
+<div class="say" data-on="run"><p class="big">Lo scontro si svolge da solo.</p><p>A decidere è quello che ciascuno porta con sé.</p></div>
+<div class="say" data-on="loss"><p class="big">Hai perso. Al Signore restavano 9 PV.</p><p>La tua dotazione aveva perso prima del primo colpo. Cambia un oggetto e cambia il finale.</p></div>
+<div class="say" data-on="win"><p class="big">Hai vinto. Ti restano 1 PV.</p><p>Un solo cambio: Anello Rosso al posto di Guanto Arrugginito. Il tuo oro passa da 60 a 78.</p></div>
+<div class="say" data-on="paid"><p class="big">Hai pagato. Prosegui con 42 monete d'oro.</p><p>Nelle prime due settimane puoi pagare. Nella terza puoi solo combattere.</p></div>
+</div>
+</div>
+<div class="play">
+<div class="stage">
+<div class="film" style="--nx:340;--ny:158;--nw:730;--nh:458;--wx:0;--wy:157;--ww:1280;--wh:480">
+<img src="/assets/fight/standoff.webp" width="1280" height="720" fetchpriority="high" alt="Il tuo cacciatore, spada in pugno, davanti al Signore: un gigante di legno coperto di neve, con le braci nel petto.">
+<video id="idle" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video>
+<video id="act" muted playsinline preload="none" width="1280" height="720" aria-label="Lo scontro, registrato nel gioco"></video>
+</div>
+<p class="round" id="round" data-text="Round {n}" aria-hidden="true" hidden></p>
+<button class="pause is-paused" id="pause" type="button" data-play="Riproduci il video" data-pause="Metti in pausa il video" aria-label="Riproduci il video"></button>
+</div>
+<div class="sheets">
+<section class="sheet" id="hunter">
+<h2>Il tuo cacciatore</h2>
+<p class="who states"><span data-on="ask run">60 oro</span><span data-on="loss">0 oro</span><span data-on="win">78 oro</span><span data-on="paid">42 oro</span></p>
+<p class="hp"><i></i><i></i><span>Salute <b class="now">47</b><span class="atk-in">Attacco <b>6</b></span></span></p>
+<p class="atk">Attacco <b>6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>Guanto Arrugginito</b> <span>ogni terzo colpo dà un po' di scudo</span></li><li class="rest">Spada Nera · Frusta Fumante · Coperchio di Bara</li></ul><ul class="gear gear-win"><li><b>Anello Rosso</b> <span>+2 attacco sotto metà dei PV</span></li><li class="rest">Spada Nera · Frusta Fumante · Coperchio di Bara</li></ul></div>
+</section>
+<section class="sheet foe" id="landlord">
+<h2>Il Divoratore di Frutteti</h2>
+<p class="who">Signore, boss della regione</p>
+<p class="hp"><i></i><i></i><span>Salute <b class="now">185</b><span class="atk-in">Attacco <b>9</b></span></span></p>
+<p class="atk">Attacco <b>9</b></p>
+<div class="gears"><ul class="gear"><li><b>Clava di Ferro</b> <span>ogni terzo colpo fa più male</span></li></ul></div>
+</section>
+</div>
+<div class="forks">
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Paga 18 oro</b><small>prosegui con 42</small></button><button type="button" class="go" data-go="loss"><b>Combatti</b><small>+18 oro o muori senza un soldo</small></button></div>
+<div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>Vai alla fine</b></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Meglio pagare</b><small>prosegui con 42</small></button><button type="button" class="go" data-go="win"><b>Cambia oggetto</b><small>Anello Rosso al posto di Guanto Arrugginito</small></button></div>
+<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>Meglio pagare</b><small>prosegui con 42</small></button><button type="button" class="go" data-go="loss"><b>Vecchia dotazione</b><small>Guanto Arrugginito al posto di Anello Rosso</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Meglio combattere</b><small>+18 oro o muori senza un soldo</small></button></div>
+<p class="nojs">Con questa dotazione perdi al round 11. Con Anello Rosso al posto di Guanto Arrugginito, vinci. Se paghi, prosegui con 42 monete d'oro.</p>
+</div>
+<p class="sr" id="fight-status" role="status"></p>
+</div>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<div class="way-in">
+<p class="note">La demo gratis è una partita intera, dall'inizio alla fine, senza limiti di tempo.</p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Scarica la demo gratis</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Scarica la demo gratis</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Scarica la demo gratis</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/it/download/"><b>Scarica la demo gratis</b><small>Windows, macOS, Linux</small></a>
+<a class="second on-win" href="/it/download/">macOS, Linux</a><a class="second on-mac" href="/it/download/">Windows, Linux</a><a class="second on-linux" href="/it/download/">Windows, macOS</a>
+<a class="cta on-droid on-any" href="/it/beta/"><b>Gioca gratis su Android</b><small>Test su Google Play, 3 passaggi</small></a>
+<p class="steps on-droid on-any">1 Iscriviti al gruppo · 2 Diventa tester · 3 Installa</p>
+<button class="cta on-ios" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Inviati la demo per PC</b><small>condividi o copia il link</small></button>
+<button class="btn on-droid" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Inviati la demo per PC</b><small>condividi o copia il link</small></button>
+<p class="ios on-ios">iPhone e iPad sono previsti e non sono ancora disponibili.</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 o 11, 64 bit. Scarica l'archivio .zip, estrailo ed esegui DawnbringerDemo.exe senza installatore. Poiché il file non è ancora firmato digitalmente, Windows SmartScreen può mostrare un avviso una volta. Fai clic su Ulteriori informazioni, poi su Esegui comunque.</p><p class="how" data-os="mac" hidden>App universale per Mac con Apple silicon e Intel. Estrai l'archivio e trascina Dawnbringer in Applicazioni. Apple non ha ancora autenticato l'app, quindi macOS blocca il primo avvio. Fai clic con il tasto destro o Control-clic sull'app e scegli Apri. Se Apri non compare, vai in Impostazioni di Sistema &gt; Privacy e sicurezza e fai clic su Apri comunque.</p><p class="how" data-os="linux" hidden>Archivio x86_64. Estrailo ed esegui DawnbringerDemo.x86_64. Richiede driver grafici compatibili con OpenGL 3.3.</p></div>
+</div>
 </div>
 </section>
-<section class="clip wrap" aria-labelledby="clip-title">
-<h2 id="clip-title" class="sr">Gameplay</h2>
-<div class="panel video">
-<video controls muted loop playsinline preload="none" width="1280" height="720" poster="/assets/video/clip-poster.webp" aria-label="Video di gameplay che mostra un cacciatore equipaggiato mentre combatte automaticamente contro un gruppo di mostri.">
-<source src="/assets/video/clip.webm" type="video/webm">
-<source src="/assets/video/clip.mp4" type="video/mp4">
-Il tuo browser non può riprodurre questo video.
-</video>
+<section class="ask">
+<div class="crop c-card"><img src="/assets/home/card.it.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Scheda di un nemico nel gioco. Potatore Calloso: salute 31, attacco 4, porta Chiodo Storto e un altro oggetto. Un teschio rosso avverte: questo scontro ti ucciderebbe. Infliggerebbe 59 di danno ai tuoi 58 PV."></div>
+<div class="text"><h2>Questo scontro ti ucciderebbe. Ci vai lo stesso?</h2><p>La Pietra della Disperazione si oscura prima di uno scontro che perderesti. Davanti ai Signori, tace.</p></div>
+</section>
+<section class="road">
+<h2>Hai battuto il Signore. A casa o avanti?</h2>
+<div class="ways">
+<div class="way home"><div class="crop c-camp"><img src="/assets/home/camp.it.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Nella Casa: porti con te 30 oro, 30 a rischio e 110 al sicuro."></div><h3>Torna a casa</h3><p>Metti l'oro in banca. Lì la morte non lo tocca.</p></div>
+<div class="way on"><div class="crop c-night"><img src="/assets/home/night.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Di notte, un cacciatore da solo sulla mappa accanto a un forziere, con la nebbia tutt'intorno."></div><h3>Vai avanti</h3><p>Un'altra settimana, e rischi tutto quello che porti.</p></div>
 </div>
-<p class="state-note">La key art mostra lo stile visivo previsto per la 0.9. La versione 0.8.3 usa personaggi, dotazione e cavalcature vettoriali, sfondi di battaglia a strati con meteo, pannelli di basalto e tile della mappa in pixel art, con supporto parziale al controller.</p>
 </section>
-<section id="loop" class="wrap" aria-labelledby="loop-title">
-<h2 id="loop-title">Come funziona una partita</h2>
-<ol class="cards">
-<li class="card"><h3>1. Scommetti oro dalla tua banca</h3><p>Il sole si è spezzato, i suoi frammenti luminosi sono diventati denaro e la Casa è la tua base permanente tra una partita e l'altra. Prima di partire, crea un cacciatore, scegli bonus iniziale e arma e sposta oro dalla banca sicura nella tua borsa entro il limite consentito. L'oro nella borsa compra dotazione, consumabili, potenziamenti alla forgia e benedizioni lungo la strada, così portare di più ti rafforza presto e aumenta ciò che perdi se muori. La morte ti toglie la borsa, mai la banca.</p></li>
-<li class="card"><h3>2. Esplora tre settimane e leggi ogni scontro</h3><p>Attraversa una mappa coperta di nebbia tra giorni e notti pericolose. Ogni nemico mostra equipaggiamento e statistiche reali. Gli scontri si risolvono da soli senza dadi, così esamini ogni avversario e confronti la sua build con la tua prima di impegnarti.</p></li>
-<li class="card"><h3>3. Paga il Signore o combatti, poi rientra</h3><p>Alla fine di ogni settimana arriva il boss della regione, chiamato Signore, a riscuotere le tasse. Nelle settimane 1 e 2 puoi combattere per la taglia oppure pagare la decima, pari al 30% della borsa o al minimo settimanale, a seconda di quale sia maggiore. Nella settimana 3 non esiste decima. Dopo essere sopravvissuto a un Signore, torna a casa a depositare la borsa o porta tutto nella settimana seguente.</p></li>
-<li class="card"><h3>4. Potenzia il cacciatore e sblocca la Casa</h3><p>Impara una prima classe dopo la settimana 1 e una seconda dopo la settimana 2, spendi punti su una mappa abilità unica, componi set di famiglie di oggetti e migliora i pezzi alla forgia. Tra una partita e l'altra, l'oro in banca sblocca 22 stanze permanenti della Casa.</p></li>
-</ol>
+<section class="ask flip">
+<div class="crop c-risen"><img src="/assets/home/risen.it.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Un cacciatore morto, in piedi sulla mappa. La scheda dice: Tiratore della Forca, risorto da una partita precedente. Porta 24 d'oro della borsa che ha perso, Vecchia Balestra, Cappuccio Scuro e Cappotto Bruciato."></div>
+<div class="text"><h2 id="risen" data-lost="Il cacciatore che hai appena perso è tornato. Ti prendi l'oro?">Il tuo cacciatore morto è tornato. Ti prendi l'oro?</h2><p>I cacciatori che perdi tornano nelle partite successive, con quello che avevano addosso. Battine uno per recuperare parte dell'oro.</p></div>
 </section>
-<section id="why" class="wrap" aria-labelledby="why-title">
-<h2 id="why-title">Cosa lo distingue</h2>
-<ul class="why">
-<li class="why-item"><img src="/assets/shots/stone.webp" width="640" height="360" loading="lazy" decoding="async" alt="Il segno scuro della Pietra della Disperazione sopra un gruppo di nemici sulla mappa."><h3>Leggi il nemico, non i dadi</h3><p>Il combattimento procede da solo senza fortuna. Ogni nemico mostra la sua vera dotazione prima dello scontro, e la Pietra della Disperazione, il tuo avviso di battaglia mortale, si oscura solo se quel combattimento ti ucciderebbe.</p></li>
-<li class="why-item"><img src="/assets/news/classes.webp" width="640" height="360" loading="lazy" decoding="async" alt="Il maestro di classe Abel Tarrow offre le prime due classi, Spadaccino e Arciere."><h3>Build profonde a ogni partita</h3><p>Scegli bonus iniziale e arma, avanza lungo due livelli di classe dopo ogni boss settimanale, traccia abilità attive sulla mappa e combina 105 oggetti di 10 famiglie di set con forgia senza fallimenti e carte mostro.</p></li>
-<li class="why-item"><img src="/assets/news/risen.webp" width="640" height="360" loading="lazy" decoding="async" alt="Sulla mappa, la carta di un cacciatore caduto risorto da una partita precedente, con parte dell'oro che aveva perso."><h3>Le partite passate tornano a cercarti</h3><p>I cacciatori caduti risorgono nelle partite future con il loro vecchio equipaggiamento, e uno di loro può persino prendere il posto di un Signore come eretico. Unisciti alla classifica settimanale opzionale e i cacciatori verificati di altri giocatori possono aspettarti nelle tane come rivali.</p></li>
-</ul>
-</section>
-<section id="new" class="wrap" aria-labelledby="new-title">
-<h2 id="new-title">Novità nella 0.8</h2>
-<ul class="features panel">
-<li>Grafica vettoriale SVG per cacciatori, mostri, Signori, cavalcature e dotazione indossata, con sfondi di battaglia a strati e meteo. Le tile della mappa usano ancora pixel art nella 0.8.3, gli effetti uniscono vettori e pixel, e la 0.9 prevede di unificarli in grafica vettoriale.</li>
-<li>Sfida settimanale e classifica online. Tutti giocano la stessa mappa e un server riproduce le partite per verificare i punteggi. Scegli se condividere la tua città, solo il tuo paese o nessun luogo, tenendo le tue partite fuori dalle classifiche pubbliche, e i cacciatori di altri giocatori possono apparire nelle tane come rivali.</li>
-<li>Duelli offline. Scambia il codice di un cacciatore con un amico o fai scontrare due cacciatori salvati sullo stesso dispositivo.</li>
-<li>8 abilità attive con ricarica a round e 18 nodi che cambiano le regole nell'albero delle abilità, più botteghe specializzate per slot di equipaggiamento.</li>
-<li>Voci del cacciatore coerenti con il sesso scelto, una voce narrante chiamata Il Margine che commenta la partita e doppiaggio completo in portoghese del Brasile.</li>
-<li>Miglioramenti all'accessibilità con tavolozze per protanopia, deuteranopia e tritanopia, simboli di forma su ogni segnale cromatico, controllo vocale locale su Android e diagrammi dal vivo.</li>
-<li>Un'app separata per la demo gratuita su Android nel test chiuso di Google Play.</li>
-</ul>
-<p><a href="/it/changelog/">Vedi tutta la cronologia</a></p>
-</section>
-<section id="community" class="wrap" aria-labelledby="community-title">
-<h2 id="community-title">Stampa e comunità</h2>
-<p><a class="btn" href="/it/presskit/">Press kit</a> Loghi, key art, screenshot 1920x1080 e scheda tecnica per articoli e video.</p>
-<p>Segui Dawnbringer:</p>
-<ul class="socials">
-<li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li>
-<li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li>
-<li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li>
-<li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li>
-<li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li>
-<li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li>
-<li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li>
-</ul>
+<section class="last">
+<div class="yes">
+<h2>Tocca a te.</h2>
+<p class="note">La demo gratis è una partita intera, dall'inizio alla fine, senza limiti di tempo.</p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Scarica la demo gratis</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Scarica la demo gratis</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Scarica la demo gratis</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/it/download/"><b>Scarica la demo gratis</b><small>Windows, macOS, Linux</small></a>
+<a class="second on-win" href="/it/download/">macOS, Linux</a><a class="second on-mac" href="/it/download/">Windows, Linux</a><a class="second on-linux" href="/it/download/">Windows, macOS</a>
+<a class="cta on-droid on-any" href="/it/beta/"><b>Gioca gratis su Android</b><small>Test su Google Play, 3 passaggi</small></a>
+<p class="steps on-droid on-any">1 Iscriviti al gruppo · 2 Diventa tester · 3 Installa</p>
+<button class="cta on-ios" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Inviati la demo per PC</b><small>condividi o copia il link</small></button>
+<button class="btn on-droid" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Inviati la demo per PC</b><small>condividi o copia il link</small></button>
+<p class="ios on-ios">iPhone e iPad sono previsti e non sono ancora disponibili.</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 o 11, 64 bit. Scarica l'archivio .zip, estrailo ed esegui DawnbringerDemo.exe senza installatore. Poiché il file non è ancora firmato digitalmente, Windows SmartScreen può mostrare un avviso una volta. Fai clic su Ulteriori informazioni, poi su Esegui comunque.</p><p class="how" data-os="mac" hidden>App universale per Mac con Apple silicon e Intel. Estrai l'archivio e trascina Dawnbringer in Applicazioni. Apple non ha ancora autenticato l'app, quindi macOS blocca il primo avvio. Fai clic con il tasto destro o Control-clic sull'app e scegli Apri. Se Apri non compare, vai in Impostazioni di Sistema &gt; Privacy e sicurezza e fai clic su Apri comunque.</p><p class="how" data-os="linux" hidden>Archivio x86_64. Estrailo ed esegui DawnbringerDemo.x86_64. Richiede driver grafici compatibili con OpenGL 3.3.</p></div>
+</div>
+<p class="version">Versione 0.8.3. <time datetime="2026-12-08">8 dicembre 2026</time> · <a href="/it/changelog/">Vedi tutta la cronologia</a></p>
+</div>
+<div class="no"><h2>Non oggi?</h2><a class="btn" href="https://discord.gg/vHQMuzdb7J" rel="me noopener"><b>Entra nel Discord</b></a></div>
 </section>
 </main>
 <footer class="foot">
-<ul>
-<li><a href="/privacy.html">Informativa sulla privacy</a></li>
-<li><a href="/it/presskit/">Press kit</a></li>
-<li><a href="/it/changelog/">Cronologia</a></li>
-</ul>
-<p>Hai trovato un bug? Usa Segnala un bug nel gioco, premi F8 o scrivi a <a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
-
-<p>Creato in Brasile da gmunaro presso <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>. © 2026 gmunaro.</p>
+<ul><li><a href="/it/download/">Demo PC</a></li><li><a href="/it/beta/">Android</a></li><li><a href="/it/presskit/">Press kit</a></li><li><a href="/it/changelog/">Cronologia</a></li><li><a href="/privacy.html">Informativa sulla privacy</a></li></ul>
+<ul><li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li><li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li><li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li><li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li><li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li><li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li><li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li></ul>
+<p><a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
+<p>Creato in Brasile da gmunaro presso <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>. © 2026 gmunaro.</p>
 </footer>
 </body>
 </html>

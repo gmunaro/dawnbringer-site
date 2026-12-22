@@ -6,7 +6,6 @@
 <title>決闘コード · Dawnbringer</title>
 <meta name="description" content="友達から届いた決闘コードをコピーし、Dawnbringer に貼り付けてオフラインで対戦しましょう。">
 <meta name="robots" content="noindex">
-
 <meta name="theme-color" content="#0B0710">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dawnbringer">
@@ -17,28 +16,26 @@
 <meta property="og:image" content="https://dawnbringergame.com/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="水没した遺跡の上の岩場でランタンを掲げる鎧の狩人が、砕けた日食の下の巨大な石の怪物と向き合い、その上に金色の Dawnbringer ロゴが輝くキーアート。">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/fusion-ja.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/jacquarda-logo.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d,n){var u=n.userAgent,o=/Android/.test(u)?"droid":/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1?"ios":/CrOS/.test(u)?"":/Windows/.test(u)?"win":/Macintosh/.test(u)?"mac":/Linux/.test(u)?"linux":"";d.className="js"+(o?" known is-"+o+(/droid|ios/.test(o)?" is-phone":" is-pc"):"")})(document.documentElement,navigator)</script>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 </head>
-<meta property="og:image:alt" content="水没した遺跡の上の岩場でランタンを掲げる鎧の狩人が、砕けた日食の下の巨大な石の怪物と向き合い、その上に金色の Dawnbringer ロゴが輝くキーアート。">
 <body data-page="duelo/">
 <a class="skip" href="#main">本文へ移動</a>
 <header class="top">
-<a class="brand" href="/ja/"><img src="/assets/img/logo.png" width="128" height="36" alt="Dawnbringer"></a>
-<nav class="sections"><ul><li><a href="/ja/">ホーム</a></li><li><a href="/ja/download/">PC体験版</a></li><li><a href="/ja/beta/">Androidテスト</a></li><li><a href="/ja/presskit/">プレスキット</a></li></ul></nav>
+<a class="brand" href="/ja/"><img src="/assets/img/logo.webp" width="640" height="180" alt="Dawnbringer"></a>
+<a class="top-get" href="/ja/download/">無料体験版をダウンロード</a><a class="suggest" id="suggest" hidden></a>
 <details class="lang">
 <summary><span class="sr">言語: </span>日本語</summary>
 <ul><li><a href="/duelo/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/pt-br/duelo/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="/es/duelo/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/duelo/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/de/duelo/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/duelo/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ru/duelo/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/duelo/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/pl/duelo/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/tr/duelo/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/duelo/" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li><li><a href="/ko/duelo/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-cn/duelo/" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li><li><a href="/zh-tw/duelo/" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a></li></ul>
 </details>
 </header>
-<div class="suggest" id="suggest" hidden></div>
 <main id="main">
 <section class="wrap prose duel" aria-labelledby="duel-title">
 <h1 id="duel-title">決闘コード</h1>
@@ -46,7 +43,7 @@
 <div id="duel-ok" hidden>
 <p class="lead">友達が Dawnbringer のオフライン決闘を申し込んできました。下のコードをコピーしてゲーム内に貼り付けてください。</p>
 <textarea id="duel-code" class="duel-code" readonly rows="6" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="決闘コード"></textarea>
-<p class="duel-actions"><button type="button" id="duel-copy" class="btn" data-copied="コードをコピーしました。" data-failed="自動コピーに失敗しました。コードを選択済みですので手動でコピーしてください。">コードをコピー</button> <span id="duel-status" role="status"></span></p>
+<p class="duel-actions"><button type="button" id="duel-copy" class="btn" data-copied="コードをコピーしました。" data-failed="自動コピーに失敗しました。コードを選択済みですので手動でコピーしてください。"><b>コードをコピー</b></button> <span id="duel-status" role="status"></span></p>
 <p>Dawnbringer を開き、決闘を選んでコードを貼り付けると相手の狩人と戦えます。</p>
 </div>
 <div id="duel-bad" hidden>
@@ -54,26 +51,29 @@
 <p>このリンクには有効な決闘コードが含まれていません。コピーや送信の途中でアドレスが切れた可能性があります。</p>
 <p>友達に Dawnbringer を開き、決闘から共有を選んで新しいリンクを送ってもらってください。</p>
 </div>
-<p>まだ Dawnbringer をお持ちではありませんか。 <a href="/ja/download/">無料体験版を入手</a></p>
+<div class="also">
+<h2>まだ Dawnbringer をお持ちではありませんか。</h2>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>無料体験版をダウンロード</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>無料体験版をダウンロード</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>無料体験版をダウンロード</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/ja/download/"><b>無料体験版をダウンロード</b><small>Windows、macOS、Linux</small></a>
+<a class="second on-win" href="/ja/download/">macOS, Linux</a><a class="second on-mac" href="/ja/download/">Windows, Linux</a><a class="second on-linux" href="/ja/download/">Windows, macOS</a>
+<a class="cta on-droid on-any" href="/ja/beta/"><b>Android で無料プレイ</b><small>Google Play のテスト、手順は3つ</small></a>
+<p class="steps on-droid on-any">1 グループに参加 · 2 テスターになる · 3 インストール</p>
+<button class="cta on-ios" type="button" data-send="/ja/download/" data-title="無料PC体験版 · Dawnbringer" data-copied="リンクをコピーしました"><b>PC体験版のリンクを自分に送る</b><small>共有、またはリンクをコピー</small></button>
+<button class="btn on-droid" type="button" data-send="/ja/download/" data-title="無料PC体験版 · Dawnbringer" data-copied="リンクをコピーしました"><b>PC体験版のリンクを自分に送る</b><small>共有、またはリンクをコピー</small></button>
+<p class="ios on-ios">iPhone と iPad 版は予定されており、現在は未配信です。</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 または 11、64ビット。インストール不要で .zip を展開し DawnbringerDemo.exe を実行します。コード署名前のため Windows SmartScreen が一度警告する場合があります。詳細情報をクリックし、実行を選んでください。</p><p class="how" data-os="mac" hidden>Apple silicon と Intel Mac 両対応のユニバーサルアプリ。展開して Dawnbringer をアプリケーションフォルダへドラッグしてください。 Apple がまだアプリを公証していないため、初回起動が macOS にブロックされます。アプリを右クリックまたは Control クリックして「開く」を選んでください。「開く」がない場合はシステム設定 &gt; プライバシーとセキュリティから「このまま開く」をクリックします。</p><p class="how" data-os="linux" hidden>x86_64 アーカイブ。展開して DawnbringerDemo.x86_64 を実行してください。OpenGL 3.3 対応グラフィックドライバが必要です。</p></div>
+</div>
+</div>
 </section>
 </main>
 <footer class="foot">
-<ul>
-<li><a href="/privacy.html">プライバシーポリシー</a></li>
-<li><a href="/ja/presskit/">プレスキット</a></li>
-<li><a href="/ja/changelog/">更新履歴</a></li>
-</ul>
+<ul><li><a href="/ja/download/">PC体験版</a></li><li><a href="/ja/beta/">Android</a></li><li><a href="/ja/presskit/">プレスキット</a></li><li><a href="/ja/changelog/">更新履歴</a></li><li><a href="/privacy.html">プライバシーポリシー</a></li></ul>
+<ul><li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li><li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li><li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li><li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li><li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li><li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li><li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li></ul>
 <p>不具合を見つけましたか。ゲーム内の「バグを報告」を使うか F8 キーを押すか、こちらへご連絡ください。 <a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
-<ul class="socials">
-<li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li>
-<li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li>
-<li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li>
-<li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li>
-<li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li>
-<li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li>
-<li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li>
-</ul>
-<p>ブラジルの <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a> にて gmunaro が制作。 © 2026 gmunaro.</p>
+<p>ブラジルの <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a> にて gmunaro が制作。 © 2026 gmunaro.</p>
 </footer>
 </body>
 </html>

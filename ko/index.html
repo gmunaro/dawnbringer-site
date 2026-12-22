@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dawnbringer · 다크 판타지 로그라이크 오토 배틀러</title>
-<meta name="description" content="주사위 없는 다크 판타지 로그라이크 오토 배틀러. 3주 런을 위해 사냥꾼을 만들고 모든 적의 실제 장비를 살핀 뒤, 매주 지주에게 내거나 싸우고 지갑을 은행에 저축할지 더 깊이 걸지 결정하세요.">
+<meta name="description" content="다크 판타지 로그라이크. 모든 적의 소지품을 먼저 보고 싸울지, 상납금을 낼지, 물러날지 정한다. 전투는 자동으로 진행되고 운은 개입하지 않는다. Windows, macOS, Linux, Android용 무료 데모를 즐길 수 있다.">
 <link rel="canonical" href="https://dawnbringergame.com/ko/">
 <link rel="alternate" hreflang="en" href="https://dawnbringergame.com/">
 <link rel="alternate" hreflang="pt-BR" href="https://dawnbringergame.com/pt-br/">
@@ -25,112 +25,140 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dawnbringer">
 <meta property="og:title" content="Dawnbringer · 다크 판타지 로그라이크 오토 배틀러">
-<meta property="og:description" content="주사위 없는 다크 판타지 로그라이크 오토 배틀러. 3주 런을 위해 사냥꾼을 만들고 모든 적의 실제 장비를 살핀 뒤, 매주 지주에게 내거나 싸우고 지갑을 은행에 저축할지 더 깊이 걸지 결정하세요.">
+<meta property="og:description" content="다크 판타지 로그라이크. 모든 적의 소지품을 먼저 보고 싸울지, 상납금을 낼지, 물러날지 정한다. 전투는 자동으로 진행되고 운은 개입하지 않는다. Windows, macOS, Linux, Android용 무료 데모를 즐길 수 있다.">
 <meta property="og:url" content="https://dawnbringergame.com/ko/">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:image" content="https://dawnbringergame.com/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="물에 잠긴 폐허 위 바위에서 등불을 든 갑옷 사냥꾼이 부서진 일식 아래 거대한 돌 괴물과 마주 서 있고, 그 위에 금빛 Dawnbringer 로고가 빛나는 키 아트.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/fusion-ko.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/jacquarda-logo.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d,n){var u=n.userAgent,o=/Android/.test(u)?"droid":/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1?"ios":/CrOS/.test(u)?"":/Windows/.test(u)?"win":/Macintosh/.test(u)?"mac":/Linux/.test(u)?"linux":"";d.className="js"+(o?" known is-"+o+(/droid|ios/.test(o)?" is-phone":" is-pc"):"")})(document.documentElement,navigator)</script>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 </head>
-<meta property="og:image:alt" content="물에 잠긴 폐허 위 바위에서 등불을 든 갑옷 사냥꾼이 부서진 일식 아래 거대한 돌 괴물과 마주 서 있고, 그 위에 금빛 Dawnbringer 로고가 빛나는 키 아트.">
 <body data-page="">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="top">
-<a class="brand" href="/ko/"><img src="/assets/img/logo.png" width="128" height="36" alt="Dawnbringer"></a>
-<nav class="sections"><ul><li><a href="/ko/download/">PC 데모</a></li><li><a href="/ko/beta/">Android 테스트</a></li><li><a href="/ko/presskit/">프레스 키트</a></li></ul></nav>
+<a class="brand" href="/ko/"><img src="/assets/img/logo.webp" width="640" height="180" alt="Dawnbringer"></a>
+<a class="suggest" id="suggest" hidden></a>
 <details class="lang">
 <summary><span class="sr">언어: </span>한국어</summary>
 <ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li><li><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li><li><a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a></li></ul>
 </details>
 </header>
-<div class="suggest" id="suggest" hidden></div>
 <main id="main">
-<section class="hero">
-<picture class="hero-art">
-<source media="(min-width: 1280px)" srcset="/assets/img/hero-3x.webp" width="1920" height="1080">
-<source media="(min-width: 720px)" srcset="/assets/img/hero-2x.webp" width="1280" height="720">
-<img src="/assets/img/hero-narrow.webp" width="864" height="640" alt="붉은 망토를 두른 갑옷 사냥꾼이 물에 잠긴 고딕 폐허 위 바위에서 등불을 치켜들고, 부서진 일식 아래 거대한 돌 괴물과 대치하는 장면." fetchpriority="high">
-</picture>
-<div class="hero-text">
-<h1 class="logo"><img src="/assets/img/logo.png" width="1280" height="360" alt="Dawnbringer"></h1>
-<p class="pitch">주사위 없는 다크 판타지 로그라이크 오토 배틀러. 한 번의 런은 3주입니다. 자동 전투 전에 모든 적의 실제 장비를 읽고 매주 보스에게 내거나 싸운 뒤, 집에 돌아가 지갑을 은행에 넣을지 더 힘든 주에 걸지 결정하세요. 죽으면 들고 있던 모든 것을 잃습니다.</p>
-<ul class="stores"><li id="download"><a class="btn store" href="/ko/download/">무료 데모 다운로드<small>Windows, macOS, Linux</small></a></li><li id="beta"><a class="btn store" href="/ko/beta/">Android 테스트 참여<small>Google Play, 테스터 무료</small></a><span class="qr"><button type="button" class="qr-btn" aria-expanded="false" aria-label="QR 코드 보기: Android 테스트 참여"><svg class="qr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path fill="currentColor" fill-rule="evenodd" d="M3 3h8v8H3zm2 2v4h4V5zm1 1h2v2H6zm7-3h8v8h-8zm2 2v4h4V5zm1 1h2v2h-2zM3 13h8v8H3zm2 2v4h4v-4zm1 1h2v2H6zm7-3h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-6 2h2v2h-2zm4 0h2v2h-2zm2 2h2v2h-2zm-4 0h2v2h-2z"/></svg></button><span class="qr-pop"><svg class="qr-code" width="205" height="205" viewBox="0 0 41 41" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><rect width="41" height="41" fill="#fff"/><path d="M4 4h7v1h-7zM12 4h5v1h-5zM18 4h1v1h-1zM22 4h1v1h-1zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM16 5h1v1h-1zM20 5h2v1h-2zM23 5h1v1h-1zM26 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h5v1h-5zM20 6h4v1h-4zM25 6h1v1h-1zM27 6h2v1h-2zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM13 7h1v1h-1zM15 7h2v1h-2zM19 7h1v1h-1zM25 7h2v1h-2zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h2v1h-2zM15 8h1v1h-1zM17 8h3v1h-3zM22 8h1v1h-1zM24 8h3v1h-3zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM17 9h2v1h-2zM21 9h1v1h-1zM24 9h5v1h-5zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM13 11h2v1h-2zM16 11h2v1h-2zM23 11h2v1h-2zM27 11h1v1h-1zM4 12h1v1h-1zM7 12h6v1h-6zM14 12h1v1h-1zM16 12h1v1h-1zM19 12h3v1h-3zM23 12h1v1h-1zM28 12h2v1h-2zM32 12h1v1h-1zM34 12h3v1h-3zM4 13h1v1h-1zM6 13h3v1h-3zM11 13h1v1h-1zM16 13h1v1h-1zM18 13h2v1h-2zM22 13h2v1h-2zM25 13h3v1h-3zM32 13h4v1h-4zM6 14h1v1h-1zM10 14h4v1h-4zM16 14h1v1h-1zM18 14h5v1h-5zM25 14h5v1h-5zM32 14h5v1h-5zM4 15h1v1h-1zM7 15h1v1h-1zM12 15h4v1h-4zM18 15h2v1h-2zM21 15h1v1h-1zM23 15h2v1h-2zM29 15h1v1h-1zM31 15h1v1h-1zM34 15h2v1h-2zM5 16h3v1h-3zM10 16h4v1h-4zM15 16h4v1h-4zM20 16h5v1h-5zM28 16h1v1h-1zM30 16h1v1h-1zM36 16h1v1h-1zM6 17h1v1h-1zM9 17h1v1h-1zM14 17h2v1h-2zM20 17h1v1h-1zM23 17h1v1h-1zM25 17h4v1h-4zM33 17h2v1h-2zM4 18h4v1h-4zM9 18h2v1h-2zM13 18h2v1h-2zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM25 18h2v1h-2zM30 18h1v1h-1zM34 18h1v1h-1zM6 19h4v1h-4zM12 19h1v1h-1zM15 19h1v1h-1zM18 19h2v1h-2zM23 19h1v1h-1zM29 19h1v1h-1zM32 19h3v1h-3zM36 19h1v1h-1zM4 20h2v1h-2zM7 20h2v1h-2zM10 20h2v1h-2zM14 20h1v1h-1zM16 20h1v1h-1zM18 20h1v1h-1zM22 20h3v1h-3zM26 20h8v1h-8zM4 21h3v1h-3zM9 21h1v1h-1zM12 21h2v1h-2zM16 21h1v1h-1zM18 21h3v1h-3zM22 21h3v1h-3zM26 21h1v1h-1zM30 21h1v1h-1zM32 21h1v1h-1zM34 21h1v1h-1zM36 21h1v1h-1zM6 22h1v1h-1zM8 22h4v1h-4zM13 22h2v1h-2zM16 22h1v1h-1zM19 22h1v1h-1zM23 22h5v1h-5zM29 22h3v1h-3zM33 22h2v1h-2zM36 22h1v1h-1zM6 23h2v1h-2zM11 23h3v1h-3zM15 23h1v1h-1zM18 23h1v1h-1zM20 23h3v1h-3zM24 23h1v1h-1zM26 23h2v1h-2zM32 23h4v1h-4zM4 24h1v1h-1zM9 24h3v1h-3zM16 24h1v1h-1zM23 24h2v1h-2zM28 24h1v1h-1zM33 24h1v1h-1zM35 24h1v1h-1zM4 25h2v1h-2zM8 25h2v1h-2zM17 25h2v1h-2zM20 25h3v1h-3zM24 25h2v1h-2zM27 25h1v1h-1zM31 25h2v1h-2zM34 25h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM8 26h1v1h-1zM10 26h3v1h-3zM16 26h1v1h-1zM19 26h2v1h-2zM26 26h5v1h-5zM32 26h1v1h-1zM34 26h3v1h-3zM4 27h1v1h-1zM6 27h3v1h-3zM11 27h1v1h-1zM13 27h1v1h-1zM15 27h3v1h-3zM20 27h3v1h-3zM26 27h2v1h-2zM31 27h1v1h-1zM33 27h2v1h-2zM4 28h3v1h-3zM9 28h3v1h-3zM13 28h4v1h-4zM19 28h2v1h-2zM23 28h1v1h-1zM27 28h7v1h-7zM35 28h2v1h-2zM12 29h2v1h-2zM15 29h3v1h-3zM19 29h2v1h-2zM22 29h1v1h-1zM27 29h2v1h-2zM32 29h1v1h-1zM34 29h2v1h-2zM4 30h7v1h-7zM12 30h2v1h-2zM17 30h1v1h-1zM19 30h1v1h-1zM22 30h3v1h-3zM26 30h3v1h-3zM30 30h1v1h-1zM32 30h1v1h-1zM34 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h3v1h-3zM17 31h3v1h-3zM26 31h3v1h-3zM32 31h4v1h-4zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h2v1h-2zM16 32h2v1h-2zM21 32h2v1h-2zM24 32h2v1h-2zM27 32h6v1h-6zM35 32h1v1h-1zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h2v1h-2zM21 33h1v1h-1zM24 33h1v1h-1zM26 33h1v1h-1zM28 33h2v1h-2zM31 33h1v1h-1zM35 33h2v1h-2zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM14 34h1v1h-1zM16 34h1v1h-1zM18 34h1v1h-1zM20 34h1v1h-1zM22 34h1v1h-1zM24 34h1v1h-1zM27 34h3v1h-3zM31 34h2v1h-2zM35 34h2v1h-2zM4 35h1v1h-1zM10 35h1v1h-1zM14 35h2v1h-2zM18 35h3v1h-3zM26 35h2v1h-2zM29 35h1v1h-1zM31 35h2v1h-2zM34 35h3v1h-3zM4 36h7v1h-7zM12 36h1v1h-1zM14 36h1v1h-1zM17 36h1v1h-1zM20 36h2v1h-2zM27 36h2v1h-2zM31 36h3v1h-3z" fill="#000"/></svg><span class="qr-cap">휴대폰으로 스캔하세요</span></span></span></li></ul>
+<section class="decide" id="fight" data-state="ask" data-gear="loss">
+<div class="tell">
+<p class="genre">다크 판타지 로그라이크 게임</p>
+<div class="says">
+<div class="say" data-on="ask"><h1 class="big">지갑 속 60 골드 중 18 골드를 지주가 요구한다. 낼까, 싸울까?</h1><p>어떤 적이든 소지품부터 보고 결정할 수 있다. 전투는 자동으로 진행되고, 운은 전혀 개입하지 않는다.</p></div>
+<div class="say" data-on="run"><p class="big">전투는 자동으로 진행된다.</p><p>승패는 서로가 지닌 장비에서 갈린다.</p></div>
+<div class="say" data-on="loss"><p class="big">졌다. 지주의 체력은 9 남아 있었다.</p><p>첫 공격이 나오기도 전에 장비에서 이미 졌다. 하나만 바꾸면 결말도 바뀐다.</p></div>
+<div class="say" data-on="win"><p class="big">체력을 1 남기고 이겼다.</p><p>딱 하나 바꿨다. 녹슨 건틀릿 대신 붉은 반지. 60 골드는 이제 78 골드가 됐다.</p></div>
+<div class="say" data-on="paid"><p class="big">상납금을 냈다. 남은 42 골드로 길을 이어 간다.</p><p>상납금은 2주차까지만 통한다. 3주차에는 싸우는 수밖에 없다.</p></div>
+</div>
+</div>
+<div class="play">
+<div class="stage">
+<div class="film" style="--nx:340;--ny:158;--nw:730;--nh:458;--wx:0;--wy:157;--ww:1280;--wh:480">
+<img src="/assets/fight/standoff.webp" width="1280" height="720" fetchpriority="high" alt="검을 든 네 사냥꾼이 지주와 마주 서 있다. 눈 덮인 통나무로 된 거인으로, 가슴속에서 잉걸불이 빛난다.">
+<video id="idle" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video>
+<video id="act" muted playsinline preload="none" width="1280" height="720" aria-label="게임에서 녹화한 전투"></video>
+</div>
+<p class="round" id="round" data-text="{n}라운드" aria-hidden="true" hidden></p>
+<button class="pause is-paused" id="pause" type="button" data-play="동영상 재생" data-pause="동영상 일시정지" aria-label="동영상 재생"></button>
+</div>
+<div class="sheets">
+<section class="sheet" id="hunter">
+<h2>네 사냥꾼</h2>
+<p class="who states"><span data-on="ask run">60 골드</span><span data-on="loss">0 골드</span><span data-on="win">78 골드</span><span data-on="paid">42 골드</span></p>
+<p class="hp"><i></i><i></i><span>체력 <b class="now">47</b><span class="atk-in">공격력 <b>6</b></span></span></p>
+<p class="atk">공격력 <b>6</b></p>
+<div class="gears"><ul class="gear gear-loss"><li><b>녹슨 건틀릿</b> <span>세 번째 공격마다 방패를 조금 얻는다</span></li><li class="rest">검은 검 · 연기 나는 채찍 · 관 뚜껑</li></ul><ul class="gear gear-win"><li><b>붉은 반지</b> <span>체력이 절반 아래로 내려가면 공격 +2</span></li><li class="rest">검은 검 · 연기 나는 채찍 · 관 뚜껑</li></ul></div>
+</section>
+<section class="sheet foe" id="landlord">
+<h2>과수원 포식자</h2>
+<p class="who">지주, 이 지역의 보스</p>
+<p class="hp"><i></i><i></i><span>체력 <b class="now">185</b><span class="atk-in">공격력 <b>9</b></span></span></p>
+<p class="atk">공격력 <b>9</b></p>
+<div class="gears"><ul class="gear"><li><b>쇠몽둥이</b> <span>세 번째 공격마다 더 세게 친다</span></li></ul></div>
+</section>
+</div>
+<div class="forks">
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>18 골드 상납</b><small>42 골드로 계속 간다</small></button><button type="button" class="go" data-go="loss"><b>싸우기</b><small>이기면 +18, 죽으면 무일푼</small></button></div>
+<div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>결말로 건너뛰기</b></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>그냥 상납금 내기</b><small>42 골드로 계속 간다</small></button><button type="button" class="go" data-go="win"><b>장비 교체</b><small>녹슨 건틀릿 대신 붉은 반지</small></button></div>
+<div class="fork" data-on="win"><button type="button" class="pay" data-go="paid"><b>그냥 상납금 내기</b><small>42 골드로 계속 간다</small></button><button type="button" class="go" data-go="loss"><b>원래 장비로 다시</b><small>붉은 반지 대신 녹슨 건틀릿</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>차라리 싸우기</b><small>이기면 +18, 죽으면 무일푼</small></button></div>
+<p class="nojs">지금 장비로 싸우면 11라운드에 진다. 녹슨 건틀릿 대신 붉은 반지 하나만 챙겨도 이긴다. 상납금을 내면 남은 42 골드로 계속 간다.</p>
+</div>
+<p class="sr" id="fight-status" role="status"></p>
+</div>
+<script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[2.07,3,35,137],[2.29,3,40,137],[2.5,3,45,137],[3,3,45,132],[3.13,9,8,17],[3.89,9,1,17],[4.7,9,1,12],[4.91,10,1,12],[5.34,10,1,4],[5.8,10,1,0]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
+<div class="way-in">
+<p class="note">무료 데모에서 런 한 판을 처음부터 끝까지 시간 제한 없이 즐길 수 있다.</p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>무료 데모 다운로드</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>무료 데모 다운로드</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>무료 데모 다운로드</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/ko/download/"><b>무료 데모 다운로드</b><small>Windows, macOS, Linux</small></a>
+<a class="second on-win" href="/ko/download/">macOS, Linux</a><a class="second on-mac" href="/ko/download/">Windows, Linux</a><a class="second on-linux" href="/ko/download/">Windows, macOS</a>
+<a class="cta on-droid on-any" href="/ko/beta/"><b>Android에서 무료 플레이</b><small>Google Play 테스트, 3단계</small></a>
+<p class="steps on-droid on-any">1 그룹 가입 · 2 테스터 되기 · 3 설치</p>
+<button class="cta on-ios" type="button" data-send="/ko/download/" data-title="무료 PC 데모 · Dawnbringer" data-copied="링크를 복사했습니다"><b>PC 데모 링크를 나에게 보내기</b><small>공유하거나 링크 복사</small></button>
+<button class="btn on-droid" type="button" data-send="/ko/download/" data-title="무료 PC 데모 · Dawnbringer" data-copied="링크를 복사했습니다"><b>PC 데모 링크를 나에게 보내기</b><small>공유하거나 링크 복사</small></button>
+<p class="ios on-ios">iPhone과 iPad 버전은 예정되어 있으며 아직 출시되지 않았습니다.</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 또는 11, 64비트. .zip 파일을 내려받아 압축을 풀고 설치 없이 DawnbringerDemo.exe를 실행하세요. 아직 코드 서명이 없어 Windows SmartScreen이 한 번 경고할 수 있습니다. 추가 정보를 누른 뒤 실행을 클릭하세요.</p><p class="how" data-os="mac" hidden>Apple silicon과 Intel Mac 공용 앱입니다. 압축을 풀고 Dawnbringer를 응용 프로그램 폴더로 끌어다 놓으세요. Apple이 아직 앱을 공증하지 않아 macOS가 첫 실행을 차단합니다. 앱을 우클릭하거나 Control-클릭해 열기를 선택하세요. 열기가 보이지 않으면 시스템 설정 &gt; 개인정보 보호 및 보안에서 확인 없이 열기를 누르세요.</p><p class="how" data-os="linux" hidden>x86_64 압축 파일입니다. 압축을 풀고 DawnbringerDemo.x86_64를 실행하세요. OpenGL 3.3 지원 그래픽 드라이버가 필요합니다.</p></div>
+</div>
 </div>
 </section>
-<section class="clip wrap" aria-labelledby="clip-title">
-<h2 id="clip-title" class="sr">게임플레이</h2>
-<div class="panel video">
-<video controls muted loop playsinline preload="none" width="1280" height="720" poster="/assets/video/clip-poster.webp" aria-label="장비를 갖춘 사냥꾼이 몬스터 무리와 자동으로 싸우는 게임플레이 클립.">
-<source src="/assets/video/clip.webm" type="video/webm">
-<source src="/assets/video/clip.mp4" type="video/mp4">
-브라우저에서 이 동영상을 재생할 수 없습니다.
-</video>
+<section class="ask">
+<div class="crop c-card"><img src="/assets/home/card.ko.webp" width="1280" height="720" loading="lazy" decoding="async" alt="게임 속 적 정보 창. 굳은살 가지치기꾼: 체력 31, 공격력 4, 소지품은 휜 못과 다른 아이템 하나. 붉은 해골 옆에 &quot;이 싸움이면 죽는다&quot;라고 쓰여 있고, 체력 58에 피해 59를 준다고 나온다."></div>
+<div class="text"><h2>이 싸움이면 죽는다. 그래도 들어갈까?</h2><p>질 싸움을 앞두면 절망의 돌이 어두워진다. 다만 지주에 관해서는 말이 없다.</p></div>
+</section>
+<section class="road">
+<h2>지주를 쓰러뜨렸다. 집으로 갈까, 더 나아갈까?</h2>
+<div class="ways">
+<div class="way home"><div class="crop c-camp"><img src="/assets/home/camp.ko.webp" width="1280" height="720" loading="lazy" decoding="async" alt="집 화면. 가져갈 골드는 30. &quot;위험: 30&quot;, &quot;안전: 110&quot;이라고 표시되어 있다."></div><h3>집으로</h3><p>골드를 은행에 넣는다. 은행에 둔 골드는 죽어도 잃지 않는다.</p></div>
+<div class="way on"><div class="crop c-night"><img src="/assets/home/night.webp" width="1280" height="720" loading="lazy" decoding="async" alt="밤의 지도 위에 홀로 선 사냥꾼. 옆에는 상자가 있고 사방이 안개로 덮여 있다."></div><h3>다음 주로</h3><p>가진 것을 전부 걸고 한 주 더.</p></div>
 </div>
-<p class="state-note">키 아트는 0.9에서 예정된 비주얼 스타일입니다. 0.8.3 버전은 벡터 캐릭터, 장비, 탈것과 날씨가 있는 다층 전투 배경, 현무암 패널, 픽셀 아트 지도 타일을 사용하며 컨트롤러 지원은 부분적입니다.</p>
 </section>
-<section id="loop" class="wrap" aria-labelledby="loop-title">
-<h2 id="loop-title">한 판의 진행 방식</h2>
-<ol class="cards">
-<li class="card"><h3>1. 은행에서 가져갈 골드를 정한다</h3><p>태양이 깨져 빛나는 조각이 돈이 되었고, 집은 런 사이의 영구 거점입니다. 떠나기 전에 사냥꾼을 만들고 시작 보너스와 무기를 고른 뒤, 한도 안에서 안전한 은행 골드를 지갑으로 옮깁니다. 지갑 골드는 길 위에서 장비, 소모품, 대장간 강화, 성소 축복을 사는 데 쓰이므로 많이 들고 갈수록 초반에 강해지고 죽었을 때 잃는 것도 커집니다. 죽으면 지갑만 잃고 은행의 돈은 그대로 남습니다.</p></li>
-<li class="card"><h3>2. 3주를 탐험하며 모든 싸움을 읽는다</h3><p>안개 낀 타일 지도를 낮과 위험한 밤을 지나 탐험합니다. 모든 적은 장비와 능력치를 그대로 보여 줍니다. 전투는 주사위 없이 자동으로 진행되므로, 들어가기 전에 적의 빌드를 내 빌드와 비교합니다.</p></li>
-<li class="card"><h3>3. 지주에게 내거나 싸우고 귀환을 결정한다</h3><p>매주 끝에 지역 보스인 지주가 세금을 거두러 옵니다. 1주차와 2주차에는 현상금을 걸고 싸우거나, 지갑의 30%와 주간 최소액 중 더 큰 금액을 상납금으로 낼 수 있습니다. 3주차에는 상납금이 없습니다. 지주를 넘긴 뒤에는 집에 돌아가 지갑을 은행에 넣거나 모든 것을 들고 다음 주로 나아갑니다.</p></li>
-<li class="card"><h3>4. 사냥꾼을 키우고 집을 확장한다</h3><p>1주차 후 1차 직업, 2주차 후 2차 직업을 배우고, 한 장의 스킬 트리 지도에서 포인트를 쓰며, 아이템 계열 세트와 대장간 강화를 조합합니다. 런 사이에는 은행 골드로 집의 영구 방 22개를 엽니다.</p></li>
-</ol>
+<section class="ask flip">
+<div class="crop c-risen"><img src="/assets/home/risen.ko.webp" width="1280" height="720" loading="lazy" decoding="async" alt="지도에 서 있는 죽은 사냥꾼. 정보 창에는 &quot;되살아난 교수대 사수&quot;, &quot;이전 런에서 되살아난 자&quot;라고 쓰여 있다. 잃어버린 지갑의 24 골드와 낡은 석궁, 어두운 두건, 탄 외투를 지니고 있다."></div>
+<div class="text"><h2 id="risen" data-lost="방금 잃은 사냥꾼이 돌아왔다. 골드를 되찾을까?">죽은 네 사냥꾼이 돌아왔다. 골드를 되찾을까?</h2><p>잃은 사냥꾼은 죽을 때 입던 장비 그대로 이후의 런에 나타난다. 쓰러뜨리면 골드 일부를 되찾는다.</p></div>
 </section>
-<section id="why" class="wrap" aria-labelledby="why-title">
-<h2 id="why-title">무엇이 다른가</h2>
-<ul class="why">
-<li class="why-item"><img src="/assets/shots/stone.webp" width="640" height="360" loading="lazy" decoding="async" alt="지도 위 적 무리 위에 뜬 절망의 돌의 어두운 경고 표시."><h3>주사위가 아니라 적을 읽어라</h3><p>전투는 운 없이 자동으로 진행됩니다. 모든 적은 들어가기 전에 실제 장비를 보여 주며, 치명적인 전투 경고인 절망의 돌은 그 싸움이 당신을 죽일 때만 어두워집니다.</p></li>
-<li class="why-item"><img src="/assets/news/classes.webp" width="640" height="360" loading="lazy" decoding="async" alt="첫 직업 둘인 소드맨과 아처를 제시하는 직업 교관 아벨 태로."><h3>매 판 깊이 있는 빌드</h3><p>시작 보너스와 무기를 고르고 매주 보스 이후 두 단계의 직업으로 성장하며, 스킬 지도에서 액티브 스킬을 설계하고 10개 세트 계열의 105개 아이템을 실패 없는 대장간과 몬스터 카드로 조합하세요.</p></li>
-<li class="why-item"><img src="/assets/news/risen.webp" width="640" height="360" loading="lazy" decoding="async" alt="잃어버린 골드 일부를 지닌 채 이전 런에서 되살아난 사냥꾼의 지도 카드."><h3>지난 런이 당신을 사냥한다</h3><p>죽은 사냥꾼은 다음 런에서 옛 장비 그대로 되살아나며, 하나는 이단자로 지주의 자리를 차지할 수도 있습니다. 선택형 주간 순위표에 참가하면 다른 플레이어의 검증된 사냥꾼이 소굴에서 맞수로 기다립니다.</p></li>
-</ul>
-</section>
-<section id="new" class="wrap" aria-labelledby="new-title">
-<h2 id="new-title">0.8 새 기능</h2>
-<ul class="features panel">
-<li>사냥꾼, 몬스터, 지주, 탈것, 장착 장비용 SVG 벡터 아트와 날씨가 있는 다층 전투 배경. 0.8.3에서 지도 타일은 아직 픽셀 아트이며 전투 효과는 벡터와 픽셀을 함께 쓰고, 0.9에서 벡터로 통일할 예정입니다.</li>
-<li>주간 도전과 온라인 순위표. 모두가 같은 지도 구성을 플레이하며 서버가 런을 재실행해 점수를 검증합니다. 도시, 국가만, 또는 공개 순위표에 올리지 않는 위치 없음 중에서 선택할 수 있고 다른 플레이어의 사냥꾼이 소굴 맞수로 등장합니다.</li>
-<li>오프라인 결투. 친구와 사냥꾼 코드를 주고받거나 한 기기에서 저장된 사냥꾼 둘을 맞붙이세요.</li>
-<li>스킬 트리에 라운드 재충전 액티브 스킬 8개와 규칙을 바꾸는 노드 18개, 그리고 장비 부위별 전문 상점 추가.</li>
-<li>선택한 성별에 맞춘 사냥꾼 음성, 런을 해설하는 해설자 여백, 브라질 포르투갈어 전체 더빙 지원.</li>
-<li>적색맹, 녹색맹, 청색맹 팔레트, 모든 색 단서의 도형 표식, Android 기기 내 음성 조작, 실시간 옵션 도표 등 접근성 강화.</li>
-<li>Google Play 비공개 테스트에 별도의 무료 Android 데모 앱 추가.</li>
-</ul>
-<p><a href="/ko/changelog/">전체 업데이트 기록 보기</a></p>
-</section>
-<section id="community" class="wrap" aria-labelledby="community-title">
-<h2 id="community-title">프레스 및 커뮤니티</h2>
-<p><a class="btn" href="/ko/presskit/">프레스 키트</a> 기사 및 영상을 위한 로고, 키 아트, 1920x1080 스크린샷 및 팩트 시트.</p>
-<p>Dawnbringer 팔로우:</p>
-<ul class="socials">
-<li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li>
-<li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li>
-<li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li>
-<li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li>
-<li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li>
-<li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li>
-<li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li>
-</ul>
+<section class="last">
+<div class="yes">
+<h2>이제 네 차례다.</h2>
+<p class="note">무료 데모에서 런 한 판을 처음부터 끝까지 시간 제한 없이 즐길 수 있다.</p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>무료 데모 다운로드</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>무료 데모 다운로드</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>무료 데모 다운로드</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/ko/download/"><b>무료 데모 다운로드</b><small>Windows, macOS, Linux</small></a>
+<a class="second on-win" href="/ko/download/">macOS, Linux</a><a class="second on-mac" href="/ko/download/">Windows, Linux</a><a class="second on-linux" href="/ko/download/">Windows, macOS</a>
+<a class="cta on-droid on-any" href="/ko/beta/"><b>Android에서 무료 플레이</b><small>Google Play 테스트, 3단계</small></a>
+<p class="steps on-droid on-any">1 그룹 가입 · 2 테스터 되기 · 3 설치</p>
+<button class="cta on-ios" type="button" data-send="/ko/download/" data-title="무료 PC 데모 · Dawnbringer" data-copied="링크를 복사했습니다"><b>PC 데모 링크를 나에게 보내기</b><small>공유하거나 링크 복사</small></button>
+<button class="btn on-droid" type="button" data-send="/ko/download/" data-title="무료 PC 데모 · Dawnbringer" data-copied="링크를 복사했습니다"><b>PC 데모 링크를 나에게 보내기</b><small>공유하거나 링크 복사</small></button>
+<p class="ios on-ios">iPhone과 iPad 버전은 예정되어 있으며 아직 출시되지 않았습니다.</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 또는 11, 64비트. .zip 파일을 내려받아 압축을 풀고 설치 없이 DawnbringerDemo.exe를 실행하세요. 아직 코드 서명이 없어 Windows SmartScreen이 한 번 경고할 수 있습니다. 추가 정보를 누른 뒤 실행을 클릭하세요.</p><p class="how" data-os="mac" hidden>Apple silicon과 Intel Mac 공용 앱입니다. 압축을 풀고 Dawnbringer를 응용 프로그램 폴더로 끌어다 놓으세요. Apple이 아직 앱을 공증하지 않아 macOS가 첫 실행을 차단합니다. 앱을 우클릭하거나 Control-클릭해 열기를 선택하세요. 열기가 보이지 않으면 시스템 설정 &gt; 개인정보 보호 및 보안에서 확인 없이 열기를 누르세요.</p><p class="how" data-os="linux" hidden>x86_64 압축 파일입니다. 압축을 풀고 DawnbringerDemo.x86_64를 실행하세요. OpenGL 3.3 지원 그래픽 드라이버가 필요합니다.</p></div>
+</div>
+<p class="version">버전 0.8.3. <time datetime="2026-12-08">2026년 12월 8일</time> · <a href="/ko/changelog/">전체 업데이트 기록 보기</a></p>
+</div>
+<div class="no"><h2>오늘은 어렵다면?</h2><a class="btn" href="https://discord.gg/vHQMuzdb7J" rel="me noopener"><b>Discord 참여하기</b></a></div>
 </section>
 </main>
 <footer class="foot">
-<ul>
-<li><a href="/privacy.html">개인정보처리방침</a></li>
-<li><a href="/ko/presskit/">프레스 키트</a></li>
-<li><a href="/ko/changelog/">업데이트 기록</a></li>
-</ul>
-<p>버그를 찾으셨나요? 게임 내 버그 신고를 이용하거나 F8을 누르거나 다음으로 이메일을 보내세요. <a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
-
-<p>브라질 <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>의 gmunaro가 제작. © 2026 gmunaro.</p>
+<ul><li><a href="/ko/download/">PC 데모</a></li><li><a href="/ko/beta/">Android</a></li><li><a href="/ko/presskit/">프레스 키트</a></li><li><a href="/ko/changelog/">업데이트 기록</a></li><li><a href="/privacy.html">개인정보처리방침</a></li></ul>
+<ul><li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li><li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li><li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li><li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li><li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li><li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li><li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li></ul>
+<p><a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
+<p>브라질 <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>의 gmunaro가 제작. © 2026 gmunaro.</p>
 </footer>
 </body>
 </html>

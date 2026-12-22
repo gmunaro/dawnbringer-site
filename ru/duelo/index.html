@@ -6,7 +6,6 @@
 <title>Код дуэли · Dawnbringer</title>
 <meta name="description" content="Скопируйте код дуэли, который прислал друг, и вставьте его в Dawnbringer, чтобы сразиться с его охотником офлайн.">
 <meta name="robots" content="noindex">
-
 <meta name="theme-color" content="#0B0710">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dawnbringer">
@@ -17,28 +16,28 @@
 <meta property="og:image" content="https://dawnbringergame.com/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Золотой логотип Dawnbringer над охотником в доспехах с фонарём на скале перед затопленными руинами и огромным каменным существом под расколотым солнечным затмением.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/kenney-pixel.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/jacquarda-logo.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d,n){var u=n.userAgent,o=/Android/.test(u)?"droid":/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1?"ios":/CrOS/.test(u)?"":/Windows/.test(u)?"win":/Macintosh/.test(u)?"mac":/Linux/.test(u)?"linux":"";d.className="js"+(o?" known is-"+o+(/droid|ios/.test(o)?" is-phone":" is-pc"):"")})(document.documentElement,navigator)</script>
+<link rel="preload" href="/assets/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/eb-garamond-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 </head>
-<meta property="og:image:alt" content="Золотой логотип Dawnbringer над охотником в доспехах с фонарём на скале перед затопленными руинами и огромным каменным существом под расколотым солнечным затмением.">
 <body data-page="duelo/">
 <a class="skip" href="#main">Перейти к содержимому</a>
 <header class="top">
-<a class="brand" href="/ru/"><img src="/assets/img/logo.png" width="128" height="36" alt="Dawnbringer"></a>
-<nav class="sections"><ul><li><a href="/ru/">Главная</a></li><li><a href="/ru/download/">Демо для ПК</a></li><li><a href="/ru/beta/">Тест Android</a></li><li><a href="/ru/presskit/">Пресс-кит</a></li></ul></nav>
+<a class="brand" href="/ru/"><img src="/assets/img/logo.webp" width="640" height="180" alt="Dawnbringer"></a>
+<a class="top-get" href="/ru/download/">Скачать бесплатное демо</a><a class="suggest" id="suggest" hidden></a>
 <details class="lang">
 <summary><span class="sr">Язык: </span>Русский</summary>
 <ul><li><a href="/duelo/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/pt-br/duelo/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="/es/duelo/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/duelo/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/de/duelo/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/duelo/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ru/duelo/" hreflang="ru" lang="ru" data-lang="ru" aria-current="true">Русский</a></li><li><a href="/uk/duelo/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/pl/duelo/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/tr/duelo/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/duelo/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/duelo/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-cn/duelo/" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li><li><a href="/zh-tw/duelo/" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a></li></ul>
 </details>
 </header>
-<div class="suggest" id="suggest" hidden></div>
 <main id="main">
 <section class="wrap prose duel" aria-labelledby="duel-title">
 <h1 id="duel-title">Код дуэли</h1>
@@ -46,7 +45,7 @@
 <div id="duel-ok" hidden>
 <p class="lead">Друг вызвал вас на офлайн-дуэль в Dawnbringer. Скопируйте код ниже и вставьте его внутри игры.</p>
 <textarea id="duel-code" class="duel-code" readonly rows="6" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Код дуэли"></textarea>
-<p class="duel-actions"><button type="button" id="duel-copy" class="btn" data-copied="Код скопирован." data-failed="Не удалось скопировать автоматически. Код выделен, чтобы вы скопировали его вручную.">Скопировать код</button> <span id="duel-status" role="status"></span></p>
+<p class="duel-actions"><button type="button" id="duel-copy" class="btn" data-copied="Код скопирован." data-failed="Не удалось скопировать автоматически. Код выделен, чтобы вы скопировали его вручную."><b>Скопировать код</b></button> <span id="duel-status" role="status"></span></p>
 <p>Откройте Dawnbringer, выберите Дуэль и вставьте код, чтобы сразиться с его охотником.</p>
 </div>
 <div id="duel-bad" hidden>
@@ -54,26 +53,29 @@
 <p>Эта ссылка не содержит корректного кода дуэли. Возможно, часть адреса обрезалась при копировании или отправке.</p>
 <p>Попросите друга открыть Dawnbringer, выбрать Дуэль, нажать Поделиться и прислать новую ссылку.</p>
 </div>
-<p>Ещё нет Dawnbringer? <a href="/ru/download/">Скачать бесплатное демо</a></p>
+<div class="also">
+<h2>Ещё нет Dawnbringer?</h2>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Скачать бесплатное демо</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Скачать бесплатное демо</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Скачать бесплатное демо</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/ru/download/"><b>Скачать бесплатное демо</b><small>Windows, macOS, Linux</small></a>
+<a class="second on-win" href="/ru/download/">macOS, Linux</a><a class="second on-mac" href="/ru/download/">Windows, Linux</a><a class="second on-linux" href="/ru/download/">Windows, macOS</a>
+<a class="cta on-droid on-any" href="/ru/beta/"><b>Играть бесплатно на Android</b><small>Тест в Google Play, 3 шага</small></a>
+<p class="steps on-droid on-any">1 Вступить в группу · 2 Стать тестером · 3 Установить</p>
+<button class="cta on-ios" type="button" data-send="/ru/download/" data-title="Бесплатная демоверсия для ПК · Dawnbringer" data-copied="Ссылка скопирована"><b>Отправить себе демо для ПК</b><small>поделиться или скопировать ссылку</small></button>
+<button class="btn on-droid" type="button" data-send="/ru/download/" data-title="Бесплатная демоверсия для ПК · Dawnbringer" data-copied="Ссылка скопирована"><b>Отправить себе демо для ПК</b><small>поделиться или скопировать ссылку</small></button>
+<p class="ios on-ios">Версии для iPhone и iPad в планах и пока недоступны.</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 или 11, 64 бит. Скачайте архив .zip, распакуйте и запустите DawnbringerDemo.exe без установщика. Файл ещё не подписан сертификатом, поэтому Windows SmartScreen может показать одно предупреждение. Нажмите Подробнее, затем Выполнить в любом случае.</p><p class="how" data-os="mac" hidden>Универсальное приложение для Mac с Apple silicon и Intel. Распакуйте архив и перетащите Dawnbringer в Программы. Apple ещё не нотаризовала приложение, поэтому macOS блокирует первый запуск. Нажмите правой кнопкой или Control-кликом по приложению и выберите Открыть. Если пункта Открыть нет, откройте Системные настройки &gt; Конфиденциальность и безопасность и нажмите Подтвердить вход.</p><p class="how" data-os="linux" hidden>Архив x86_64. Распакуйте и запустите DawnbringerDemo.x86_64. Требуются графические драйверы с поддержкой OpenGL 3.3.</p></div>
+</div>
+</div>
 </section>
 </main>
 <footer class="foot">
-<ul>
-<li><a href="/privacy.html">Политика конфиденциальности</a></li>
-<li><a href="/ru/presskit/">Пресс-кит</a></li>
-<li><a href="/ru/changelog/">Изменения</a></li>
-</ul>
+<ul><li><a href="/ru/download/">Демо для ПК</a></li><li><a href="/ru/beta/">Android</a></li><li><a href="/ru/presskit/">Пресс-кит</a></li><li><a href="/ru/changelog/">Изменения</a></li><li><a href="/privacy.html">Политика конфиденциальности</a></li></ul>
+<ul><li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li><li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li><li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li><li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li><li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li><li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li><li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li></ul>
 <p>Нашли ошибку? Используйте Сообщить об ошибке в игре, нажмите F8 или напишите на <a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
-<ul class="socials">
-<li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li>
-<li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li>
-<li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li>
-<li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li>
-<li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li>
-<li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li>
-<li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li>
-</ul>
-<p>Создано в Бразилии разработчиком gmunaro в <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>. © 2026 gmunaro.</p>
+<p>Создано в Бразилии разработчиком gmunaro в <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>. © 2026 gmunaro.</p>
 </footer>
 </body>
 </html>

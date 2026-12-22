@@ -1,6 +1,7 @@
 // Checks the built site through a running server (bun run serve in another shell):
 //   bun run check            (CHECK_URL=http://localhost:4173 by default)
-// - every locale file has the same keys as en.json, no empty strings, and keeps {size};
+// - src/fight.json holds the final recordings, not placeholders ("provisorio": true fails);
+// - every locale file has the same keys as en.json, no empty strings, and the same {placeholders};
 // - every page has lang, title, description, canonical, Open Graph image and, for the home and
 //   press pages, hreflang links to all 14 languages plus x-default;
 // - every <img> has an alt attribute, every #anchor exists on its page;
@@ -9,18 +10,23 @@
 import { readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { BASE, LOCALES, SITE } from "./config.ts";
+import { FIGHT } from "./fight.ts";
 
 const ROOT = join(import.meta.dir, "..");
 const SERVER = process.env.CHECK_URL ?? "http://localhost:4173";
 const problems: string[] = [];
 const bad = (m: string): void => { problems.push(m); };
 
+// The home page's fight: placeholders must not go live, and its clips and stills have to exist (below).
+if (FIGHT.provisorio) bad("src/fight.json: provisorio is true, the fight still uses placeholder clips and numbers");
+
 // 1. Locale files against en.json.
+const holes = (s: string): string => [...new Set(s.match(/\{\w+\}/g) ?? [])].sort().join(" ");
 const en: unknown = await Bun.file(join(ROOT, "src/locales/en.json")).json();
 function compare(a: unknown, b: unknown, path: string, code: string): void {
   if (typeof a === "string") {
     if (typeof b !== "string" || !b.trim()) bad(`${code}: ${path} missing or empty`);
-    else if (a.includes("{size}") !== b.includes("{size}")) bad(`${code}: ${path} {size} placeholder differs`);
+    else if (holes(a) !== holes(b)) bad(`${code}: ${path} has the placeholders "${holes(b)}", not "${holes(a)}"`);
     return;
   }
   if (Array.isArray(a)) {
@@ -73,9 +79,10 @@ for (const rel of pages) {
     if (!urls.has(abs)) urls.set(abs, where);
   }
 }
-// CSS urls (fonts, frames).
+// CSS urls (fonts).
 const css = await Bun.file(join(ROOT, "assets/site.css")).text();
 for (const u of attr(css, /url\(([^)]+)\)/g)) urls.set(BASE + "assets/" + u.replace(/["']/g, ""), "assets/site.css");
+for (const f of ["standoff", ...Object.keys(FIGHT.scenes)]) for (const x of ["mp4", "webp"]) urls.set(`${BASE}assets/fight/${f}.${x}`, "src/fight.json");
 urls.set(BASE + "sitemap.xml", "-"); urls.set(BASE + "robots.txt", "-"); urls.set(BASE + "privacy.html", "-");
 
 // 3. Fetch everything.
