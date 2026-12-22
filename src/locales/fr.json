@@ -39,86 +39,66 @@
     "resume": "Reprendre l'animation"
   },
   "fight": {
-    "genre": "Un jeu roguelike de dark fantasy",
-    "title": "Le Seigneur réclame {tithe} de vos {purse} pièces d'or. Payer ou combattre ?",
-    "text": "Voyez ce que porte chaque ennemi, puis décidez. Le combat se joue tout seul, le hasard n'y est pour rien.",
-    "runTitle": "Le combat se joue tout seul.",
-    "runText": "L'équipement de chaque camp décide de l'issue.",
+    "title": "Le Seigneur réclame {tithe} de vos {purse} pièces d'or.",
     "lossTitle": "Vous avez perdu. Il restait {foeLeft} PV au Seigneur.",
-    "lossText": "Changez un objet, et la fin change. {in} : {inDoes}.",
     "winTitle": "Vous avez gagné. Il vous reste {winLeft} PV.",
-    "winText": "Un seul changement : {out} → {in}. Dans le jeu, c'est vous qui choisissez.",
     "paidTitle": "Vous avez payé. Vous repartez avec {rest} pièces d'or.",
     "paidText": "Les deux premières semaines, vous pouvez payer. La troisième, il faut combattre.",
     "you": "Votre chasseur",
-    "landlordIs": "Boss de la région",
-    "gold": "{n} or",
     "pay": "Payer {tithe} or",
-    "paySub": "repartir avec {rest}",
-    "fightSub": "+{bounty} or, ou la mort",
-    "payInstead": "Plutôt payer",
-    "change": "Changer d'objet",
-    "changeSub": "{out} → {in}",
-    "again": "Ancien équipement",
     "fightInstead": "Plutôt combattre",
     "skip": "Passer à la fin",
     "round": "Manche {n}",
     "noJs": "Avec cet équipement, vous perdez à la manche {round}. Si {in} remplace {out}, vous gagnez. Si vous payez, vous repartez avec {rest} pièces d'or.",
     "alt": "Votre chasseur, épée en main, face au Seigneur : un géant de bois couvert de neige, des braises dans la poitrine.",
-    "clip": "Le combat, filmé dans le jeu",
-    "playVideo": "Lire la vidéo",
-    "pauseVideo": "Mettre la vidéo en pause",
     "items": {
       "emberbrand": {
-        "name": "Épée Noire"
-      },
-      "cinder_lash": {
-        "name": "Fouet Fumant"
+        "name": "Épée Noire",
+        "does": "chaque coup brûle"
       },
       "ashen_warplate": {
-        "name": "Couvercle de Cercueil"
+        "name": "Couvercle de Cercueil",
+        "does": "le combat commence avec 7 de bouclier"
       },
       "riveted_gauntlet": {
         "name": "Gantelet Rouillé",
         "does": "tous les trois coups, 2 de bouclier"
       },
-      "bloodglass_ring": {
-        "name": "Bague Rouge",
-        "does": "+2 attaque quand vos PV passent sous la moitié"
-      },
       "grave_iron_mace": {
         "name": "Massue de Fer",
         "does": "tous les trois coups, frappe plus fort"
+      },
+      "hangmans_hood": {
+        "name": "Capuche Sombre",
+        "does": "un coup sur quatre se répète"
+      },
+      "ashen_lung": {
+        "name": "Masque de Fumée",
+        "does": "la brûlure empoisonne aussi"
       }
     },
     "health": "Vie",
     "attack": "Attaque",
     "fight": "Combattre",
-    "landlordTerm": "Seigneur"
+    "landlordTerm": "Seigneur",
+    "who": "Un Seigneur est le boss d'une région. À la fin de chaque semaine, l'un d'eux vient réclamer sa part.",
+    "auto": "Le combat se joue tout seul, sans hasard.",
+    "oneItem": "Un seul objet changé.",
+    "swap": "Changer un objet et recommencer"
   },
-  "warn": {
-    "title": "Ce combat vous tuerait. Y aller quand même ?",
-    "text": "La Pierre du Désespoir s'assombrit avant un combat que vous perdriez. Face aux Seigneurs, elle se tait.",
-    "alt": "Fiche d'un ennemi dans le jeu. Émondeur Calleux : 31 de vie, 4 d'attaque, porte Clou Tordu et un autre objet. Un crâne rouge prévient : ce combat vous tuerait. Il infligerait 59 dégâts à vos 58 PV."
+  "lands": {
+    "title": "Les Seigneurs"
   },
   "road": {
-    "title": "Le Seigneur est vaincu. Rentrer ou continuer ?",
-    "home": "Rentrer",
-    "homeText": "Mettez votre or en banque. Là, la mort n'y touche pas.",
-    "homeAlt": "À la Maison : vous emportez 30 or, 30 en jeu et 110 à l'abri.",
-    "on": "Continuer",
-    "onText": "Une semaine de plus, et tout ce que vous portez est en jeu.",
     "onAlt": "La nuit, un chasseur seul sur la carte, près d'un coffre, entouré de brouillard."
   },
   "risen": {
-    "title": "Votre chasseur mort est revenu. Prendre son or ?",
-    "titleLost": "Le chasseur que vous venez de perdre est revenu. Prendre son or ?",
-    "text": "Vos chasseurs morts reviennent dans les parties suivantes, avec ce qu'ils portaient. Battez-en un pour récupérer une part de l'or.",
-    "alt": "Un chasseur mort, debout sur la carte. Sa fiche indique : Tireuse du Gibet, relevée d'une partie précédente. Elle porte 24 d'or de la bourse perdue, Vieille Arbalète, Capuche Sombre et Manteau Brûlé."
+    "title": "Votre chasseur mort est revenu. Avec votre or.",
+    "text": "Vos chasseurs morts reviennent dans les parties suivantes, avec ce qu'ils portaient.",
+    "alt": "Un chasseur mort, en armure et capuche, sort de l'ombre l'épée à la main. Des pièces tombent de sa bourse."
   },
   "last": {
-    "title": "À vous de jouer.",
-    "notToday": "Pas aujourd'hui ?",
+    "title": "Une partie entière, gratuite.",
     "discord": "Rejoindre le Discord"
   },
   "demo": {

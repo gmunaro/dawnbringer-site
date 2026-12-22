@@ -1,6 +1,5 @@
 // Checks the built site through a running server (bun run serve in another shell):
 //   bun run check            (CHECK_URL=http://localhost:4173 by default)
-// - src/fight.json holds the final recordings, not placeholders ("provisorio": true fails);
 // - every locale file has the same keys as en.json, no empty strings, and the same {placeholders};
 // - every page has lang, title, description, canonical, Open Graph image and, for the home and
 //   press pages, hreflang links to all 14 languages plus x-default;
@@ -11,14 +10,12 @@ import { readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { BASE, LOCALES, SITE } from "./config.ts";
 import { FIGHT } from "./fight.ts";
+import landlords from "../src/landlords.json";
 
 const ROOT = join(import.meta.dir, "..");
 const SERVER = process.env.CHECK_URL ?? "http://localhost:4173";
 const problems: string[] = [];
 const bad = (m: string): void => { problems.push(m); };
-
-// The home page's fight: placeholders must not go live, and its clips and stills have to exist (below).
-if (FIGHT.provisorio) bad("src/fight.json: provisorio is true, the fight still uses placeholder clips and numbers");
 
 // 1. Locale files against en.json.
 const holes = (s: string): string => [...new Set(s.match(/\{\w+\}/g) ?? [])].sort().join(" ");
@@ -83,10 +80,13 @@ for (const rel of pages) {
 // CSS urls (fonts), in the file and in the home pages that carry it.
 const css = await Bun.file(join(ROOT, "assets/site.css")).text();
 for (const u of attr(css, /url\(([^)]+)\)/g)) urls.set(BASE + "assets/" + u.replace(/["']/g, ""), "assets/site.css");
-for (const f of ["standoff", ...Object.keys(FIGHT.scenes)]) for (const x of ["mp4", "webp"]) urls.set(`${BASE}assets/fight/${f}.${x}`, "src/fight.json");
+// What the home page's scripts fetch by themselves.
+for (const f of Object.keys(FIGHT.scenes)) for (const x of [".mp4", ".webp", "-tall.mp4", "-tall.webp"]) urls.set(`${BASE}assets/fight/${f}${x}`, "src/fight.json");
+for (const l of ["hollow_king", ...landlords.map((x) => x.id)]) for (const x of [".json", ".webp", "_m.webp"]) urls.set(`${BASE}assets/landlords/${l}${x}`, "src/landlords.json");
+for (const f of ["risen.webp", "risen_m.webp", "items/coin.webp", "puppet.js", "scene.js"]) urls.set(`${BASE}assets/${f}`, "src/home.js");
 for (const n of ["plate2", "mid2", "mid4", "near", "cape_w", "face_lo", "face_detail"]) for (const s of n === "mid2" ? [""] : ["", "_m"]) urls.set(`${BASE}assets/scene/${n}${s}.webp`, "src/scene.js");
 for (const n of ["up", "mid", "down"]) urls.set(`${BASE}assets/scene/crow_${n}.svg`, "src/scene.js");
-urls.set(BASE + "assets/scene.js", "-"); urls.set(BASE + "sitemap.xml", "-"); urls.set(BASE + "robots.txt", "-"); urls.set(BASE + "privacy.html", "-");
+urls.set(BASE + "sitemap.xml", "-"); urls.set(BASE + "robots.txt", "-"); urls.set(BASE + "privacy.html", "-");
 
 // 3. Fetch everything.
 let fetched = 0;

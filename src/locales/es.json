@@ -39,86 +39,66 @@
     "resume": "Reanudar la animación"
   },
   "fight": {
-    "genre": "Un juego roguelike de fantasía oscura",
-    "title": "El Terrateniente quiere {tithe} de tus {purse} monedas. ¿Pagar o luchar?",
-    "text": "Mira qué lleva cada enemigo y decide. El combate se resuelve solo, y la suerte no influye.",
-    "runTitle": "El combate se resuelve solo.",
-    "runText": "Lo que lleva cada bando decide el resultado.",
+    "title": "El Terrateniente quiere {tithe} de tus {purse} monedas.",
     "lossTitle": "Perdiste. Al Terrateniente le quedaban {foeLeft} de vida.",
-    "lossText": "Cambia un objeto y cambia el final. {in}: {inDoes}.",
     "winTitle": "Ganaste con {winLeft} de vida.",
-    "winText": "Un solo cambio: {out} → {in}. En el juego, eliges tú.",
     "paidTitle": "Pagaste. Sigues con {rest} de oro.",
     "paidText": "Puedes pagar en las dos primeras semanas. En la tercera, solo queda luchar.",
     "you": "Tú",
-    "landlordIs": "Jefe regional",
-    "gold": "{n} de oro",
     "pay": "Pagar {tithe} de oro",
-    "paySub": "y seguir con {rest}",
-    "fightSub": "gana {bounty} más o muere",
-    "payInstead": "Mejor pagar",
-    "change": "Cambiar un objeto",
-    "changeSub": "{out} → {in}",
-    "again": "Luchar como antes",
     "fightInstead": "Mejor luchar",
     "skip": "Saltar al final",
     "round": "Ronda {n}",
     "noJs": "Lucha tal como estás y pierdes en la ronda {round}. Cambia {out} por {in} y ganas. Paga y sigues con {rest} de oro.",
     "alt": "Tu cazador, espada en mano, frente al Terrateniente: un gigante de madera cubierta de nieve con brasas en el pecho.",
-    "clip": "El combate, grabado en el juego",
-    "playVideo": "Reproducir video",
-    "pauseVideo": "Pausar video",
     "items": {
       "emberbrand": {
-        "name": "Espada Negra"
-      },
-      "cinder_lash": {
-        "name": "Látigo Humeante"
+        "name": "Espada Negra",
+        "does": "cada golpe quema"
       },
       "ashen_warplate": {
-        "name": "Tapa de Ataúd"
+        "name": "Tapa de Ataúd",
+        "does": "empiezas con 7 de escudo"
       },
       "riveted_gauntlet": {
         "name": "Guantelete Oxidado",
         "does": "cada tercer golpe da 2 de escudo"
       },
-      "bloodglass_ring": {
-        "name": "Anillo Rojo",
-        "does": "+2 de ataque cuando tu vida baja de la mitad"
-      },
       "grave_iron_mace": {
         "name": "Porra de Hierro",
         "does": "cada tercer golpe pega más fuerte"
+      },
+      "hangmans_hood": {
+        "name": "Capucha Oscura",
+        "does": "cada cuarto golpe se repite"
+      },
+      "ashen_lung": {
+        "name": "Máscara de Humo",
+        "does": "la quemadura también envenena"
       }
     },
     "health": "Vida",
     "attack": "Ataque",
     "fight": "Luchar",
-    "landlordTerm": "Terrateniente"
+    "landlordTerm": "Terrateniente",
+    "who": "Un Terrateniente es el jefe de una región. Al final de cada semana, uno viene a cobrar.",
+    "auto": "El combate se resuelve solo, sin suerte.",
+    "oneItem": "Cambiaste un objeto.",
+    "swap": "Cambiar un objeto y volver a luchar"
   },
-  "warn": {
-    "title": "Esta pelea te mataría. ¿Entras de todos modos?",
-    "text": "La Piedra de la Desesperación se oscurece antes de una pelea que perderías. Sobre los Terratenientes, calla.",
-    "alt": "La ficha de un enemigo en el juego. Podador Calloso: 31 de vida, 4 de ataque, lleva Clavo Torcido y un objeto más. Una calavera roja avisa: esta pelea te mataría. Causaría 59 de daño a tus 58 PV."
+  "lands": {
+    "title": "Los Terratenientes"
   },
   "road": {
-    "title": "Venciste al Terrateniente. ¿Volver a casa o seguir?",
-    "home": "Volver a casa",
-    "homeText": "Guarda el oro en el banco. Ahí la muerte no llega.",
-    "homeAlt": "En la Casa: llevas 30 de oro, con 30 en riesgo y 110 a salvo.",
-    "on": "Seguir adelante",
-    "onText": "Otra semana, con todo lo que llevas en riesgo.",
     "onAlt": "Una figura encapuchada sola en el mapa de noche, junto a un cofre, con niebla por todas partes."
   },
   "risen": {
-    "title": "Tu personaje muerto ha vuelto. ¿Vas por el oro?",
-    "titleLost": "El personaje que acabas de perder ha vuelto. ¿Vas por el oro?",
-    "text": "Los personajes que pierdes vuelven en otras partidas con el equipo que llevaban al morir. Gana la pelea y recupera parte del oro.",
-    "alt": "Un cuerpo resurgido, de pie en el mapa. La ficha dice: Tiradora de la Horca, resurgida de una partida anterior. Lleva 24 de oro de la bolsa que perdió, Ballesta Vieja, Capucha Oscura y Abrigo Quemado."
+    "title": "Tu personaje muerto ha vuelto. Con tu oro.",
+    "text": "Los personajes que pierdes vuelven en otras partidas con el equipo que llevaban al morir.",
+    "alt": "Un cazador muerto, con capucha y armadura, sale de la oscuridad con una espada. De la bolsa del cinto caen monedas."
   },
   "last": {
-    "title": "Tu turno.",
-    "notToday": "¿Hoy no?",
+    "title": "Una partida entera, gratis.",
     "discord": "Entrar al Discord"
   },
   "demo": {

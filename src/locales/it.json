@@ -39,86 +39,66 @@
     "resume": "Riprendi l'animazione"
   },
   "fight": {
-    "genre": "Un gioco roguelike dark fantasy",
-    "title": "Il Signore vuole {tithe} delle tue {purse} monete d'oro. Paghi o combatti?",
-    "text": "Guarda cosa porta ogni nemico, poi decidi. Lo scontro si svolge da solo e la fortuna non c'entra.",
-    "runTitle": "Lo scontro si svolge da solo.",
-    "runText": "A decidere è quello che ciascuno porta con sé.",
+    "title": "Il Signore vuole {tithe} delle tue {purse} monete d'oro.",
     "lossTitle": "Hai perso. Al Signore restavano {foeLeft} PV.",
-    "lossText": "Cambia un oggetto e cambia il finale. {in}: {inDoes}.",
     "winTitle": "Hai vinto con {winLeft} PV.",
-    "winText": "Un solo cambio: {out} → {in}. Nel gioco scegli tu.",
     "paidTitle": "Hai pagato. Prosegui con {rest} monete d'oro.",
     "paidText": "Nelle prime due settimane puoi pagare. Nella terza puoi solo combattere.",
     "you": "Il tuo cacciatore",
-    "landlordIs": "Boss della regione",
-    "gold": "{n} oro",
     "pay": "Paga {tithe} oro",
-    "paySub": "prosegui con {rest}",
-    "fightSub": "+{bounty} oro o la morte",
-    "payInstead": "Meglio pagare",
-    "change": "Cambia oggetto",
-    "changeSub": "{out} → {in}",
-    "again": "Vecchia dotazione",
     "fightInstead": "Meglio combattere",
     "skip": "Vai alla fine",
     "round": "Round {n}",
     "noJs": "Con questa dotazione perdi al round {round}. Con {in} al posto di {out}, vinci. Se paghi, prosegui con {rest} monete d'oro.",
     "alt": "Il tuo cacciatore, spada in pugno, davanti al Signore: un gigante di legno coperto di neve, con le braci nel petto.",
-    "clip": "Lo scontro, registrato nel gioco",
-    "playVideo": "Riproduci il video",
-    "pauseVideo": "Metti in pausa il video",
     "items": {
       "emberbrand": {
-        "name": "Spada Nera"
-      },
-      "cinder_lash": {
-        "name": "Frusta Fumante"
+        "name": "Spada Nera",
+        "does": "ogni colpo ustiona"
       },
       "ashen_warplate": {
-        "name": "Coperchio di Bara"
+        "name": "Coperchio di Bara",
+        "does": "inizi con 7 di scudo"
       },
       "riveted_gauntlet": {
         "name": "Guanto Arrugginito",
         "does": "ogni terzo colpo dà 2 di scudo"
       },
-      "bloodglass_ring": {
-        "name": "Anello Rosso",
-        "does": "+2 attacco quando i PV scendono sotto la metà"
-      },
       "grave_iron_mace": {
         "name": "Clava di Ferro",
         "does": "ogni terzo colpo fa più male"
+      },
+      "hangmans_hood": {
+        "name": "Cappuccio Scuro",
+        "does": "ogni quarto colpo si ripete"
+      },
+      "ashen_lung": {
+        "name": "Maschera di Fumo",
+        "does": "l'ustione avvelena anche"
       }
     },
     "health": "Salute",
     "attack": "Attacco",
     "fight": "Combatti",
-    "landlordTerm": "Signore"
+    "landlordTerm": "Signore",
+    "who": "Un Signore è il boss di una regione. Alla fine di ogni settimana, uno viene a riscuotere.",
+    "auto": "Lo scontro si svolge da solo, senza fortuna.",
+    "oneItem": "Un solo oggetto cambiato.",
+    "swap": "Cambia un oggetto e riprova"
   },
-  "warn": {
-    "title": "Questo scontro ti ucciderebbe. Ci vai lo stesso?",
-    "text": "La Pietra della Disperazione si oscura prima di uno scontro che perderesti. Davanti ai Signori, tace.",
-    "alt": "Scheda di un nemico nel gioco. Potatore Calloso: salute 31, attacco 4, porta Chiodo Storto e un altro oggetto. Un teschio rosso avverte: questo scontro ti ucciderebbe. Infliggerebbe 59 di danno ai tuoi 58 PV."
+  "lands": {
+    "title": "I Signori"
   },
   "road": {
-    "title": "Hai battuto il Signore. A casa o avanti?",
-    "home": "Torna a casa",
-    "homeText": "Metti l'oro in banca. Lì la morte non lo tocca.",
-    "homeAlt": "Nella Casa: porti con te 30 oro, 30 a rischio e 110 al sicuro.",
-    "on": "Vai avanti",
-    "onText": "Un'altra settimana, e rischi tutto quello che porti.",
     "onAlt": "Di notte, un cacciatore da solo sulla mappa accanto a un forziere, con la nebbia tutt'intorno."
   },
   "risen": {
-    "title": "Il tuo cacciatore morto è tornato. Ti prendi l'oro?",
-    "titleLost": "Il cacciatore che hai appena perso è tornato. Ti prendi l'oro?",
-    "text": "I cacciatori che perdi tornano nelle partite successive, con quello che avevano addosso. Battine uno per recuperare parte dell'oro.",
-    "alt": "Un cacciatore morto, in piedi sulla mappa. La scheda dice: Tiratore della Forca, risorto da una partita precedente. Porta 24 d'oro della borsa che ha perso, Vecchia Balestra, Cappuccio Scuro e Cappotto Bruciato."
+    "title": "Il tuo cacciatore morto è tornato. Con il tuo oro.",
+    "text": "I cacciatori che perdi tornano nelle partite successive, con quello che avevano addosso.",
+    "alt": "Un cacciatore morto, con cappuccio e armatura, esce dal buio con una spada. Dalla borsa alla cintura cadono monete."
   },
   "last": {
-    "title": "Tocca a te.",
-    "notToday": "Oggi no?",
+    "title": "Una partita intera, gratis.",
     "discord": "Entra nel Discord"
   },
   "demo": {

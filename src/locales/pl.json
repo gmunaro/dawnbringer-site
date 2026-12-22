@@ -39,86 +39,66 @@
     "resume": "Wznów animację"
   },
   "fight": {
-    "genre": "Gra roguelike w klimacie dark fantasy",
-    "title": "Właściciel chce {tithe} złota z twoich {purse}. Płacisz czy walczysz?",
-    "text": "Sprawdź, co niesie każdy wróg, i zdecyduj. Walka toczy się sama, a szczęście nie gra roli.",
-    "runTitle": "Walka toczy się sama.",
-    "runText": "Decyduje to, co niosą obie strony.",
+    "title": "Właściciel chce {tithe} złota z twoich {purse}.",
     "lossTitle": "Przegrana. Właścicielowi zostało {foeLeft} zdrowia.",
-    "lossText": "Zmień jeden przedmiot, a skończy się inaczej. {in}: {inDoes}.",
     "winTitle": "Wygrana. Pozostałe zdrowie: {winLeft}.",
-    "winText": "Jedna zmiana: {out} → {in}. W grze wybierasz ty.",
     "paidTitle": "Zapłacone. Idziesz dalej, zostało ci {rest} złota.",
     "paidText": "Przez pierwsze dwa tygodnie możesz płacić. W trzecim zostaje tylko walka.",
     "you": "Twój łowca",
-    "landlordIs": "Boss regionu",
-    "gold": "Złoto: {n}",
     "pay": "Zapłać {tithe} złota",
-    "paySub": "zostanie ci {rest} złota",
-    "fightSub": "+{bounty} złota albo śmierć",
-    "payInstead": "Wolę zapłacić",
-    "change": "Zmień ekwipunek",
-    "changeSub": "{out} → {in}",
-    "again": "Stary ekwipunek",
     "fightInstead": "Wolę walczyć",
     "skip": "Przejdź do końca",
     "round": "Runda {n}",
     "noJs": "Walcz tak jak teraz, a przegrasz w rundzie {round}. Jedna zmiana ({out} → {in}) i wygrywasz. Zapłać, a pójdziesz dalej i zostanie ci {rest} złota.",
     "alt": "Twój łowca z mieczem w dłoni staje przed Właścicielem: to olbrzym z ośnieżonych bali, z żarem w piersi.",
-    "clip": "Walka nagrana w grze",
-    "playVideo": "Odtwórz wideo",
-    "pauseVideo": "Wstrzymaj wideo",
     "items": {
       "emberbrand": {
-        "name": "Czarny Miecz"
-      },
-      "cinder_lash": {
-        "name": "Dymiący Bicz"
+        "name": "Czarny Miecz",
+        "does": "każdy cios podpala"
       },
       "ashen_warplate": {
-        "name": "Wieko Trumny"
+        "name": "Wieko Trumny",
+        "does": "na początku walki 7 tarczy"
       },
       "riveted_gauntlet": {
         "name": "Zardzewiała Rękawica",
         "does": "co trzeci cios daje +2 do tarczy"
       },
-      "bloodglass_ring": {
-        "name": "Czerwony Pierścień",
-        "does": "+2 do ataku, gdy zdrowie spadnie poniżej połowy"
-      },
       "grave_iron_mace": {
         "name": "Żelazna Maczuga",
         "does": "co trzeci cios jest mocniejszy"
+      },
+      "hangmans_hood": {
+        "name": "Ciemny Kaptur",
+        "does": "co czwarty cios się powtarza"
+      },
+      "ashen_lung": {
+        "name": "Maska Dymu",
+        "does": "podpalenie też zatruwa"
       }
     },
     "health": "Zdrowie",
     "attack": "Atak",
     "fight": "Walcz",
-    "landlordTerm": "Właściciel"
+    "landlordTerm": "Właściciel",
+    "who": "Właściciel to boss regionu. Pod koniec każdego tygodnia jeden przychodzi po swoją część.",
+    "auto": "Walka toczy się sama, bez losowości.",
+    "oneItem": "Jeden przedmiot zmieniony.",
+    "swap": "Zmień przedmiot i walcz znowu"
   },
-  "warn": {
-    "title": "Ta walka by cię zabiła. Wchodzisz mimo to?",
-    "text": "Kamień Rozpaczy ciemnieje przed walką, z której nie wyjdziesz z życiem. O Właścicielach milczy.",
-    "alt": "Karta wroga w grze. Stwardniały Przycinacz: zdrowie 31, atak 4, niesie Krzywy Gwóźdź i jeszcze jeden przedmiot. Czerwona czaszka ostrzega: ta walka by cię zabiła. Wróg zadałby 59 obrażeń, a masz 58 zdrowia."
+  "lands": {
+    "title": "Właściciele"
   },
   "road": {
-    "title": "Właściciel pokonany. Do domu czy dalej?",
-    "home": "Wróć do domu",
-    "homeText": "Schowaj złoto w banku. Tam śmierć go nie ruszy.",
-    "homeAlt": "W Domu: zabierasz 30 złota, 30 na szali i 110 bezpieczne.",
-    "on": "Idź dalej",
-    "onText": "Kolejny tydzień, a na szali wszystko, co niesiesz.",
     "onAlt": "Samotny łowca nocą na mapie, przy skrzyni, wokół mgła."
   },
   "risen": {
-    "title": "Twój martwy łowca wrócił. Zabierzesz mu złoto?",
-    "titleLost": "Twój łowca, który właśnie zginął, wrócił. Zabierzesz mu złoto?",
-    "text": "Polegli łowcy wracają w kolejnych wyprawach, w tym samym ekwipunku, w którym zginęli. Pokonaj takiego, a odzyskasz część złota.",
-    "alt": "Martwy łowca stoi na mapie. Na karcie: Strzelczyni Szubienicy, powstała z wcześniejszej wyprawy. Ma przy sobie 24 złota z utraconej sakiewki. Ekwipunek: Stara Kusza, Ciemny Kaptur, Spalony Płaszcz."
+    "title": "Twój martwy łowca wrócił. Z twoim złotem.",
+    "text": "Polegli łowcy wracają w kolejnych wyprawach, w tym samym ekwipunku, w którym zginęli.",
+    "alt": "Martwy łowca w zbroi i kapturze wychodzi z mroku z mieczem. Z sakiewki u pasa sypią się monety."
   },
   "last": {
-    "title": "Twoja kolej.",
-    "notToday": "Nie dzisiaj?",
+    "title": "Cała wyprawa za darmo.",
     "discord": "Dołącz do Discorda"
   },
   "demo": {

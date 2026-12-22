@@ -39,86 +39,66 @@
     "resume": "Play the animation"
   },
   "fight": {
-    "genre": "A dark fantasy roguelike game",
-    "title": "The Landlord wants {tithe} of your {purse} gold. Pay, or fight?",
-    "text": "See what every enemy carries, then decide. The fight plays out on its own, and luck plays no part.",
-    "runTitle": "The fight plays out on its own.",
-    "runText": "What each side carries decides it.",
+    "title": "The Landlord wants {tithe} of your {purse} gold.",
     "lossTitle": "You lost. The Landlord had {foeLeft} health left.",
-    "lossText": "Change one item, and the ending changes. {in}: {inDoes}.",
     "winTitle": "You won with {winLeft} health left.",
-    "winText": "One change: {out} → {in}. In the game, that choice is yours.",
     "paidTitle": "You paid. You walk on with {rest} gold.",
     "paidText": "You can pay in the first two weeks. In the third, you can only fight.",
     "you": "Your hunter",
-    "landlordIs": "The region's boss",
-    "gold": "{n} gold",
     "pay": "Pay {tithe} gold",
-    "paySub": "walk on with {rest}",
-    "fightSub": "win {bounty} more, or die",
-    "payInstead": "Pay instead",
-    "change": "Change gear",
-    "changeSub": "{out} → {in}",
-    "again": "Old gear again",
     "fightInstead": "Fight instead",
     "skip": "Skip to the end",
     "round": "Round {n}",
     "noJs": "Fight as you are, and you lose in round {round}. Swap {out} for {in}, and you win. Pay, and you walk on with {rest} gold.",
     "alt": "Your hunter, sword in hand, faces the Landlord: a giant of snow-covered wood with embers glowing in its chest.",
-    "clip": "The fight, recorded in the game",
-    "playVideo": "Play video",
-    "pauseVideo": "Pause video",
     "items": {
       "emberbrand": {
-        "name": "Black Sword"
-      },
-      "cinder_lash": {
-        "name": "Smoking Whip"
+        "name": "Black Sword",
+        "does": "every strike burns"
       },
       "ashen_warplate": {
-        "name": "Coffin Lid"
+        "name": "Coffin Lid",
+        "does": "start the fight with 7 shield"
       },
       "riveted_gauntlet": {
         "name": "Rusty Gauntlet",
         "does": "every third strike adds 2 shield"
       },
-      "bloodglass_ring": {
-        "name": "Red Ring",
-        "does": "+2 attack once your health drops below half"
-      },
       "grave_iron_mace": {
         "name": "Iron Club",
         "does": "every third strike hits harder"
+      },
+      "hangmans_hood": {
+        "name": "Dark Hood",
+        "does": "every fourth strike hits twice"
+      },
+      "ashen_lung": {
+        "name": "Smoke Mask",
+        "does": "burns also poison"
       }
     },
     "health": "Health",
     "attack": "Attack",
     "fight": "Fight",
-    "landlordTerm": "The Landlord"
+    "landlordTerm": "The Landlord",
+    "who": "A Landlord is the boss of a region. At the end of each week, one comes to collect.",
+    "auto": "Fights play out on their own, with no luck.",
+    "oneItem": "One item changed.",
+    "swap": "Swap one item, fight again"
   },
-  "warn": {
-    "title": "This fight would kill you. Still going in?",
-    "text": "The Stone of Despair darkens before a fight you would lose. It stays quiet about Landlords.",
-    "alt": "An enemy's sheet in the game. Callused Pruner: 31 health, 4 attack, carries Bent Nail and one more item. A red skull says: this fight would kill you. It would deal 59 damage to your 58 health."
+  "lands": {
+    "title": "The Landlords"
   },
   "road": {
-    "title": "You beat the Landlord. Home, or onward?",
-    "home": "Go home",
-    "homeText": "Bank your gold. Death can't touch it there.",
-    "homeAlt": "At the House: you carry 30 gold, 30 at risk and 110 safe.",
-    "on": "Go on",
-    "onText": "Another week, with everything you carry at stake.",
     "onAlt": "A hunter alone on the map at night, beside a chest, with fog all around."
   },
   "risen": {
-    "title": "Your dead hunter is back. Take the gold?",
-    "titleLost": "The hunter you just lost is back. Take the gold?",
-    "text": "Hunters you lose return in later runs, wearing what they died in. Beat one to recover part of the gold.",
-    "alt": "A dead hunter standing on the map. Its sheet reads: Gallows Marksman, risen from an earlier run. It carries 24 gold of the purse it lost, Old Crossbow, Dark Hood and Burnt Coat."
+    "title": "Your dead hunter is back. With your gold.",
+    "text": "Hunters you lose return in later runs, wearing what they died in.",
+    "alt": "A dead hunter in rusted armour, hooded, walks out of the dark with a sword. Coins fall from the purse on the belt."
   },
   "last": {
-    "title": "Your turn.",
-    "notToday": "Not today?",
+    "title": "A whole run, free.",
     "discord": "Join the Discord"
   },
   "demo": {

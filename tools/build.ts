@@ -1,6 +1,6 @@
 // Builds the static site into the repo root, which GitHub Pages publishes as-is (.nojekyll):
 //   bun run build
-// Reads src/locales/*.json, src/releases.json, src/fight.json, src/privacy.md, src/assets, src/fonts and
+// Reads src/locales/*.json, src/releases.json, src/fight.json, src/landlords.json, src/privacy.md, src/assets, src/fonts and
 // src/presskit. Writes the pages (index.html, <lang>/index.html, presskit/, privacy.html, 404.html),
 // assets/, the press kit zip, sitemap.xml, robots.txt and site.webmanifest. Same inputs give the same files.
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
@@ -107,7 +107,7 @@ async function main(): Promise<void> {
 
   cpSync(join(SRC, "assets"), out("assets"), { recursive: true });
   cpSync(join(SRC, "site.css"), out("assets/site.css"));
-  cpSync(join(SRC, "scene.js"), out("assets/scene.js"));
+  for (const f of ["home.js", "puppet.js", "scene.js"]) cpSync(join(SRC, f), out(`assets/${f}`));
   write("assets/site.js", await buildScript(strings));
   const privacyMd = await Bun.file(join(SRC, "privacy.md")).text();
   copyFonts();

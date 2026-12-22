@@ -39,86 +39,66 @@
     "resume": "Animation fortsetzen"
   },
   "fight": {
-    "genre": "Ein Dark-Fantasy-Roguelike-Spiel",
-    "title": "Der Hausherr will {tithe} von deinen {purse} Gold. Zahlen oder kämpfen?",
-    "text": "Sieh, was jeder Gegner trägt, und entscheide. Der Kampf läuft von selbst, Glück spielt keine Rolle.",
-    "runTitle": "Der Kampf läuft von selbst.",
-    "runText": "Es zählt nur, was beide Seiten tragen.",
+    "title": "Der Hausherr will {tithe} von deinen {purse} Gold.",
     "lossTitle": "Du hast verloren. Der Hausherr hatte noch {foeLeft} LP.",
-    "lossText": "Tausch ein Teil, und der Kampf endet anders. {in}: {inDoes}.",
     "winTitle": "Du hast gewonnen und noch {winLeft} LP übrig.",
-    "winText": "Nur ein Tausch: {out} → {in}. Im Spiel entscheidest du.",
     "paidTitle": "Bezahlt. Du ziehst mit {rest} Gold weiter.",
     "paidText": "In den ersten zwei Wochen kannst du zahlen. In der dritten bleibt nur der Kampf.",
     "you": "Dein Jäger",
-    "landlordIs": "Boss der Region",
-    "gold": "{n} Gold",
     "pay": "{tithe} Gold zahlen",
-    "paySub": "mit {rest} weiterziehen",
-    "fightSub": "+{bounty} Gold oder der Tod",
-    "payInstead": "Doch zahlen",
-    "change": "Teil tauschen",
-    "changeSub": "{out} → {in}",
-    "again": "Alte Ausrüstung",
     "fightInstead": "Doch kämpfen",
     "skip": "Zum Ende springen",
     "round": "Runde {n}",
     "noJs": "So wie jetzt verlierst du in Runde {round}. „{in}“ statt „{out}“, und du gewinnst. Zahlst du, ziehst du mit {rest} Gold weiter.",
     "alt": "Dein Jäger steht mit gezogenem Schwert vor dem Hausherrn: einem Riesen aus verschneitem Holz mit Glut in der Brust.",
-    "clip": "Der Kampf, im Spiel aufgenommen",
-    "playVideo": "Video abspielen",
-    "pauseVideo": "Video pausieren",
     "items": {
       "emberbrand": {
-        "name": "Schwarzes Schwert"
-      },
-      "cinder_lash": {
-        "name": "Rauchende Peitsche"
+        "name": "Schwarzes Schwert",
+        "does": "jeder Schlag verbrennt"
       },
       "ashen_warplate": {
-        "name": "Sargdeckel"
+        "name": "Sargdeckel",
+        "does": "der Kampf beginnt mit 7 Schild"
       },
       "riveted_gauntlet": {
         "name": "Rostige Panzerhand",
         "does": "jeder dritte Schlag gibt 2 Schild"
       },
-      "bloodglass_ring": {
-        "name": "Roter Ring",
-        "does": "+2 Angriff, sobald deine LP unter die Hälfte fallen"
-      },
       "grave_iron_mace": {
         "name": "Eisenkeule",
         "does": "jeder dritte Schlag trifft härter"
+      },
+      "hangmans_hood": {
+        "name": "Dunkle Kapuze",
+        "does": "jeder vierte Schlag trifft doppelt"
+      },
+      "ashen_lung": {
+        "name": "Rauchmaske",
+        "does": "Brand vergiftet auch"
       }
     },
     "health": "Leben",
     "attack": "Angriff",
     "fight": "Kämpfen",
-    "landlordTerm": "Hausherr"
+    "landlordTerm": "Hausherr",
+    "who": "Ein Hausherr ist der Boss einer Region. Am Ende jeder Woche kommt einer zum Kassieren.",
+    "auto": "Der Kampf läuft von selbst, ganz ohne Glück.",
+    "oneItem": "Ein Teil getauscht.",
+    "swap": "Ein Teil tauschen, nochmal kämpfen"
   },
-  "warn": {
-    "title": "Dieser Kampf würde dich töten. Gehst du trotzdem rein?",
-    "text": "Der Verzweiflungsstein verdunkelt sich vor einem Kampf, den du verlieren würdest. Bei Hausherren schweigt er.",
-    "alt": "Die Karte eines Gegners im Spiel. Schwieliger Beschneider: 31 Lebenspunkte, 4 Angriff, trägt „Krummer Nagel“ und einen weiteren Gegenstand. Ein roter Totenkopf warnt: Dieser Kampf würde dich töten. 59 Schaden gegen deine 58 LP."
+  "lands": {
+    "title": "Die Hausherren"
   },
   "road": {
-    "title": "Der Hausherr ist besiegt. Heim oder weiter?",
-    "home": "Heimkehren",
-    "homeText": "Bring dein Gold auf die Bank. Dort kommt der Tod nicht ran.",
-    "homeAlt": "Im Haus: Du nimmst 30 Gold mit, 30 riskiert und 110 sicher.",
-    "on": "Weiterziehen",
-    "onText": "Noch eine Woche, und alles, was du trägst, steht auf dem Spiel.",
     "onAlt": "Ein Jäger nachts allein auf der Karte, neben einer Truhe, ringsum Nebel."
   },
   "risen": {
-    "title": "Dein toter Jäger ist zurück. Holst du dir das Gold?",
-    "titleLost": "Dein eben gefallener Jäger ist zurück. Holst du dir das Gold?",
-    "text": "Gefallene Jäger kehren in späteren Läufen zurück, mit der Ausrüstung, in der sie starben. Besieg einen und hol dir einen Teil des Goldes.",
-    "alt": "Ein toter Jäger steht auf der Karte. In seinem Infofeld: Galgenschützin, auferstanden aus einem früheren Lauf. Sie trägt 24 Gold der Börse, die sie verlor. Ausrüstung: Alte Armbrust, Dunkle Kapuze, Verbrannter Mantel."
+    "title": "Dein toter Jäger ist zurück. Mit deinem Gold.",
+    "text": "Gefallene Jäger kehren in späteren Läufen zurück, mit der Ausrüstung, in der sie starben.",
+    "alt": "Ein toter Jäger in Rüstung und Kapuze tritt mit einem Schwert aus dem Dunkel. Münzen fallen aus dem Beutel an seinem Gürtel."
   },
   "last": {
-    "title": "Du bist dran.",
-    "notToday": "Heute nicht?",
+    "title": "Ein ganzer Lauf, kostenlos.",
     "discord": "Discord beitreten"
   },
   "demo": {

@@ -39,86 +39,66 @@
     "resume": "Retomar a animação"
   },
   "fight": {
-    "genre": "Um jogo roguelike de fantasia sombria",
-    "title": "O Senhorio quer {tithe} das suas {purse} moedas. Pagar ou lutar?",
-    "text": "Veja o que cada inimigo carrega e decida. A luta se resolve sozinha, e a sorte não influi.",
-    "runTitle": "A luta se resolve sozinha.",
-    "runText": "O que cada lado carrega decide o resultado.",
+    "title": "O Senhorio quer {tithe} das suas {purse} moedas.",
     "lossTitle": "Você perdeu. O Senhorio ficou com {foeLeft} de vida.",
-    "lossText": "Troque um item, e o final muda. {in}: {inDoes}.",
     "winTitle": "Você venceu com {winLeft} de vida.",
-    "winText": "Só uma troca: {out} → {in}. No jogo, quem escolhe é você.",
     "paidTitle": "Você pagou. Segue com {rest} de ouro.",
     "paidText": "Dá para pagar nas duas primeiras semanas. Na terceira, só resta lutar.",
     "you": "Você",
-    "landlordIs": "O chefe da região",
-    "gold": "{n} de ouro",
     "pay": "Pagar {tithe}",
-    "paySub": "e seguir com {rest}",
-    "fightSub": "ganhe mais {bounty} ou morra",
-    "payInstead": "Melhor pagar",
-    "change": "Trocar um item",
-    "changeSub": "{out} → {in}",
-    "again": "Lutar como antes",
     "fightInstead": "Melhor lutar",
     "skip": "Pular para o final",
     "round": "Rodada {n}",
     "noJs": "Se lutar assim, você perde na rodada {round}. Com {in} no lugar de {out}, você vence. Se pagar, segue com {rest} de ouro.",
     "alt": "Seu caçador, de espada na mão, encara o Senhorio: um gigante de madeira coberta de neve, com brasas acesas no peito.",
-    "clip": "A luta, gravada no jogo",
-    "playVideo": "Reproduzir vídeo",
-    "pauseVideo": "Pausar vídeo",
     "items": {
       "emberbrand": {
-        "name": "Espada Negra"
-      },
-      "cinder_lash": {
-        "name": "Chicote Fumegante"
+        "name": "Espada Negra",
+        "does": "todo golpe queima"
       },
       "ashen_warplate": {
-        "name": "Tampa de Caixão"
+        "name": "Tampa de Caixão",
+        "does": "a luta começa com 7 de escudo"
       },
       "riveted_gauntlet": {
         "name": "Manopla Enferrujada",
         "does": "cada terceiro golpe dá 2 de escudo"
       },
-      "bloodglass_ring": {
-        "name": "Anel Vermelho",
-        "does": "+2 de ataque quando sua vida cai abaixo da metade"
-      },
       "grave_iron_mace": {
         "name": "Clava de Ferro",
         "does": "cada terceiro golpe bate mais forte"
+      },
+      "hangmans_hood": {
+        "name": "Capuz Escuro",
+        "does": "cada quarto golpe se repete"
+      },
+      "ashen_lung": {
+        "name": "Máscara de Fumaça",
+        "does": "a queimadura também envenena"
       }
     },
     "health": "Vida",
     "attack": "Ataque",
     "fight": "Lutar",
-    "landlordTerm": "Senhorio"
+    "landlordTerm": "Senhorio",
+    "who": "Senhorio é o chefe de uma região. No fim de cada semana, um deles vem cobrar.",
+    "auto": "A luta se resolve sozinha, sem sorte.",
+    "oneItem": "Um item trocado.",
+    "swap": "Trocar um item e lutar de novo"
   },
-  "warn": {
-    "title": "Esta luta mataria você. Vai entrar mesmo assim?",
-    "text": "A Pedra do Desespero escurece antes de uma luta que você perderia. Sobre os Senhorios, ela se cala.",
-    "alt": "A ficha de um inimigo no jogo. Podador Calejado: 31 de vida, 4 de ataque, carrega Prego Torto e mais um item. Uma caveira vermelha avisa: esta luta mataria você. Ela causaria 59 de dano aos seus 58 PV."
+  "lands": {
+    "title": "Os Senhorios"
   },
   "road": {
-    "title": "Você venceu o Senhorio. Voltar para casa ou seguir?",
-    "home": "Voltar para casa",
-    "homeText": "Guarde o ouro no cofre. Lá a morte não chega.",
-    "homeAlt": "Na Casa: você leva 30 de ouro, com 30 em risco e 110 a salvo.",
-    "on": "Seguir em frente",
-    "onText": "Mais uma semana, com tudo o que você leva em risco.",
     "onAlt": "Uma figura encapuzada sozinha no mapa à noite, ao lado de um baú, com névoa por todos os lados."
   },
   "risen": {
-    "title": "Seu personagem morto voltou. Vai pegar o ouro?",
-    "titleLost": "O personagem que você acabou de perder voltou. Vai pegar o ouro?",
-    "text": "Quem você perde volta em partidas futuras, vestindo o que usava ao morrer. Vença a luta e recupere parte do ouro.",
-    "alt": "Um corpo reerguido, de pé no mapa. A ficha diz: Atiradora da Forca, reerguida de uma partida anterior. Leva 24 de ouro da bolsa que perdeu, Besta Velha, Capuz Escuro e Casaco Queimado."
+    "title": "Seu personagem morto voltou. Com o seu ouro.",
+    "text": "Quem você perde volta em partidas futuras, vestindo o que usava ao morrer.",
+    "alt": "Um caçador morto, de capuz e armadura, sai do escuro com uma espada. Moedas caem da bolsa no cinto."
   },
   "last": {
-    "title": "Sua vez.",
-    "notToday": "Hoje não?",
+    "title": "Uma partida inteira, de graça.",
     "discord": "Entrar no Discord"
   },
   "demo": {

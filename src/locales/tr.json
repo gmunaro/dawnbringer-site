@@ -39,86 +39,66 @@
     "resume": "Animasyonu sürdür"
   },
   "fight": {
-    "genre": "Karanlık fantezi roguelike oyunu",
-    "title": "Ev sahibi {tithe} altın istiyor, kesende {purse} var. Öder misin, savaşır mısın?",
-    "text": "Her düşmanın ne taşıdığını gör, sonra karar ver. Savaş kendi kendine ilerler, şansa yer yok.",
-    "runTitle": "Savaş kendi kendine ilerliyor.",
-    "runText": "Sonucu iki tarafın taşıdıkları belirler.",
+    "title": "Ev sahibi {tithe} altın istiyor, kesende {purse} var.",
     "lossTitle": "Kaybettin. Ev sahibinin {foeLeft} CP'si kalmıştı.",
-    "lossText": "Tek bir eşyayı değiştir, sonu da değişsin. {in}: {inDoes}.",
     "winTitle": "Kazandın, {winLeft} CP'n kaldı.",
-    "winText": "Tek değişiklik: {out} → {in}. Oyunda seçim senin.",
     "paidTitle": "Ödedin. {rest} altınla yola devam.",
     "paidText": "İlk iki hafta ödeyebilirsin. Üçüncü haftada savaşmaktan başka yol yok.",
     "you": "Avcın",
-    "landlordIs": "Bölgenin boss'u",
-    "gold": "{n} altın",
     "pay": "{tithe} altın öde",
-    "paySub": "{rest} altınla devam et",
-    "fightSub": "+{bounty} altın ya da ölüm",
-    "payInstead": "Ödemeyi seç",
-    "change": "Ekipmanı değiştir",
-    "changeSub": "{out} → {in}",
-    "again": "Eski ekipmanla",
     "fightInstead": "Savaşmayı seç",
     "skip": "Sona atla",
     "round": "Tur {n}",
     "noJs": "Bu ekipmanla savaşırsan {round}. turda kaybedersin. {out} yerine {in} takarsan kazanırsın. Ödersen {rest} altınla yola devam edersin.",
     "alt": "Avcın, elinde kılıçla Ev sahibinin karşısında: karla kaplı kütüklerden bir dev, göğsünde korlar yanıyor.",
-    "clip": "Oyunun içinden kaydedilmiş savaş",
-    "playVideo": "Videoyu oynat",
-    "pauseVideo": "Videoyu duraklat",
     "items": {
       "emberbrand": {
-        "name": "Kara Kılıç"
-      },
-      "cinder_lash": {
-        "name": "Tüten Kırbaç"
+        "name": "Kara Kılıç",
+        "does": "her vuruş yakar"
       },
       "ashen_warplate": {
-        "name": "Tabut Kapağı"
+        "name": "Tabut Kapağı",
+        "does": "savaşa 7 kalkanla başlarsın"
       },
       "riveted_gauntlet": {
         "name": "Paslı Eldiven",
         "does": "her üçüncü vuruş 2 kalkan verir"
       },
-      "bloodglass_ring": {
-        "name": "Kırmızı Yüzük",
-        "does": "CP yarının altına düşünce +2 saldırı"
-      },
       "grave_iron_mace": {
         "name": "Demir Gürz",
         "does": "her üçüncü vuruş daha sert"
+      },
+      "hangmans_hood": {
+        "name": "Koyu Başlık",
+        "does": "her dördüncü vuruş tekrarlanır"
+      },
+      "ashen_lung": {
+        "name": "Duman Maskesi",
+        "does": "yanık zehir de verir"
       }
     },
     "health": "CP",
     "attack": "Saldırı",
     "fight": "Savaş",
-    "landlordTerm": "Ev sahibi"
+    "landlordTerm": "Ev sahibi",
+    "who": "Ev sahibi, bir bölgenin boss'udur. Her haftanın sonunda biri payını almaya gelir.",
+    "auto": "Savaş kendi kendine ilerler, şansa yer yok.",
+    "oneItem": "Tek ekipman değişti.",
+    "swap": "Bir ekipman değiştir, yine savaş"
   },
-  "warn": {
-    "title": "Bu savaş seni öldürür. Yine de girecek misin?",
-    "text": "Umutsuzluk Taşı, kaybedeceğin bir savaştan önce kararır. Karşındaki bir Ev sahibiyse sessiz kalır.",
-    "alt": "Oyundaki bir düşman kartı. Nasırlı Budayıcı: 31 CP, 4 saldırı, üzerinde Eğri Çivi ve bir eşya daha var. Kırmızı bir kurukafanın yanında şu yazıyor: Bu savaş seni öldürür. 58 CP'ne 59 hasar verirdi."
+  "lands": {
+    "title": "Ev sahipleri"
   },
   "road": {
-    "title": "Ev sahibini yendin. Eve mi, ileri mi?",
-    "home": "Eve dön",
-    "homeText": "Altınını bankaya yatır. Ölüm ona orada dokunamaz.",
-    "homeAlt": "Hane ekranı: taşıdığın altın 30. 30 altın riskte, 110 altın güvende.",
-    "on": "Yola devam et",
-    "onText": "Bir hafta daha. Taşıdığın her şey riskte.",
     "onAlt": "Gece haritada tek başına bir avcı. Yanında bir sandık, dört bir yanında sis var."
   },
   "risen": {
-    "title": "Ölen avcın geri döndü. Altını alacak mısın?",
-    "titleLost": "Az önce kaybettiğin avcı geri döndü. Altını alacak mısın?",
-    "text": "Kaybettiğin avcılar sonraki koşularda, öldükleri andaki ekipmanla geri döner. Birini yen, altının bir kısmını geri al.",
-    "alt": "Haritada duran ölü bir avcı. Kartında yazanlar: Darağacı Nişancısı, önceki bir koşudan dirilmiş. Kaybettiği kesenin 24 altınını taşıyor. Taşıdıkları: Eski Arbalet, Koyu Başlık, Yanık Palto."
+    "title": "Ölen avcın geri döndü. Altınınla birlikte.",
+    "text": "Kaybettiğin avcılar sonraki koşularda, öldükleri andaki ekipmanla geri döner.",
+    "alt": "Zırhlı ve başlıklı ölü bir avcı, elinde kılıçla karanlıktan çıkıyor. Kemerindeki keseden altınlar dökülüyor."
   },
   "last": {
-    "title": "Sıra sende.",
-    "notToday": "Bugün vaktin yok mu?",
+    "title": "Baştan sona bir koşu, ücretsiz.",
     "discord": "Discord'a katıl"
   },
   "demo": {
