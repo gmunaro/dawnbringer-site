@@ -202,6 +202,13 @@
     });
   }
 
+  // The key art behind the last call waits in a <noscript> until the visitor is near it.
+  const dawn = document.querySelector(".dawn");
+  const paint = () => { dawn.innerHTML = dawn.textContent; }; // the page's own markup, from tools/home.ts
+  if (dawn && "IntersectionObserver" in window) {
+    new IntersectionObserver(([e], io) => { if (e.isIntersecting) { io.disconnect(); paint(); } }, { rootMargin: "800px 0px" }).observe(dawn);
+  } else if (dawn) paint();
+
   // After a click on a demo file: how to open it on that system, right under the button (or, on the
   // download page, in the list below).
   document.addEventListener("click", (e) => {

@@ -91,7 +91,7 @@
   "warn": {
     "title": "Bu savaş seni öldürür. Yine de girecek misin?",
     "text": "Umutsuzluk Taşı, kaybedeceğin bir savaştan önce kararır. Karşındaki bir Ev sahibiyse sessiz kalır.",
-    "alt": "Oyundaki bir düşman kartı. Nasırlı Budayıcı: 31 CP, 4 saldırı, üzerinde Eğri Çivi ve bir eşya daha var. Kırmızı bir kurukafanın yanında şu yazıyor: Bu savaş seni öldürür. 58 CP'ne 59 hasar verirdi."
+    "alt": "Oyundaki bir düşman kartından ayrıntılar: Nasırlı Budayıcı, elinde topuzla zırhlı dev bir figür, yanında bir geyik ve bir serçe sürüsü. Kartta şu yazıyor: Senin CP 58 / 58, kese 60. 58 CP'ne 59 hasar verirdi."
   },
   "road": {
     "title": "Ev sahibini yendin. Eve mi, ileri mi?",
@@ -100,7 +100,7 @@
     "homeAlt": "Hane ekranı: taşıdığın altın 30. 30 altın riskte, 110 altın güvende.",
     "on": "Yola devam et",
     "onText": "Bir hafta daha. Taşıdığın her şey riskte.",
-    "onAlt": "Gece haritada tek başına bir avcı. Yanında bir sandık, dört bir yanında sis var."
+    "onAlt": "Zırhlı bir avcı, elinde kılıçla Kemikhane Ağzı'nın karşısında. İkinci haftanın bu Ev sahibi, yuvarlak ağzı dişlerle dolu dev bir taş solucan."
   },
   "risen": {
     "title": "Ölen avcın geri döndü. Altını alacak mısın?",
@@ -111,7 +111,8 @@
   "last": {
     "title": "Sıra sende.",
     "notToday": "Bugün vaktin yok mu?",
-    "discord": "Discord'a katıl"
+    "discord": "Discord'a katıl",
+    "artAlt": "Kırmızı pelerinli, zırhlı bir avcı, sular altındaki yıkıntıların üzerindeki bir kayada fener kaldırıyor. Karşısında, parçalanmış güneş tutulmasının altında dev bir taş yaratık var."
   },
   "demo": {
     "title": "Ücretsiz masaüstü demosunu indir",

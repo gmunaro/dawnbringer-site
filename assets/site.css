@@ -87,10 +87,9 @@ h1, h2, h3, .big { font-family: var(--title); font-weight: 600; color: var(--bon
   left: clamp(100cqw - var(--full), 50cqw - var(--full) * (var(--x) + var(--w) / 2) / 1280, 0px);
   top: clamp(100cqh - var(--full) * 0.5625, 50cqh - var(--full) * (var(--y) + var(--h) / 2) / 1280, 0px);
 }
-.c-card { --x: 84; --y: 160; --w: 580; --h: 386; }
 .c-risen { --x: 320; --y: 299; --w: 450; --h: 302; }
 .c-camp { --x: 866; --y: 446; --w: 406; --h: 182; }
-.c-night { --x: 372; --y: 196; --w: 504; --h: 226; }
+.c-onward { --x: 292; --y: 210; --w: 818; --h: 367; }
 .c-duel { --x: 330; --y: 180; --w: 700; --h: 440; }
 .c-art { --x: 20; --y: 60; --w: 1110; --h: 600; }
 
@@ -193,6 +192,9 @@ p.on-any, .is-droid p.on-droid, .is-ios p.on-ios { display: block; }
 .ask .text { padding: 20px var(--gut) 0; }
 .ask h2, .road > h2 { font-size: 32px; }
 .ask .text p { margin-top: 10px; font-size: 18px; max-width: 32em; }
+.foe { display: grid; grid-template-columns: 4fr 3fr; align-items: end; gap: 14px 28px; padding: 0 var(--gut) 8px; background: #0D0715; }
+.foe img { display: block; width: 100%; height: auto; }
+.foe-toll { grid-column: 1 / -1; }
 .road { margin-top: 56px; }
 .road > h2 { padding: 0 var(--gut) 18px; }
 .way { padding-bottom: 26px; }
@@ -201,21 +203,18 @@ p.on-any, .is-droid p.on-droid, .is-ios p.on-ios { display: block; }
 .way.home { background: var(--stone); }
 .way.on { background: var(--blood); }
 
-/* The last call, gold because it is all about getting the game. */
-.last { margin-top: 56px; }
-.yes { background: var(--gold); color: var(--ink); padding: 34px var(--gut) 24px; }
-.yes h2 { color: var(--ink); font-size: 44px; }
+/* The last call, over the key art: its empty sky holds the text, its dark water the way out. */
+.last { margin-top: 56px; display: flex; flex-direction: column; background: #110918; }
+.dawn { order: 1; aspect-ratio: 16 / 9; margin-top: -20px; }
+.dawn img { display: block; width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: linear-gradient(transparent, #000 30%); mask-image: linear-gradient(transparent, #000 30%); }
+.yes { position: relative; padding: 34px var(--gut) 0; }
+.yes h2 { font-size: 44px; }
 .yes > p { font-size: 18px; margin-top: 4px; text-wrap: balance; }
 .yes .get { margin-top: 18px; }
-.yes .cta { background: var(--ink); color: var(--glow); }
-.yes .cta:hover { background: var(--ink-3); }
-.yes a:not(.cta, .btn), .yes a:not(.cta, .btn):hover, .yes .steps, .yes .how { color: var(--ink); }
-.yes :focus-visible { outline-color: var(--ink); }
 .yes .version { margin-top: 18px; font-size: 15px; }
-.no { background: var(--stone); padding: 28px var(--gut) 30px; }
+.no { order: 2; background: #07040B; padding: 24px var(--gut) 34px; }
 .no h2 { font-size: 28px; }
-.no .btn { display: inline-flex; margin-top: 14px; background: var(--ink-3); }
-.no .btn:hover { background: var(--ink); }
+.no .btn { display: inline-flex; margin-top: 14px; }
 
 main > .wrap:last-child { padding-bottom: 48px; }
 .foot { padding: 26px var(--gut) 34px; font-size: 15px; color: var(--muted); }
@@ -410,8 +409,8 @@ h1 { font-size: 34px; }
   .way-in:has(.how:not([hidden])) .get { display: contents; }
 
   .ask { display: grid; grid-template-columns: 7fr 5fr; align-items: center; padding: 0; background: var(--ink-3); }
-  .ask .crop { clip-path: polygon(0 0, 100% 0, calc(100% - 2 * var(--cut)) 100%, 0 100%); aspect-ratio: 3 / 2; }
-  .c-card { --x: 60; --y: 42; --w: 756; --h: 504; }
+  .foe { grid-template-columns: 5fr 4fr; align-content: center; gap: 24px 48px; aspect-ratio: 3 / 2; padding: 0 17% 0 max(var(--gut), 10%); }
+  .ask > :is(.crop, .foe) { clip-path: polygon(0 0, 100% 0, calc(100% - 2 * var(--cut)) 100%, 0 100%); aspect-ratio: 3 / 2; }
   .ask.flip { grid-template-columns: 5fr 7fr; }
   .ask.flip .crop { order: 2; clip-path: polygon(calc(2 * var(--cut)) 0, 100% 0, 100% 100%, 0 100%); }
   .ask .text { padding: 40px clamp(40px, 5vw, 96px); }
@@ -426,16 +425,17 @@ h1 { font-size: 34px; }
   .way.home { clip-path: polygon(0 0, 100% 0, calc(100% - 2 * var(--cut)) 100%, 0 100%); margin-right: calc(-1 * var(--cut) + 2px); }
   .way.on { clip-path: polygon(calc(2 * var(--cut)) 0, 100% 0, 100% 100%, 0 100%); margin-left: calc(-1 * var(--cut) + 2px); }
   .way.on :is(h3, p) { padding-left: calc(2 * var(--cut) + 20px); }
-  .last { margin: 0; display: grid; grid-template-columns: 2fr 1fr; }
-  .yes { padding-block: 60px 48px; }
-  .yes:not(:only-child) { clip-path: polygon(0 0, 100% 0, calc(100% - 2 * var(--cut)) 100%, 0 100%); margin-right: calc(-1 * var(--cut) + 2px); }
-  .yes:only-child { grid-column: 1 / -1; }
+  .last { position: relative; margin: 0; min-height: max(56.25vw, 720px); justify-content: space-between; align-items: flex-start; }
+  .dawn { position: absolute; inset: 0; margin: 0; aspect-ratio: auto; }
+  .dawn img { object-position: 12% 100%; -webkit-mask-image: none; mask-image: none; }
+  .yes { padding-top: 64px; }
   .yes h2 { font-size: 72px; }
   .yes > p { font-size: 20px; }
   .yes .get { max-width: none; }
   .yes .version { font-size: 16px; }
-  .no { padding: 60px var(--gut) 60px calc(3 * var(--cut)); clip-path: polygon(calc(2 * var(--cut)) 0, 100% 0, 100% 100%, 0 100%); margin-left: calc(-1 * var(--cut) + 2px); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
-  .no h2 { font-size: 36px; }
+  .no { position: relative; align-self: flex-end; display: flex; align-items: center; gap: 24px; padding: 0 var(--gut) 40px; background: none; }
+  .no h2 { font-size: 30px; }
+  .no .btn { margin: 0; }
   .foot { display: grid; grid-template-columns: 1fr auto; gap: 0 40px; align-items: baseline; padding-top: 32px; }
   .foot ul { margin: 0; }
   .foot p:nth-of-type(even) { text-align: right; }

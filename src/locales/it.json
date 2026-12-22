@@ -91,7 +91,7 @@
   "warn": {
     "title": "Questo scontro ti ucciderebbe. Ci vai lo stesso?",
     "text": "La Pietra della Disperazione si oscura prima di uno scontro che perderesti. Davanti ai Signori, tace.",
-    "alt": "Scheda di un nemico nel gioco. Potatore Calloso: salute 31, attacco 4, porta Chiodo Storto e un altro oggetto. Un teschio rosso avverte: questo scontro ti ucciderebbe. Infliggerebbe 59 di danno ai tuoi 58 PV."
+    "alt": "Dettagli della scheda di un nemico nel gioco: Potatore Calloso, un'enorme figura in armatura con una mazza, insieme a un cervo e a uno stormo di passeri. La scheda dice: i tuoi PV 58 / 58, borsa 60. Infliggerebbe 59 di danno ai tuoi 58 PV."
   },
   "road": {
     "title": "Hai battuto il Signore. A casa o avanti?",
@@ -100,7 +100,7 @@
     "homeAlt": "Nella Casa: porti con te 30 oro, 30 a rischio e 110 al sicuro.",
     "on": "Vai avanti",
     "onText": "Un'altra settimana, e rischi tutto quello che porti.",
-    "onAlt": "Di notte, un cacciatore da solo sulla mappa accanto a un forziere, con la nebbia tutt'intorno."
+    "onAlt": "Un cacciatore in armatura, spada in pugno, davanti a Le Fauci dell'Ossario, un Signore della seconda settimana: un gigantesco verme di pietra con la bocca rotonda piena di denti."
   },
   "risen": {
     "title": "Il tuo cacciatore morto è tornato. Ti prendi l'oro?",
@@ -111,7 +111,8 @@
   "last": {
     "title": "Tocca a te.",
     "notToday": "Oggi no?",
-    "discord": "Entra nel Discord"
+    "discord": "Entra nel Discord",
+    "artAlt": "Un cacciatore in armatura con il mantello rosso alza una lanterna su una roccia davanti a rovine allagate, di fronte a una gigantesca creatura di pietra sotto un'eclissi solare spezzata."
   },
   "demo": {
     "title": "Scarica la demo gratis per PC",

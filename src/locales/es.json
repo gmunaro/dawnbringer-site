@@ -91,7 +91,7 @@
   "warn": {
     "title": "Esta pelea te mataría. ¿Entras de todos modos?",
     "text": "La Piedra de la Desesperación se oscurece antes de una pelea que perderías. Sobre los Terratenientes, calla.",
-    "alt": "La ficha de un enemigo en el juego. Podador Calloso: 31 de vida, 4 de ataque, lleva Clavo Torcido y un objeto más. Una calavera roja avisa: esta pelea te mataría. Causaría 59 de daño a tus 58 PV."
+    "alt": "Detalles de la ficha de un enemigo en el juego: Podador Calloso, una figura enorme con armadura y maza, junto a un ciervo y una bandada de gorriones. La ficha dice: tus PV 58 / 58, bolsa 60. Causaría 59 de daño a tus 58 PV."
   },
   "road": {
     "title": "Venciste al Terrateniente. ¿Volver a casa o seguir?",
@@ -100,7 +100,7 @@
     "homeAlt": "En la Casa: llevas 30 de oro, con 30 en riesgo y 110 a salvo.",
     "on": "Seguir adelante",
     "onText": "Otra semana, con todo lo que llevas en riesgo.",
-    "onAlt": "Una figura encapuchada sola en el mapa de noche, junto a un cofre, con niebla por todas partes."
+    "onAlt": "Con armadura y espada en mano, tu personaje frente a Las Fauces del Osario, un Terrateniente de la segunda semana: un gusano gigante de piedra con la boca redonda llena de dientes."
   },
   "risen": {
     "title": "Tu personaje muerto ha vuelto. ¿Vas por el oro?",
@@ -111,7 +111,8 @@
   "last": {
     "title": "Tu turno.",
     "notToday": "¿Hoy no?",
-    "discord": "Entrar al Discord"
+    "discord": "Entrar al Discord",
+    "artAlt": "Una figura con armadura y capa roja alza un farol en una roca sobre ruinas inundadas, frente a una enorme criatura de piedra bajo un eclipse solar partido."
   },
   "demo": {
     "title": "Descarga la demo gratis para PC",

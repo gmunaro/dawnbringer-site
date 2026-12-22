@@ -91,7 +91,7 @@
   "warn": {
     "title": "Dieser Kampf würde dich töten. Gehst du trotzdem rein?",
     "text": "Der Verzweiflungsstein verdunkelt sich vor einem Kampf, den du verlieren würdest. Bei Hausherren schweigt er.",
-    "alt": "Die Karte eines Gegners im Spiel. Schwieliger Beschneider: 31 Lebenspunkte, 4 Angriff, trägt „Krummer Nagel“ und einen weiteren Gegenstand. Ein roter Totenkopf warnt: Dieser Kampf würde dich töten. 59 Schaden gegen deine 58 LP."
+    "alt": "Ausschnitte aus der Karte eines Gegners im Spiel: Schwieliger Beschneider, eine riesige Gestalt in Rüstung mit Streitkolben, dazu ein Hirsch und ein Schwarm Spatzen. Auf der Karte steht: Deine LP 58 / 58, Börse 60. Er würde dir 59 Schaden zufügen. Du hast 58 LP."
   },
   "road": {
     "title": "Der Hausherr ist besiegt. Heim oder weiter?",
@@ -100,7 +100,7 @@
     "homeAlt": "Im Haus: Du nimmst 30 Gold mit, 30 riskiert und 110 sicher.",
     "on": "Weiterziehen",
     "onText": "Noch eine Woche, und alles, was du trägst, steht auf dem Spiel.",
-    "onAlt": "Ein Jäger nachts allein auf der Karte, neben einer Truhe, ringsum Nebel."
+    "onAlt": "Ein Jäger in Rüstung steht mit gezogenem Schwert vor dem Beinhausschlund, einem Hausherrn der zweiten Woche: einem riesigen Wurm aus Stein, das runde Maul voller Zähne."
   },
   "risen": {
     "title": "Dein toter Jäger ist zurück. Holst du dir das Gold?",
@@ -111,7 +111,8 @@
   "last": {
     "title": "Du bist dran.",
     "notToday": "Heute nicht?",
-    "discord": "Discord beitreten"
+    "discord": "Discord beitreten",
+    "artAlt": "Ein gepanzerter Jäger mit rotem Umhang hebt auf einem Felsen über überfluteten Ruinen eine Laterne, gegenüber einer riesigen Steinkreatur unter einer zerbrochenen Sonnenfinsternis."
   },
   "demo": {
     "title": "Kostenlose PC-Demo herunterladen",

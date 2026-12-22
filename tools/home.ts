@@ -103,6 +103,16 @@ ${getBlock(c)}
 const picture = (c: Ctx, id: string, alt: string) =>
   `<div class="crop c-${id}"><img src="${c.shot(id)}" width="1280" height="720" loading="lazy" decoding="async" alt="${esc(alt)}"></div>`;
 
+/** Three details of one enemy's sheet, at the size of the capture: who it is, who stands with it, and what the fight would cost. */
+const foe = (c: Ctx) => {
+  const detail = (id: string, w: number, h: number) => `<img class="${id}" src="${c.shot(id)}" width="${w}" height="${h}" loading="lazy" decoding="async" alt="">`;
+  return `<div class="foe" role="img" aria-label="${esc(c.t.warn.alt)}">${detail("foe-big", 250, 290)}${detail("foe-pack", 200, 106)}${detail("foe-toll", 624, 92)}</div>`;
+};
+
+/** The key art behind the last call. src/site.js takes it out of <noscript> when the visitor gets near, so it never competes with the first screen. */
+const dawn = (c: Ctx) =>
+  `<div class="dawn"><noscript><img src="${c.shot("dawn-narrow")}" srcset="${c.shot("dawn-narrow")} 1080w, ${c.shot("dawn")} 1920w" sizes="100vw" width="1920" height="1080" alt="${esc(c.t.last.artAlt)}"></noscript></div>`;
+
 /** The home page: the fight, the warning, home or onward, the hunter that comes back, and the last call. */
 export function homePage(c: Ctx): Page {
   const { t, loc } = c;
@@ -110,14 +120,14 @@ export function homePage(c: Ctx): Page {
   const version = c.demo ? `<p class="version">${fill(t.demo.version, { version: c.demo.version })} ${dateOf(loc, c.demo.date)}${c.changelog ? ` · <a href="${hrefOf(loc, "changelog/")}">${esc(t.changelog.more)}</a>` : ""}</p>` : "";
   const main = `${fightSection(c)}
 <section class="ask">
-${picture(c, "card", t.warn.alt)}
+${foe(c)}
 <div class="text"><h2>${esc(t.warn.title)}</h2><p>${esc(t.warn.text)}</p></div>
 </section>
 <section class="road">
 <h2>${esc(t.road.title)}</h2>
 <div class="ways">
 <div class="way home">${picture(c, "camp", t.road.homeAlt)}<h3>${esc(t.road.home)}</h3><p>${esc(t.road.homeText)}</p></div>
-<div class="way on">${picture(c, "night", t.road.onAlt)}<h3>${esc(t.road.on)}</h3><p>${esc(t.road.onText)}</p></div>
+<div class="way on">${picture(c, "onward", t.road.onAlt)}<h3>${esc(t.road.on)}</h3><p>${esc(t.road.onText)}</p></div>
 </div>
 </section>
 <section class="ask flip">
@@ -125,6 +135,7 @@ ${picture(c, "risen", t.risen.alt)}
 <div class="text"><h2 id="risen" data-lost="${esc(t.risen.titleLost)}">${esc(t.risen.title)}</h2><p>${esc(t.risen.text)}</p></div>
 </section>
 <section class="last">
+${dawn(c)}
 <div class="yes">
 <h2>${esc(t.last.title)}</h2>
 <p class="note">${esc(t.play.note)}</p>

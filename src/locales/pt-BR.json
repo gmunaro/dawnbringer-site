@@ -91,7 +91,7 @@
   "warn": {
     "title": "Esta luta mataria você. Vai entrar mesmo assim?",
     "text": "A Pedra do Desespero escurece antes de uma luta que você perderia. Sobre os Senhorios, ela se cala.",
-    "alt": "A ficha de um inimigo no jogo. Podador Calejado: 31 de vida, 4 de ataque, carrega Prego Torto e mais um item. Uma caveira vermelha avisa: esta luta mataria você. Ela causaria 59 de dano aos seus 58 PV."
+    "alt": "Detalhes da ficha de um inimigo no jogo: Podador Calejado, um vulto enorme de armadura com uma maça, junto de um cervo e de um bando de pardais. A ficha diz: seus PV 58 / 58, bolsa 60. Ela causaria 59 de dano aos seus 58 PV."
   },
   "road": {
     "title": "Você venceu o Senhorio. Voltar para casa ou seguir?",
@@ -100,7 +100,7 @@
     "homeAlt": "Na Casa: você leva 30 de ouro, com 30 em risco e 110 a salvo.",
     "on": "Seguir em frente",
     "onText": "Mais uma semana, com tudo o que você leva em risco.",
-    "onAlt": "Uma figura encapuzada sozinha no mapa à noite, ao lado de um baú, com névoa por todos os lados."
+    "onAlt": "De armadura e espada na mão, seu personagem encara a Goela do Ossário, um Senhorio da segunda semana: um verme gigante de pedra com a boca redonda cheia de dentes."
   },
   "risen": {
     "title": "Seu personagem morto voltou. Vai pegar o ouro?",
@@ -111,7 +111,8 @@
   "last": {
     "title": "Sua vez.",
     "notToday": "Hoje não?",
-    "discord": "Entrar no Discord"
+    "discord": "Entrar no Discord",
+    "artAlt": "De armadura e capa vermelha, uma figura ergue uma lanterna numa rocha diante de ruínas alagadas e encara uma criatura colossal de pedra sob um eclipse solar partido."
   },
   "demo": {
     "title": "Baixe a demo grátis para computador",

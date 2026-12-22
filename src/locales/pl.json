@@ -91,7 +91,7 @@
   "warn": {
     "title": "Ta walka by cię zabiła. Wchodzisz mimo to?",
     "text": "Kamień Rozpaczy ciemnieje przed walką, z której nie wyjdziesz z życiem. O Właścicielach milczy.",
-    "alt": "Karta wroga w grze. Stwardniały Przycinacz: zdrowie 31, atak 4, niesie Krzywy Gwóźdź i jeszcze jeden przedmiot. Czerwona czaszka ostrzega: ta walka by cię zabiła. Wróg zadałby 59 obrażeń, a masz 58 zdrowia."
+    "alt": "Fragmenty karty wroga w grze: Stwardniały Przycinacz, ogromna postać w zbroi z buzdyganem, a przy nim jeleń i stadko wróbli. Na karcie: twoje PŻ 58 / 58, sakiewka 60. Walka zadałaby 59 obrażeń, a masz 58 PŻ."
   },
   "road": {
     "title": "Właściciel pokonany. Do domu czy dalej?",
@@ -100,7 +100,7 @@
     "homeAlt": "W Domu: zabierasz 30 złota, 30 na szali i 110 bezpieczne.",
     "on": "Idź dalej",
     "onText": "Kolejny tydzień, a na szali wszystko, co niesiesz.",
-    "onAlt": "Samotny łowca nocą na mapie, przy skrzyni, wokół mgła."
+    "onAlt": "Łowca w zbroi, z mieczem w dłoni, staje przed Paszczą Kostnicy, Właścicielem drugiego tygodnia: to olbrzymi kamienny czerw o okrągłej paszczy pełnej zębów."
   },
   "risen": {
     "title": "Twój martwy łowca wrócił. Zabierzesz mu złoto?",
@@ -111,7 +111,8 @@
   "last": {
     "title": "Twoja kolej.",
     "notToday": "Nie dzisiaj?",
-    "discord": "Dołącz do Discorda"
+    "discord": "Dołącz do Discorda",
+    "artAlt": "Opancerzony łowca w czerwonej pelerynie unosi latarnię na skale nad zalanymi ruinami, naprzeciw potężnej kamiennej istoty pod rozbitym zaćmieniem słońca."
   },
   "demo": {
     "title": "Pobierz darmowe demo na komputer",

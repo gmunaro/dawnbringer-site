@@ -112,10 +112,9 @@ position: absolute; max-width: none; width: var(--full); height: calc(var(--full
 left: clamp(100cqw - var(--full), 50cqw - var(--full) * (var(--x) + var(--w) / 2) / 1280, 0px);
 top: clamp(100cqh - var(--full) * 0.5625, 50cqh - var(--full) * (var(--y) + var(--h) / 2) / 1280, 0px);
 }
-.c-card { --x: 84; --y: 160; --w: 580; --h: 386; }
 .c-risen { --x: 320; --y: 299; --w: 450; --h: 302; }
 .c-camp { --x: 866; --y: 446; --w: 406; --h: 182; }
-.c-night { --x: 372; --y: 196; --w: 504; --h: 226; }
+.c-onward { --x: 292; --y: 210; --w: 818; --h: 367; }
 .c-duel { --x: 330; --y: 180; --w: 700; --h: 440; }
 .c-art { --x: 20; --y: 60; --w: 1110; --h: 600; }
 .top { display: flex; align-items: center; gap: 16px; height: var(--top); padding: 0 var(--gut); }
@@ -208,6 +207,9 @@ p.on-any, .is-droid p.on-droid, .is-ios p.on-ios { display: block; }
 .ask .text { padding: 20px var(--gut) 0; }
 .ask h2, .road > h2 { font-size: 32px; }
 .ask .text p { margin-top: 10px; font-size: 18px; max-width: 32em; }
+.foe { display: grid; grid-template-columns: 4fr 3fr; align-items: end; gap: 14px 28px; padding: 0 var(--gut) 8px; background: #0D0715; }
+.foe img { display: block; width: 100%; height: auto; }
+.foe-toll { grid-column: 1 / -1; }
 .road { margin-top: 56px; }
 .road > h2 { padding: 0 var(--gut) 18px; }
 .way { padding-bottom: 26px; }
@@ -215,20 +217,17 @@ p.on-any, .is-droid p.on-droid, .is-ios p.on-ios { display: block; }
 .way p { padding: 0 var(--gut); font-size: 18px; color: var(--bone); max-width: 28em; text-wrap: balance; }
 .way.home { background: var(--stone); }
 .way.on { background: var(--blood); }
-.last { margin-top: 56px; }
-.yes { background: var(--gold); color: var(--ink); padding: 34px var(--gut) 24px; }
-.yes h2 { color: var(--ink); font-size: 44px; }
+.last { margin-top: 56px; display: flex; flex-direction: column; background: #110918; }
+.dawn { order: 1; aspect-ratio: 16 / 9; margin-top: -20px; }
+.dawn img { display: block; width: 100%; height: 100%; object-fit: cover; -webkit-mask-image: linear-gradient(transparent, #000 30%); mask-image: linear-gradient(transparent, #000 30%); }
+.yes { position: relative; padding: 34px var(--gut) 0; }
+.yes h2 { font-size: 44px; }
 .yes > p { font-size: 18px; margin-top: 4px; text-wrap: balance; }
 .yes .get { margin-top: 18px; }
-.yes .cta { background: var(--ink); color: var(--glow); }
-.yes .cta:hover { background: var(--ink-3); }
-.yes a:not(.cta, .btn), .yes a:not(.cta, .btn):hover, .yes .steps, .yes .how { color: var(--ink); }
-.yes :focus-visible { outline-color: var(--ink); }
 .yes .version { margin-top: 18px; font-size: 15px; }
-.no { background: var(--stone); padding: 28px var(--gut) 30px; }
+.no { order: 2; background: #07040B; padding: 24px var(--gut) 34px; }
 .no h2 { font-size: 28px; }
-.no .btn { display: inline-flex; margin-top: 14px; background: var(--ink-3); }
-.no .btn:hover { background: var(--ink); }
+.no .btn { display: inline-flex; margin-top: 14px; }
 main > .wrap:last-child { padding-bottom: 48px; }
 .foot { padding: 26px var(--gut) 34px; font-size: 15px; color: var(--muted); }
 .foot ul { display: flex; flex-wrap: wrap; gap: 0 22px; margin-bottom: 8px; }
@@ -404,8 +403,8 @@ transition: transform 0.16s ease-out, opacity 0.12s ease-out, visibility 0s line
 .hows { flex-basis: 100%; }
 .way-in:has(.how:not([hidden])) .get { display: contents; }
 .ask { display: grid; grid-template-columns: 7fr 5fr; align-items: center; padding: 0; background: var(--ink-3); }
-.ask .crop { clip-path: polygon(0 0, 100% 0, calc(100% - 2 * var(--cut)) 100%, 0 100%); aspect-ratio: 3 / 2; }
-.c-card { --x: 60; --y: 42; --w: 756; --h: 504; }
+.foe { grid-template-columns: 5fr 4fr; align-content: center; gap: 24px 48px; aspect-ratio: 3 / 2; padding: 0 17% 0 max(var(--gut), 10%); }
+.ask > :is(.crop, .foe) { clip-path: polygon(0 0, 100% 0, calc(100% - 2 * var(--cut)) 100%, 0 100%); aspect-ratio: 3 / 2; }
 .ask.flip { grid-template-columns: 5fr 7fr; }
 .ask.flip .crop { order: 2; clip-path: polygon(calc(2 * var(--cut)) 0, 100% 0, 100% 100%, 0 100%); }
 .ask .text { padding: 40px clamp(40px, 5vw, 96px); }
@@ -420,16 +419,17 @@ transition: transform 0.16s ease-out, opacity 0.12s ease-out, visibility 0s line
 .way.home { clip-path: polygon(0 0, 100% 0, calc(100% - 2 * var(--cut)) 100%, 0 100%); margin-right: calc(-1 * var(--cut) + 2px); }
 .way.on { clip-path: polygon(calc(2 * var(--cut)) 0, 100% 0, 100% 100%, 0 100%); margin-left: calc(-1 * var(--cut) + 2px); }
 .way.on :is(h3, p) { padding-left: calc(2 * var(--cut) + 20px); }
-.last { margin: 0; display: grid; grid-template-columns: 2fr 1fr; }
-.yes { padding-block: 60px 48px; }
-.yes:not(:only-child) { clip-path: polygon(0 0, 100% 0, calc(100% - 2 * var(--cut)) 100%, 0 100%); margin-right: calc(-1 * var(--cut) + 2px); }
-.yes:only-child { grid-column: 1 / -1; }
+.last { position: relative; margin: 0; min-height: max(56.25vw, 720px); justify-content: space-between; align-items: flex-start; }
+.dawn { position: absolute; inset: 0; margin: 0; aspect-ratio: auto; }
+.dawn img { object-position: 12% 100%; -webkit-mask-image: none; mask-image: none; }
+.yes { padding-top: 64px; }
 .yes h2 { font-size: 72px; }
 .yes > p { font-size: 20px; }
 .yes .get { max-width: none; }
 .yes .version { font-size: 16px; }
-.no { padding: 60px var(--gut) 60px calc(3 * var(--cut)); clip-path: polygon(calc(2 * var(--cut)) 0, 100% 0, 100% 100%, 0 100%); margin-left: calc(-1 * var(--cut) + 2px); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
-.no h2 { font-size: 36px; }
+.no { position: relative; align-self: flex-end; display: flex; align-items: center; gap: 24px; padding: 0 var(--gut) 40px; background: none; }
+.no h2 { font-size: 30px; }
+.no .btn { margin: 0; }
 .foot { display: grid; grid-template-columns: 1fr auto; gap: 0 40px; align-items: baseline; padding-top: 32px; }
 .foot ul { margin: 0; }
 .foot p:nth-of-type(even) { text-align: right; }
@@ -548,14 +548,14 @@ h1 { font-size: 56px; }
 </div>
 </section>
 <section class="ask">
-<div class="crop c-card"><img src="/assets/home/card.ja.webp" width="1280" height="720" loading="lazy" decoding="async" alt="ゲーム内の敵の情報画面。胼胝の剪定人：HP 31、攻撃力 4。所持品は曲がった釘ともう1つ。赤い髑髏の横に「この戦いはお前を殺す」とあり、HP 58に対して59ダメージを受けると書かれている。"></div>
+<div class="foe" role="img" aria-label="ゲーム内の敵の情報画面の一部。メイスを持つ鎧の巨漢「胼胝の剪定人」と、連れの鹿とスズメの群れ。画面には「お前のHP 58 / 58、財布 60」「この戦いは、あなたのHP58に59ダメージを与える」とある。"><img class="foe-big" src="/assets/home/foe-big.webp" width="250" height="290" loading="lazy" decoding="async" alt=""><img class="foe-pack" src="/assets/home/foe-pack.webp" width="200" height="106" loading="lazy" decoding="async" alt=""><img class="foe-toll" src="/assets/home/foe-toll.ja.webp" width="624" height="92" loading="lazy" decoding="async" alt=""></div>
 <div class="text"><h2>この戦いはお前を殺す。それでも挑むか？</h2><p>負ける戦いの前には、絶望の石が暗くなる。ただし、地主については何も語らない。</p></div>
 </section>
 <section class="road">
 <h2>地主を倒した。帰るか、進むか？</h2>
 <div class="ways">
 <div class="way home"><div class="crop c-camp"><img src="/assets/home/camp.ja.webp" width="1280" height="720" loading="lazy" decoding="async" alt="家の画面。持っていくのは30ゴールド。「リスク：30」「安全：110」と表示されている。"></div><h3>帰還する</h3><p>ゴールドを銀行へ。預けた分は、死んでも失わない。</p></div>
-<div class="way on"><div class="crop c-night"><img src="/assets/home/night.webp" width="1280" height="720" loading="lazy" decoding="async" alt="夜のマップに狩人がひとり。そばに宝箱があり、辺りは霧に覆われている。"></div><h3>先へ進む</h3><p>もう1週、持ち物もゴールドもすべて賭けて。</p></div>
+<div class="way on"><div class="crop c-onward"><img src="/assets/home/onward.webp" width="1280" height="720" loading="lazy" decoding="async" alt="剣を手にした鎧の狩人が、2週目の地主「納骨堂の大顎」と向き合っている。丸い口に牙がびっしり並ぶ、巨大な石の虫だ。"></div><h3>先へ進む</h3><p>もう1週、持ち物もゴールドもすべて賭けて。</p></div>
 </div>
 </section>
 <section class="ask flip">
@@ -563,6 +563,7 @@ h1 { font-size: 56px; }
 <div class="text"><h2 id="risen" data-lost="さっき死なせた狩人が戻ってきた。ゴールドを取り返すか？">死なせた狩人が戻ってきた。ゴールドを取り返すか？</h2><p>失った狩人は、死んだときの装備のまま、後の挑戦に現れる。倒せば、ゴールドの一部を取り戻せる。</p></div>
 </section>
 <section class="last">
+<div class="dawn"><noscript><img src="/assets/home/dawn-narrow.webp" srcset="/assets/home/dawn-narrow.webp 1080w, /assets/home/dawn.webp 1920w" sizes="100vw" width="1920" height="1080" alt="水没した遺跡を見下ろす岩場で、赤いマントに鎧の狩人がランタンを掲げ、砕けた日食の下の巨大な石の怪物と向き合っている。"></noscript></div>
 <div class="yes">
 <h2>次はお前の番だ。</h2>
 <p class="note">無料体験版でも、挑戦を最初から最後まで通して遊べる。時間制限はない。</p>

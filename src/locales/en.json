@@ -91,7 +91,7 @@
   "warn": {
     "title": "This fight would kill you. Still going in?",
     "text": "The Stone of Despair darkens before a fight you would lose. It stays quiet about Landlords.",
-    "alt": "An enemy's sheet in the game. Callused Pruner: 31 health, 4 attack, carries Bent Nail and one more item. A red skull says: this fight would kill you. It would deal 59 damage to your 58 health."
+    "alt": "Details of an enemy's sheet in the game: Callused Pruner, a huge figure in armor with a mace, along with a stag and a flock of sparrows. The sheet says: your HP 58 / 58, purse 60. It would deal 59 damage to your 58 HP."
   },
   "road": {
     "title": "You beat the Landlord. Home, or onward?",
@@ -100,7 +100,7 @@
     "homeAlt": "At the House: you carry 30 gold, 30 at risk and 110 safe.",
     "on": "Go on",
     "onText": "Another week, with everything you carry at stake.",
-    "onAlt": "A hunter alone on the map at night, beside a chest, with fog all around."
+    "onAlt": "A hunter in armor, sword in hand, faces the Charnel Maw, a Landlord of the second week: a giant stone worm whose round mouth is full of teeth."
   },
   "risen": {
     "title": "Your dead hunter is back. Take the gold?",
@@ -111,7 +111,8 @@
   "last": {
     "title": "Your turn.",
     "notToday": "Not today?",
-    "discord": "Join the Discord"
+    "discord": "Join the Discord",
+    "artAlt": "An armored hunter with a red cape holds up a lantern on a rock over flooded ruins, facing a massive stone creature under a shattered solar eclipse."
   },
   "demo": {
     "title": "Download the free desktop demo",

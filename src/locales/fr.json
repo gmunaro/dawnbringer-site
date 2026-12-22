@@ -91,7 +91,7 @@
   "warn": {
     "title": "Ce combat vous tuerait. Y aller quand même ?",
     "text": "La Pierre du Désespoir s'assombrit avant un combat que vous perdriez. Face aux Seigneurs, elle se tait.",
-    "alt": "Fiche d'un ennemi dans le jeu. Émondeur Calleux : 31 de vie, 4 d'attaque, porte Clou Tordu et un autre objet. Un crâne rouge prévient : ce combat vous tuerait. Il infligerait 59 dégâts à vos 58 PV."
+    "alt": "Détails de la fiche d'un ennemi dans le jeu : Émondeur Calleux, une énorme silhouette en armure avec une masse, accompagnée d'un cerf et d'une volée de moineaux. La fiche indique : vos PV 58 / 58, bourse 60. Il infligerait 59 dégâts à vos 58 PV."
   },
   "road": {
     "title": "Le Seigneur est vaincu. Rentrer ou continuer ?",
@@ -100,7 +100,7 @@
     "homeAlt": "À la Maison : vous emportez 30 or, 30 en jeu et 110 à l'abri.",
     "on": "Continuer",
     "onText": "Une semaine de plus, et tout ce que vous portez est en jeu.",
-    "onAlt": "La nuit, un chasseur seul sur la carte, près d'un coffre, entouré de brouillard."
+    "onAlt": "Un chasseur en armure, épée en main, face à La Gueule du Charnier, un Seigneur de la deuxième semaine : un ver de pierre géant à la gueule ronde pleine de dents."
   },
   "risen": {
     "title": "Votre chasseur mort est revenu. Prendre son or ?",
@@ -111,7 +111,8 @@
   "last": {
     "title": "À vous de jouer.",
     "notToday": "Pas aujourd'hui ?",
-    "discord": "Rejoindre le Discord"
+    "discord": "Rejoindre le Discord",
+    "artAlt": "Un chasseur en armure à la cape rouge lève une lanterne sur un rocher au-dessus de ruines inondées, face à une immense créature de pierre sous une éclipse solaire brisée."
   },
   "demo": {
     "title": "Télécharger la démo PC gratuite",

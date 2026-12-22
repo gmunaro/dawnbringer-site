@@ -328,7 +328,7 @@ ${topBar(c, null)}
 <p class="solo"><a class="btn" href="${BASE}"><b>${esc(t.notFound.back)}</b></a></p>
 <ul class="langs">${LOCALES.map((l) => `<li><a href="${BASE + pathOf(l, "")}" hreflang="${l.code}" lang="${l.code}">${esc(l.name)}</a></li>`).join("")}</ul>
 </div>
-<div class="crop c-night"><img src="${c.shot("night")}" width="1280" height="720" alt="${esc(t.road.onAlt)}"></div>
+<div class="crop c-art"><img src="${asset("img/hero-2x.webp")}" width="1280" height="720" alt="${esc(t.last.artAlt)}"></div>
 </section>
 </main>
 ${footer(c, null)}
