@@ -28,13 +28,13 @@ void main(){vec2 p=u*z,q=u;float w=texture2D(s2,u).r;vec2 f=p-vec2(351.,64.);flo
 float ph=al*.057-t*3.;vec2 d=normalize(f+.001),sd=vec2(-d.y,d.x);
 q-=(sd*sin(ph)*.9+d*.45*sin(ph*.6+1.3)+vec2(0.,.4*sin(t*1.1+al*.02)))*6.2*w/z;
 gl_FragColor=texture2D(s,q);}`,
-  face: H + `uniform sampler2D s2;uniform vec2 z,cc,ax;uniform float an,sp,tw,pp;
+  face: H + `uniform sampler2D s2;uniform vec2 z,cc,ax;uniform float an,sp,tw,pp,nu;
 void main(){float c=cos(an),s0=sin(an);vec2 d=u*z-cc;vec2 q=vec2(c*d.x+s0*d.y,-s0*d.x+c*d.y)/ax;float r=length(q);
 float C=cos(sp),S=sin(sp);vec2 k=vec2(C*q.x-S*q.y,S*q.x+C*q.y)*ax;vec2 v2=clamp((cc+vec2(c*k.x-s0*k.y,s0*k.x+c*k.y))/z,0.,1.);
 vec4 lo=texture2D(s,u);vec3 de=mix(texture2D(s2,v2).rgb,texture2D(s2,u).rgb,smoothstep(.84,.98,r))-.5;
 vec3 col=lo.rgb/max(lo.a,.01)+de*2.;float ph=atan(q.y,q.x);
 float arms=.5+.5*sin(ph*3.+log(r+.03)*5.-(sp*3.+tw));
-col+=vec3(.66,.48,1.)*exp(-r*r*12.)*(.14+.2*arms)*(.75+.25*pp);
+col*=1.-(1.-nu)*exp(-r*r*2.6);col+=vec3(.66,.48,1.)*exp(-r*r*12.)*(.14+.2*arms)*(.75+.25*pp)*nu;
 gl_FragColor=vec4(col*lo.a,lo.a);}`,
   mist: H + `uniform vec2 z;uniform float o,dr;uniform vec3 cl;
 float m(float x){return mod(floor(x+.5),289.);}
@@ -46,7 +46,7 @@ float b=smoothstep(0.,.45,u.y)*(1.-smoothstep(.55,1.,u.y));gl_FragColor=vec4(cl*
   fill: H + `uniform vec4 cl;void main(){gl_FragColor=vec4(cl.rgb*cl.a,cl.a);}`,
 };
 
-export async function cena(canvas, layout, { calmo = false, tempo = null, plate = "plate2", mid = "mid", near = "near" } = {}) {
+export async function cena(canvas, layout, { calmo = null, tempo = null, plate = "plate2", mid = "mid", near = "near" } = {}) {
   const op = { alpha: false, antialias: true, premultipliedAlpha: true }, gl2 = canvas.getContext("webgl2", op), gl = gl2 ?? canvas.getContext("webgl", op);
   if (!gl) return null;
   const prog = {};
@@ -100,14 +100,15 @@ export async function cena(canvas, layout, { calmo = false, tempo = null, plate 
     // corvos
     const since = T - 2, k = (since % 24) / 15, F = ["crow_up.svg", "crow_mid.svg", "crow_down.svg", "crow_mid.svg"];
     if (L.voo && since > 0 && k < 1) [[0, 0, .3], [-51, 15, .25], [-87, -9, .23], [-120, 24, .21], [-156, 6, .19]].forEach(([x, y, s], i) => {
-      const [X, Y] = at((L.voo?.[0] ?? -200) + k * ((L.voo?.[1] ?? 2010) - (L.voo?.[0] ?? -200)) + x, (L.voo?.[2] ?? 360) - 93 * k - 21 * Math.sin(k * 3.14) + y + 5 * Math.sin((T + i * .37) * 1.3));
-      draw("img", [X, Y, 192 * s * z * 1.15, 96 * s * z * 1.15], { o: 1 }, F[Math.floor((T * 2.4 + i * .37) * 4) % 4]);
+      const [x0, x1, y0] = L.voo, px = x0 - 60 + k * (x1 - x0 + 276) + x, some = Math.min((px - x0) / 90, (x1 - px) / 90, 1); if (some <= 0) return; // cada corvo surge e some dentro da rota
+      const [X, Y] = at(px, y0 - 93 * k - 21 * Math.sin(k * 3.14) + y + 5 * Math.sin((T + i * .37) * 1.3));
+      draw("img", [X, Y, 192 * s * z * 1.15, 96 * s * z * 1.15], { o: some }, F[Math.floor((T * 2.4 + i * .37) * 4) % 4]);
     });
     const glow = (x, y, R, cl, o, g = 5) => draw("glow", [x - R, y - R, 2 * R, 2 * R], { cl, o, g });
     const portal = L.portal !== false;
-    if (portal) { const [x, y] = at(1386, 609, mx, my); glow(x, y, 330 * z, [.62, .42, .95], .2 + .1 * sin(.3)); }
+    if (portal) { const [x, y] = at(1386, 609, mx, my); glow(x, y, 330 * z, [.62, .42, .95], (.2 + .1 * sin(.3)) * (L.nucleo ?? 1)); }
     const [Mx, My, Mw, Mh] = L.mid ?? C.mid; draw("img", [...at(Mx, My, mx, my), Mw * z, Mh * z], { o: 1 }, mid);
-    const f = C.face; if (portal) draw("face", [...at(f.rect[0], f.rect[1], mx, my), f.rect[2] * z, f.rect[3] * z], { z: [f.rect[2], f.rect[3]], cc: f.c, ax: f.ax, an: f.ang * Math.PI / 180, sp: (T / 48 % 1) * 6.28318, tw: (T / 14 % 1) * 6.28318, pp }, "face_lo", "face_detail");
+    const f = C.face; if (portal) draw("face", [...at(f.rect[0], f.rect[1], mx, my), f.rect[2] * z, f.rect[3] * z], { z: [f.rect[2], f.rect[3]], cc: f.c, ax: f.ax, an: f.ang * Math.PI / 180, sp: (T / 48 % 1) * 6.28318, tw: (T / 14 % 1) * 6.28318, pp, nu: L.nucleo ?? 1 }, "face_lo", "face_detail");
     if (portal) [[1168, 487], [1209, 547], [1483, 456]].forEach(([x, y], i) => { if (i === 1 && mid === "mid4") return; const q = .5 + .5 * sin([.41, .53, .37][i], i * 1.7); const [X, Y] = at(x, y, mx, my); glow(X, Y, (34 + 10 * q) * z, [1, .82, .45], .18 + .34 * q, 4); });
     // poeira puxada para o portal
     for (let i = 0; i < (portal ? 46 : 0); i++) {
@@ -136,11 +137,14 @@ export async function cena(canvas, layout, { calmo = false, tempo = null, plate 
   }
   function medir() { W = canvas.clientWidth; HH = canvas.clientHeight; dpr = Math.min(devicePixelRatio || 1, 2); canvas.width = Math.round(W * dpr); canvas.height = Math.round(HH * dpr); }
   medir(); addEventListener("resize", () => { medir(); quadro(); });
-  if (calmo || tempo !== null) { T = tempo ?? 6; quadro(); return { em(t) { T = t; quadro(); gl.finish(); } }; }
+  if (tempo !== null) { T = tempo; quadro(); return { em(t) { T = t; quadro(); gl.finish(); } }; }
   addEventListener("pointermove", (ev) => { mouse.x = -(ev.clientX / innerWidth - .5); mouse.y = -(ev.clientY / innerHeight - .5); });
-  let ini = null, vis = true;
-  new IntersectionObserver(([x]) => { if ((vis = x.isIntersecting)) requestAnimationFrame(passo); }).observe(canvas);
-  function passo(ms) { if (!vis || document.hidden) return; ini ??= ms - 4000; T = (ms - ini) / 1000; mouse.X += (mouse.x - mouse.X) * .04; mouse.Y += (mouse.y - mouse.Y) * .04; quadro(); requestAnimationFrame(passo); }
-  document.addEventListener("visibilitychange", () => requestAnimationFrame(passo));
-  return { em(t) { T = t; quadro(); } };
+  T = 6; quadro(); let ini = null, vis = true, roda = 0;
+  const chama = () => { if (!roda && !calmo?.matches && vis && !document.hidden) roda = requestAnimationFrame(passo); };
+  new IntersectionObserver(([x]) => { vis = x.isIntersecting; chama(); }).observe(canvas);
+  let ult = 0;
+  function passo(ms) { roda = 0; if (!vis || document.hidden || calmo?.matches) return; if (ini === null || ms - ult > 400) ini = ms - T * 1000; ult = ms; // depois de parada, retoma do mesmo instante
+    T = (ms - ini) / 1000; mouse.X += (mouse.x - mouse.X) * .04; mouse.Y += (mouse.y - mouse.Y) * .04; quadro(); chama(); }
+  document.addEventListener("visibilitychange", chama); calmo?.addEventListener("change", chama);
+  return { em(t) { T = t; quadro(); }, get t() { return T; } };
 }

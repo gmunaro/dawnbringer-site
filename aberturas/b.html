@@ -1,0 +1,100 @@
+<!doctype html><html lang="en" class="pc"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dawnbringer</title>
+<script>document.documentElement.className=innerWidth<=760?"fone":"pc";if(/[?&]t=/.test(location.search))document.documentElement.className+=" fixa"</script>
+<link rel="preload" as="font" type="font/woff2" href="cena/eb-garamond-latin.woff2" crossorigin>
+<style>
+@font-face{font-family:T;src:url(cena/eb-garamond-latin.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:"Segoe UI";src:local("Segoe UI"),url(cena/selawk.woff2)}
+*{box-sizing:border-box;margin:0}
+html,body{background:#08040B;color:#F3E6CB;font:18px/1.45 "Segoe UI",Roboto,"Noto Sans",system-ui,sans-serif}
+a{color:inherit}
+.hero{position:relative;height:100vh;height:100svh;min-height:600px;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sombra{position:absolute;inset:0;pointer-events:none}
+.topo{position:absolute;z-index:2;top:0;right:0;left:0;display:flex;justify-content:flex-end;gap:28px;padding:22px 40px;font-size:16px;text-shadow:0 1px 6px #08040B}
+.topo a{text-decoration:none;opacity:.92}
+.topo a:hover{text-decoration:underline;text-underline-offset:5px}
+.txt{position:absolute;z-index:1}
+.logo{display:block;height:auto;filter:drop-shadow(0 6px 26px rgba(8,4,11,.75))}
+.frase{font:600 30px/1.18 T,Georgia,serif;color:#F7EAD0;text-shadow:0 2px 14px rgba(8,4,11,.9),0 0 2px rgba(8,4,11,.8);text-wrap:balance}
+.frase span{display:inline-block}
+.tipo{font-size:17px;color:#E9CF9E;text-shadow:0 1px 8px #08040B}
+.acao{display:flex;align-items:center;gap:26px}
+.cta{display:block;white-space:nowrap;text-align:center;text-decoration:none;color:#1A0E08;padding:13px 34px 15px;border-radius:3px;
+ background:linear-gradient(#FFE09A,#F5BE58 46%,#DE9434);box-shadow:inset 0 1px 0 #FFF3CF,inset 0 -2px 0 #A9601F,0 0 0 1px #3A1C10,0 10px 34px rgba(8,4,11,.6),0 0 44px rgba(245,178,80,.28);transition:filter .15s,transform .15s}
+.cta:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.cta:focus-visible,a:focus-visible{outline:3px solid #FFE9B8;outline-offset:4px}
+.cta b{display:block;font:600 27px/1.15 T,Georgia,serif}
+.cta small{display:block;font-size:15px;line-height:1.3;color:#3A1C10}
+.outros{white-space:nowrap;font-size:17px;text-underline-offset:5px;text-decoration-thickness:1px;text-shadow:0 1px 8px #08040B}
+.passos{font-size:14px;color:#E9D7B4;text-align:center}
+.pc .so-cel,.fone .so-pc{display:none!important}
+.parada{position:absolute;inset:0}.parada img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;display:block}
+canvas{opacity:0}canvas.viva{opacity:1}@media (prefers-reduced-motion:no-preference){canvas{transition:opacity .9s}}.fixa canvas{transition:none}
+
+/* A: a pintura viva. B: o cartaz. C: o colosso. Um eixo so: tudo alinha na margem esquerda. */
+.hero{--m:clamp(40px,5vw,110px)}
+.txt{inset:0;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(44px,7.4vh,96px) var(--m) clamp(30px,5.2vh,62px)}
+.logo{width:min(54vw,1040px,90vh);transform:translateX(-7.8%);margin-bottom:calc(min(54vw,1040px,90vh)*-.055)}
+.tipo{font:600 clamp(25px,2vw,36px)/1.2 T,Georgia,serif;color:#F0D8A6}
+.base{margin-top:auto;display:flex;align-items:center;gap:clamp(28px,3.2vw,60px)}
+.frase{font-size:clamp(27px,2.3vw,40px)}
+.a .sombra{background:radial-gradient(58% 40% at 24% 12%,rgba(8,4,11,.5),transparent),linear-gradient(transparent 76%,rgba(8,4,11,.88) 92%)}
+.b .sombra{background:radial-gradient(56% 38% at 24% 9%,rgba(8,4,11,.5),transparent),linear-gradient(transparent 78%,rgba(8,4,11,.88) 90%)}
+.c .sombra{background:linear-gradient(90deg,rgba(8,4,11,.74),rgba(8,4,11,.5) 30%,transparent 52%),linear-gradient(transparent 84%,rgba(8,4,11,.7))}
+.pc .c .txt{justify-content:center;padding-bottom:15vh}
+.pc .c .acao{flex-direction:column;align-items:flex-start;gap:18px}
+.pc .c .logo{width:min(48vw,960px,82vh);margin-bottom:calc(min(48vw,960px,82vh)*-.055)}
+.pc .c .base{margin-top:clamp(20px,3vh,34px);flex-direction:column;align-items:flex-start;gap:clamp(24px,3.4vh,40px)}
+.pc .c .frase span{display:block}
+.pc .c .frase{font-size:clamp(30px,2.6vw,46px)}
+
+/* D: o eclipse. Tudo no eixo do meio, o nome cruza o disco. */
+.d .sombra{background:radial-gradient(9% 11% at 34.5% 30%,rgba(8,4,11,.6),transparent),radial-gradient(8% 11% at 65.5% 30%,rgba(8,4,11,.6),transparent),linear-gradient(transparent 74%,rgba(8,4,11,.86) 90%)}
+.pc .d .txt{align-items:center;text-align:center;padding-top:calc(31.5vh - min(58vw,1120px,98vh)*.16);padding-bottom:2.6vh}
+.pc .d .tipo{max-width:11em;font-size:clamp(24px,1.8vw,34px);line-height:1.15}
+.pc .d .logo{width:min(58vw,1120px,98vh);transform:none;margin-bottom:calc(min(58vw,1120px,98vh)*-.05)}
+.pc .d .base,.pc .d .acao{flex-direction:column;align-items:center}
+.pc .d .base{gap:16px}.pc .d .acao{gap:9px}
+
+@media (max-width:760px){
+ .topo{padding:16px 20px;font-size:15px}
+ .hero .txt{inset:0;width:auto;display:flex;flex-direction:column;align-items:center;text-align:center;padding:44px 20px 22px;gap:0}
+ .hero .logo{width:100%;max-width:440px;margin:0 0 -12px;transform:none;align-self:center}
+ .hero .frase{font-size:min(6.1vw,26px);max-width:none}
+ .hero .tipo{font-size:15px;margin:0}
+ .hero .acao{width:100%;margin-top:14px;flex-direction:column;gap:9px}
+ .hero .cta{width:100%;padding:12px 10px 14px}
+ .hero .base{margin-top:auto;width:100%;display:flex;flex-direction:column;align-items:center;gap:0}
+ .hero .sombra,.c .sombra{background:linear-gradient(rgba(8,4,11,.55),transparent 26%),linear-gradient(transparent 56%,rgba(8,4,11,.82) 76%,rgba(8,4,11,.97))}
+ .hero .tipo{align-self:center;margin:0;font:600 19px/1.3 T,Georgia,serif}
+ .hero .acao{flex-direction:column}
+ .hero.c .sombra{background:linear-gradient(rgba(8,4,11,.5),transparent 16%),linear-gradient(transparent 52%,rgba(8,4,11,.88) 65%,rgba(8,4,11,.97) 76%)}
+ .hero.d .txt{padding-top:42.5vw}
+ .hero.d .tipo{max-width:11em;line-height:1.2}
+ .hero.d .sombra{background:linear-gradient(rgba(8,4,11,.45),transparent 9%),linear-gradient(transparent 62%,rgba(8,4,11,.82) 76%,rgba(8,4,11,.97))}
+ .c .txt{padding-top:0}.c .logo{margin-top:auto}.c .base{margin-top:10px}
+}
+</style>
+<body>
+<section class="hero b"><picture class="parada"><source media="(max-width:760px)" srcset="cena/parada_b_cel.webp"><img src="cena/parada_b_pc.webp" alt="" fetchpriority="high"></picture><canvas aria-hidden="true"></canvas><div class="sombra"></div>
+<nav class="topo"><a href="#">Discord</a><a class="so-pc" href="#">Press kit</a><a href="#">English ▾</a></nav>
+<div class="txt"><img class="logo" src="cena/logo.webp" width="1268" height="352" alt="Dawnbringer"><p class="tipo">A dark fantasy roguelike auto-battler</p>
+<div class="base"><p class="frase"><span>Choose your fights.</span> <span>Death takes everything you carry.</span></p>
+<div class="acao"><a class="cta so-pc" href="#"><b>Download the free demo</b><small>Windows · 379 MB</small></a><a class="outros so-pc" href="#">macOS, Linux, Android</a>
+<a class="cta so-cel" href="#"><b>Play free on Android</b><small>Google Play test, 3 steps</small></a><p class="passos so-cel">1 Join the group · 2 Accept the test · 3 Install</p></div></div></div></section>
+<script type="module">
+// A pintura parada ja esta na tela; a cena viva so comeca a baixar depois da pagina pronta, e entra por cima.
+const q=new URLSearchParams(location.search),t=q.has("t")?+q.get("t"):null,cv=document.querySelector("canvas");
+const calmo=matchMedia("(prefers-reduced-motion:reduce)");
+async function liga(){
+  if(document.readyState!=="complete"&&t===null)await new Promise(r=>addEventListener("load",r,{once:true}));
+  if(navigator.connection?.saveData&&t===null)return null;
+  try{
+    const [{cena},{L,camadas}]=await Promise.all([import("./cena.js"),import("./enquadra.js")]);
+    const c=await cena(cv,L["b"],{...camadas("b",innerWidth<=760),calmo,tempo:t});
+    if(c){cv.classList.add("viva");performance.mark("viva")}
+    return c;
+  }catch(e){console.warn("cena parada:",e.message);return null}
+}
+window.pronto=liga();
+</script>
