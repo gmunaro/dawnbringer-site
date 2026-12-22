@@ -90,6 +90,7 @@ canvas{opacity:0}canvas.viva{opacity:1}@media (prefers-reduced-motion:no-prefere
  .pc .hero .sombra{background:linear-gradient(90deg,rgba(8,4,11,.78),rgba(8,4,11,.5) 34%,transparent 56%),linear-gradient(transparent 84%,rgba(8,4,11,.6))}
 }
 </style>
+<link rel="modulepreload" href="cena.js"><link rel="modulepreload" href="enquadra.js">
 <body>
 <section class="hero {{V}}"><picture class="parada"><source media="(max-width:760px),(max-aspect-ratio:1/1)" srcset="cena/parada_{{V}}_cel.webp"><source media="(max-height:520px)" srcset="cena/parada_{{V}}_deit.webp"><img src="cena/parada_{{V}}_pc.webp" alt="" fetchpriority="high"></picture><canvas aria-hidden="true"></canvas><div class="sombra"></div>
 <nav class="topo"><a href="#">Discord</a><a class="so-pc" href="#">Press kit</a><a href="#">English ▾</a></nav>
@@ -106,7 +107,7 @@ async function liga(){
   if(navigator.connection?.saveData&&t===null)return null;
   try{
     const [{cena},{L,camadas,emPe}]=await Promise.all([import("./cena.js"),import("./enquadra.js")]);
-    const c=await cena(cv,L["{{V}}"],{...camadas("{{V}}",emPe(innerWidth,innerHeight)),calmo,tempo:t});
+    const c=await cena(cv,L["{{V}}"],{...camadas("{{V}}",emPe(innerWidth,innerHeight)),calmo,tempo:t,leve:innerWidth<=480});
     if(c){cv.classList.add("viva");performance.mark("viva")}
     return c;
   }catch(e){console.warn("cena parada:",e.message);return null}

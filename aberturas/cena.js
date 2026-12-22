@@ -46,7 +46,9 @@ float b=smoothstep(0.,.45,u.y)*(1.-smoothstep(.55,1.,u.y));gl_FragColor=vec4(cl*
   fill: H + `uniform vec4 cl;void main(){gl_FragColor=vec4(cl.rgb*cl.a,cl.a);}`,
 };
 
-export async function cena(canvas, layout, { calmo = null, tempo = null, plate = "plate2", mid = "mid", near = "near" } = {}) {
+// o celular usa as texturas "_m" (60%): a tela dele nao mostra mais do que isso
+export const arquivo = (n, leve) => "cena/" + (n.includes(".") ? n : n + (leve ? "_m.webp" : ".webp"));
+export async function cena(canvas, layout, { calmo = null, tempo = null, plate = "plate2", mid = "mid", near = "near", leve = false } = {}) {
   const op = { alpha: false, antialias: true, premultipliedAlpha: true }, gl2 = canvas.getContext("webgl2", op), gl = gl2 ?? canvas.getContext("webgl", op);
   if (!gl) return null;
   const prog = {};
@@ -64,10 +66,10 @@ export async function cena(canvas, layout, { calmo = null, tempo = null, plate =
   gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
   gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]), gl.STATIC_DRAW);
   gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
-  const C = await (await fetch("cena/cena.json")).json();
+  const C = {"near": [-24, 514, 711, 590], "mid": [637, 298, 1307, 592], "face": {"rect": [1259, 452, 258, 313], "c": [126.96, 156.86], "ax": [118.81, 154.44], "ang": 163.74}}; // retangulos das camadas na pintura (camadas2.py)
   const tex = {};
   await Promise.all([[plate, "jpg"], mid, near, "cape_w", "face_lo", "face_detail", "crow_up.svg", "crow_mid.svg", "crow_down.svg"].flat().filter((n) => n !== "jpg").map(async (n) => {
-    const im = new Image(); im.src = "cena/" + (n.includes(".") ? n : n + ".webp"); await im.decode();
+    const im = new Image(); im.src = arquivo(n, leve); await im.decode();
     const x = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, x);
     gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
     let src = im; if (n.endsWith("svg")) { src = document.createElement("canvas"); src.width = 192; src.height = 96; src.getContext("2d").drawImage(im, 0, 0, 192, 96); }
