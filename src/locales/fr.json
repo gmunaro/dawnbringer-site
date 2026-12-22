@@ -43,7 +43,7 @@
     "paidTitle": "Vous avez payé. Vous repartez avec {rest} pièces d'or.",
     "paidText": "Les deux premières semaines, vous pouvez payer. La troisième, il faut combattre.",
     "you": "Votre chasseur",
-    "landlordIs": "Le Dévoreur de Vergers, boss de la région",
+    "landlordIs": "Boss de la région",
     "gold": "{n} or",
     "pay": "Payer {tithe} or",
     "paySub": "repartir avec {rest}",

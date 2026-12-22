@@ -56,9 +56,9 @@
 <div class="tell">
 <p class="genre">ダークファンタジーのローグライクゲーム</p>
 <div class="says">
-<div class="say" data-on="ask"><h1 class="big">地主の要求は、手持ち60ゴールドのうち18。払うか、戦うか？</h1><p>どの敵も、持ち物は戦う前に確かめられる。決めるのはそれから。戦闘は自動で進み、運の要素はない。</p></div>
+<div class="say" data-on="ask"><h1 class="big">お前の60ゴールドから、地主が18を要求。払うか、戦うか？</h1><p>どの敵も持ち物は戦う前に見える。決めるのはそれから。戦闘は自動で進み、運の要素はない。</p></div>
 <div class="say" data-on="run"><p class="big">戦闘は自動で進む。</p><p>勝敗を決めるのは、互いの持ち物。</p></div>
-<div class="say" data-on="loss"><p class="big">負けた。地主の残りHPは9だった。</p><p>1つ替えれば、結末も変わる。赤い指輪：HPが半分を切ると攻撃+2。</p></div>
+<div class="say" data-on="loss"><p class="big">負けた。地主のHPは残り9だった。</p><p>1つ替えれば、結末も変わる。赤い指輪：HPが半分を切ると攻撃+2。</p></div>
 <div class="say" data-on="win"><p class="big">HPを1残して勝った。</p><p>替えたのは1つだけ、錆びた籠手 → 赤い指輪。ゲームでは、選ぶのはお前だ。</p></div>
 <div class="say" data-on="paid"><p class="big">上納金を払った。残り42ゴールドで先へ進む。</p><p>払って済むのは2週目まで。3週目は戦うしかない。</p></div>
 </div>
@@ -83,10 +83,10 @@
 </section>
 <section class="sheet foe" id="landlord">
 <h2>地主</h2>
-<p class="who">果樹園の喰らい手、この地域のボス</p>
+<p class="who">この地域のボス</p>
 <p class="hp"><i></i><i></i><span>HP <b class="now">185</b><span class="atk-in">攻撃力 <b class="hits">9</b></span></span></p>
 <p class="atk">攻撃力 <b class="hits">9</b></p>
-<div class="gears"><ul class="gear"><li><b>鉄の棍棒</b> <span>3回目の攻撃ごとに威力が増す</span></li></ul></div>
+<div class="gears"><ul class="gear"><li><b>鉄の棍棒</b> <span>3回目の攻撃ごとに追加ダメージ</span></li></ul></div>
 </section>
 </div>
 <div class="forks">
@@ -101,7 +101,7 @@
 </div>
 <script type="application/json" id="fight-data">{"health":{"loss":47,"win":47,"landlord":185},"attack":{"loss":6,"win":6},"scenes":{"loss":{"from":0,"verdict":7.28,"beats":[[0,1,47,185],[0.36,1,47,176],[0.74,1,47,169],[2.16,1,47,166],[2.33,6,35,102],[2.69,6,35,96],[3.22,6,35,89],[4.12,6,29,89],[4.79,6,29,86],[4.93,11,3,22],[5.37,11,3,16],[5.83,11,3,9],[6.93,11,0,9]],"src":"/assets/fight/loss.mp4","still":"/assets/fight/loss.webp"},"win":{"from":0,"verdict":6.15,"beats":[[0,3,38,150],[0.36,3,38,144],[0.74,3,38,137],[1.64,3,30,137],[1.89,3,30,137,8],[2.07,3,35,137,8],[2.29,3,40,137,8],[2.5,3,45,137,8],[3,3,45,132,8],[3.13,9,8,17,8],[3.89,9,1,17,8],[4.7,9,1,12,8],[4.91,10,1,12,8],[5.34,10,1,4,8],[5.8,10,1,0,8]],"src":"/assets/fight/win.mp4","still":"/assets/fight/win.webp"},"paid":{"from":0,"verdict":0,"beats":[[0,0,47,185]],"src":"/assets/fight/paid.mp4","still":"/assets/fight/paid.webp"}},"standoff":"/assets/fight/standoff.mp4"}</script>
 <div class="way-in">
-<p class="note">無料体験版では、1回の挑戦を最初から最後まで、時間制限なしで遊べる。</p>
+<p class="note">無料体験版でも、挑戦を最初から最後まで通して遊べる。時間制限はない。</p>
 <div class="get">
 <a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>無料体験版をダウンロード</b><small>Windows · 379 MB</small></a>
 <a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>無料体験版をダウンロード</b><small>macOS · 411 MB</small></a>
@@ -135,7 +135,7 @@
 <section class="last">
 <div class="yes">
 <h2>次はお前の番だ。</h2>
-<p class="note">無料体験版では、1回の挑戦を最初から最後まで、時間制限なしで遊べる。</p>
+<p class="note">無料体験版でも、挑戦を最初から最後まで通して遊べる。時間制限はない。</p>
 <div class="get">
 <a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>無料体験版をダウンロード</b><small>Windows · 379 MB</small></a>
 <a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>無料体験版をダウンロード</b><small>macOS · 411 MB</small></a>

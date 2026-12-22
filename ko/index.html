@@ -58,9 +58,9 @@
 <div class="says">
 <div class="say" data-on="ask"><h1 class="big">지갑 속 60 골드 중 18 골드를 지주가 요구한다. 낼까, 싸울까?</h1><p>어떤 적이든 소지품부터 보고 결정할 수 있다. 전투는 자동으로 진행되고, 운은 전혀 개입하지 않는다.</p></div>
 <div class="say" data-on="run"><p class="big">전투는 자동으로 진행된다.</p><p>승패는 서로가 지닌 장비에서 갈린다.</p></div>
-<div class="say" data-on="loss"><p class="big">졌다. 지주의 체력은 9 남아 있었다.</p><p>하나만 바꾸면 결말도 바뀐다. 붉은 반지: 체력이 절반 아래로 내려가면 공격 +2.</p></div>
+<div class="say" data-on="loss"><p class="big">졌다. 지주의 남은 체력은 9.</p><p>하나만 바꾸면 결말도 바뀐다. 붉은 반지: 체력이 절반 아래로 내려가면 공격 +2.</p></div>
 <div class="say" data-on="win"><p class="big">체력을 1 남기고 이겼다.</p><p>딱 하나 바꿨다. 녹슨 건틀릿 → 붉은 반지. 게임에서는 네가 고른다.</p></div>
-<div class="say" data-on="paid"><p class="big">상납금을 냈다. 남은 42 골드로 길을 이어 간다.</p><p>상납금은 2주차까지만 통한다. 3주차에는 싸우는 수밖에 없다.</p></div>
+<div class="say" data-on="paid"><p class="big">상납금을 냈다. 남은 42 골드로 계속 간다.</p><p>상납금은 2주차까지만 통한다. 3주차에는 싸우는 수밖에 없다.</p></div>
 </div>
 </div>
 <div class="play">
@@ -83,16 +83,16 @@
 </section>
 <section class="sheet foe" id="landlord">
 <h2>지주</h2>
-<p class="who">과수원 포식자, 이 지역의 보스</p>
+<p class="who">이 지역의 보스</p>
 <p class="hp"><i></i><i></i><span>체력 <b class="now">185</b><span class="atk-in">공격력 <b class="hits">9</b></span></span></p>
 <p class="atk">공격력 <b class="hits">9</b></p>
 <div class="gears"><ul class="gear"><li><b>쇠몽둥이</b> <span>세 번째 공격마다 더 세게 친다</span></li></ul></div>
 </section>
 </div>
 <div class="forks">
-<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>18 골드 상납</b><small>42 골드로 계속 간다</small></button><button type="button" class="go" data-go="loss"><b>싸우기</b><small>이기면 +18, 지면 죽음</small></button></div>
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>18 골드 상납</b><small>42 골드로 계속</small></button><button type="button" class="go" data-go="loss"><b>싸우기</b><small>이기면 +18, 지면 죽음</small></button></div>
 <div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>결말로 건너뛰기</b></button></div>
-<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>그냥 상납금 내기</b><small>42 골드로 계속 간다</small></button><button type="button" class="go" data-go="win"><b>장비 교체</b><small>녹슨 건틀릿 → 붉은 반지</small></button></div>
+<div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>그냥 상납하기</b><small>42 골드로 계속</small></button><button type="button" class="go" data-go="win"><b>장비 교체</b><small>녹슨 건틀릿 → 붉은 반지</small></button></div>
 <div class="fork solo" data-on="win"><button type="button" class="pay" data-go="loss"><b>원래 장비로 다시</b><small>붉은 반지 → 녹슨 건틀릿</small></button></div>
 <div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>차라리 싸우기</b><small>이기면 +18, 지면 죽음</small></button></div>
 <p class="nojs">지금 장비로 싸우면 11라운드에 진다. 녹슨 건틀릿 대신 붉은 반지 하나만 챙겨도 이긴다. 상납금을 내면 남은 42 골드로 계속 간다.</p>
@@ -130,7 +130,7 @@
 </section>
 <section class="ask flip">
 <div class="crop c-risen"><img src="/assets/home/risen.ko.webp" width="1280" height="720" loading="lazy" decoding="async" alt="지도에 서 있는 죽은 사냥꾼. 정보 창에는 &quot;되살아난 교수대 사수&quot;, &quot;이전 런에서 되살아난 자&quot;라고 쓰여 있다. 잃어버린 지갑의 24 골드와 낡은 석궁, 어두운 두건, 탄 외투를 지니고 있다."></div>
-<div class="text"><h2 id="risen" data-lost="방금 잃은 사냥꾼이 돌아왔다. 골드를 되찾을까?">죽은 네 사냥꾼이 돌아왔다. 골드를 되찾을까?</h2><p>잃은 사냥꾼은 죽을 때 입던 장비 그대로 이후의 런에 나타난다. 쓰러뜨리면 골드 일부를 되찾는다.</p></div>
+<div class="text"><h2 id="risen" data-lost="방금 잃은 사냥꾼이 돌아왔다. 골드를 되찾을까?">죽은 네 사냥꾼이 돌아왔다. 골드를 되찾을까?</h2><p>잃은 사냥꾼은 죽을 때의 장비 그대로 이후의 런에 나타난다. 쓰러뜨리면 골드 일부를 되찾는다.</p></div>
 </section>
 <section class="last">
 <div class="yes">

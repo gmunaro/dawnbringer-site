@@ -43,7 +43,7 @@
     "paidTitle": "You paid. You walk on with {rest} gold.",
     "paidText": "You can pay in the first two weeks. In the third, you can only fight.",
     "you": "Your hunter",
-    "landlordIs": "The Orchard Eater, the region's boss",
+    "landlordIs": "The region's boss",
     "gold": "{n} gold",
     "pay": "Pay {tithe} gold",
     "paySub": "walk on with {rest}",

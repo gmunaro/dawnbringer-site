@@ -60,7 +60,7 @@
 <div class="says">
 <div class="say" data-on="ask"><h1 class="big">Ростовщик требует 18 золота из ваших 60. Платить или драться?</h1><p>Изучите снаряжение каждого врага и решайте. Бой идёт сам, от удачи ничего не зависит.</p></div>
 <div class="say" data-on="run"><p class="big">Дальше бой идёт сам.</p><p>Исход зависит от снаряжения обеих сторон.</p></div>
-<div class="say" data-on="loss"><p class="big">Вы проиграли. Здоровья у Ростовщика оставалось 9.</p><p>Смените один предмет, и исход изменится. Красное кольцо: +2 к атаке, когда здоровье упадёт ниже половины.</p></div>
+<div class="say" data-on="loss"><p class="big">Вы проиграли. Здоровья у Ростовщика оставалось 9.</p><p>Смените один предмет, и исход изменится. Красное кольцо: +2 к атаке, когда здоровье упадёт ниже половины.</p></div>
 <div class="say" data-on="win"><p class="big">Вы победили. Здоровья осталось 1.</p><p>Всего одна замена: Ржавая перчатка → Красное кольцо. В игре выбираете вы.</p></div>
 <div class="say" data-on="paid"><p class="big">Вы заплатили и идёте дальше. Золота осталось 42.</p><p>Откупиться можно в первые две недели. На третьей остаётся только драться.</p></div>
 </div>
@@ -85,18 +85,18 @@
 </section>
 <section class="sheet foe" id="landlord">
 <h2>Ростовщик</h2>
-<p class="who">Пожиратель садов, босс региона</p>
+<p class="who">Босс региона</p>
 <p class="hp"><i></i><i></i><span>Здоровье <b class="now">185</b><span class="atk-in">Атака <b class="hits">9</b></span></span></p>
 <p class="atk">Атака <b class="hits">9</b></p>
 <div class="gears"><ul class="gear"><li><b>Железная дубина</b> <span>каждый третий удар сильнее</span></li></ul></div>
 </section>
 </div>
 <div class="forks">
-<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Заплатить 18</b><small>золота останется 42</small></button><button type="button" class="go" data-go="loss"><b>Бой</b><small>+18 или смерть</small></button></div>
+<div class="fork" data-on="ask"><button type="button" class="pay" data-go="paid"><b>Заплатить 18</b><small>золота останется 42</small></button><button type="button" class="go" data-go="loss"><b>Бой</b><small>+18 золота или смерть</small></button></div>
 <div class="fork solo" data-on="run"><button type="button" class="pay" data-go="skip"><b>Сразу к развязке</b></button></div>
 <div class="fork" data-on="loss"><button type="button" class="pay" data-go="paid"><b>Лучше заплатить</b><small>золота останется 42</small></button><button type="button" class="go" data-go="win"><b>Сменить предмет</b><small>Ржавая перчатка → Красное кольцо</small></button></div>
 <div class="fork solo" data-on="win"><button type="button" class="pay" data-go="loss"><b>Вернуть старое</b><small>Красное кольцо → Ржавая перчатка</small></button></div>
-<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Лучше драться</b><small>+18 или смерть</small></button></div>
+<div class="fork solo" data-on="paid"><button type="button" class="go" data-go="loss"><b>Лучше драться</b><small>+18 золота или смерть</small></button></div>
 <p class="nojs">С предметом «Ржавая перчатка» вы проиграете в раунде 11. С предметом «Красное кольцо» победите. Если заплатить, вы пойдёте дальше и золота останется 42.</p>
 </div>
 <p class="sr" id="fight-status" role="status"></p>
