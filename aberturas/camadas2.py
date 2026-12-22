@@ -109,7 +109,7 @@ for n in ("plate", "plate2"):
     if n == "plate2": igual[620:820, 662:810] = 0
     igual = cv2.erode(cv2.morphologyEx(igual, cv2.MORPH_OPEN, el(4)), el(3)); m = cv2.GaussianBlur(cv2.resize(igual, (W, H)).astype(np.float32), (0, 0), 6)[..., None]
     fim = v * (1 - m) + o0 * m
-    if n == "plate2": mm = cv2.GaussianBlur(((np.arange(W)[None] > 3420) & (np.arange(H)[:, None] > 1600)).astype(np.float32), (0, 0), 14)[..., None]; nv = cv2.GaussianBlur(fim[:, 3150:3280].mean(1, keepdims=True).repeat(W, 1), (0, 0), 9); m9 = cv2.GaussianBlur(((np.arange(W)[None] > 3440) & (np.arange(H)[:, None] > 1470) & (np.arange(H)[:, None] < 1650)).astype(np.float32), (0, 0), 26)[..., None]; fim = fim * (1 - m9) + nv * m9; fim = fim * (1 - mm) + fim[:, 3400 - np.abs(np.arange(W) - 3400)] * mm
+    if n == "plate2": mm = cv2.GaussianBlur(((np.arange(W)[None] > 3420) & (np.arange(H)[:, None] > 1600)).astype(np.float32), (0, 0), 14)[..., None]; nv = cv2.GaussianBlur(fim[:, 3150:3280].mean(1, keepdims=True).repeat(W, 1), (0, 0), 9); m9 = np.zeros((H, W), np.float32); cv2.fillPoly(m9, [np.array([(3230, 1720), (3230, 1610), (3330, 1530), (3440, 1350), (W, 1350), (W, 1720)])], 1); m9 = cv2.GaussianBlur(m9, (0, 0), 24); m9 *= 1 - ramp(np.arange(H, dtype=np.float32)[:, None], 1646, 1656); m9 = m9[..., None]; fim = fim * (1 - m9) + nv * m9; fim = fim * (1 - mm) + fim[:, 3400 - np.abs(np.arange(W) - 3400)] * mm
     cv2.imwrite(OUT + n + ".webp", ((fim) * 255 + .5).astype(np.uint8), [cv2.IMWRITE_WEBP_QUALITY, 88])
 
 # D: moldura de ruinas para o eclipse centrado. Viaduto a esquerda, torres a direita, no espaco de 1920x592 a partir de y=298

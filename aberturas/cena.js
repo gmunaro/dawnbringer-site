@@ -37,7 +37,8 @@ float arms=.5+.5*sin(ph*3.+log(r+.03)*5.-(sp*3.+tw));
 col+=vec3(.66,.48,1.)*exp(-r*r*12.)*(.14+.2*arms)*(.75+.25*pp);
 gl_FragColor=vec4(col*lo.a,lo.a);}`,
   mist: H + `uniform vec2 z;uniform float o,dr;uniform vec3 cl;
-float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float m(float x){return mod(floor(x+.5),289.);}
+float h(vec2 p){float a=m(p.x);a=m((34.*a+1.)*a);a=m(a+m(p.y));return m((34.*a+1.)*a)/288.;}
 float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
 void main(){vec2 p=u*z;float k=n(vec2(p.x/210.-t*dr/210.,p.y/60.))*.6+n(vec2(p.x/90.+t*dr*.6/90.,p.y/27.+3.))*.3+n(vec2(p.x/34.-t*dr/60.,p.y/16.))*.1;
 float b=smoothstep(0.,.45,u.y)*(1.-smoothstep(.55,1.,u.y));gl_FragColor=vec4(cl*smoothstep(.28,.85,k)*b*o,0.);}`,
