@@ -70,6 +70,7 @@ for (const rel of pages) {
     for (const l of [...LOCALES.map((x) => x.code), "x-default"]) if (!langs.includes(l)) bad(`${where}: hreflang ${l} missing`);
   }
   for (const img of html.match(/<img\b[^>]*>/g) ?? []) if (!/\balt="/.test(img)) bad(`${where}: img without alt: ${img.slice(0, 80)}`);
+  for (const u of attr(html, /url\((\/[^)]+)\)/g)) urls.set(u, where);
   const ids = new Set(attr(html, /\bid="([^"]+)"/g));
   for (const ref of [...attr(html, /\b(?:href|src|poster)="([^"]+)"/g), ...attr(html, /\bsrcset="([^"]+)"/g).flatMap((s) => s.split(",").map((x) => x.trim().split(" ")[0]!))]) {
     if (ref.startsWith("#")) { if (!ids.has(ref.slice(1))) bad(`${where}: anchor ${ref} not found`); continue; }
@@ -79,7 +80,7 @@ for (const rel of pages) {
     if (!urls.has(abs)) urls.set(abs, where);
   }
 }
-// CSS urls (fonts).
+// CSS urls (fonts), in the file and in the home pages that carry it.
 const css = await Bun.file(join(ROOT, "assets/site.css")).text();
 for (const u of attr(css, /url\(([^)]+)\)/g)) urls.set(BASE + "assets/" + u.replace(/["']/g, ""), "assets/site.css");
 for (const f of ["standoff", ...Object.keys(FIGHT.scenes)]) for (const x of ["mp4", "webp"]) urls.set(`${BASE}assets/fight/${f}.${x}`, "src/fight.json");

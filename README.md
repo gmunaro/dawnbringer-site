@@ -55,7 +55,8 @@ otherwise.
 1. Put the recordings in `src/assets/fight/`, H.264 mp4, 1280x720, no sound: `loss`, `win`, `paid`, and
    `standoff` (a short loop of both sides waiting). Each has a still with the same name in `.webp`: the
    last frame of the first three, the first frame of `standoff`.
-2. Fill `src/fight.json`: the gold, both sides' health, attack and item ids, and for each recording where it
+2. Fill `src/fight.json`: the gold, both sides' health on entering
+   the fight (`health`) and full bar (`max`), attack and item ids, and for each recording where it
    starts (`from`), when the result is clear (`verdict`) and its `beats`: `[second, round, hunter's health,
    Landlord's health]`, one per change, with the hunter's attack as a fifth number while an item raises it. A recording may skip rounds with plain cuts, never speed them up so
    much that hits flash more than three times a second. `focus` is the part of the picture that must stay in

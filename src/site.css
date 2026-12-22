@@ -143,8 +143,9 @@ h1, h2, h3, .big { font-family: var(--title); font-weight: 600; color: var(--bon
 .hp span { position: relative; display: block; padding: 0 8px; font-size: 13px; line-height: 21px; color: var(--bone); white-space: nowrap; }
 .hp span:has(.now) { display: flex; gap: 0.35em; }
 .hp .atk-in { margin-left: auto; padding: 0; }
-.hp span.of { display: block; padding: 0; }
+.hp span.of { display: inline; padding: 0; }
 @media (max-width: 359px) { .hp span { font-size: 12px; } .hp > span { padding: 0 5px; } }
+@media (max-width: 389px) { :root:is(:lang(ru), :lang(uk)) .hp span { font-size: 12px; } }
 .atk { display: none; }
 .gear li { font-size: 14px; line-height: 1.3; }
 .gear b, .gear span { display: block; text-wrap: balance; }
