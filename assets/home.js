@@ -59,7 +59,7 @@ function weather(canvas, kind, t) {
 
 // ---- The hunter that comes back: its walk (src/assets/risen.webp, 16 frames in rows of 8) and the coins that
 // fall from the purse on its belt. PURSE is where, in parts of a frame, as in tools/art/make.py.
-const PURSE = [0.6, 0.62], GROUND = 0.955;
+const PURSE = [0.6, 0.62], GROUND = 0.94;
 async function risen(canvas) {
   const load = async (src) => { const im = new Image(); im.src = here(src); await im.decode(); return im; };
   const [walk, coin] = await Promise.all([load(light ? "risen_m.webp" : "risen.webp"), load("items/coin.webp")]);
@@ -112,11 +112,12 @@ function wake(act) {
   }).catch(() => { act.asked = null; }); // the scene stays without it; the next time it is seen it tries again
 }
 function tick(ms) {
+  running = !still() && acts.some((a) => a.seen);
+  if (!running) return;
   clock += Math.min(100, ms - before);
   before = ms;
   for (const act of acts) if (act.seen) paint(act);
-  running = !still() && acts.some((a) => a.seen);
-  if (running) requestAnimationFrame(tick);
+  requestAnimationFrame(tick);
 }
 let running = false;
 function run() {

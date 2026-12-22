@@ -10,7 +10,7 @@ https://dawnbringergame.com/ (custom domain in `CNAME`; the old gmunaro.github.i
 bun install
 bun run build      # writes index.html, <lang>/, beta/, download/, presskit/, changelog/, privacy.html, 404.html, assets/...; fails if a language page shows English (tools/i18n_check.ts)
 bun run serve      # http://localhost:4173/ (prints its pid)
-bun run check      # in another shell: locale keys, page metadata, every internal link answers 200; fails while src/fight.json is provisional
+bun run check      # in another shell: locale keys, page metadata, every internal link and every file the scripts load answers 200
 bun run typecheck
 ```
 
@@ -21,11 +21,14 @@ bun run typecheck
 | Path | What |
 |---|---|
 | `src/locales/<lang>.json` | All page text, one file per language (`en.json` is the reference). Game terms follow the game's catalogs (`game/i18n` in the game repo). |
-| `src/fight.json` | The fight on the home page: gold, gear, health and the timeline of each recording (see "Changing the fight"). |
+| `src/fight.json` | The fight on the home page: gold, gear, health and the timeline of each clip. Written by `tools/art/fight.py`. |
+| `src/landlords.json` | The lands of the home page: who rules each one and what they say, in the 14 languages, from the game's own texts. Written by `tools/art/make.py`. |
 | `src/privacy.md` | Privacy policy (English, `---`, Portuguese), published as `privacy.html` (the Google Play listing links to it). |
-| `src/site.css`, `src/site.js` | Style (the home pages carry it inside the HTML, so they paint sooner), and the script: the fight, the origin of links (`?s=`, `?c=`), the language link, sharing the demo's address, duel codes, QR codes, the visit counter. |
-| `src/assets/fight/` | The fight's clips and stills. |
-| `src/assets/home/` | The home page's other pictures, 1280x720 captures of the game. |
+| `src/site.css`, `src/site.js` | Style (the home pages carry it inside the HTML, so they paint sooner), and the script every page has: the origin of links (`?s=`, `?c=`), the language link, sharing the demo's address, duel codes, QR codes, the visit counter. |
+| `src/home.js`, `src/puppet.js`, `src/scene.js` | What moves on the home page: the scenes, the fight and the pause; a Landlord from its rig; the opening's painting (WebGL). |
+| `src/assets/scene/` | The opening's painting, in layers, and its stills. |
+| `src/assets/{fight,lands,landlords,items}/`, `risen*.webp` | The art of the home page's sections, made from the game by `tools/art/make.py`. |
+| `src/assets/home/night.webp` | The picture of the 404 page. |
 | `src/assets/` (the rest) | Gallery, press kit clip, news pictures, key art, logo and icons, copied as they are. |
 | `src/fonts/` | The title font, already cut, its source and its licence (see "Title font"). |
 | `src/presskit/` | Press kit files (logo, icon, key art, 1920x1080 screenshots), zipped by the build. |
@@ -40,39 +43,33 @@ bun run typecheck
 
 ## Home page
 
-The first screen is a choice from the game: pay the Landlord or fight. "Fight" plays a recording that ends
-in defeat; "Change gear" plays the same fight with one item swapped, which wins. Under it is the button
-that gets the game for the visitor's system (a script in the head picks it before the first paint; without
-JavaScript every option shows). Then the Stone of Despair, going home or onward, the hunters who rise, and
-the way to play again.
+The opening is the game's title painting: a still picture first, the moving one over it once the page has
+loaded. Then the Landlord, whom the visitor pays or fights: "Fight" plays a recording that ends in defeat, and
+one item swapped wins the same fight. Then the lands with who rules each one, the dead hunter that comes back,
+and the last call. The button that gets the game is the one for the visitor's system (a script in the head picks
+it before the first paint; without JavaScript every option shows).
 
-Colors have jobs: gold is only for getting the game, red only for fighting, and the slanted cut only for
-where two choices meet. Keep new text short and translated in all 14 languages; `bun run build` fails
-otherwise.
+Everything that moves by itself stops with the pause button of any scene, stays still under reduced motion, and
+only runs while it is on the screen. Colors have jobs: gold is only for getting the game, red only for fighting.
+Keep new text short and translated in all 14 languages; `bun run build` fails otherwise.
 
-### Changing the fight
+### Making the art again
 
-1. Put the recordings in `src/assets/fight/`, H.264 mp4, 1280x720, no sound: `loss`, `win`, `paid`, and
-   `standoff` (a short loop of both sides waiting). Each has a still with the same name in `.webp`: the
-   last frame of the first three, the first frame of `standoff`.
-2. Fill `src/fight.json`: the gold, both sides' health on entering
-   the fight (`health`) and full bar (`max`), attack and item ids, and for each recording where it
-   starts (`from`), when the result is clear (`verdict`) and its `beats`: `[second, round, hunter's health,
-   Landlord's health]`, one per change, with the hunter's attack as a fifth number while an item raises it. A recording may skip rounds with plain cuts, never speed them up so
-   much that hits flash more than three times a second. `focus` is the part of the picture that must stay in
-   view on phones (`narrow`) and computers (`wide`), as x, y, width and height in 1280x720.
-3. Every number in the fight comes from that file, and the build stops if the two hunters differ by more
-   than one item or the beats do not end as they should. A new item needs `fight.items.<id>` in all 14
-   locales: `name` as in the game's catalog, and `does` for the swapped items and the Landlord's. Read
-   `fight.alt` again too: it describes the still.
-4. Set `provisorio` to `false`. While it is `true`, `bun run check` fails, so placeholders are not published.
+When the game's art changes, one command makes the sections again from a checkout of the game at the release the
+site describes, plus what only the running game can give (the two fights and the dead hunter's walk):
 
-### Pictures in each language
+```bash
+pip install -r tools/art/requirements.txt       # and ffmpeg on the PATH, a Chromium in $CHROME
+python tools/art/make.py --game <checkout of the game> --takes <recordings>
+bun run build
+```
 
-`src/assets/home/<id>.webp` (`card`, `camp`, `risen`, `night`) is what every language shows. To show a
-capture of the game in one language, add `<id>.<code>.webp` beside it (`card.pt-BR.webp`, `camp.ja.webp`);
-the build uses it on that language's page. Same screen and framing, 1280x720: the page cuts all of them to
-the same part (`.c-card`, `.c-camp`, `.c-risen` and `.c-night` in `src/site.css`).
+`tools/art/make.py` says what each step reads and writes, and takes step names to run only some of them. Which
+Landlords are on the page, in what order and under what light is its `LANDLORDS`; which seconds of the recordings
+go in the clips is `CUTS` in `tools/art/fight.py`. Every number the page says about the fight comes from the
+recordings' timelines, and the build stops if the two hunters differ by more than one item or the fights do not
+end as they should. A new item needs `fight.items.<id>` in the 14 locales: `name` as in the game's catalog, and
+`does`. Read `fight.alt` and `risen.alt` again too: they describe the pictures.
 
 ### The Android button
 
