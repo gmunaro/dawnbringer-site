@@ -89,9 +89,6 @@
   "lands": {
     "title": "The Landlords"
   },
-  "road": {
-    "onAlt": "A hunter alone on the map at night, beside a chest, with fog all around."
-  },
   "risen": {
     "title": "Your dead hunter is back. With your gold.",
     "text": "Hunters you lose return in later runs, wearing what they died in.",

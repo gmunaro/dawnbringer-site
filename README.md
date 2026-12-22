@@ -28,7 +28,6 @@ bun run typecheck
 | `src/home.js`, `src/puppet.js`, `src/scene.js` | What moves on the home page: the scenes, the fight and the pause; a Landlord from its rig; the opening's painting (WebGL). |
 | `src/assets/scene/` | The opening's painting, in layers, and its stills. |
 | `src/assets/{fight,lands,landlords,items}/`, `risen*.webp` | The art of the home page's sections, made from the game by `tools/art/make.py`. |
-| `src/assets/home/night.webp` | The picture of the 404 page. |
 | `src/assets/` (the rest) | Gallery, press kit clip, news pictures, key art, logo and icons, copied as they are. |
 | `src/fonts/` | The title font, already cut, its source and its licence (see "Title font"). |
 | `src/presskit/` | Press kit files (logo, icon, key art, 1920x1080 screenshots), zipped by the build. |

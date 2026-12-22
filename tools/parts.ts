@@ -25,8 +25,6 @@ export interface Ctx {
   zipSize: string;
   /** A size in bytes formatted for the locale ("379 MB"). */
   mb: (bytes: number) => string;
-  /** Address of a home page picture: the language's own capture when there is one (tools/build.ts). */
-  shot: (id: string) => string;
   /** True when src/releases.json lists a release: the changelog page exists and the footer links it. */
   changelog?: boolean;
   /** The demo downloads (the newest release in src/releases.json that has them); null drops the demo section. */

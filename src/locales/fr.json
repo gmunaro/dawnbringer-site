@@ -89,9 +89,6 @@
   "lands": {
     "title": "Les Seigneurs"
   },
-  "road": {
-    "onAlt": "La nuit, un chasseur seul sur la carte, près d'un coffre, entouré de brouillard."
-  },
   "risen": {
     "title": "Votre chasseur mort est revenu. Avec votre or.",
     "text": "Vos chasseurs morts reviennent dans les parties suivantes, avec ce qu'ils portaient.",

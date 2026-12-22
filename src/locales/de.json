@@ -89,9 +89,6 @@
   "lands": {
     "title": "Die Hausherren"
   },
-  "road": {
-    "onAlt": "Ein Jäger nachts allein auf der Karte, neben einer Truhe, ringsum Nebel."
-  },
   "risen": {
     "title": "Dein toter Jäger ist zurück. Mit deinem Gold.",
     "text": "Gefallene Jäger kehren in späteren Läufen zurück, mit der Ausrüstung, in der sie starben.",

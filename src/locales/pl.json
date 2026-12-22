@@ -89,9 +89,6 @@
   "lands": {
     "title": "Właściciele"
   },
-  "road": {
-    "onAlt": "Samotny łowca nocą na mapie, przy skrzyni, wokół mgła."
-  },
   "risen": {
     "title": "Twój martwy łowca wrócił. Z twoim złotem.",
     "text": "Polegli łowcy wracają w kolejnych wyprawach, w tym samym ekwipunku, w którym zginęli.",

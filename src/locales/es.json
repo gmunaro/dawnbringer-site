@@ -89,9 +89,6 @@
   "lands": {
     "title": "Los Terratenientes"
   },
-  "road": {
-    "onAlt": "Una figura encapuchada sola en el mapa de noche, junto a un cofre, con niebla por todas partes."
-  },
   "risen": {
     "title": "Tu personaje muerto ha vuelto. Con tu oro.",
     "text": "Los personajes que pierdes vuelven en otras partidas con el equipo que llevaban al morir.",

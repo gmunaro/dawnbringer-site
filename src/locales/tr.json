@@ -89,9 +89,6 @@
   "lands": {
     "title": "Ev sahipleri"
   },
-  "road": {
-    "onAlt": "Gece haritada tek başına bir avcı. Yanında bir sandık, dört bir yanında sis var."
-  },
   "risen": {
     "title": "Ölen avcın geri döndü. Altınınla birlikte.",
     "text": "Kaybettiğin avcılar sonraki koşularda, öldükleri andaki ekipmanla geri döner.",

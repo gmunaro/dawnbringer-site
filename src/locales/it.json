@@ -89,9 +89,6 @@
   "lands": {
     "title": "I Signori"
   },
-  "road": {
-    "onAlt": "Di notte, un cacciatore da solo sulla mappa accanto a un forziere, con la nebbia tutt'intorno."
-  },
   "risen": {
     "title": "Il tuo cacciatore morto è tornato. Con il tuo oro.",
     "text": "I cacciatori che perdi tornano nelle partite successive, con quello che avevano addosso.",

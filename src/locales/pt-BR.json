@@ -89,9 +89,6 @@
   "lands": {
     "title": "Os Senhorios"
   },
-  "road": {
-    "onAlt": "Uma figura encapuzada sozinha no mapa à noite, ao lado de um baú, com névoa por todos os lados."
-  },
   "risen": {
     "title": "Seu personagem morto voltou. Com o seu ouro.",
     "text": "Quem você perde volta em partidas futuras, vestindo o que usava ao morrer.",

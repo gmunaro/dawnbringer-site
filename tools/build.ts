@@ -10,7 +10,7 @@ import { marked } from "marked";
 import { BASE, BETA, LOCALES, SITE, type Locale } from "./config.ts";
 import { homePage } from "./home.ts";
 import { betaPage, changelogPage, downloadPage, duelPage, notFoundPage, pressPage, privacyPage, PRESS_FILES, ZIP_NAME } from "./pages.ts";
-import { asset, demoOf, type Ctx, type Page, type ReleaseEntry, type Strings } from "./parts.ts";
+import { demoOf, type Ctx, type Page, type ReleaseEntry, type Strings } from "./parts.ts";
 
 const ROOT = join(import.meta.dir, "..");
 const SRC = join(ROOT, "src");
@@ -50,14 +50,6 @@ function copyFonts(): void {
     // Text copied with LF line ends whatever the checkout holds, so every clone builds the same bytes.
     if (f.startsWith("LICENSE")) write(`assets/fonts/${f}`, readFileSync(join(SRC, "fonts", f), "utf-8").replace(/\r\n/g, "\n"));
   }
-}
-
-/** A home page picture: src/assets/home/<id>.<language code>.webp when that capture exists, else <id>.webp. */
-function shotOf(loc: Locale): (id: string) => string {
-  return (id) => {
-    const own = `home/${id}.${loc.code}.webp`;
-    return asset(existsSync(join(SRC, "assets", own)) ? own : `home/${id}.webp`);
-  };
 }
 
 /** The press kit zip: logo, icon, key art and screenshots, stored (PNGs do not compress) with a fixed date. */
@@ -121,13 +113,13 @@ async function main(): Promise<void> {
       const digits = bytes < 1e8 ? 1 : 0;
       return new Intl.NumberFormat(loc.code, { maximumFractionDigits: digits, minimumFractionDigits: digits }).format(bytes / 1e6) + " MB";
     };
-    const c: Ctx = { loc, t, zipSize: mb(zipBytes), mb, shot: shotOf(loc), changelog: releases.length > 0, demo };
+    const c: Ctx = { loc, t, zipSize: mb(zipBytes), mb, changelog: releases.length > 0, demo };
     pages.push(homePage(c), pressPage(c), duelPage(c));
     if (releases.length) pages.push(changelogPage(c, releases));
     if (BETA) pages.push(betaPage(c, BETA));
     if (demo) pages.push(downloadPage(c, demo));
   }
-  const en: Ctx = { loc: LOCALES[0]!, t: strings.get("en")!, zipSize: "", mb: String, shot: shotOf(LOCALES[0]!), changelog: releases.length > 0, demo };
+  const en: Ctx = { loc: LOCALES[0]!, t: strings.get("en")!, zipSize: "", mb: String, changelog: releases.length > 0, demo };
   // A Windows checkout may hold the file with CRLF line ends.
   const md = privacyMd.replace(/\r\n/g, "\n");
   // English, then Portuguese, then (optional) short parts in the other languages, split at "---" lines.
