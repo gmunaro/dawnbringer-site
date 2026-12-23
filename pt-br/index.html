@@ -199,9 +199,11 @@ top: clamp(100cqh - var(--full) * 0.5625, 50cqh - var(--full) * (var(--y) + var(
 .shade { --side: 0.62; background: linear-gradient(#08040B, transparent 11%), linear-gradient(transparent 66%, rgb(8 4 11 / 0.72) 88%, #08040B), linear-gradient(90deg, rgb(8 4 11 / var(--side)), transparent 52%); }
 .say { position: relative; z-index: 3; align-self: center; width: min(46vw, 800px); margin: 0 var(--edge); padding: 60px 0 80px; }
 .say h2, .line { font: 600 clamp(38px, min(4.3vw, 7.6vh), 82px)/1.06 var(--title); color: #F7EAD0; text-shadow: 0 2px 20px rgb(8 4 11 / 0.9), 0 0 3px rgb(8 4 11 / 0.8); text-wrap: balance; }
-:root:is(:lang(ja), :lang(ko), :lang(zh)) :is(.say h2, .line) { font-size: clamp(32px, min(3.6vw, 6.4vh), 66px); line-height: 1.28; }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) .say h2 { font-size: clamp(32px, min(3.6vw, 6.4vh), 66px); line-height: 1.28; }
+.line { font-size: clamp(28px, min(2.9vw, 5.2vh), 56px); line-height: 1.16; }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) .line { font-size: clamp(26px, min(2.6vw, 4.6vh), 50px); line-height: 1.34; }
 .line q { quotes: auto; }
-@media (min-width: 761px) and (min-height: 521px) and (min-aspect-ratio: 1/1) { .line { max-width: 8.8em; } } 
+@media (min-width: 761px) and (min-height: 521px) and (min-aspect-ratio: 1/1) { .line { max-width: 13em; } } 
 .say h3 { font-size: clamp(23px, 1.9vw, 34px); line-height: 1.3; color: #F0D8A6; text-shadow: 0 1px 10px #08040B; }
 .line + h3 { margin-top: 0.7em; }
 .note { margin-top: 0.8em; font-size: clamp(17px, 1.35vw, 22px); line-height: 1.42; color: #EBDDC0; text-shadow: 0 1px 10px #08040B, 0 0 2px #08040B; text-wrap: balance; }
@@ -278,8 +280,10 @@ h3 + .note { margin-top: 0; }
 .act:not(#last) .land { top: 22%; height: 78%; -webkit-mask: linear-gradient(transparent, #000 34%); mask: linear-gradient(transparent, #000 34%); }
 .shade, #fight .shade { background: linear-gradient(rgb(8 4 11 / 0.7), transparent 44%), linear-gradient(transparent 76%, #08040B); }
 .say { align-self: start; width: auto; padding: clamp(40px, 7.4vh, 90px) 0 70px; text-align: center; }
-.say h2, .line { font-size: clamp(29px, 8.4vw, 62px); }
-:root:is(:lang(ja), :lang(ko), :lang(zh)) :is(.say h2, .line) { font-size: clamp(26px, 7vw, 52px); }
+.say h2 { font-size: clamp(29px, 8.4vw, 62px); }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) .say h2 { font-size: clamp(26px, 7vw, 52px); }
+.line { font-size: clamp(20px, 5.9vw, 46px); }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) .line { font-size: clamp(17px, 5.2vw, 42px); }
 .say h3 { font-size: max(21px, 3vw); }
 .line + h3 { margin-top: 0.5em; }
 .note { font-size: max(16px, 2.2vw); margin-top: 0.6em; }
@@ -329,7 +333,8 @@ h3 + .note { margin-top: 0; }
 .act { min-height: 380px; }
 .say { width: min(58vw, 800px); padding: 24px 0 34px; }
 .rail .say { padding-bottom: 64px; }
-.say h2, .line, :root:is(:lang(ja), :lang(ko), :lang(zh)) :is(.say h2, .line) { font-size: clamp(24px, 3.6vw, 34px); }
+.say h2, :root:is(:lang(ja), :lang(ko), :lang(zh)) .say h2 { font-size: clamp(24px, 3.6vw, 34px); }
+.line, :root:is(:lang(ja), :lang(ko), :lang(zh)) .line { font-size: clamp(19px, 2.6vw, 25px); }
 .note, .note.small { font-size: 15px; margin-top: 0.5em; }
 .gear li { font-size: 13px; }
 .gear img, .swap img { width: 34px; }
@@ -599,17 +604,17 @@ h1 { font-size: 56px; }
 <h2 class="sr" id="lands-title">Os Senhorios</h2>
 <div class="rail" tabindex="0" role="group" aria-labelledby="lands-title">
 <article class="act" data-weather="ember"><div class="set"><img class="land" src="/assets/lands/crucible.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body big" data-landlord="scalding_colossus" aria-hidden="true"></canvas><noscript><img class="body big on" src="/assets/landlords/scalding_colossus-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
-<div class="say"><p class="line"><q>Quente, quente, quente demais por dentro. Venha se lavar no meu VAPOR.</q></p><h3>O Colosso Escaldante</h3><p class="note small">Senhorio · O Cadinho</p></div></article>
+<div class="say"><p class="line"><q>Engoli meu metal para ninguém roubar. Agora ele me cozinha por dentro, e mesmo assim eu quero o seu.</q></p><h3>O Colosso Escaldante</h3><p class="note small">Senhorio · O Cadinho</p></div></article>
 <article class="act" data-weather="dust"><div class="set"><img class="land" src="/assets/lands/hanging-wood.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async" style="--x:40%"><canvas class="body" data-landlord="crowmother" aria-hidden="true"></canvas><noscript><img class="body on" src="/assets/landlords/crowmother-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
-<div class="say"><p class="line"><q>Psiu, psiu. Os enforcados estão vazios. Você não está vazio.</q></p><h3>A Mãe-Corvo</h3><p class="note small">Senhorio · Bosque dos Enforcados</p></div></article>
+<div class="say"><p class="line"><q>Já abri a barriga de todos os enforcados deste morro, e meus filhos continuam com fome. O que você tem na bolsa?</q></p><h3>A Mãe-Corvo</h3><p class="note small">Senhorio · Bosque dos Enforcados</p></div></article>
 <article class="act" data-weather="rain"><div class="set"><img class="land" src="/assets/lands/vigil.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body big" data-landlord="lamplure" aria-hidden="true"></canvas><noscript><img class="body big on" src="/assets/landlords/lamplure-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
-<div class="say"><p class="line"><q>Brilha, brilha, lá embaixo. Lasca perdida, VENHA pegá-la.</q></p><h3>A Isca de Lume</h3><p class="note small">Senhorio · Vigília Afogada</p></div></article>
+<div class="say"><p class="line"><q>Alguém deixou cair uma lasca aqui embaixo, bem perto do seu pé. É só se abaixar e pegar.</q></p><h3>A Isca de Lume</h3><p class="note small">Senhorio · Vigília Afogada</p></div></article>
 <article class="act" data-weather="motes"><div class="set"><img class="land" src="/assets/lands/ossuary.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body big" data-landlord="charnel_maw" aria-hidden="true"></canvas><noscript><img class="body big on" src="/assets/landlords/charnel_maw-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
-<div class="say"><p class="line"><q>Restos, restos de coveiros. Você cheira a algo MAIS FRESCO.</q></p><h3>A Goela do Ossário</h3><p class="note small">Senhorio · Degraus do Ossuário</p></div></article>
+<div class="say"><p class="line"><q>Boa noite. Eu cuido dos mortos daqui, e já guardei um lugar para você.</q></p><h3>A Goela do Ossário</h3><p class="note small">Senhorio · Degraus do Ossuário</p></div></article>
 <article class="act" data-weather="dust"><div class="set"><img class="land" src="/assets/lands/dustfall.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async" style="--x:18%"><canvas class="body" data-landlord="soot_shroud" aria-hidden="true"></canvas><noscript><img class="body on" src="/assets/landlords/soot_shroud-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
-<div class="say"><p class="line"><q>Mariposas, mariposas, rastejando quentes. Sua bolsa FEDE.</q></p><h3>A Mortalha de Mariposas</h3><p class="note small">Senhorio · Campo do Pó</p></div></article>
+<div class="say"><p class="line"><q>Fale baixo. As mariposas acabaram de pousar, e elas só ficam comigo enquanto estou quente.</q></p><h3>A Mortalha de Mariposas</h3><p class="note small">Senhorio · Campo do Pó</p></div></article>
 <article class="act" data-weather="motes"><div class="set"><img class="land" src="/assets/lands/gate.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async" style="--x:30%"><canvas class="body" data-landlord="thrice_born" aria-hidden="true"></canvas><noscript><img class="body on" src="/assets/landlords/thrice_born-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
-<div class="say"><p class="line"><q>Caçador. O poste nunca fica vazio.</q></p><h3>Os Irmãos Penhorados</h3><p class="note small">Senhorio · Portão da Última Luz</p></div></article>
+<div class="say"><p class="line"><q>Nosso pai devia para a cidade, então a gente tem que guardar esta porta. Por favor, vá para casa.</q></p><h3>Os Irmãos Penhorados</h3><p class="note small">Senhorio · Portão da Última Luz</p></div></article>
 </div>
 <div class="places"><button type="button"><span>O Cadinho</span></button><button type="button"><span>Bosque dos Enforcados</span></button><button type="button"><span>Vigília Afogada</span></button><button type="button"><span>Degraus do Ossuário</span></button><button type="button"><span>Campo do Pó</span></button><button type="button"><span>Portão da Última Luz</span></button></div>
 <button class="halt" type="button" data-pause="Pausar a animação" data-play="Retomar a animação" aria-label="Pausar a animação" hidden></button>

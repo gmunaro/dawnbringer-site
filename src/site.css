@@ -183,9 +183,12 @@ h1, h2, h3, .big { font-family: var(--title); font-weight: 600; color: var(--bon
 .shade { --side: 0.62; background: linear-gradient(#08040B, transparent 11%), linear-gradient(transparent 66%, rgb(8 4 11 / 0.72) 88%, #08040B), linear-gradient(90deg, rgb(8 4 11 / var(--side)), transparent 52%); }
 .say { position: relative; z-index: 3; align-self: center; width: min(46vw, 800px); margin: 0 var(--edge); padding: 60px 0 80px; }
 .say h2, .line { font: 600 clamp(38px, min(4.3vw, 7.6vh), 82px)/1.06 var(--title); color: #F7EAD0; text-shadow: 0 2px 20px rgb(8 4 11 / 0.9), 0 0 3px rgb(8 4 11 / 0.8); text-wrap: balance; }
-:root:is(:lang(ja), :lang(ko), :lang(zh)) :is(.say h2, .line) { font-size: clamp(32px, min(3.6vw, 6.4vh), 66px); line-height: 1.28; }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) .say h2 { font-size: clamp(32px, min(3.6vw, 6.4vh), 66px); line-height: 1.28; }
+/* What a Landlord says is two or three sentences, so it is set smaller than the titles. */
+.line { font-size: clamp(28px, min(2.9vw, 5.2vh), 56px); line-height: 1.16; }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) .line { font-size: clamp(26px, min(2.6vw, 4.6vh), 50px); line-height: 1.34; }
 .line q { quotes: auto; }
-@media (min-width: 761px) and (min-height: 521px) and (min-aspect-ratio: 1/1) { .line { max-width: 8.8em; } } /* clear of the Landlords, who face the words */
+@media (min-width: 761px) and (min-height: 521px) and (min-aspect-ratio: 1/1) { .line { max-width: 13em; } } /* clear of the Landlords, who face the words */
 .say h3 { font-size: clamp(23px, 1.9vw, 34px); line-height: 1.3; color: #F0D8A6; text-shadow: 0 1px 10px #08040B; }
 .line + h3 { margin-top: 0.7em; }
 .note { margin-top: 0.8em; font-size: clamp(17px, 1.35vw, 22px); line-height: 1.42; color: #EBDDC0; text-shadow: 0 1px 10px #08040B, 0 0 2px #08040B; text-wrap: balance; }
@@ -273,8 +276,10 @@ h3 + .note { margin-top: 0; }
   .act:not(#last) .land { top: 22%; height: 78%; -webkit-mask: linear-gradient(transparent, #000 34%); mask: linear-gradient(transparent, #000 34%); }
   .shade, #fight .shade { background: linear-gradient(rgb(8 4 11 / 0.7), transparent 44%), linear-gradient(transparent 76%, #08040B); }
   .say { align-self: start; width: auto; padding: clamp(40px, 7.4vh, 90px) 0 70px; text-align: center; }
-  .say h2, .line { font-size: clamp(29px, 8.4vw, 62px); }
-  :root:is(:lang(ja), :lang(ko), :lang(zh)) :is(.say h2, .line) { font-size: clamp(26px, 7vw, 52px); }
+  .say h2 { font-size: clamp(29px, 8.4vw, 62px); }
+  :root:is(:lang(ja), :lang(ko), :lang(zh)) .say h2 { font-size: clamp(26px, 7vw, 52px); }
+  .line { font-size: clamp(20px, 5.9vw, 46px); }
+  :root:is(:lang(ja), :lang(ko), :lang(zh)) .line { font-size: clamp(17px, 5.2vw, 42px); }
   .say h3 { font-size: max(21px, 3vw); }
   .line + h3 { margin-top: 0.5em; }
   .note { font-size: max(16px, 2.2vw); margin-top: 0.6em; }
@@ -327,7 +332,8 @@ h3 + .note { margin-top: 0; }
   .act { min-height: 380px; }
   .say { width: min(58vw, 800px); padding: 24px 0 34px; }
   .rail .say { padding-bottom: 64px; }
-  .say h2, .line, :root:is(:lang(ja), :lang(ko), :lang(zh)) :is(.say h2, .line) { font-size: clamp(24px, 3.6vw, 34px); }
+  .say h2, :root:is(:lang(ja), :lang(ko), :lang(zh)) .say h2 { font-size: clamp(24px, 3.6vw, 34px); }
+  .line, :root:is(:lang(ja), :lang(ko), :lang(zh)) .line { font-size: clamp(19px, 2.6vw, 25px); }
   .note, .note.small { font-size: 15px; margin-top: 0.5em; }
   .gear li { font-size: 13px; }
   .gear img, .swap img { width: 34px; }
