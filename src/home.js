@@ -225,8 +225,8 @@ function state(next) {
 }
 function tell() {
   told = true;
-  end.src = src("webp"); // under the clip, ready for when the next one takes its place
-  end.hidden = false;
+  end.src = src("webp"); // its last picture, for when the next clip takes its place
+  end.hidden = film.classList.contains("on"); // the clip itself rises to the words; two of them would show double
   fight.classList.add("filmed"); // whoever stood there is in the picture now
   show(Infinity);
   state(name);
@@ -260,6 +260,7 @@ function choose(next) {
     status.textContent = $('.say[data-on="paid"] h2').textContent;
     return;
   }
+  if (told) { end.hidden = false; end.offsetWidth; } // laid out where the clip stands, so it moves from there
   name = next;
   told = false;
   if (held) { held = false; sync(); }
