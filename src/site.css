@@ -304,8 +304,10 @@ h3 + .note { margin-top: 0; }
   /* The clip for windows that stand is 300 x 360 of the game's units, both fighters in its middle 227 and their
      feet at 266. --u is one unit, --feet where the feet stand; with the outcome they rise to where its words begin. */
   #fight { --u: max(100vw / 300, min(100vw / 227, 100svh / 372)); --feet: 72svh; --words: calc(max(12.5svh, 104px) + min(96vw, 44svh)); }
-  .set > :is(#film, #end) { top: calc(var(--feet) - 266 * var(--u)); height: calc(360 * var(--u)); object-position: 50% 0; -webkit-mask: linear-gradient(transparent, #000 10%, #000 80%, transparent); mask: linear-gradient(transparent, #000 10%, #000 80%, transparent); }
+  .set > :is(#film, #end) { top: calc(var(--feet) - 266 * var(--u)); left: calc(50% - 150 * var(--u)); width: calc(300 * var(--u)); max-width: none; height: calc(360 * var(--u)); -webkit-mask: linear-gradient(transparent, #000 10%, #000 80%, transparent); mask: linear-gradient(transparent, #000 10%, #000 80%, transparent); }
   #fight:is([data-state="loss"], [data-state="win"]) :is(#film, #end) { transform: translateY(calc(var(--words) - 6px - var(--feet))); }
+  /* the raised sword reaches further left than the fight did: step back a little and make room for it */
+  #fight[data-state="win"] :is(#film, #end) { transform-origin: 50% calc(266 * var(--u)); transform: translate(clamp(0px, (280 * var(--u) - 100vw) / 2, 15 * var(--u)), calc(var(--words) - 6px - var(--feet))) scale(0.935); }
   #fight[data-state="run"] .shade { background: linear-gradient(#08040B, rgb(8 4 11 / 0.6) 14%, transparent 26%); }
   #fight:is([data-state="loss"], [data-state="win"]) .shade { background: linear-gradient(#08040B, rgb(8 4 11 / 0.6) 14%, transparent 26%), linear-gradient(transparent calc(var(--words) - 24px), rgb(8 4 11 / 0.86) calc(var(--words) + 26px), #08040B calc(var(--words) + 110px)); }
   .say.low { align-self: end; justify-self: stretch; width: auto; padding: 0 0 26px; }

@@ -20,6 +20,7 @@ CUTS = {  # (from, to, speed)
     "loss": [(2.85, 5.6, 1.25), (32.7, 35.3, 1.25), (36.6, 40.7, 1.1)],
     "win": [(2.4, 5.7, 1.25), (36.2, 41.67, 1.12)],
 }
+TALL_END = {"win": 41.4}  # standing this near, the dead Landlord topples over the hunter: stop with it on its knees
 STANDOFF = 1.6  # the second of loss.mp4 with both standing still, for the pages that show one picture
 # The wide picture for windows that lie, and the fight's part of the nearer one for the ones that stand: 300 x 360
 # of the game's 640 x 360 units, which src/site.css counts on to place the fighters' feet.
@@ -33,6 +34,8 @@ def ffmpeg(*args) -> None:
 def clip(name: str, shape: str) -> None:
     inputs, graph = [], ""
     for i, (a, b, speed) in enumerate(CUTS[name]):
+        if shape and i == len(CUTS[name]) - 1:
+            b = TALL_END.get(name, b)
         inputs += ["-ss", a, "-t", round(b - a, 3), "-i", SRC / f"{name}{shape}.mp4"]
         graph += f"[{i}:v]setpts=(PTS-STARTPTS)/{speed},fps=30,{SHAPES[shape]},setsar=1[v{i}];"
     graph += "".join(f"[v{i}]" for i in range(len(CUTS[name]))) + f"concat=n={len(CUTS[name])}:v=1[v]"
