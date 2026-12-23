@@ -39,8 +39,8 @@
     "resume": "Animasyonu sürdür"
   },
   "fight": {
-    "title": "Ev sahibi {tithe} altın istiyor, kesende {purse} var.",
-    "lossTitle": "Kaybettin. Ev sahibinin {foeLeft} CP'si kalmıştı.",
+    "title": "Derebeyi {tithe} altın istiyor, kesende {purse} var.",
+    "lossTitle": "Kaybettin. Derebeyinin {foeLeft} CP'si kalmıştı.",
     "winTitle": "Kazandın, {winLeft} CP'n kaldı.",
     "paidTitle": "Ödedin. {rest} altınla yola devam.",
     "paidText": "İlk iki hafta ödeyebilirsin. Üçüncü haftada savaşmaktan başka yol yok.",
@@ -50,7 +50,7 @@
     "skip": "Sona atla",
     "round": "Tur {n}",
     "noJs": "Bu ekipmanla savaşırsan {round}. turda kaybedersin. {out} yerine {in} takarsan kazanırsın. Ödersen {rest} altınla yola devam edersin.",
-    "alt": "Avcın, elinde kılıçla Ev sahibinin karşısında: karla kaplı kütüklerden bir dev, göğsünde korlar yanıyor.",
+    "alt": "Avcın, elinde kılıçla Derebeyinin karşısında: karla kaplı kütüklerden bir dev, göğsünde korlar yanıyor.",
     "items": {
       "emberbrand": {
         "name": "Kara Kılıç",
@@ -80,14 +80,14 @@
     "health": "CP",
     "attack": "Saldırı",
     "fight": "Savaş",
-    "landlordTerm": "Ev sahibi",
-    "who": "Ev sahibi, bir bölgenin boss'udur. Her haftanın sonunda biri payını almaya gelir.",
+    "landlordTerm": "Derebeyi",
+    "who": "Derebeyi, bir bölgenin boss'udur. Her haftanın sonunda biri payını almaya gelir.",
     "auto": "Savaş kendi kendine ilerler, şansa yer yok.",
     "oneItem": "Tek bir eşya değişti.",
     "swap": "Bir eşya değiştir, yine savaş"
   },
   "lands": {
-    "title": "Ev sahipleri"
+    "title": "Derebeyleri"
   },
   "risen": {
     "title": "Ölen avcın geri döndü. Altınınla birlikte.",
@@ -107,7 +107,7 @@
     "includes": [
       "2 başlangıç bonusu, Karşılık ve İlk Kan, ile 2 başlangıç silahı, Demir Gürz ve Eski Arbalet.",
       "2 ilk sınıf, Kılıç Ustası ve Okçu, ile 4 ikinci sınıfları: Haçlı, Şövalye, Avcı ve Ozan.",
-      "Tüm bölgelerde tam üç haftalık koşu; yol olayları, ekipman yuvasına özel dükkânlar, daha zor kurallar karşılığı ekstra altın veren isteğe bağlı adaklar ve Ev sahibi denen haftalık boss'larla.",
+      "Tüm bölgelerde tam üç haftalık koşu; yol olayları, ekipman yuvasına özel dükkânlar, daha zor kurallar karşılığı ekstra altın veren isteğe bağlı adaklar ve Derebeyi denen haftalık boss'larla.",
       "Tam oyundan ayrı bir kayıt dosyası. 4 ek bonus, 4 silah, 4 ilk sınıf, 6 eşya ailesi ve daha büyük başlangıç altın keseleri açan 22 kalıcı Hane odası tam oyundadır."
     ],
     "windowsNote": "Windows 10 veya 11, 64 bit. .zip arşivini indir, çıkar ve kurulum gerekmeden DawnbringerDemo.exe dosyasını çalıştır. Dosya henüz kod imzalı olmadığı için Windows SmartScreen bir kez uyarabilir. Ek bilgi'ye, ardından Yine de çalıştır'a tıkla.",
@@ -204,7 +204,7 @@
     "credits": [
       "Tasarım, kod ve yönetim: gmunaro, PraiseTC",
       "Görsel: vektör karakterler, ekipman, saçlar, kıyafetler, efektler ve dört arayüz parçası gmunaro yönetiminde Anthropic Claude ile SVG kodu olarak çizildi; oynanabilir avcı temel gövdeleri Google Gemini 3 Pro Image üzerinden vektörleştirildi; 18 savaş arka planı, 16 Tuhaf nesne simgesi ve 17 harita işareti OpenAI GPT Image ile üretilip oyun paletine indirildi; harita karoları ve kalan piksel sanat yapay zekâ kod asistanlarıyla yazılan betiklerle oluşturuldu.",
-      "Müzik: Juhani Junkala (CC0); Ev sahibi gece müziği ve NPC temaları Anthropic Claude ile kod olarak bestelenip VSCO 2 Community Edition örnekleriyle (CC0) işlendi.",
+      "Müzik: Juhani Junkala (CC0); Derebeyi gece müziği ve NPC temaları Anthropic Claude ile kod olarak bestelenip VSCO 2 Community Edition örnekleriyle (CC0) işlendi.",
       "Ses efektleri: Kenney, StarNinjas, Oiboo (CC0) ve özgün sentezlenmiş sesler.",
       "Ortam ve yaratık sesleri: freesound.org saha kayıtları (CC0).",
       "Seslendirmeler: ElevenLabs Eleven v4 ve Google Gemini 3.8 Flash TTS ile üretilen sentetik konuşma. Hiçbir insan sesi kaydedilmedi ya da klonlanmadı.",
@@ -216,7 +216,7 @@
     "clipTitle": "Oynanış",
     "clipAlt": "Tam ekipmanlı bir avcının bir canavar grubuyla otomatik olarak savaştığını gösteren oynanış videosu.",
     "clipFallback": "Tarayıcın bu videoyu oynatamıyor.",
-    "description": "Dawnbringer, savaşlarında şansa yer olmayan bir karanlık fantezi roguelike auto-battler oyunudur. Güneş parçalandı ve dünya dondu; geriye tek sıcaklık ve para birimi olarak parlayan güneş metali kırıkları kaldı. Her hafta Ev sahibi denen bir bölge boss'u vergi toplamaya gelir.\n\nHer koşu sisle kaplı bölgelerde üç hafta sürer. Savaşlar otomatik çözülür, sonucu iki tarafın kuşandıkları belirler ve oyun asla kazanma olasılığı göstermez. Her düşman, girmeden önce inceleyebileceğin gerçek ve görünür ekipman taşır. Tek uyarın, cam altında bir güneş kırığı olan ve yalnızca seni öldürecek bir savaştan önce kararıp Ev sahiplerine karşı sessiz kalan Umutsuzluk Taşı'dır. 1. ve 2. haftaların sonunda ödül için savaşabilir ya da kesenin %30'u ile haftalık alt sınırdan hangisi yüksekse o tutarda onda bir ödeyebilirsin. 3. haftada onda bir yoktur.\n\nHane'den ayrılmadan önce yolda ekipman, yükseltme ve hizmetleri karşılamak için güvenli bankandan kesene altın aktarırsın. Ölüm keseyi alır ama bankaya dokunmaz; her Ev sahibinden sonra eve dönüp altınını yatırmaya ya da daha zor bir haftaya geçmeye karar verirsin. Geçmiş koşular dünyada iz bırakır: düşen avcılar eski düzenleriyle dirilip seni avlar, 2. ya da 3. haftada kaybedilen bir avcı sapkın olarak bir Ev sahibinin koltuğuna oturabilir ve isteğe bağlı çevrim içi sıralamalar, kodla çevrim dışı düelloların yanında başka oyuncuların avcılarını inlerde rakip olarak getirir."
+    "description": "Dawnbringer, savaşlarında şansa yer olmayan bir karanlık fantezi roguelike auto-battler oyunudur. Güneş parçalandı ve dünya dondu; geriye tek sıcaklık ve para birimi olarak parlayan güneş metali kırıkları kaldı. Her hafta Derebeyi denen bir bölge boss'u vergi toplamaya gelir.\n\nHer koşu sisle kaplı bölgelerde üç hafta sürer. Savaşlar otomatik çözülür, sonucu iki tarafın kuşandıkları belirler ve oyun asla kazanma olasılığı göstermez. Her düşman, girmeden önce inceleyebileceğin gerçek ve görünür ekipman taşır. Tek uyarın, cam altında bir güneş kırığı olan ve yalnızca seni öldürecek bir savaştan önce kararıp Derebeylerine karşı sessiz kalan Umutsuzluk Taşı'dır. 1. ve 2. haftaların sonunda ödül için savaşabilir ya da kesenin %30'u ile haftalık alt sınırdan hangisi yüksekse o tutarda onda bir ödeyebilirsin. 3. haftada onda bir yoktur.\n\nHane'den ayrılmadan önce yolda ekipman, yükseltme ve hizmetleri karşılamak için güvenli bankandan kesene altın aktarırsın. Ölüm keseyi alır ama bankaya dokunmaz; her Derebeyinden sonra eve dönüp altınını yatırmaya ya da daha zor bir haftaya geçmeye karar verirsin. Geçmiş koşular dünyada iz bırakır: düşen avcılar eski düzenleriyle dirilip seni avlar, 2. ya da 3. haftada kaybedilen bir avcı sapkın olarak bir Derebeyinin koltuğuna oturabilir ve isteğe bağlı çevrim içi sıralamalar, kodla çevrim dışı düelloların yanında başka oyuncuların avcılarını inlerde rakip olarak getirir."
   },
   "screens": {
     "items": {
@@ -225,8 +225,8 @@
         "alt": "Gece Asılı Orman haritasında bir orman patikasındaki avcı, önde bir düşman, yakındaki savaşlar, bir sandık ve kenarlarda can, altın, haftanın boss'u, bölge haritası ile kemer kontrolleri."
       },
       "landlord": {
-        "caption": "Her hafta bir Ev sahibiyle biter. Kesenden onda biri öde ya da tam ödül için savaş.",
-        "alt": "Toz Ovası Ev sahibi Meyve Bahçesi Yiyicisi'nin kartı: nitelikleri, Kırağı Kabuğu yeteneği, taşıdığı eşyalar, 60 altından 18 onda bir ve Onda biri öde ya da Savaş düğmeleri."
+        "caption": "Her hafta bir Derebeyiyle biter. Kesenden onda biri öde ya da tam ödül için savaş.",
+        "alt": "Toz Ovası Derebeyi Meyve Bahçesi Yiyicisi'nin kartı: nitelikleri, Kırağı Kabuğu yeteneği, taşıdığı eşyalar, 60 altından 18 onda bir ve Onda biri öde ya da Savaş düğmeleri."
       },
       "battle": {
         "caption": "Savaşlar zarsız ve otomatik akar. Sonucu hazırlığın belirler.",
@@ -273,16 +273,16 @@
   "features": {
     "title": "Özellikler",
     "items": [
-      "Sıfır zarlı belirleyici otomatik savaş. Kavgaya girmeden önce her düşmanın gerçek ekipmanını incele; Umutsuzluk Taşı yalnızca seni öldürecek dövüşte uyarır ve Ev sahiplerine karşı sessiz kalır.",
-      "19 Ev sahibine karşı beşer bölgeli 6 diyarda üç haftalık koşular. 1. ve 2. haftalarda ödül için savaş ya da kesenin %30'u ile haftalık alt sınırdan hangisi yüksekse o tutarda onda bir öde. 3. haftada onda bir yok.",
-      "Ayrı banka ve kese. Kesendeki altını yolda ekipman, sarf malzemesi, demirhane ve hizmetlere harca, sonra her Ev sahibinden sonra eve dönüp sakla ya da daha ileri riske at. Koşular arasında bankadaki altın 22 kalıcı Hane odasını açar.",
+      "Sıfır zarlı belirleyici otomatik savaş. Kavgaya girmeden önce her düşmanın gerçek ekipmanını incele; Umutsuzluk Taşı yalnızca seni öldürecek dövüşte uyarır ve Derebeylerine karşı sessiz kalır.",
+      "19 Derebeyine karşı beşer bölgeli 6 diyarda üç haftalık koşular. 1. ve 2. haftalarda ödül için savaş ya da kesenin %30'u ile haftalık alt sınırdan hangisi yüksekse o tutarda onda bir öde. 3. haftada onda bir yok.",
+      "Ayrı banka ve kese. Kesendeki altını yolda ekipman, sarf malzemesi, demirhane ve hizmetlere harca, sonra her Derebeyinden sonra eve dönüp sakla ya da daha ileri riske at. Koşular arasında bankadaki altın 22 kalıcı Hane odasını açar.",
       "Sınıf ustası Abel Tarrow'un öğrettiği iki aşamalı sınıf ilerlemesi: 1. hafta sonrası 6 ilk sınıf ve 2. hafta sonrası 12 ikinci sınıf.",
       "Her seviyede nitelik puanları ve tek bir yakınlaştırılabilir yetenek haritasında bir beceri puanı; turla dolan 8 aktif yetenek ve kural değiştiren 18 düğüm.",
       "10 ailede 105 eşya, 1 silah ve 8 ekipman yuvasında toplam 9 parça halinde kuşanılır; 2, 4 ve 6 parçada set bonusları açılır. Demirhanede sıfır başarısızlık riskiyle her eşyayı III. seviyeye kadar sertleştir, silah ve zırhları +4'e kadar tekrar ısıt ve 19 canavar kartı tak. Tılsımlar tavlanabilir, ancak yeniden ısıtılamaz.",
       "Devriyeler, sürüler, pusucular, muhafızlar ve mimikler dahil 35 düşman türü, 31 sabit yol olayı, sözleşmeli 4 lonca ve her biri zafer altınını %10 artıran zorluklar sunan 9 isteğe bağlı adak.",
-      "Düşen avcılar sonraki koşularda dirilip seni avlar, 2. ya da 3. haftada düşen bir avcı sapkın olarak bir Ev sahibinin yerini alabilir ve 11 ölümlü NPC ile savaşıp onları öldürebilirsin.",
+      "Düşen avcılar sonraki koşularda dirilip seni avlar, 2. ya da 3. haftada düşen bir avcı sapkın olarak bir Derebeyinin yerini alabilir ve 11 ölümlü NPC ile savaşıp onları öldürebilirsin.",
       "Sunucu tekrarıyla doğrulanan ortak haftalık meydan okuma, şehir, bölge ya da ülkeye göre isteğe bağlı çevrim içi sıralama, inlerde çevrim içi rakipler ve kodla ya da tek cihazda çevrim dışı düellolar.",
-      "Ev sahipleri ve karakterler için İngilizce ve Brezilya Portekizcesiyle sentetik sesler; ayrıca renk körlüğü paletleri, her renk ipucunda şekil işaretleri, Android'de cihaz içi sesle kontrol, ayarlanabilir metin süresi ve canlı seçenek şemaları.",
+      "Derebeyleri ve karakterler için İngilizce ve Brezilya Portekizcesiyle sentetik sesler; ayrıca renk körlüğü paletleri, her renk ipucunda şekil işaretleri, Android'de cihaz içi sesle kontrol, ayarlanabilir metin süresi ve canlı seçenek şemaları.",
       "12 bitki ve hayvandan oluşan katalog, koşu kurallarını büken 24 Tuhaf nesne ve PC'de 15 oyun içi başarım, Android'de özel kartpostal başarımıyla birlikte 16.",
       "Fare, klavye, dokunmatik veya kısmi kontrolcü desteğiyle oyna, tam kontrolcü desteği 0.9 için planlandı. Arayüz ve altyazılar 14 dili kapsar."
     ]
