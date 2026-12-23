@@ -6,7 +6,6 @@
 <title>決鬥代碼 · Dawnbringer</title>
 <meta name="description" content="複製好友傳來的決鬥代碼，貼進 Dawnbringer 即可離線挑戰對方的獵人。">
 <meta name="robots" content="noindex">
-
 <meta name="theme-color" content="#0B0710">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dawnbringer">
@@ -17,36 +16,34 @@
 <meta property="og:image" content="https://dawnbringergame.com/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="金色 Dawnbringer 標誌下方，身披鎧甲手提燈籠的獵人立於淹沒廢墟前的岩石上，在破碎日食下面對巨大的石質巨獸。">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/fusion-zh_tw.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/jacquarda-logo.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d,n){var u=n.userAgent,o=/Android/.test(u)?"droid":/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1?"ios":/CrOS/.test(u)?"":/Windows/.test(u)?"win":/Macintosh/.test(u)?"mac":/Linux/.test(u)?"linux":"";d.className="js"+(o?" known is-"+o+(/droid|ios/.test(o)?" is-phone":" is-pc"):"")})(document.documentElement,navigator)</script>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 </head>
-<meta property="og:image:alt" content="金色 Dawnbringer 標誌下方，身披鎧甲手提燈籠的獵人立於淹沒廢墟前的岩石上，在破碎日食下面對巨大的石質巨獸。">
 <body data-page="duelo/">
 <a class="skip" href="#main">跳至正文</a>
 <header class="top">
-<a class="brand" href="/zh-tw/"><img src="/assets/img/logo.png" width="128" height="36" alt="Dawnbringer"></a>
-<nav class="sections"><ul><li><a href="/zh-tw/">首頁</a></li><li><a href="/zh-tw/download/">電腦試玩版</a></li><li><a href="/zh-tw/beta/">Android 測試</a></li><li><a href="/zh-tw/presskit/">媒體資料包</a></li></ul></nav>
+<a class="brand" href="/zh-tw/"><img src="/assets/img/logo.webp" width="640" height="180" alt="Dawnbringer"></a>
+<a class="top-get" href="/zh-tw/download/">下載免費試玩版</a><a class="suggest" id="suggest" hidden></a>
 <details class="lang">
 <summary><span class="sr">語言: </span>繁體中文</summary>
 <ul><li><a href="/duelo/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/pt-br/duelo/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="/es/duelo/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/duelo/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/de/duelo/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/duelo/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ru/duelo/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/duelo/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/pl/duelo/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/tr/duelo/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/duelo/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/duelo/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-cn/duelo/" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li><li><a href="/zh-tw/duelo/" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW" aria-current="true">繁體中文</a></li></ul>
 </details>
 </header>
-<div class="suggest" id="suggest" hidden></div>
 <main id="main">
-<section class="wrap prose duel" aria-labelledby="duel-title">
+<section class="wrap prose" aria-labelledby="duel-title">
 <h1 id="duel-title">決鬥代碼</h1>
 <noscript><p>請在瀏覽器中啟用 JavaScript 以檢視並複製決鬥代碼。</p></noscript>
 <div id="duel-ok" hidden>
 <p class="lead">一位好友向你發起了 Dawnbringer 離線決鬥挑戰。複製下方代碼並貼進遊戲中。</p>
 <textarea id="duel-code" class="duel-code" readonly rows="6" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="決鬥代碼"></textarea>
-<p class="duel-actions"><button type="button" id="duel-copy" class="btn" data-copied="已複製代碼。" data-failed="自動複製失敗。代碼已選取，請手動複製。">複製代碼</button> <span id="duel-status" role="status"></span></p>
+<p class="duel-actions"><button type="button" id="duel-copy" class="btn" data-copied="已複製代碼。" data-failed="自動複製失敗。代碼已選取，請手動複製。"><b>複製代碼</b></button> <span id="duel-status" role="status"></span></p>
 <p>開啟 Dawnbringer，選擇決鬥並貼上代碼即可迎戰對方的獵人。</p>
 </div>
 <div id="duel-bad" hidden>
@@ -54,26 +51,29 @@
 <p>此連結不含有效的決鬥代碼。複製或傳送時網址可能被截斷。</p>
 <p>請讓好友開啟 Dawnbringer，進入決鬥，點擊分享並傳送新連結。</p>
 </div>
-<p>還沒有 Dawnbringer？ <a href="/zh-tw/download/">取得免費試玩版</a></p>
+<div class="also">
+<h2>還沒有 Dawnbringer？</h2>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>下載免費試玩版</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>下載免費試玩版</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>下載免費試玩版</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/zh-tw/download/"><b>下載免費試玩版</b><small>Windows、macOS、Linux</small></a>
+<a class="second on-win" href="/zh-tw/download/">macOS, Linux, Android</a><a class="second on-mac" href="/zh-tw/download/">Windows, Linux, Android</a><a class="second on-linux" href="/zh-tw/download/">Windows, macOS, Android</a>
+<a class="cta on-droid on-any" href="/zh-tw/beta/"><b>在 Android 免費玩</b><small>Google Play 測試，共3個步驟</small></a>
+<p class="steps on-droid on-any">1 加入群組 · 2 接受測試 · 3 安裝</p>
+<button class="cta on-ios" type="button" data-send="/zh-tw/download/" data-title="免費電腦試玩版 · Dawnbringer" data-copied="已複製連結"><b>取得電腦試玩版連結</b><small>分享或複製連結</small></button>
+<button class="btn on-droid" type="button" data-send="/zh-tw/download/" data-title="免費電腦試玩版 · Dawnbringer" data-copied="已複製連結"><b>取得電腦試玩版連結</b><small>分享或複製連結</small></button>
+<p class="ios on-ios">iPhone 與 iPad 版本正在計畫中，尚未推出。</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 或 11，64位元。下載 .zip 壓縮檔解壓縮後直接執行 DawnbringerDemo.exe，無需安裝。由於檔案尚未進行程式碼簽章，Windows SmartScreen 可能會提示一次。點選「其他資訊」，再點選「仍要執行」。</p><p class="how" data-os="mac" hidden>支援 Apple silicon 與 Intel Mac 的通用應用程式。解壓縮後將 Dawnbringer 拖進「應用程式」。 Apple 尚未對該應用程式進行公證，因此 macOS 會阻擋首次啟動。請右鍵或按住 Control 點擊應用程式並選擇「打開」。若未看到「打開」，請前往系統設定 &gt; 隱私權與安全性，點擊「強制打開」。</p><p class="how" data-os="linux" hidden>x86_64 壓縮檔。解壓縮並執行 DawnbringerDemo.x86_64。需要支援 OpenGL 3.3 的顯示卡驅動程式。</p></div>
+</div>
+</div>
 </section>
 </main>
 <footer class="foot">
-<ul>
-<li><a href="/privacy.html">隱私權政策</a></li>
-<li><a href="/zh-tw/presskit/">媒體資料包</a></li>
-<li><a href="/zh-tw/changelog/">更新日誌</a></li>
-</ul>
+<ul><li><a href="/zh-tw/download/">電腦試玩版</a></li><li><a href="/zh-tw/beta/">Android</a></li><li><a href="/zh-tw/presskit/">媒體資料包</a></li><li><a href="/zh-tw/changelog/">更新日誌</a></li><li><a href="/privacy.html">隱私權政策</a></li></ul>
+<ul><li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li><li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li><li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li><li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li><li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li><li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li><li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li></ul>
 <p>發現問題？請在遊戲內使用回報錯誤、按 F8，或寄信至 <a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
-<ul class="socials">
-<li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li>
-<li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li>
-<li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li>
-<li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li>
-<li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li>
-<li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li>
-<li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li>
-</ul>
-<p>由巴西 <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a> 的 gmunaro 製作。 © 2026 gmunaro.</p>
+<p>由巴西 <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a> 的 gmunaro 製作。 © 2026 gmunaro.</p>
 </footer>
 </body>
 </html>

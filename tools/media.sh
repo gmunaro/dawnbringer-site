@@ -14,10 +14,8 @@ A="$ROOT/src/assets"; P="$ROOT/src/presskit"
 mkdir -p "$A/img" "$A/icons"
 ff() { "$FF" -y -hide_banner -loglevel error "$@"; }
 
-# Key art: each picture is rendered at the size the page shows it (the SVG art, no scaling here).
-ff -i "$ART/hero_3x.png" -c:v libwebp -lossless 1 -compression_level 6 "$A/img/hero-3x.webp"
+# Key art: the press kit page's picture, rendered at the size the page shows it (no scaling here), and the link preview.
 ff -i "$ART/hero_2x.png" -c:v libwebp -lossless 1 -compression_level 6 "$A/img/hero-2x.webp"
-ff -i "$ART/hero_narrow.png" -c:v libwebp -lossless 1 -compression_level 6 "$A/img/hero-narrow.webp"
 cp "$ART/og.png" "$A/img/og.png"
 cp "$ART/keyart_1920.png" "$P/dawnbringer-keyart-1920x1080.png"
 cp "$ART/keyart_1920_nologo.png" "$P/dawnbringer-keyart-1920x1080-nologo.png"

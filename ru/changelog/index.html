@@ -31,35 +31,37 @@
 <meta property="og:image" content="https://dawnbringergame.com/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Золотой логотип Dawnbringer над охотником в доспехах с фонарём на скале перед затопленными руинами и огромным каменным существом под расколотым солнечным затмением.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/kenney-pixel.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/jacquarda-logo.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d,n){var u=n.userAgent,o=/Android/.test(u)?"droid":/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1?"ios":/CrOS/.test(u)?"":/Windows/.test(u)?"win":/Macintosh/.test(u)?"mac":/Linux/.test(u)?"linux":"";d.className="js"+(o?" known is-"+o+(/droid|ios/.test(o)?" is-phone":" is-pc"):"")})(document.documentElement,navigator)</script>
+<link rel="preload" href="/assets/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/eb-garamond-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 </head>
-<meta property="og:image:alt" content="Золотой логотип Dawnbringer над охотником в доспехах с фонарём на скале перед затопленными руинами и огромным каменным существом под расколотым солнечным затмением.">
 <body data-page="changelog/">
 <a class="skip" href="#main">Перейти к содержимому</a>
 <header class="top">
-<a class="brand" href="/ru/"><img src="/assets/img/logo.png" width="128" height="36" alt="Dawnbringer"></a>
-<nav class="sections"><ul><li><a href="/ru/">Главная</a></li><li><a href="/ru/download/">Демо для ПК</a></li><li><a href="/ru/beta/">Тест Android</a></li><li><a href="/ru/presskit/">Пресс-кит</a></li></ul></nav>
+<a class="brand" href="/ru/"><img src="/assets/img/logo.webp" width="640" height="180" alt="Dawnbringer"></a>
+<a class="top-get" href="/ru/download/">Скачать бесплатное демо</a><a class="suggest" id="suggest" hidden></a>
 <details class="lang">
 <summary><span class="sr">Язык: </span>Русский</summary>
 <ul><li><a href="/changelog/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/pt-br/changelog/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="/es/changelog/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/changelog/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/de/changelog/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/changelog/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ru/changelog/" hreflang="ru" lang="ru" data-lang="ru" aria-current="true">Русский</a></li><li><a href="/uk/changelog/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/pl/changelog/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/tr/changelog/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/changelog/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/changelog/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-cn/changelog/" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li><li><a href="/zh-tw/changelog/" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a></li></ul>
 </details>
 </header>
-<div class="suggest" id="suggest" hidden></div>
-<main id="main" class="wrap prose changelog">
+<main id="main">
+<div class="wrap changelog">
 <h1>Список изменений</h1>
 <p class="lead">Все обновления Dawnbringer и изменения в каждой версии.</p>
-<article class="panel release" id="v0.8.3">
-<h2>Dawnbringer 0.8.3</h2>
-<p><time datetime="2026-12-08">8 декабря 2026 г.</time> · Android · Демо Android · Демо Windows · Демо macOS · Демо Linux</p>
-<ul>
+<article class="release" id="v0.8.3">
+<header><h2><a href="#v0.8.3">0.8.3</a></h2>
+<p><time datetime="2026-12-08">8 декабря 2026 г.</time></p>
+<p>Android · Демо Android · Демо Windows · Демо macOS · Демо Linux</p></header>
+<ul class="list">
 <li>Четыре гильдии: Гильдия бойцов, Гильдия магов, Гильдия воров и Тёмное Братство, у каждой свои задания и ранги</li>
 <li>Каждый забег теперь начинается в одной и той же комнате, с Fennick, Ilse, Abel и Конюшней</li>
 <li>Скакуны: купите одного из трёх в Конюшне, чтобы ходить быстрее</li>
@@ -68,10 +70,11 @@
 <li>Восставшие охотники больше не выглядят зелёным прямоугольником ночью</li>
 </ul>
 </article>
-<article class="panel release" id="v0.8.2">
-<h2>Dawnbringer 0.8.2</h2>
-<p><time datetime="2026-12-01">1 декабря 2026 г.</time> · Android · Демо Android · Демо Windows · Демо macOS · Демо Linux</p>
-<ul>
+<article class="release" id="v0.8.2">
+<header><h2><a href="#v0.8.2">0.8.2</a></h2>
+<p><time datetime="2026-12-01">1 декабря 2026 г.</time></p>
+<p>Android · Демо Android · Демо Windows · Демо macOS · Демо Linux</p></header>
+<ul class="list">
 <li>Бесплатное демо теперь ведёт в альфа-тест на Android, где полная версия бесплатна</li>
 <li>Новый титульный экран с анимированным затмением и золотым логотипом</li>
 <li>Новая типографика и панели из базальта</li>
@@ -80,10 +83,11 @@
 <li>Понятные названия статусов в бою и компактный баннер Сумерек</li>
 </ul>
 </article>
-<article class="panel release" id="v0.8.0">
-<h2>Dawnbringer 0.8.0</h2>
-<p><time datetime="2026-11-19">19 ноября 2026 г.</time> · Android · Демо Android · Демо Windows · Демо macOS · Демо Linux</p>
-<ul>
+<article class="release" id="v0.8.0">
+<header><h2><a href="#v0.8.0">0.8.0</a></h2>
+<p><time datetime="2026-11-19">19 ноября 2026 г.</time></p>
+<p>Android · Демо Android · Демо Windows · Демо macOS · Демо Linux</p></header>
+<ul class="list">
 <li>Векторная графика SVG для охотников, монстров, Ростовщиков и надетого снаряжения. Фоны боёв, карта и интерфейс в 0.8.0 пока остаются в пиксель-арте</li>
 <li>Испытание недели и онлайн-рейтинг с серверной проверкой повторов и таблицами по городу, региону или стране, где вы выбираете город, только страну или без места, оставаясь вне публичных таблиц, а также охотники других игроков в логовах как соперники</li>
 <li>Офлайн-дуэли по коду охотника или между двумя сохранёнными охотниками на одном устройстве</li>
@@ -93,10 +97,11 @@
 <li>Отдельное бесплатное демо-приложение для Android в закрытом тесте Google Play</li>
 </ul>
 </article>
-<article class="panel release" id="v0.7.2">
-<h2>Dawnbringer 0.7.2</h2>
-<p><time datetime="2026-11-07">7 ноября 2026 г.</time> · Android · Демо Windows · Демо macOS · Демо Linux</p>
-<ul>
+<article class="release" id="v0.7.2">
+<header><h2><a href="#v0.7.2">0.7.2</a></h2>
+<p><time datetime="2026-11-07">7 ноября 2026 г.</time></p>
+<p>Android · Демо Windows · Демо macOS · Демо Linux</p></header>
+<ul class="list">
 <li>Создавай охотника перед каждым забегом: тело, волосы, наряд, оружие</li>
 <li>Открывай комнаты Дома из банка: каждая приводит наставника, ремесленника или даёт мошну больше</li>
 <li>Классы в два этапа: после первых двух Ростовщиков</li>
@@ -106,10 +111,11 @@
 <li>Каждый враг бьёт по-своему: топот, рывок, бросок или плевок</li>
 </ul>
 </article>
-<article class="panel release" id="v0.5.0">
-<h2>Dawnbringer 0.5.0</h2>
-<p><time datetime="2026-10-21">21 октября 2026 г.</time> · Android · Демо Windows · Демо macOS · Демо Linux</p>
-<ul>
+<article class="release" id="v0.5.0">
+<header><h2><a href="#v0.5.0">0.5.0</a></h2>
+<p><time datetime="2026-10-21">21 октября 2026 г.</time></p>
+<p>Android · Демо Windows · Демо macOS · Демо Linux</p></header>
+<ul class="list">
 <li>Каждый уровень даёт 5 очков характеристик и 1 очко навыков для древа с 3 ветвями</li>
 <li>12 вторых классов: победи Ростовщика, и мастер классов даст повысить класс или сменить сторону</li>
 <li>Теперь говорят все персонажи: легенды, NPC на карте и 19 видов монстров</li>
@@ -118,10 +124,11 @@
 <li>Скорость решает, как часто действует каждый боец, а восставшие охотятся на тебя днём и ночью</li>
 </ul>
 </article>
-<article class="panel release" id="v0.4.0">
-<h2>Dawnbringer 0.4.0</h2>
-<p><time datetime="2026-10-18">18 октября 2026 г.</time> · Демо Windows · Демо macOS · Демо Linux</p>
-<ul>
+<article class="release" id="v0.4.0">
+<header><h2><a href="#v0.4.0">0.4.0</a></h2>
+<p><time datetime="2026-10-18">18 октября 2026 г.</time></p>
+<p>Демо Windows · Демо macOS · Демо Linux</p></header>
+<ul class="list">
 <li>Больше никаких точных прогнозов: смотрите предметы каждого врага, и Камень Отчаяния темнеет перед боем, который вас убьёт</li>
 <li>19 культовых монстров, у каждого свой предмет-фокус</li>
 <li>10 NPC с заданиями, собственной музыкой и меняющимися диалогами</li>
@@ -132,10 +139,11 @@
 <li>Кнопка ошибок на каждом экране</li>
 </ul>
 </article>
-<article class="panel release" id="v0.3.0">
-<h2>Dawnbringer 0.3.0</h2>
-<p><time datetime="2026-10-17">17 октября 2026 г.</time> · Демо Windows · Демо macOS · Демо Linux</p>
-<ul>
+<article class="release" id="v0.3.0">
+<header><h2><a href="#v0.3.0">0.3.0</a></h2>
+<p><time datetime="2026-10-17">17 октября 2026 г.</time></p>
+<p>Демо Windows · Демо macOS · Демо Linux</p></header>
+<ul class="list">
 <li>Два новых семейства предметов: Падаль растёт после каждой выигранной битвы, Вуаль даёт герою Призрачность</li>
 <li>32 новых предмета: в лавках больше снаряжения и больше сборок</li>
 <li>19 новых событий и две новые линии врагов, чтобы забеги меньше повторялись</li>
@@ -143,34 +151,37 @@
 <li>Демо для ПК на сайте</li>
 </ul>
 </article>
-<article class="panel release" id="v0.2.0">
-<h2>Dawnbringer 0.2.0</h2>
-<p><time datetime="2026-10-16">16 октября 2026 г.</time> · Android</p>
-<ul>
+<article class="release" id="v0.2.0">
+<header><h2><a href="#v0.2.0">0.2.0</a></h2>
+<p><time datetime="2026-10-16">16 октября 2026 г.</time></p>
+<p>Android</p></header>
+<ul class="list">
 <li>Сюжет: Матушка Геспер в Последнем лагере, озвученные Ростовщики и избранники, эпитафии и Осколки</li>
 <li>Ночь Ростовщика: кроваво-красная луна, новая музыка, и Ростовщик убивает по пути</li>
 <li>Сложность перенастроена; легенды только со 2-й недели</li>
 <li>Интерфейс: шрифты с кириллицей и CJK, подсказки, цвета прогноза</li>
 </ul>
 </article>
+</div>
+<section><div class="yes"><h2>Целый забег бесплатно.</h2><p>В бесплатном демо — целый забег, от начала до конца, без ограничения по времени.</p><div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Скачать бесплатное демо</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Скачать бесплатное демо</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Скачать бесплатное демо</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/ru/download/"><b>Скачать бесплатное демо</b><small>Windows, macOS, Linux</small></a>
+<a class="second on-win" href="/ru/download/">macOS, Linux, Android</a><a class="second on-mac" href="/ru/download/">Windows, Linux, Android</a><a class="second on-linux" href="/ru/download/">Windows, macOS, Android</a>
+<a class="cta on-droid on-any" href="/ru/beta/"><b>Играть бесплатно на Android</b><small>Тест в Google Play, 3 шага</small></a>
+<p class="steps on-droid on-any">1 Вступить в группу · 2 Принять участие · 3 Установить</p>
+<button class="cta on-ios" type="button" data-send="/ru/download/" data-title="Бесплатная демоверсия для ПК · Dawnbringer" data-copied="Ссылка скопирована"><b>Отправить себе демо для ПК</b><small>поделиться или скопировать ссылку</small></button>
+<button class="btn on-droid" type="button" data-send="/ru/download/" data-title="Бесплатная демоверсия для ПК · Dawnbringer" data-copied="Ссылка скопирована"><b>Отправить себе демо для ПК</b><small>поделиться или скопировать ссылку</small></button>
+<p class="ios on-ios">Версии для iPhone и iPad в планах и пока недоступны.</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 или 11, 64 бит. Скачайте архив .zip, распакуйте и запустите DawnbringerDemo.exe без установщика. Файл ещё не подписан сертификатом, поэтому Windows SmartScreen может показать одно предупреждение. Нажмите Подробнее, затем Выполнить в любом случае.</p><p class="how" data-os="mac" hidden>Универсальное приложение для Mac с Apple silicon и Intel. Распакуйте архив и перетащите Dawnbringer в Программы. Apple ещё не нотаризовала приложение, поэтому macOS блокирует первый запуск. Нажмите правой кнопкой или Control-кликом по приложению и выберите Открыть. Если пункта Открыть нет, откройте Системные настройки &gt; Конфиденциальность и безопасность и нажмите Подтвердить вход.</p><p class="how" data-os="linux" hidden>Архив x86_64. Распакуйте и запустите DawnbringerDemo.x86_64. Требуются графические драйверы с поддержкой OpenGL 3.3.</p></div>
+</div></div></section>
 </main>
 <footer class="foot">
-<ul>
-<li><a href="/privacy.html">Политика конфиденциальности</a></li>
-<li><a href="/ru/presskit/">Пресс-кит</a></li>
-<li><a href="/ru/changelog/">Изменения</a></li>
-</ul>
+<ul><li><a href="/ru/download/">Демо для ПК</a></li><li><a href="/ru/beta/">Android</a></li><li><a href="/ru/presskit/">Пресс-кит</a></li><li><a href="/ru/changelog/" aria-current="page">Изменения</a></li><li><a href="/privacy.html">Политика конфиденциальности</a></li></ul>
+<ul><li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li><li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li><li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li><li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li><li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li><li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li><li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li></ul>
 <p>Нашли ошибку? Используйте Сообщить об ошибке в игре, нажмите F8 или напишите на <a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
-<ul class="socials">
-<li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li>
-<li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li>
-<li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li>
-<li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li>
-<li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li>
-<li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li>
-<li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li>
-</ul>
-<p>Создано в Бразилии разработчиком gmunaro в <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>. © 2026 gmunaro.</p>
+<p>Создано в Бразилии разработчиком gmunaro в <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>. © 2026 gmunaro.</p>
 </footer>
 </body>
 </html>

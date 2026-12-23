@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dawnbringer · Roguelike auto-battler dark fantasy</title>
-<meta name="description" content="Un roguelike auto-battler dark fantasy senza dadi. Crea un cacciatore per una partita di tre settimane, esamina l'equipaggiamento reale di ogni nemico, paga il boss settimanale o combatti, poi deposita la borsa a casa o rischiala più a fondo.">
+<meta name="description" content="Un roguelike dark fantasy. Guarda cosa porta ogni nemico, poi combatti, paga o scappa. Lo scontro si svolge da solo e la fortuna non c'entra. Demo gratis per Windows, macOS, Linux e Android.">
 <link rel="canonical" href="https://dawnbringergame.com/it/">
 <link rel="alternate" hreflang="en" href="https://dawnbringergame.com/">
 <link rel="alternate" hreflang="pt-BR" href="https://dawnbringergame.com/pt-br/">
@@ -25,112 +25,634 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dawnbringer">
 <meta property="og:title" content="Dawnbringer · Roguelike auto-battler dark fantasy">
-<meta property="og:description" content="Un roguelike auto-battler dark fantasy senza dadi. Crea un cacciatore per una partita di tre settimane, esamina l'equipaggiamento reale di ogni nemico, paga il boss settimanale o combatti, poi deposita la borsa a casa o rischiala più a fondo.">
+<meta property="og:description" content="Un roguelike dark fantasy. Guarda cosa porta ogni nemico, poi combatti, paga o scappa. Lo scontro si svolge da solo e la fortuna non c'entra. Demo gratis per Windows, macOS, Linux e Android.">
 <meta property="og:url" content="https://dawnbringergame.com/it/">
 <meta property="og:locale" content="it_IT">
 <meta property="og:image" content="https://dawnbringergame.com/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Il logo dorato di Dawnbringer sopra un cacciatore in armatura con lanterna su una roccia davanti a rovine allagate, di fronte a una gigantesca creatura di pietra sotto un'eclissi solare spezzata.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/kenney-pixel.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/jacquarda-logo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<script>(function(d,n){var u=n.userAgent,o=/Android/.test(u)?"droid":/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1?"ios":/CrOS/.test(u)?"":/Windows/.test(u)?"win":/Macintosh/.test(u)?"mac":/Linux/.test(u)?"linux":"";d.className="js"+(o?" known is-"+o+(/droid|ios/.test(o)?" is-phone":" is-pc"):"")})(document.documentElement,navigator)</script>
+<link rel="preload" href="/assets/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: "DB Title"; src: url(/assets/fonts/eb-garamond-latin.woff2) format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+20-7E, U+A0-17F, U+218-21B, U+2010-203A, U+20AC, U+2116, U+2122, U+2212; }
+@font-face { font-family: "DB Title"; src: url(/assets/fonts/eb-garamond-cyrillic.woff2) format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+400-45F, U+490-491; }
+@font-face { font-family: "DB Title Georgia"; src: local("Georgia Bold"), local("Georgia-Bold"); size-adjust: 80%; ascent-override: 126%; descent-override: 37%; line-gap-override: 0%; }
+@font-face { font-family: "DB Title Noto"; src: local("Noto Serif Bold"), local("NotoSerif-Bold"); size-adjust: 77%; ascent-override: 131%; descent-override: 39%; line-gap-override: 0%; }
+:root {
+--ink: #0B0710;
+--ink-2: #140E1F;
+--ink-3: #1E1428;
+--stone: #3A2A3C;
+--stone-lit: #4B384E;
+--bone: #F2E3C6;
+--parchment: #E3CDA4;
+--muted: #B89B7A;
+--gold: #F5C05C;
+--glow: #FFE9A8;
+--title: "DB Title", "DB Title Georgia", "DB Title Noto", serif;
+--body: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+--gut: 16px;
+--top: 46px;
+--raised: inset 0 2px 0 rgb(255 255 255 / 0.16), inset 0 -4px 0 rgb(0 0 0 / 0.28);
+color-scheme: dark;
+}
+:root:lang(ja) { --title: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif CJK JP", "Noto Serif JP", serif; }
+:root:lang(ko) { --title: AppleMyungjo, "Nanum Myeongjo", "Noto Serif CJK KR", "Noto Serif KR", Batang, serif; }
+:root:lang(zh-CN) { --title: "Songti SC", STSong, "Noto Serif CJK SC", "Noto Serif SC", SimSun, serif; }
+:root:lang(zh-TW) { --title: "Songti TC", "Noto Serif CJK TC", "Noto Serif TC", PMingLiU, serif; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--ink); color: var(--parchment); font: 17px/1.5 var(--body); -webkit-text-size-adjust: 100%; scroll-padding-top: 24px; }
+body { margin: 0; overflow-wrap: break-word; }
+h1, h2, h3, p, ul, ol, figure { margin: 0; padding: 0; }
+main { overflow-x: clip; } 
+p { text-wrap: pretty; }
+ul, ol { list-style: none; }
+img, video { display: block; max-width: 100%; height: auto; }
+a { color: var(--bone); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:hover { color: var(--glow); }
+button { font: inherit; color: inherit; border: 0; border-radius: 0; background: none; cursor: pointer; text-align: inherit; }
+summary { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--glow); outline-offset: 3px; }
+h1, h2, h3, .big { font-family: var(--title); font-weight: 600; color: var(--bone); line-height: 1.12; text-wrap: balance; overflow-wrap: break-word; font-synthesis-weight: none; }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) :is(h1, h2, h3, .big) { font-weight: 700; font-synthesis-weight: auto; line-height: 1.3; }
+:root:lang(ja) :is(h1, h2, h3, .big, b, p, small) { word-break: auto-phrase; }
+:root:lang(ko) { word-break: keep-all; }
+@media (min-width: 360px) { :root:lang(zh) :is(h1, h2, h3, .big) { word-break: keep-all; overflow-wrap: anywhere; } }
+[hidden] { display: none !important; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: -9999px; top: 4px; z-index: 20; background: var(--ink); padding: 8px 16px; }
+.skip:focus { left: 8px; }
+.cta, .btn {
+display: flex; flex-direction: column; align-items: center; justify-content: center;
+min-height: 48px; padding: 8px 20px 10px; border-radius: 3px; text-align: center; text-decoration: none; line-height: 1.25; overflow-wrap: anywhere;
+}
+.cta { color: #1A0E08; background: linear-gradient(#FFE09A, #F5BE58 46%, #DE9434); box-shadow: inset 0 1px 0 #FFF3CF, inset 0 -2px 0 #A9601F, 0 0 0 1px #3A1C10, 0 10px 34px rgb(8 4 11 / 0.6); }
+.cta b { font: 600 clamp(20px, 6vw, 25px)/1.15 var(--title); }
+.cta small { font-size: 15px; line-height: 1.3; color: #3A1C10; }
+.cta:hover { filter: brightness(1.08); color: #1A0E08; }
+.btn { color: var(--bone); background: rgb(14 8 18 / 0.66); box-shadow: inset 0 0 0 1.5px #B89B7A; }
+.btn b { font-weight: 600; }
+.btn small { font-size: 15px; color: var(--parchment); }
+.btn:hover { background: var(--stone); color: var(--bone); }
+.cta:active, .btn:active { transform: translateY(1px); }
+.second { font-weight: 600; padding: 10px 0; white-space: nowrap; }
+.crop { position: relative; overflow: hidden; container-type: size; background: var(--ink-2); }
+.crop { aspect-ratio: var(--w) / var(--h); }
+.crop > * {
+--full: max(100cqw, 100cqh * 16 / 9, min(100cqw * 1280 / var(--w), 100cqh * 1280 / var(--h)));
+position: absolute; max-width: none; width: var(--full); height: calc(var(--full) * 0.5625);
+left: clamp(100cqw - var(--full), 50cqw - var(--full) * (var(--x) + var(--w) / 2) / 1280, 0px);
+top: clamp(100cqh - var(--full) * 0.5625, 50cqh - var(--full) * (var(--y) + var(--h) / 2) / 1280, 0px);
+}
+.c-lost { --x: 60; --y: 60; --w: 800; --h: 520; }
+.c-duel { --x: 330; --y: 180; --w: 700; --h: 440; }
+.c-art { --x: 20; --y: 60; --w: 1110; --h: 600; }
+.top { display: flex; align-items: center; gap: 16px; height: var(--top); padding: 0 var(--gut); }
+.brand { margin: 0 auto 0 -9px; flex: none; }
+.brand img { width: 121px; height: 34px; }
+.top-get { display: none; padding: 4px 0; font-weight: 600; font-size: 15px; }
+.suggest { font-size: 14px; line-height: 1.2; text-align: right; padding: 10px 0; }
+.suggest[hidden] { display: none; }
+.lang { position: relative; flex: none; font-size: 15px; }
+.lang summary { list-style: none; padding: 12px 0; }
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary::after { content: ""; display: inline-block; margin-left: 8px; border: 5px solid transparent; border-top-color: currentColor; transform: translateY(3px); }
+.lang ul { position: absolute; right: 0; z-index: 11; columns: 2; column-gap: 28px; width: max-content; max-width: calc(100vw - 2 * var(--gut)); padding: 10px 18px; background: var(--ink-3); box-shadow: 0 0 0 1px var(--stone), 0 12px 24px rgb(0 0 0 / 0.5); }
+.lang li a { display: block; padding: 9px 0; text-decoration: none; }
+.lang [aria-current] { color: var(--muted); }
+.top-link { font-size: 15px; text-decoration: none; text-shadow: 0 1px 6px var(--ink); }
+.top-link:hover { text-decoration: underline; }
+[data-page=""] .top { position: absolute; z-index: 5; inset: 0 0 auto; justify-content: flex-end; gap: 24px; height: auto; padding: 10px var(--edge) 0; }
+:root { --edge: clamp(40px, 5vw, 110px); }
+.open { position: relative; height: 100vh; height: 100svh; min-height: 600px; overflow: hidden; isolation: isolate; background: #08040B; }
+.open .art, .open canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.open .art img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.open canvas { opacity: 0; }
+.open canvas.on { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) { .open canvas { transition: opacity 0.9s; } }
+.over { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: flex-start; padding: clamp(44px, 7.4vh, 96px) var(--edge) clamp(30px, 5.2vh, 62px); background: radial-gradient(58% 40% at 24% 12%, rgb(8 4 11 / 0.5), transparent), linear-gradient(transparent 76%, rgb(8 4 11 / 0.88) 92%); }
+.over h1 { --logo: min(54vw, 1040px, 90vh); width: var(--logo); margin-bottom: calc(var(--logo) * -0.055); transform: translateX(-7.8%); }
+.over h1 img { width: 100%; filter: drop-shadow(0 6px 26px rgb(8 4 11 / 0.75)); }
+.kind { font: 600 clamp(25px, 2vw, 36px)/1.2 var(--title); color: #F0D8A6; text-shadow: 0 1px 8px #08040B; }
+.base { margin-top: auto; width: 100%; display: flex; align-items: center; justify-content: space-between; gap: clamp(28px, 3.2vw, 60px); }
+.pitch { font: 600 clamp(22px, 2.3vw, 40px)/1.18 var(--title); color: #F7EAD0; text-shadow: 0 2px 14px rgb(8 4 11 / 0.9), 0 0 2px rgb(8 4 11 / 0.8); text-wrap: balance; }
+.pitch span { display: inline-block; }
+.open .get { flex: none; max-width: 100%; display: grid; grid-auto-flow: column; justify-content: start; align-items: center; gap: 10px 26px; }
+.open .get .cta { width: auto; min-width: 0; }
+.open .cta { padding: 11px 34px 13px; }
+.open .second, .open .steps, .open .ios, .open .how { text-shadow: 0 1px 8px #08040B; }
+.open .hows { grid-column: 1 / -1; }
+.halt { position: absolute; z-index: 4; right: calc(var(--edge) - 12px); bottom: 10px; width: 44px; height: 44px; display: grid; place-items: center; opacity: 0.62; }
+.halt[hidden] { display: none; }
+.halt:hover, .halt:focus-visible { opacity: 1; }
+.halt::before { content: ""; width: 12px; height: 14px; border: solid var(--bone); border-width: 0 4px; filter: drop-shadow(0 0 3px #08040B); }
+.halt.is-paused::before { width: 0; height: 0; border-width: 7px 0 7px 12px; border-color: transparent transparent transparent var(--bone); }
+@media (max-width: 760px) and (min-height: 521px), (max-aspect-ratio: 1/1) {
+:root { --edge: 20px; }
+.open { min-height: 680px; }
+[data-page=""] .top { gap: 18px; padding-top: 4px; }
+.top-link.wide { display: none; }
+.over { align-items: center; padding: 44px var(--edge) 22px; text-align: center; background: linear-gradient(rgb(8 4 11 / 0.55), transparent 26%), linear-gradient(transparent 56%, rgb(8 4 11 / 0.82) 76%, rgb(8 4 11 / 0.97)); }
+.over h1 { width: 100%; max-width: max(440px, 62vw); margin-bottom: -12px; transform: none; }
+.kind { font-size: max(19px, min(2.7vw, 26px)); line-height: 1.3; }
+.base { flex-direction: column; gap: 14px; }
+.pitch { font-size: max(min(6.1vw, 26px), min(3.6vw, 36px)); }
+.open .get { grid-auto-flow: row; justify-content: stretch; gap: 9px; width: 100%; max-width: 440px; }
+.act .get { flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 9px; width: 100%; }
+.act .get .cta { width: 100%; min-width: 0; }
+:is(.open, .act) .get .btn { min-height: 44px; padding: 6px 0; background: none; box-shadow: none; text-shadow: 0 1px 8px #08040B; }
+:is(.open, .act) .get .btn b { text-decoration: underline; text-underline-offset: 4px; }
+:is(.open, .act) .get .btn small { display: none; }
+.open .get .cta { width: 100%; padding: 10px 10px 12px; }
+.halt { right: auto; left: 8px; top: 2px; bottom: auto; }
+}
+@media (max-height: 520px) and (min-aspect-ratio: 1/1) {
+.open { min-height: 300px; }
+.over { justify-content: center; padding: 26px var(--edge) 12px; background: linear-gradient(90deg, rgb(8 4 11 / 0.78), rgb(8 4 11 / 0.5) 34%, transparent 56%), linear-gradient(transparent 84%, rgb(8 4 11 / 0.6)); }
+.over h1 { --logo: min(44vw, 96vh); }
+.kind { font-size: 19px; }
+.base { margin-top: 12px; flex-direction: column; align-items: flex-start; gap: 12px; }
+.pitch { font-size: 21px; }
+.pitch span { display: block; }
+.open .get { gap: 4px 20px; }
+.open .get .cta { padding: 7px 24px 8px; }
+.open .cta b { font-size: 22px; }
+:is(.open, .act) .get .btn { min-height: 0; padding: 6px 0; background: none; box-shadow: none; text-decoration: underline; }
+:is(.open, .act) .get .btn small { display: none; }
+}
+.act { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); min-height: 100vh; min-height: 100svh; overflow: hidden; isolation: isolate; background: #08040B; }
+.act > * { grid-area: 1 / 1; }
+.set, .set > * { position: absolute; inset: 0; }
+.set > * { width: 100%; height: 100%; max-width: none; }
+.land { object-fit: cover; object-position: var(--x, 50%) 60%; }
+.set > .body { --size: min(112vh, 74vw); inset: auto calc(var(--size) * -0.05) calc(var(--size) * -0.045) auto; width: var(--size); height: var(--size); opacity: 0; }
+.set > .body.big { --size: min(116vh, 78vw); right: calc(var(--size) * -0.09); }
+.set > .body.on { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) { .body, #film, #end { transition: opacity 0.35s, transform 0.6s; } }
+.sky { pointer-events: none; }
+.shade { --side: 0.62; background: linear-gradient(#08040B, transparent 11%), linear-gradient(transparent 66%, rgb(8 4 11 / 0.72) 88%, #08040B), linear-gradient(90deg, rgb(8 4 11 / var(--side)), transparent 52%); }
+.say { position: relative; z-index: 3; align-self: center; width: min(46vw, 800px); margin: 0 var(--edge); padding: 60px 0 80px; }
+.say h2, .line { font: 600 clamp(38px, min(4.3vw, 7.6vh), 82px)/1.06 var(--title); color: #F7EAD0; text-shadow: 0 2px 20px rgb(8 4 11 / 0.9), 0 0 3px rgb(8 4 11 / 0.8); text-wrap: balance; }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) .say h2 { font-size: clamp(32px, min(3.6vw, 6.4vh), 66px); line-height: 1.28; }
+.line { font-size: clamp(28px, min(2.9vw, 5.2vh), 56px); line-height: 1.16; }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) .line { font-size: clamp(26px, min(2.6vw, 4.6vh), 50px); line-height: 1.34; }
+.line q { quotes: auto; }
+@media (min-width: 761px) and (min-height: 521px) and (min-aspect-ratio: 1/1) { .line { max-width: 13em; } } 
+.say h3 { font-size: clamp(23px, 1.9vw, 34px); line-height: 1.3; color: #F0D8A6; text-shadow: 0 1px 10px #08040B; }
+.line + h3 { margin-top: 0.7em; }
+.note { margin-top: 0.8em; font-size: clamp(17px, 1.35vw, 22px); line-height: 1.42; color: #EBDDC0; text-shadow: 0 1px 10px #08040B, 0 0 2px #08040B; text-wrap: balance; }
+.note.small { font-size: clamp(16px, 1.15vw, 19px); }
+.line ~ .note { font-size: clamp(17px, 1.4vw, 23px); }
+h3 + .note { margin-top: 0; }
+.do { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: clamp(16px, 2.8vh, 32px); }
+.act-btn { padding: 12px 34px 15px; border-radius: 3px; font: 600 clamp(22px, 1.75vw, 29px)/1.15 var(--title); text-align: center; color: #F7EAD0; background: linear-gradient(#B8433F, #8E2C2E 55%, #701F24); box-shadow: inset 0 1px 0 rgb(255 214 190 / 0.45), inset 0 -2px 0 #4A1218, 0 0 0 1px #2A0C10, 0 10px 34px rgb(8 4 11 / 0.6); }
+.act-btn.quiet { background: rgb(14 8 18 / 0.66); box-shadow: inset 0 0 0 1.5px #D9B778, 0 10px 34px rgb(8 4 11 / 0.5); }
+.act-btn:hover { filter: brightness(1.14); }
+.act-btn:active { transform: translateY(1px); }
+.sides { margin-top: clamp(12px, 2.2vh, 24px); display: grid; gap: clamp(10px, 1.8vh, 18px); color: #EBDDC0; text-shadow: 0 1px 8px #08040B, 0 0 2px #08040B; }
+.side { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 2px 22px; }
+.side h3 { font-size: clamp(21px, 1.6vw, 27px); }
+.stats { display: flex; flex-wrap: wrap; gap: 0 18px; font-size: clamp(16px, 1.2vw, 20px); }
+.side b { font-weight: 600; color: #FFF4DC; }
+.gear { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; }
+.gear li { display: flex; align-items: center; gap: 12px; min-width: 0; font-size: clamp(16px, 1.25vw, 21px); line-height: 1.22; }
+.gear b, .gear small { display: block; }
+.gear small, .swap small { font-size: 0.94em; color: #EBDDC0; }
+.gear img, .swap img { flex: none; width: clamp(44px, 6vh, 58px); height: auto; filter: brightness(1.18) drop-shadow(0 0 1px #F0D8A6) drop-shadow(0 2px 6px #08040B); }
+[data-on] { visibility: hidden; }
+[data-state="ask"] [data-on~="ask"], [data-state="run"] [data-on~="run"], [data-state="loss"] [data-on~="loss"], [data-state="win"] [data-on~="win"], [data-state="paid"] [data-on~="paid"] { visibility: visible; }
+.set > :is(#film, #end) { object-fit: cover; object-position: 50% 55%; }
+.filmed .set > .body { opacity: 0; }
+#film { opacity: 0; }
+#film.on { opacity: 1; }
+#fight .land { transform: scale(1.32); transform-origin: 50% 100%; }
+#fight .shade { background: linear-gradient(#08040B, transparent 11%), linear-gradient(transparent 66%, rgb(8 4 11 / 0.72) 88%, #08040B), linear-gradient(90deg, rgb(8 4 11 / 0.92), rgb(8 4 11 / 0.82) 34%, transparent 62%); }
+#fight:is([data-state="run"], [data-state="loss"], [data-state="win"]) .shade { background: linear-gradient(#08040B, rgb(8 4 11 / 0.5) 12%, transparent 24%), linear-gradient(transparent 76%, #08040B); }
+#fight:is([data-state="loss"], [data-state="win"]) .shade { background: linear-gradient(#08040B, rgb(8 4 11 / 0.5) 12%, transparent 24%), linear-gradient(transparent 54%, rgb(8 4 11 / 0.84) 74%, #08040B); }
+@media (min-width: 761px) and (min-aspect-ratio: 1/1) { #fight:is([data-state="loss"], [data-state="win"]) :is(#film, #end) { transform: translateY(-9%); } }
+.say.low { align-self: end; justify-self: center; width: auto; max-width: 1500px; padding: 0 0 clamp(40px, 5.5vh, 64px); text-align: center; }
+.low .do { justify-content: center; }
+.low h2 span { display: inline-block; }
+.bars { position: relative; z-index: 3; align-self: start; display: grid; grid-template-columns: minmax(0, 470px) auto minmax(0, 470px); justify-content: space-between; gap: 24px; margin: clamp(30px, 6.5vh, 70px) var(--edge) 0; font: 600 clamp(20px, 1.6vw, 27px)/1.2 var(--title); color: #F7EAD0; text-shadow: 0 1px 10px #08040B; }
+.bar { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; }
+.bar:last-child { grid-template-columns: auto 1fr; text-align: right; }
+.bar:last-child b { order: -1; text-align: left; }
+.bar b { font-weight: 600; font-variant-numeric: tabular-nums; }
+.bar i { grid-column: 1 / -1; position: relative; height: 18px; margin-top: 8px; border-radius: 3px; overflow: hidden; background: rgb(16 8 18 / 0.88); box-shadow: 0 0 0 1.5px rgb(247 234 208 / 0.55), 0 4px 18px #08040B; }
+.bar i::before { content: ""; position: absolute; inset: 0; background: #E2503E; transform: scaleX(var(--v, 1)); transform-origin: 0 0; transition: transform 0.25s ease-out; }
+.bar:last-child i::before { transform-origin: 100% 0; }
+.swap { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 22px; margin-top: 12px; font-size: clamp(17px, 1.4vw, 22px); line-height: 1.25; color: #EBDDC0; text-shadow: 0 1px 8px #08040B; }
+.swap > span { display: flex; align-items: center; gap: 10px; text-align: left; }
+.swap small, .swap b { display: block; }
+.swap b { color: #FFF4DC; font-weight: 600; }
+.swap i { font-style: normal; font-size: 1.3em; color: #F5BE58; }
+.js:not(.stuck) .nojs, html:is(:not(.js), .stuck) :is(#fight .do, #fight .note.small, .places) { display: none; }
+.lands { position: relative; }
+.rail { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.rail::-webkit-scrollbar { display: none; }
+.rail:focus-visible { outline-offset: -6px; }
+.rail > .act { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; }
+.places { position: absolute; z-index: 4; inset: auto 70px clamp(14px, 3vh, 36px); display: flex; flex-wrap: wrap; justify-content: center; gap: 0 clamp(14px, 2.4vw, 44px); }
+.places button { padding: 12px 2px; font: 600 clamp(17px, 1.4vw, 23px)/1 var(--title); color: #CDBB98; text-shadow: 0 1px 8px #08040B, 0 0 2px #08040B; }
+.places span { display: block; padding-bottom: 7px; border-bottom: 2px solid transparent; }
+.places button:hover { color: #F7EAD0; }
+.places [aria-current] { color: #FFE09A; }
+.places [aria-current] span { border-color: #F5BE58; }
+#risen .set > .body { inset: auto 7vw 5vh auto; width: min(52vw, 100vh); height: 86vh; background: radial-gradient(closest-side, rgb(150 210 205 / 0.32), transparent); object-fit: contain; }
+#risen .shade { background: linear-gradient(#08040B, transparent 11%), linear-gradient(transparent 86%, #08040B), linear-gradient(90deg, rgb(8 4 11 / 0.55), transparent 48%); }
+#last .land { height: 94%; object-position: 50% 30%; }
+#last .shade { background: linear-gradient(#08040B, transparent 13%), linear-gradient(transparent 40%, rgb(8 4 11 / 0.8) 70%, #08040B); }
+.low .get { max-width: none; justify-content: center; margin-top: clamp(16px, 2.6vh, 28px); }
+.more { margin-top: 14px; }
+.more a { display: inline-block; padding: 8px 0; font: 600 21px/1.2 var(--title); }
+[data-page=""] .foot { background: #08040B; padding-inline: var(--edge); }
+.version { margin-top: 6px; font-size: 15px; color: #CDBB98; }
+.act .second, .act :is(.steps, .ios, .how), .act .version, .more { text-shadow: 0 1px 8px #08040B; }
+@media (max-width: 760px) and (min-height: 521px), (max-aspect-ratio: 1/1) {
+.set > .body { --size: min(132vw, 74vh); inset: auto auto calc(var(--size) * 0.02) calc(50% - var(--size) * 0.5); }
+.set > .body.big { --size: min(146vw, 78vh); right: auto; left: calc(50% - var(--size) * 0.46); }
+.act:not(#last) .land { top: 22%; height: 78%; -webkit-mask: linear-gradient(transparent, #000 34%); mask: linear-gradient(transparent, #000 34%); }
+.shade, #fight .shade { background: linear-gradient(rgb(8 4 11 / 0.7), transparent 44%), linear-gradient(transparent 76%, #08040B); }
+.say { align-self: start; width: auto; padding: clamp(40px, 7.4vh, 90px) 0 70px; text-align: center; }
+.say h2 { font-size: clamp(29px, 8.4vw, 62px); }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) .say h2 { font-size: clamp(26px, 7vw, 52px); }
+.line { font-size: clamp(20px, 5.9vw, 46px); }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) .line { font-size: clamp(17px, 5.2vw, 42px); }
+.say h3 { font-size: max(21px, 3vw); }
+.line + h3 { margin-top: 0.5em; }
+.note { font-size: max(16px, 2.2vw); margin-top: 0.6em; }
+.note.small { font-size: max(15px, 2vw); }
+.do { justify-content: center; gap: 10px; }
+.act-btn { padding: 12px 24px 14px; font-size: max(21px, 2.8vw); }
+.say:is([data-on="ask"], [data-on="paid"]) { align-self: stretch; display: flex; flex-direction: column; padding-bottom: 20px; }
+.say:is([data-on="ask"], [data-on="paid"]) .do { margin-top: 0; }
+.say[data-on="paid"] .do { padding-top: max(52vh, 310px); }
+.say[data-on="ask"] .sides { position: relative; margin-top: max(29vh, 190px); gap: 10px; text-align: left; }
+.say[data-on="ask"] .sides::before { content: ""; position: absolute; z-index: -1; inset: -56px -20px -400px; background: linear-gradient(transparent, rgb(8 4 11 / 0.84) 56px, #08040B 130px); }
+.say[data-on="ask"] .do { padding-top: 16px; }
+#fight .set > .body { bottom: auto; top: max(16vh, 118px); --size: min(122vw, 62vh); }
+#fight .land { transform: none; top: 12%; height: 62%; -webkit-mask: linear-gradient(transparent, #000 34%, #000 70%, transparent); mask: linear-gradient(transparent, #000 34%, #000 70%, transparent); }
+.stats { font-size: 16px; }
+.gear li { gap: 8px; font-size: max(14px, 2vw); }
+.gear img { width: 40px; }
+.say[data-on="ask"] .do { flex-wrap: nowrap; }
+.say[data-on="ask"] .act-btn { flex: 1 1 0; padding-inline: 8px; }
+#fight:not([data-state="ask"], [data-state="paid"]) .land { opacity: 0; }
+#fight { --u: min(100vw / 227, 100svh / 372); --feet: 72svh; --words: calc(max(12.5svh, 104px) + min(96vw, 44svh)); --fade: linear-gradient(transparent, #000 10%, #000 80%, transparent), linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
+.set > :is(#film, #end) { top: calc(var(--feet) - 266 * var(--u)); left: calc(50% - 150 * var(--u)); width: calc(300 * var(--u)); max-width: none; height: calc(360 * var(--u)); -webkit-mask: var(--fade); -webkit-mask-composite: source-in; mask: var(--fade); mask-composite: intersect; }
+#fight:is([data-state="loss"], [data-state="win"]) :is(#film, #end) { transform: translateY(calc(var(--words) - 6px - var(--feet))); }
+#fight[data-state="win"] :is(#film, #end) { transform-origin: 50% calc(266 * var(--u)); transform: translate(clamp(0px, (280 * var(--u) - 100vw) / 2, 15 * var(--u)), calc(var(--words) - 6px - var(--feet))) scale(0.935); }
+#fight[data-state="run"] .shade { background: linear-gradient(#08040B, rgb(8 4 11 / 0.6) 14%, transparent 26%); }
+#fight:is([data-state="loss"], [data-state="win"]) .shade { background: linear-gradient(#08040B, rgb(8 4 11 / 0.6) 14%, transparent 26%), linear-gradient(transparent calc(var(--words) - 24px), rgb(8 4 11 / 0.86) calc(var(--words) + 26px), #08040B calc(var(--words) + 110px)); }
+.say.low { align-self: end; justify-self: stretch; width: auto; padding: 0 0 26px; }
+.low:not([data-on="run"]) .act-btn { width: 100%; max-width: 440px; }
+#fight .say.low { align-self: start; padding-top: var(--words); }
+#fight .say.low[data-on="run"] { padding-top: calc(100svh - 118px); } 
+.bars { grid-template-columns: 1fr 1fr; gap: 0 18px; margin-top: 48px; font-size: 19px; }
+.bar, .bar:last-child { grid-template-columns: 1fr; align-content: start; }
+.bar b, .bar:last-child b { order: 1; margin-top: 3px; text-align: inherit; font-size: 17px; }
+#round { grid-area: 1 / 1 / auto / span 2; justify-self: center; align-self: end; font-size: 17px; }
+.swap { flex-wrap: nowrap; align-items: start; gap: 14px; font-size: 16px; line-height: 1.2; }
+.swap > span { flex: 0 1 11em; flex-direction: column; gap: 4px; text-align: center; }
+.swap i { margin-top: 10px; }
+.places { gap: 0; inset-inline: 0; bottom: 10px; }
+.places button { width: 40px; height: 44px; padding: 0; display: grid; place-items: center; }
+.places span { width: 9px; height: 9px; padding: 0; border: 0; border-radius: 9px; background: #9b8a72; overflow: hidden; text-indent: 60px; white-space: nowrap; }
+.places [aria-current] span { width: 26px; background: #F5BE58; }
+#risen .shade { background: linear-gradient(rgb(8 4 11 / 0.7), transparent 40%), linear-gradient(transparent 88%, #08040B); }
+#risen .set > .body { inset: auto 0 5vh; width: 100%; height: min(64vh, 150vw); }
+#last .land { height: 64%; object-position: 50% 0; -webkit-mask: linear-gradient(#000 74%, transparent); mask: linear-gradient(#000 74%, transparent); }
+.low .get { margin-inline: auto; max-width: 440px; }
+}
+@media (max-height: 520px) and (min-aspect-ratio: 1/1) {
+.act { min-height: 380px; }
+.say { width: min(58vw, 800px); padding: 24px 0 34px; }
+.rail .say { padding-bottom: 64px; }
+.say h2, :root:is(:lang(ja), :lang(ko), :lang(zh)) .say h2 { font-size: clamp(24px, 3.6vw, 34px); }
+.line, :root:is(:lang(ja), :lang(ko), :lang(zh)) .line { font-size: clamp(19px, 2.6vw, 25px); }
+.note, .note.small { font-size: 15px; margin-top: 0.5em; }
+.gear li { font-size: 13px; }
+.gear img, .swap img { width: 34px; }
+.act-btn { padding: 8px 22px 10px; font-size: 20px; }
+.say.low { width: 94vw; padding-bottom: 14px; }
+.bars { margin-top: 12px; }
+}
+.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-phone { display: none; }
+.on-any { display: flex; }
+.known .on-any { display: none; }
+.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-phone .on-phone { display: flex; }
+p.on-any, .is-droid p.on-droid, .is-ios p.on-ios { display: block; }
+.known p.on-any:not(.on-droid), .is-pc p.on-any, .is-ios p.on-any { display: none; }
+.get { display: flex; flex-direction: column; gap: 9px; }
+.get .second { justify-content: center; }
+.get .cta, .get .btn { width: 100%; }
+.steps { margin-top: -3px; font-size: 14px; line-height: 1.35; text-align: center; color: var(--parchment); }
+.ios { font-size: 15px; text-align: center; }
+.hows:not(:has(.how:not([hidden]))) { display: none; }
+.how { font-size: 15px; color: var(--bone); max-width: 68em; }
+.yes { margin-top: 56px; background: var(--ink-3); padding: 40px var(--gut) 34px; }
+.yes h2 { font-size: 36px; }
+.yes > p { font-size: 18px; margin-top: 6px; }
+.yes .get { margin-top: 18px; max-width: 480px; }
+main > .wrap:last-child { padding-bottom: 48px; }
+.foot { padding: 26px var(--gut) 34px; font-size: 15px; color: var(--muted); }
+.foot ul { display: flex; flex-wrap: wrap; gap: 0 22px; margin-bottom: 8px; }
+.foot li a { display: block; padding: 8px 0; }
+.foot p { margin-top: 6px; }
+.wrap { max-width: calc(1160px + 2 * var(--gut)); margin: 0 auto; padding: 44px var(--gut) 0; }
+.first-text { padding: 10px var(--gut) 0; }
+h1 { font-size: 34px; }
+.wrap h2 { font-size: 28px; }
+.wrap h3 { font-size: 23px; }
+.lead { margin-top: 10px; font-size: 18px; color: var(--bone); max-width: 36em; }
+.fine { margin-top: 14px; font-size: 15px; }
+.first .get, .first .solo { margin-top: 18px; }
+.solo .btn { display: inline-flex; }
+.first > .crop { margin-top: 32px; }
+.wrap p + p, .two p, .two .with-qr { margin-top: 12px; }
+.two > div > p:first-child { margin-top: 10px; }
+.measure { max-width: 44em; margin-top: 10px; }
+.files { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; margin-top: 10px; }
+.files .btn { margin: 0; padding-inline: 4px; }
+.files small { font-size: 14px; }
+.is-win .file-win, .is-mac .file-mac, .is-linux .file-linux { display: none; }
+.list { display: grid; gap: 12px; margin-top: 14px; }
+.list li { position: relative; padding-left: 22px; }
+.list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 9px; height: 9px; background: var(--muted); transform: rotate(45deg) scale(0.75); }
+.opens { padding-top: 36px; }
+.opens details { border-top: 1px solid var(--stone); }
+.opens details:last-of-type { border-bottom: 1px solid var(--stone); }
+.opens summary { padding: 14px 0; font: 600 21px/1.25 var(--title); color: var(--bone); }
+.opens summary:hover { color: var(--glow); }
+.opens details p { max-width: 46em; margin: 0 0 14px; }
+.two .opens { padding-top: 0; }
+.two .opens details { margin-top: 16px; }
+.two .opens details + details { margin-top: 0; }
+.guide { padding-top: 10px; }
+.must { font-size: 15px; font-weight: 600; color: var(--bone); }
+.guide .lead { font-size: 17px; }
+.here-qr { display: none; }
+.steps3 { counter-reset: step; display: grid; gap: 16px; margin-top: 18px; }
+.steps3 > li { counter-increment: step; position: relative; padding-left: 46px; }
+.steps3 > li::before { content: counter(step); position: absolute; left: 0; top: -4px; font: 600 46px/1 var(--title); color: var(--bone); }
+.steps3 h2, .steps3 h3 { font-size: 23px; }
+.steps3 li > p { margin-top: 2px; line-height: 1.4; }
+.steps3 .with-qr { display: flex; align-items: center; margin-top: 8px; }
+.steps3 :is(.cta, .btn) { flex: 1; }
+.steps3 b { font-size: 17px; }
+.steps4 { gap: 26px; }
+.shots { display: grid; gap: 24px; margin-top: 20px; }
+.shots img { width: auto; max-height: 560px; }
+.shots figcaption { display: flex; gap: 12px; margin-top: 10px; font-size: 15px; max-width: 36em; }
+.shots figcaption b { font: 600 28px/0.9 var(--title); color: var(--bone); }
+.full .shots { margin-top: 36px; }
+.full { margin-top: 56px; background: var(--stone); padding: 44px 0; }
+.full .wrap { padding-top: 0; }
+.full .btn { background: var(--ink-3); }
+.full .btn:hover { background: var(--ink); }
+.pay-note { margin-top: 24px; padding: 18px 18px 20px; background: var(--ink); }
+.pay-note p { margin-top: 8px; }
+.changelog, .prose { padding-top: 10px; }
+.release { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--stone); }
+.release h2 a { text-decoration: none; }
+.release h2 { font-size: 34px; }
+.release header p { margin-top: 2px; font-size: 15px; color: var(--muted); }
+.prose { max-width: calc(44em + 2 * var(--gut)); }
+.prose h2 { margin-top: 1.5em; }
+.prose h3 { margin-top: 1.3em; }
+.prose p, .prose ul, .prose ol { margin-top: 0.8em; }
+.prose article :is(ul, ol) { padding-left: 1.3em; list-style: revert; }
+.prose hr { border: 0; border-top: 1px solid var(--stone); margin: 48px 0; }
+.prose table { border-collapse: collapse; }
+.prose article { overflow-wrap: anywhere; }
+.duel-code {
+display: block; width: 100%; min-height: 8rem; max-height: 20rem; resize: vertical; overflow: auto;
+margin: 16px 0; padding: 12px 14px; color: var(--bone); background: var(--ink-2); border: 1px solid var(--muted); border-radius: 0;
+font: 16px/1.5 ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace; overflow-wrap: anywhere; word-break: break-all;
+}
+.duel-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.also { margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--stone); }
+.also h2 { margin: 0 0 14px; }
+.facts { width: 100%; border-collapse: collapse; margin-top: 14px; }
+.facts th, .facts td { text-align: left; vertical-align: top; padding: 10px 0; border-bottom: 1px solid var(--stone); }
+.facts th, .facts td { overflow-wrap: anywhere; }
+.facts th { color: var(--muted); font-weight: normal; width: 8.5em; padding-right: 16px; }
+.downloads { display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 14px 0; }
+.downloads a { display: block; padding: 8px 0; }
+.thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 16px 0 36px; }
+.thumbs img { width: 100%; }
+.clip { width: 100%; margin-top: 14px; background: var(--ink-2); }
+.langs { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 22px; }
+.langs a { display: block; padding: 8px 0; }
+.qr { display: none; }
+@media (hover: hover) and (pointer: fine) {
+.qr { display: inline-block; position: relative; flex: none; margin-left: 8px; }
+}
+.with-qr { display: flex; align-items: center; }
+.qr-btn { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; color: var(--bone); background: var(--ink-3); box-shadow: var(--raised); }
+.qr-btn:hover, .qr-btn:focus-visible, .qr.pin .qr-btn, .qr.peek .qr-btn { background: var(--stone-lit); color: var(--glow); }
+.qr-icon { display: block; width: 20px; height: 20px; }
+.qr-pop {
+position: absolute; z-index: 12; left: calc(100% + 8px); top: 50%;
+display: flex; flex-direction: column; align-items: center; gap: 8px; width: min-content; padding: 12px;
+background: var(--ink-3); box-shadow: 0 0 0 1px var(--muted), 0 12px 24px rgb(0 0 0 / 0.6);
+transform-origin: 0 50%; transform: translateY(-50%) scale(0.2); opacity: 0; visibility: hidden;
+transition: transform 0.16s ease-out, opacity 0.12s ease-out, visibility 0s linear 0.16s;
+}
+.qr-flip .qr-pop { left: auto; right: calc(100% + 8px); transform-origin: 100% 50%; }
+.qr:not(.shut):hover .qr-pop, .qr.peek .qr-pop, .qr.pin .qr-pop { transform: translateY(-50%) scale(1); opacity: 1; visibility: visible; transition-delay: 0s; }
+.qr-code { display: block; }
+.qr-cap { color: var(--bone); font-size: 15px; line-height: 1.3; text-align: center; }
+@media (min-width: 600px) {
+:root { --gut: 32px; }
+.top-get { display: block; }
+.shots { grid-template-columns: 1fr 1fr; }
+.first .get { max-width: 480px; }
+.files { max-width: 560px; }
+}
+@media (min-width: 1000px) {
+:root { --gut: 40px; --top: 64px; }
+.brand { margin-left: -13px; }
+.brand img { width: 164px; height: 46px; }
+.top { gap: 28px; }
+.suggest { font-size: 15px; }
+.get { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
+.get .cta { width: auto; min-width: 380px; padding: 12px 28px 16px; }
+.get .cta b { font-size: 22px; }
+.get .cta small { font-size: 16px; }
+.get .btn { width: auto; }
+.hows { flex-basis: 100%; }
+.yes { padding: 64px max(var(--gut), calc((100vw - 1160px) / 2)) 56px; }
+.yes h2 { font-size: 48px; }
+.yes .get { max-width: none; }
+.foot { display: grid; grid-template-columns: 1fr auto; gap: 0 40px; align-items: baseline; padding-top: 32px; }
+.foot ul { margin: 0; }
+.foot p:nth-of-type(even) { text-align: right; }
+h1 { font-size: 56px; }
+.wrap { padding-top: 64px; }
+.wrap h2 { font-size: 36px; }
+.first { display: grid; grid-template-columns: 1fr 1fr; background: var(--ink-3); min-height: 480px; }
+.first-text { padding: 48px 56px 48px max(var(--gut), calc((100vw - 1160px) / 2)); align-self: center; }
+.first > .crop { margin: 0; aspect-ratio: auto; -webkit-mask: linear-gradient(90deg, transparent, #000 34%); mask: linear-gradient(90deg, transparent, #000 34%); }
+.lead { font-size: 20px; }
+.two { display: grid; grid-template-columns: 1fr 2fr; gap: 0 56px; }
+.two > :nth-child(2) { margin-top: 6px; }
+.two > div > p:first-child { margin-top: 0; }
+.guide, .changelog, .prose { padding-top: 32px; }
+.guide-head { display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
+.steps3 { grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 36px; }
+.steps3 > li { display: grid; grid-row: span 3; grid-template-rows: subgrid; gap: 0; padding-left: 58px; }
+.steps3 > li::before { font-size: 64px; top: -10px; }
+.steps3 li > .with-qr { margin-top: 14px; }
+.steps4 { grid-template-columns: 1fr 1fr; column-gap: 56px; }
+.guide .lead { font-size: 20px; }
+.must { font-size: 17px; }
+.full-head { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+.full { padding-block: 72px 64px; }
+.full .wrap { padding-top: 0; }
+.full h2 { font-size: 44px; }
+.pay-note { margin: 0; padding: 24px 28px 28px; }
+.shots { gap: 40px; }
+.tests > :nth-child(2) { grid-area: 1 / 2 / span 3; }
+.release { display: grid; grid-template-columns: 1fr 3fr; gap: 0 48px; margin-top: 44px; padding-top: 32px; }
+.release .list { margin-top: 6px; }
+.release h2 { font-size: 44px; }
+.thumbs { grid-template-columns: repeat(4, 1fr); gap: 14px; }
+}
+@media (min-width: 1000px) and (hover: hover) and (pointer: fine) {
+.here-qr { display: grid; justify-items: center; gap: 10px; font-size: 15px; color: var(--bone); max-width: 200px; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { .bar i::before, .qr-pop { transition: none !important; } }
+</style>
 <script src="/assets/site.js" defer></script>
 </head>
-<meta property="og:image:alt" content="Il logo dorato di Dawnbringer sopra un cacciatore in armatura con lanterna su una roccia davanti a rovine allagate, di fronte a una gigantesca creatura di pietra sotto un'eclissi solare spezzata.">
 <body data-page="">
 <a class="skip" href="#main">Vai al contenuto</a>
 <header class="top">
-<a class="brand" href="/it/"><img src="/assets/img/logo.png" width="128" height="36" alt="Dawnbringer"></a>
-<nav class="sections"><ul><li><a href="/it/download/">Demo PC</a></li><li><a href="/it/beta/">Test Android</a></li><li><a href="/it/presskit/">Press kit</a></li></ul></nav>
+<a class="top-link" href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a><a class="top-link wide" href="/it/presskit/">Press kit</a><a class="suggest" id="suggest" hidden></a>
 <details class="lang">
 <summary><span class="sr">Lingua: </span>Italiano</summary>
 <ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li><li><a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a></li></ul>
 </details>
 </header>
-<div class="suggest" id="suggest" hidden></div>
 <main id="main">
-<section class="hero">
-<picture class="hero-art">
-<source media="(min-width: 1280px)" srcset="/assets/img/hero-3x.webp" width="1920" height="1080">
-<source media="(min-width: 720px)" srcset="/assets/img/hero-2x.webp" width="1280" height="720">
-<img src="/assets/img/hero-narrow.webp" width="864" height="640" alt="Un cacciatore in armatura con mantello rosso solleva una lanterna su una roccia sopra rovine gotiche allagate, di fronte a una creatura gigante di pietra sotto un'eclissi solare spezzata." fetchpriority="high">
-</picture>
-<div class="hero-text">
-<h1 class="logo"><img src="/assets/img/logo.png" width="1280" height="360" alt="Dawnbringer"></h1>
-<p class="pitch">Un roguelike auto-battler dark fantasy senza dadi. Ogni partita dura tre settimane. Esamina l'equipaggiamento reale di ogni nemico prima dei combattimenti automatici, paga il boss settimanale o combatti, poi torna a casa a depositare la borsa o rischiala in una settimana più dura. La morte prende tutto ciò che porti.</p>
-<ul class="stores"><li id="download"><a class="btn store" href="/it/download/">Scarica la demo gratis<small>Windows, macOS, Linux</small></a></li><li id="beta"><a class="btn store" href="/it/beta/">Partecipa al test Android<small>Google Play, gratis per i tester</small></a><span class="qr"><button type="button" class="qr-btn" aria-expanded="false" aria-label="Mostra il codice QR: Partecipa al test Android"><svg class="qr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path fill="currentColor" fill-rule="evenodd" d="M3 3h8v8H3zm2 2v4h4V5zm1 1h2v2H6zm7-3h8v8h-8zm2 2v4h4V5zm1 1h2v2h-2zM3 13h8v8H3zm2 2v4h4v-4zm1 1h2v2H6zm7-3h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-6 2h2v2h-2zm4 0h2v2h-2zm2 2h2v2h-2zm-4 0h2v2h-2z"/></svg></button><span class="qr-pop"><svg class="qr-code" width="205" height="205" viewBox="0 0 41 41" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><rect width="41" height="41" fill="#fff"/><path d="M4 4h7v1h-7zM12 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM19 4h4v1h-4zM25 4h3v1h-3zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM20 5h2v1h-2zM23 5h1v1h-1zM26 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM13 6h5v1h-5zM19 6h2v1h-2zM25 6h1v1h-1zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM15 7h1v1h-1zM18 7h1v1h-1zM21 7h2v1h-2zM24 7h1v1h-1zM26 7h2v1h-2zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h2v1h-2zM17 8h2v1h-2zM21 8h4v1h-4zM26 8h2v1h-2zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM20 9h1v1h-1zM23 9h1v1h-1zM25 9h1v1h-1zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h2v1h-2zM15 11h1v1h-1zM19 11h4v1h-4zM25 11h2v1h-2zM28 11h1v1h-1zM4 12h1v1h-1zM8 12h1v1h-1zM10 12h4v1h-4zM18 12h1v1h-1zM21 12h1v1h-1zM23 12h4v1h-4zM28 12h6v1h-6zM36 12h1v1h-1zM4 13h3v1h-3zM11 13h1v1h-1zM17 13h4v1h-4zM22 13h1v1h-1zM25 13h1v1h-1zM27 13h1v1h-1zM29 13h1v1h-1zM33 13h2v1h-2zM4 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM13 14h3v1h-3zM19 14h1v1h-1zM21 14h1v1h-1zM24 14h2v1h-2zM27 14h1v1h-1zM29 14h2v1h-2zM33 14h1v1h-1zM35 14h1v1h-1zM6 15h1v1h-1zM11 15h2v1h-2zM14 15h3v1h-3zM18 15h1v1h-1zM21 15h5v1h-5zM28 15h2v1h-2zM35 15h1v1h-1zM5 16h1v1h-1zM8 16h5v1h-5zM14 16h1v1h-1zM16 16h4v1h-4zM22 16h7v1h-7zM30 16h4v1h-4zM36 16h1v1h-1zM6 17h1v1h-1zM8 17h2v1h-2zM13 17h3v1h-3zM17 17h1v1h-1zM20 17h1v1h-1zM23 17h1v1h-1zM25 17h4v1h-4zM33 17h2v1h-2zM5 18h3v1h-3zM10 18h2v1h-2zM15 18h1v1h-1zM20 18h4v1h-4zM25 18h6v1h-6zM33 18h1v1h-1zM35 18h1v1h-1zM5 19h1v1h-1zM8 19h1v1h-1zM13 19h1v1h-1zM16 19h1v1h-1zM18 19h1v1h-1zM21 19h5v1h-5zM27 19h6v1h-6zM4 20h2v1h-2zM7 20h4v1h-4zM12 20h2v1h-2zM15 20h3v1h-3zM19 20h1v1h-1zM21 20h2v1h-2zM24 20h3v1h-3zM28 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM35 20h1v1h-1zM4 21h1v1h-1zM7 21h3v1h-3zM12 21h4v1h-4zM17 21h1v1h-1zM19 21h1v1h-1zM21 21h2v1h-2zM27 21h1v1h-1zM29 21h1v1h-1zM33 21h3v1h-3zM4 22h2v1h-2zM8 22h7v1h-7zM16 22h4v1h-4zM22 22h1v1h-1zM25 22h4v1h-4zM31 22h1v1h-1zM33 22h1v1h-1zM35 22h1v1h-1zM4 23h6v1h-6zM12 23h1v1h-1zM14 23h1v1h-1zM17 23h1v1h-1zM19 23h1v1h-1zM23 23h1v1h-1zM25 23h1v1h-1zM28 23h4v1h-4zM36 23h1v1h-1zM4 24h1v1h-1zM7 24h4v1h-4zM12 24h3v1h-3zM16 24h1v1h-1zM18 24h3v1h-3zM23 24h1v1h-1zM25 24h2v1h-2zM28 24h1v1h-1zM30 24h4v1h-4zM35 24h2v1h-2zM4 25h1v1h-1zM8 25h2v1h-2zM11 25h1v1h-1zM14 25h1v1h-1zM17 25h2v1h-2zM21 25h7v1h-7zM29 25h1v1h-1zM31 25h1v1h-1zM34 25h2v1h-2zM9 26h3v1h-3zM14 26h1v1h-1zM17 26h3v1h-3zM22 26h1v1h-1zM24 26h1v1h-1zM27 26h1v1h-1zM29 26h1v1h-1zM35 26h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM11 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM19 27h3v1h-3zM25 27h4v1h-4zM33 27h1v1h-1zM4 28h5v1h-5zM10 28h2v1h-2zM14 28h1v1h-1zM18 28h1v1h-1zM21 28h1v1h-1zM23 28h1v1h-1zM25 28h2v1h-2zM28 28h5v1h-5zM35 28h2v1h-2zM12 29h3v1h-3zM17 29h4v1h-4zM22 29h1v1h-1zM27 29h2v1h-2zM32 29h1v1h-1zM34 29h2v1h-2zM4 30h7v1h-7zM12 30h2v1h-2zM15 30h2v1h-2zM19 30h1v1h-1zM21 30h1v1h-1zM24 30h1v1h-1zM26 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h2v1h-2zM35 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM14 31h1v1h-1zM16 31h2v1h-2zM21 31h2v1h-2zM24 31h3v1h-3zM28 31h1v1h-1zM32 31h1v1h-1zM35 31h2v1h-2zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h1v1h-1zM16 32h1v1h-1zM19 32h1v1h-1zM22 32h3v1h-3zM28 32h6v1h-6zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM14 33h2v1h-2zM18 33h1v1h-1zM20 33h1v1h-1zM23 33h1v1h-1zM27 33h2v1h-2zM30 33h4v1h-4zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM13 34h1v1h-1zM20 34h1v1h-1zM23 34h1v1h-1zM27 34h1v1h-1zM30 34h3v1h-3zM34 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM16 35h1v1h-1zM18 35h1v1h-1zM21 35h5v1h-5zM28 35h1v1h-1zM30 35h1v1h-1zM33 35h1v1h-1zM4 36h7v1h-7zM12 36h1v1h-1zM14 36h1v1h-1zM17 36h3v1h-3zM21 36h1v1h-1zM24 36h5v1h-5zM30 36h1v1h-1zM33 36h1v1h-1zM36 36h1v1h-1z" fill="#000"/></svg><span class="qr-cap">Inquadralo con il telefono</span></span></span></li></ul>
+<section class="open" id="open">
+<picture class="art"><source media="(max-width: 760px) and (min-height: 521px), (max-aspect-ratio: 1/1)" srcset="/assets/scene/still-tall.webp"><source media="(max-height: 520px)" srcset="/assets/scene/still-low.webp"><img src="/assets/scene/still.webp" width="1440" height="900" alt="Un cacciatore in armatura con mantello rosso solleva una lanterna su una roccia sopra rovine gotiche allagate, di fronte a una creatura gigante di pietra sotto un'eclissi solare spezzata." fetchpriority="high"></picture>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="over">
+<h1><img src="/assets/img/logo-large.webp" srcset="/assets/img/logo-medium.webp 760w, /assets/img/logo-large.webp 1268w" sizes="(max-width: 760px) 96vw, 54vw" width="1268" height="352" alt="Dawnbringer" fetchpriority="high"></h1>
+<p class="kind">Roguelike auto-battler dark fantasy</p>
+<div class="base">
+<p class="pitch"><span>Scegli i tuoi combattimenti.</span> <span>La morte si prende tutto ciò che hai con te.</span></p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Scarica la demo gratis</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Scarica la demo gratis</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Scarica la demo gratis</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/it/download/"><b>Scarica la demo gratis</b><small>Windows, macOS, Linux</small></a>
+<a class="second on-win" href="/it/download/">macOS, Linux, Android</a><a class="second on-mac" href="/it/download/">Windows, Linux, Android</a><a class="second on-linux" href="/it/download/">Windows, macOS, Android</a>
+<a class="cta on-droid on-any" href="/it/beta/"><b>Gioca gratis su Android</b><small>Test su Google Play, 3 passaggi</small></a>
+<p class="steps on-droid on-any">1 Iscriviti al gruppo · 2 Accetta il test · 3 Installa</p>
+<button class="cta on-ios" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Ricevi il link della demo PC</b><small>condividi o copia il link</small></button>
+<button class="btn on-droid" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Ricevi il link della demo PC</b><small>condividi o copia il link</small></button>
+<p class="ios on-ios">iPhone e iPad sono previsti e non sono ancora disponibili.</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 o 11, 64 bit. Scarica l'archivio .zip, estrailo ed esegui DawnbringerDemo.exe senza installatore. Poiché il file non è ancora firmato digitalmente, Windows SmartScreen può mostrare un avviso una volta. Fai clic su Ulteriori informazioni, poi su Esegui comunque.</p><p class="how" data-os="mac" hidden>App universale per Mac con Apple silicon e Intel. Estrai l'archivio e trascina Dawnbringer in Applicazioni. Apple non ha ancora autenticato l'app, quindi macOS blocca il primo avvio. Fai clic con il tasto destro o Control-clic sull'app e scegli Apri. Se Apri non compare, vai in Impostazioni di Sistema &gt; Privacy e sicurezza e fai clic su Apri comunque.</p><p class="how" data-os="linux" hidden>Archivio x86_64. Estrailo ed esegui DawnbringerDemo.x86_64. Richiede driver grafici compatibili con OpenGL 3.3.</p></div>
 </div>
-</section>
-<section class="clip wrap" aria-labelledby="clip-title">
-<h2 id="clip-title" class="sr">Gameplay</h2>
-<div class="panel video">
-<video controls muted loop playsinline preload="none" width="1280" height="720" poster="/assets/video/clip-poster.webp" aria-label="Video di gameplay che mostra un cacciatore equipaggiato mentre combatte automaticamente contro un gruppo di mostri.">
-<source src="/assets/video/clip.webm" type="video/webm">
-<source src="/assets/video/clip.mp4" type="video/mp4">
-Il tuo browser non può riprodurre questo video.
-</video>
 </div>
-<p class="state-note">La key art mostra lo stile visivo previsto per la 0.9. La versione 0.8.3 usa personaggi, dotazione e cavalcature vettoriali, sfondi di battaglia a strati con meteo, pannelli di basalto e tile della mappa in pixel art, con supporto parziale al controller.</p>
+</div>
+<button class="halt" type="button" data-pause="Metti in pausa l'animazione" data-play="Riprendi l'animazione" aria-label="Metti in pausa l'animazione" hidden></button>
 </section>
-<section id="loop" class="wrap" aria-labelledby="loop-title">
-<h2 id="loop-title">Come funziona una partita</h2>
-<ol class="cards">
-<li class="card"><h3>1. Scommetti oro dalla tua banca</h3><p>Il sole si è spezzato, i suoi frammenti luminosi sono diventati denaro e la Casa è la tua base permanente tra una partita e l'altra. Prima di partire, crea un cacciatore, scegli bonus iniziale e arma e sposta oro dalla banca sicura nella tua borsa entro il limite consentito. L'oro nella borsa compra dotazione, consumabili, potenziamenti alla forgia e benedizioni lungo la strada, così portare di più ti rafforza presto e aumenta ciò che perdi se muori. La morte ti toglie la borsa, mai la banca.</p></li>
-<li class="card"><h3>2. Esplora tre settimane e leggi ogni scontro</h3><p>Attraversa una mappa coperta di nebbia tra giorni e notti pericolose. Ogni nemico mostra equipaggiamento e statistiche reali. Gli scontri si risolvono da soli senza dadi, così esamini ogni avversario e confronti la sua build con la tua prima di impegnarti.</p></li>
-<li class="card"><h3>3. Paga il Signore o combatti, poi rientra</h3><p>Alla fine di ogni settimana arriva il boss della regione, chiamato Signore, a riscuotere le tasse. Nelle settimane 1 e 2 puoi combattere per la taglia oppure pagare la decima, pari al 30% della borsa o al minimo settimanale, a seconda di quale sia maggiore. Nella settimana 3 non esiste decima. Dopo essere sopravvissuto a un Signore, torna a casa a depositare la borsa o porta tutto nella settimana seguente.</p></li>
-<li class="card"><h3>4. Potenzia il cacciatore e sblocca la Casa</h3><p>Impara una prima classe dopo la settimana 1 e una seconda dopo la settimana 2, spendi punti su una mappa abilità unica, componi set di famiglie di oggetti e migliora i pezzi alla forgia. Tra una partita e l'altra, l'oro in banca sblocca 22 stanze permanenti della Casa.</p></li>
-</ol>
+<section class="act" id="fight" data-state="ask" data-weather="dust">
+<div class="set"><img class="land" src="/assets/lands/dustfall.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body" data-landlord="hollow_king" aria-hidden="true"></canvas><noscript><img class="body on" src="/assets/landlords/hollow_king-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><img id="end" alt="" hidden><video id="film" muted playsinline preload="none" aria-hidden="true"></video><div class="shade"></div></div>
+<div class="bars" data-on="run loss win" aria-hidden="true"><p class="bar"><span>Il tuo cacciatore</span><b></b><i></i></p><p id="round" data-text="Round {n}"></p><p class="bar"><span>Signore</span><b></b><i></i></p></div>
+<div class="say" data-on="ask"><h2>Il Signore vuole 18 delle tue 60 monete d'oro.</h2>
+<p class="note">Un Signore è il boss di una regione. Alla fine di ogni settimana, uno viene a riscuotere.</p>
+<div class="sides"><div class="side"><h3>Il tuo cacciatore</h3><p class="stats"><span><b>47</b> Salute</span> <span><b>6</b> Attacco</span></p>
+<ul class="gear"><li><img src="/assets/items/emberbrand.webp" width="192" height="192" alt="" loading="lazy"><span><b>Spada Nera</b> <small>ogni colpo ustiona</small></span></li><li><img src="/assets/items/hangmans_hood.webp" width="192" height="192" alt="" loading="lazy"><span><b>Cappuccio Scuro</b> <small>ogni quarto colpo si ripete</small></span></li><li><img src="/assets/items/ashen_lung.webp" width="192" height="192" alt="" loading="lazy"><span><b>Maschera di Fumo</b> <small>l'ustione avvelena anche</small></span></li><li><img src="/assets/items/riveted_gauntlet.webp" width="192" height="192" alt="" loading="lazy"><span><b>Guanto Arrugginito</b> <small>ogni terzo colpo dà 2 di scudo</small></span></li></ul></div><div class="side"><h3>Signore</h3><p class="stats"><span><b>185</b> Salute</span> <span><b>9</b> Attacco</span></p>
+<ul class="gear"><li><img src="/assets/items/grave_iron_mace.webp" width="192" height="192" alt="" loading="lazy"><span><b>Clava di Ferro</b> <small>ogni terzo colpo fa più male</small></span></li></ul></div></div>
+<div class="do"><button type="button" class="act-btn" data-go="loss">Combatti</button><button type="button" class="act-btn quiet" data-go="paid">Paga 18 oro</button></div>
+<p class="note small">Lo scontro si svolge da solo, senza elementi casuali.</p>
+<p class="note nojs">Con questa dotazione perdi al round 9. Con Coperchio di Bara al posto di Guanto Arrugginito, vinci. Se paghi, prosegui con 42 monete d'oro.</p></div>
+<div class="say low" data-on="run"><div class="do"><button type="button" class="act-btn quiet" data-go="skip">Vai alla fine</button></div></div>
+<div class="say low" data-on="loss"><h2>Hai perso. Al Signore restavano 4 PV.</h2>
+<p class="swap"><span><img src="/assets/items/riveted_gauntlet.webp" width="192" height="192" alt="" loading="lazy">Guanto Arrugginito</span><i aria-hidden="true">→</i><span><img src="/assets/items/ashen_warplate.webp" width="192" height="192" alt="" loading="lazy"><span><b>Coperchio di Bara</b> <small>inizi con 7 di scudo</small></span></span></p>
+<div class="do"><button type="button" class="act-btn" data-go="win">Cambia un oggetto e riprova</button><button type="button" class="act-btn quiet" data-go="paid">Paga 18 oro</button></div></div>
+<div class="say low" data-on="win"><h2><span>Un solo oggetto cambiato.</span> <span>Hai vinto con 1 PV.</span></h2>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Scarica la demo gratis</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Scarica la demo gratis</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Scarica la demo gratis</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/it/download/"><b>Scarica la demo gratis</b><small>Windows, macOS, Linux</small></a>
+<a class="second on-win" href="/it/download/">macOS, Linux, Android</a><a class="second on-mac" href="/it/download/">Windows, Linux, Android</a><a class="second on-linux" href="/it/download/">Windows, macOS, Android</a>
+<a class="cta on-droid on-any" href="/it/beta/"><b>Gioca gratis su Android</b><small>Test su Google Play, 3 passaggi</small></a>
+<p class="steps on-droid on-any">1 Iscriviti al gruppo · 2 Accetta il test · 3 Installa</p>
+<button class="cta on-ios" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Ricevi il link della demo PC</b><small>condividi o copia il link</small></button>
+<button class="btn on-droid" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Ricevi il link della demo PC</b><small>condividi o copia il link</small></button>
+<p class="ios on-ios">iPhone e iPad sono previsti e non sono ancora disponibili.</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 o 11, 64 bit. Scarica l'archivio .zip, estrailo ed esegui DawnbringerDemo.exe senza installatore. Poiché il file non è ancora firmato digitalmente, Windows SmartScreen può mostrare un avviso una volta. Fai clic su Ulteriori informazioni, poi su Esegui comunque.</p><p class="how" data-os="mac" hidden>App universale per Mac con Apple silicon e Intel. Estrai l'archivio e trascina Dawnbringer in Applicazioni. Apple non ha ancora autenticato l'app, quindi macOS blocca il primo avvio. Fai clic con il tasto destro o Control-clic sull'app e scegli Apri. Se Apri non compare, vai in Impostazioni di Sistema &gt; Privacy e sicurezza e fai clic su Apri comunque.</p><p class="how" data-os="linux" hidden>Archivio x86_64. Estrailo ed esegui DawnbringerDemo.x86_64. Richiede driver grafici compatibili con OpenGL 3.3.</p></div>
+</div></div>
+<div class="say" data-on="paid"><h2>Hai pagato. Prosegui con 42 monete d'oro.</h2><p class="note">Nelle prime due settimane puoi pagare. Nella terza puoi solo combattere.</p><div class="do"><button type="button" class="act-btn" data-go="loss">Meglio combattere</button></div></div>
+<p class="sr" id="fight-status" role="status"></p>
+<script type="application/json" id="fight-data">{"max":[62,185],"scenes":{"loss":{"verdict":7.3,"beats":[[0,1,47,184],[0.1,1,47,175],[0.68,1,47,172],[1.7,1,39,172],[2.2,8,14,40],[2.3,8,14,34],[2.9,8,14,29],[3.9,8,7,29],[4.27,9,7,15],[4.38,9,7,9],[5.06,9,7,4],[6.2,9,0,4]]},"win":{"verdict":6.77,"beats":[[0,1,47,185],[0.16,1,47,184],[0.62,1,47,175],[1.2,1,47,172],[2.22,1,46,172],[2.63,9,8,15],[2.75,9,8,9],[3.41,9,8,4],[4.54,9,1,4],[5.37,9,1,1],[5.58,10,1,1],[5.67,10,1,0]]}}}</script>
+<button class="halt" type="button" data-pause="Metti in pausa l'animazione" data-play="Riprendi l'animazione" aria-label="Metti in pausa l'animazione" hidden></button>
 </section>
-<section id="why" class="wrap" aria-labelledby="why-title">
-<h2 id="why-title">Cosa lo distingue</h2>
-<ul class="why">
-<li class="why-item"><img src="/assets/shots/stone.webp" width="640" height="360" loading="lazy" decoding="async" alt="Il segno scuro della Pietra della Disperazione sopra un gruppo di nemici sulla mappa."><h3>Leggi il nemico, non i dadi</h3><p>Il combattimento procede da solo senza fortuna. Ogni nemico mostra la sua vera dotazione prima dello scontro, e la Pietra della Disperazione, il tuo avviso di battaglia mortale, si oscura solo se quel combattimento ti ucciderebbe.</p></li>
-<li class="why-item"><img src="/assets/news/classes.webp" width="640" height="360" loading="lazy" decoding="async" alt="Il maestro di classe Abel Tarrow offre le prime due classi, Spadaccino e Arciere."><h3>Build profonde a ogni partita</h3><p>Scegli bonus iniziale e arma, avanza lungo due livelli di classe dopo ogni boss settimanale, traccia abilità attive sulla mappa e combina 105 oggetti di 10 famiglie di set con forgia senza fallimenti e carte mostro.</p></li>
-<li class="why-item"><img src="/assets/news/risen.webp" width="640" height="360" loading="lazy" decoding="async" alt="Sulla mappa, la carta di un cacciatore caduto risorto da una partita precedente, con parte dell'oro che aveva perso."><h3>Le partite passate tornano a cercarti</h3><p>I cacciatori caduti risorgono nelle partite future con il loro vecchio equipaggiamento, e uno di loro può persino prendere il posto di un Signore come eretico. Unisciti alla classifica settimanale opzionale e i cacciatori verificati di altri giocatori possono aspettarti nelle tane come rivali.</p></li>
-</ul>
+<section class="lands" aria-labelledby="lands-title">
+<h2 class="sr" id="lands-title">I Signori</h2>
+<div class="rail" tabindex="0" role="group" aria-labelledby="lands-title">
+<article class="act" data-weather="ember"><div class="set"><img class="land" src="/assets/lands/crucible.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body big" data-landlord="scalding_colossus" aria-hidden="true"></canvas><noscript><img class="body big on" src="/assets/landlords/scalding_colossus-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><p class="line"><q>Ho ingoiato il mio metallo perché nessuno me lo rubasse. Ora mi sta cuocendo vivo, e voglio lo stesso il tuo.</q></p><h3>Il Colosso Ustionante</h3><p class="note small">Signore · Il Crogiolo</p></div></article>
+<article class="act" data-weather="dust"><div class="set"><img class="land" src="/assets/lands/hanging-wood.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async" style="--x:40%"><canvas class="body" data-landlord="crowmother" aria-hidden="true"></canvas><noscript><img class="body on" src="/assets/landlords/crowmother-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><p class="line"><q>Ho aperto la pancia a tutti gli impiccati di questa collina, e i miei figli hanno ancora fame. Cos'hai nella borsa?</q></p><h3>La Madre dei Corvi</h3><p class="note small">Signore · Bosco degli Impiccati</p></div></article>
+<article class="act" data-weather="rain"><div class="set"><img class="land" src="/assets/lands/vigil.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body big" data-landlord="lamplure" aria-hidden="true"></canvas><noscript><img class="body big on" src="/assets/landlords/lamplure-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><p class="line"><q>Qualcuno ha perso una scheggia quaggiù, proprio ai tuoi piedi. Basta chinarsi e prenderla.</q></p><h3>L'Esca Lucente</h3><p class="note small">Signore · Veglia Annegata</p></div></article>
+<article class="act" data-weather="motes"><div class="set"><img class="land" src="/assets/lands/ossuary.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body big" data-landlord="charnel_maw" aria-hidden="true"></canvas><noscript><img class="body big on" src="/assets/landlords/charnel_maw-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><p class="line"><q>Buonasera. Io mi occupo dei morti, qui, e ti ho tenuto un posto.</q></p><h3>Le Fauci dell'Ossario</h3><p class="note small">Signore · Gradini dell'Ossario</p></div></article>
+<article class="act" data-weather="dust"><div class="set"><img class="land" src="/assets/lands/dustfall.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async" style="--x:18%"><canvas class="body" data-landlord="soot_shroud" aria-hidden="true"></canvas><noscript><img class="body on" src="/assets/landlords/soot_shroud-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><p class="line"><q>Parla piano. Le falene si sono appena posate, e restano solo finché sono caldo.</q></p><h3>Il Sudario di Falene</h3><p class="note small">Signore · Campo della Polvere</p></div></article>
+<article class="act" data-weather="motes"><div class="set"><img class="land" src="/assets/lands/gate.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async" style="--x:30%"><canvas class="body" data-landlord="thrice_born" aria-hidden="true"></canvas><noscript><img class="body on" src="/assets/landlords/thrice_born-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><p class="line"><q>Nostro padre doveva dei soldi alla città, così ci tocca fare la guardia a questa porta. Per favore, torna a casa.</q></p><h3>I Fratelli Impegnati</h3><p class="note small">Signore · Porta dell'Ultima Luce</p></div></article>
+</div>
+<div class="places"><button type="button"><span>Il Crogiolo</span></button><button type="button"><span>Bosco degli Impiccati</span></button><button type="button"><span>Veglia Annegata</span></button><button type="button"><span>Gradini dell'Ossario</span></button><button type="button"><span>Campo della Polvere</span></button><button type="button"><span>Porta dell'Ultima Luce</span></button></div>
+<button class="halt" type="button" data-pause="Metti in pausa l'animazione" data-play="Riprendi l'animazione" aria-label="Metti in pausa l'animazione" hidden></button>
 </section>
-<section id="new" class="wrap" aria-labelledby="new-title">
-<h2 id="new-title">Novità nella 0.8</h2>
-<ul class="features panel">
-<li>Grafica vettoriale SVG per cacciatori, mostri, Signori, cavalcature e dotazione indossata, con sfondi di battaglia a strati e meteo. Le tile della mappa usano ancora pixel art nella 0.8.3, gli effetti uniscono vettori e pixel, e la 0.9 prevede di unificarli in grafica vettoriale.</li>
-<li>Sfida settimanale e classifica online. Tutti giocano la stessa mappa e un server riproduce le partite per verificare i punteggi. Scegli se condividere la tua città, solo il tuo paese o nessun luogo, tenendo le tue partite fuori dalle classifiche pubbliche, e i cacciatori di altri giocatori possono apparire nelle tane come rivali.</li>
-<li>Duelli offline. Scambia il codice di un cacciatore con un amico o fai scontrare due cacciatori salvati sullo stesso dispositivo.</li>
-<li>8 abilità attive con ricarica a round e 18 nodi che cambiano le regole nell'albero delle abilità, più botteghe specializzate per slot di equipaggiamento.</li>
-<li>Voci del cacciatore coerenti con il sesso scelto, una voce narrante chiamata Il Margine che commenta la partita e doppiaggio completo in portoghese del Brasile.</li>
-<li>Miglioramenti all'accessibilità con tavolozze per protanopia, deuteranopia e tritanopia, simboli di forma su ogni segnale cromatico, controllo vocale locale su Android e diagrammi dal vivo.</li>
-<li>Un'app separata per la demo gratuita su Android nel test chiuso di Google Play.</li>
-</ul>
-<p><a href="/it/changelog/">Vedi tutta la cronologia</a></p>
+<section class="act" id="risen" data-weather="mist">
+<div class="set"><img class="land" src="/assets/lands/hanging-wood-night.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body" role="img" aria-label="Un cacciatore morto, con cappuccio e armatura, esce dal buio con una spada. Dalla borsa alla cintura cadono monete."></canvas><noscript><img class="body on" src="/assets/risen-still.webp" alt="Un cacciatore morto, con cappuccio e armatura, esce dal buio con una spada. Dalla borsa alla cintura cadono monete."></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><h2>Il tuo cacciatore morto è tornato. Con il tuo oro.</h2><p class="note">I cacciatori che perdi tornano nelle partite successive, con quello che avevano addosso.</p></div>
+<button class="halt" type="button" data-pause="Metti in pausa l'animazione" data-play="Riprendi l'animazione" aria-label="Metti in pausa l'animazione" hidden></button>
 </section>
-<section id="community" class="wrap" aria-labelledby="community-title">
-<h2 id="community-title">Stampa e comunità</h2>
-<p><a class="btn" href="/it/presskit/">Press kit</a> Loghi, key art, screenshot 1920x1080 e scheda tecnica per articoli e video.</p>
-<p>Segui Dawnbringer:</p>
-<ul class="socials">
-<li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li>
-<li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li>
-<li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li>
-<li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li>
-<li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li>
-<li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li>
-<li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li>
-</ul>
+<section class="act" id="last" data-weather="motes">
+<div class="set"><img class="land" src="/assets/lands/gate-dawn.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say low"><h2>Una partita intera, gratis.</h2>
+<p class="note">Tre settimane nella nebbia. Guarda cosa porta ogni nemico, combatti o ritirati e riporta a casa il tuo oro.</p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Scarica la demo gratis</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Scarica la demo gratis</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Scarica la demo gratis</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/it/download/"><b>Scarica la demo gratis</b><small>Windows, macOS, Linux</small></a>
+<a class="second on-win" href="/it/download/">macOS, Linux, Android</a><a class="second on-mac" href="/it/download/">Windows, Linux, Android</a><a class="second on-linux" href="/it/download/">Windows, macOS, Android</a>
+<a class="cta on-droid on-any" href="/it/beta/"><b>Gioca gratis su Android</b><small>Test su Google Play, 3 passaggi</small></a>
+<p class="steps on-droid on-any">1 Iscriviti al gruppo · 2 Accetta il test · 3 Installa</p>
+<button class="cta on-ios" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Ricevi il link della demo PC</b><small>condividi o copia il link</small></button>
+<button class="btn on-droid" type="button" data-send="/it/download/" data-title="Demo gratis per PC · Dawnbringer" data-copied="Link copiato"><b>Ricevi il link della demo PC</b><small>condividi o copia il link</small></button>
+<p class="ios on-ios">iPhone e iPad sono previsti e non sono ancora disponibili.</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 o 11, 64 bit. Scarica l'archivio .zip, estrailo ed esegui DawnbringerDemo.exe senza installatore. Poiché il file non è ancora firmato digitalmente, Windows SmartScreen può mostrare un avviso una volta. Fai clic su Ulteriori informazioni, poi su Esegui comunque.</p><p class="how" data-os="mac" hidden>App universale per Mac con Apple silicon e Intel. Estrai l'archivio e trascina Dawnbringer in Applicazioni. Apple non ha ancora autenticato l'app, quindi macOS blocca il primo avvio. Fai clic con il tasto destro o Control-clic sull'app e scegli Apri. Se Apri non compare, vai in Impostazioni di Sistema &gt; Privacy e sicurezza e fai clic su Apri comunque.</p><p class="how" data-os="linux" hidden>Archivio x86_64. Estrailo ed esegui DawnbringerDemo.x86_64. Richiede driver grafici compatibili con OpenGL 3.3.</p></div>
+</div>
+<p class="more"><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Entra nel Discord</a></p>
+<p class="version">Versione 0.8.3. <time datetime="2026-12-08">8 dicembre 2026</time> · <a href="/it/changelog/">Vedi tutta la cronologia</a></p></div>
+<button class="halt" type="button" data-pause="Metti in pausa l'animazione" data-play="Riprendi l'animazione" aria-label="Metti in pausa l'animazione" hidden></button>
 </section>
+<script type="module" src="/assets/home.js"></script>
 </main>
 <footer class="foot">
-<ul>
-<li><a href="/privacy.html">Informativa sulla privacy</a></li>
-<li><a href="/it/presskit/">Press kit</a></li>
-<li><a href="/it/changelog/">Cronologia</a></li>
-</ul>
-<p>Hai trovato un bug? Usa Segnala un bug nel gioco, premi F8 o scrivi a <a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
-
-<p>Creato in Brasile da gmunaro presso <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>. © 2026 gmunaro.</p>
+<ul><li><a href="/it/download/">Demo PC</a></li><li><a href="/it/beta/">Android</a></li><li><a href="/it/presskit/">Press kit</a></li><li><a href="/it/changelog/">Cronologia</a></li><li><a href="/privacy.html">Informativa sulla privacy</a></li></ul>
+<ul><li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li><li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li><li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li><li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li><li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li><li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li><li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li></ul>
+<p><a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
+<p>Creato in Brasile da gmunaro presso <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>. © 2026 gmunaro.</p>
 </footer>
 </body>
 </html>

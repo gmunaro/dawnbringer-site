@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dawnbringer · 暗黑奇幻 Roguelike 自走棋</title>
-<meta name="description" content="一款没有骰子的暗黑奇幻 Roguelike 自走棋。打造猎人踏上三周出征，查看每个敌人的真实装备，向每周首领缴税或开战，再把钱袋存回钱庄或押上一切继续深入。">
+<meta name="description" content="暗黑奇幻 Roguelike 游戏。先看清每个敌人身上带了什么，再决定开打、交钱还是逃跑。战斗自动进行，胜负不靠运气。免费试玩版现已推出，支持 Windows、macOS、Linux 和 Android。">
 <link rel="canonical" href="https://dawnbringergame.com/zh-cn/">
 <link rel="alternate" hreflang="en" href="https://dawnbringergame.com/">
 <link rel="alternate" hreflang="pt-BR" href="https://dawnbringergame.com/pt-br/">
@@ -25,112 +25,633 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dawnbringer">
 <meta property="og:title" content="Dawnbringer · 暗黑奇幻 Roguelike 自走棋">
-<meta property="og:description" content="一款没有骰子的暗黑奇幻 Roguelike 自走棋。打造猎人踏上三周出征，查看每个敌人的真实装备，向每周首领缴税或开战，再把钱袋存回钱庄或押上一切继续深入。">
+<meta property="og:description" content="暗黑奇幻 Roguelike 游戏。先看清每个敌人身上带了什么，再决定开打、交钱还是逃跑。战斗自动进行，胜负不靠运气。免费试玩版现已推出，支持 Windows、macOS、Linux 和 Android。">
 <meta property="og:url" content="https://dawnbringergame.com/zh-cn/">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://dawnbringergame.com/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="金色 Dawnbringer 标志下方，身披铠甲手提灯笼的猎人立于淹没废墟前的岩石上，在破碎日食下面对巨大的石质巨兽。">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/fusion-zh_hans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/jacquarda-logo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<script>(function(d,n){var u=n.userAgent,o=/Android/.test(u)?"droid":/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1?"ios":/CrOS/.test(u)?"":/Windows/.test(u)?"win":/Macintosh/.test(u)?"mac":/Linux/.test(u)?"linux":"";d.className="js"+(o?" known is-"+o+(/droid|ios/.test(o)?" is-phone":" is-pc"):"")})(document.documentElement,navigator)</script>
+<style>
+@font-face { font-family: "DB Title"; src: url(/assets/fonts/eb-garamond-latin.woff2) format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+20-7E, U+A0-17F, U+218-21B, U+2010-203A, U+20AC, U+2116, U+2122, U+2212; }
+@font-face { font-family: "DB Title"; src: url(/assets/fonts/eb-garamond-cyrillic.woff2) format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+400-45F, U+490-491; }
+@font-face { font-family: "DB Title Georgia"; src: local("Georgia Bold"), local("Georgia-Bold"); size-adjust: 80%; ascent-override: 126%; descent-override: 37%; line-gap-override: 0%; }
+@font-face { font-family: "DB Title Noto"; src: local("Noto Serif Bold"), local("NotoSerif-Bold"); size-adjust: 77%; ascent-override: 131%; descent-override: 39%; line-gap-override: 0%; }
+:root {
+--ink: #0B0710;
+--ink-2: #140E1F;
+--ink-3: #1E1428;
+--stone: #3A2A3C;
+--stone-lit: #4B384E;
+--bone: #F2E3C6;
+--parchment: #E3CDA4;
+--muted: #B89B7A;
+--gold: #F5C05C;
+--glow: #FFE9A8;
+--title: "DB Title", "DB Title Georgia", "DB Title Noto", serif;
+--body: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+--gut: 16px;
+--top: 46px;
+--raised: inset 0 2px 0 rgb(255 255 255 / 0.16), inset 0 -4px 0 rgb(0 0 0 / 0.28);
+color-scheme: dark;
+}
+:root:lang(ja) { --title: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif CJK JP", "Noto Serif JP", serif; }
+:root:lang(ko) { --title: AppleMyungjo, "Nanum Myeongjo", "Noto Serif CJK KR", "Noto Serif KR", Batang, serif; }
+:root:lang(zh-CN) { --title: "Songti SC", STSong, "Noto Serif CJK SC", "Noto Serif SC", SimSun, serif; }
+:root:lang(zh-TW) { --title: "Songti TC", "Noto Serif CJK TC", "Noto Serif TC", PMingLiU, serif; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--ink); color: var(--parchment); font: 17px/1.5 var(--body); -webkit-text-size-adjust: 100%; scroll-padding-top: 24px; }
+body { margin: 0; overflow-wrap: break-word; }
+h1, h2, h3, p, ul, ol, figure { margin: 0; padding: 0; }
+main { overflow-x: clip; } 
+p { text-wrap: pretty; }
+ul, ol { list-style: none; }
+img, video { display: block; max-width: 100%; height: auto; }
+a { color: var(--bone); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:hover { color: var(--glow); }
+button { font: inherit; color: inherit; border: 0; border-radius: 0; background: none; cursor: pointer; text-align: inherit; }
+summary { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--glow); outline-offset: 3px; }
+h1, h2, h3, .big { font-family: var(--title); font-weight: 600; color: var(--bone); line-height: 1.12; text-wrap: balance; overflow-wrap: break-word; font-synthesis-weight: none; }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) :is(h1, h2, h3, .big) { font-weight: 700; font-synthesis-weight: auto; line-height: 1.3; }
+:root:lang(ja) :is(h1, h2, h3, .big, b, p, small) { word-break: auto-phrase; }
+:root:lang(ko) { word-break: keep-all; }
+@media (min-width: 360px) { :root:lang(zh) :is(h1, h2, h3, .big) { word-break: keep-all; overflow-wrap: anywhere; } }
+[hidden] { display: none !important; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: -9999px; top: 4px; z-index: 20; background: var(--ink); padding: 8px 16px; }
+.skip:focus { left: 8px; }
+.cta, .btn {
+display: flex; flex-direction: column; align-items: center; justify-content: center;
+min-height: 48px; padding: 8px 20px 10px; border-radius: 3px; text-align: center; text-decoration: none; line-height: 1.25; overflow-wrap: anywhere;
+}
+.cta { color: #1A0E08; background: linear-gradient(#FFE09A, #F5BE58 46%, #DE9434); box-shadow: inset 0 1px 0 #FFF3CF, inset 0 -2px 0 #A9601F, 0 0 0 1px #3A1C10, 0 10px 34px rgb(8 4 11 / 0.6); }
+.cta b { font: 600 clamp(20px, 6vw, 25px)/1.15 var(--title); }
+.cta small { font-size: 15px; line-height: 1.3; color: #3A1C10; }
+.cta:hover { filter: brightness(1.08); color: #1A0E08; }
+.btn { color: var(--bone); background: rgb(14 8 18 / 0.66); box-shadow: inset 0 0 0 1.5px #B89B7A; }
+.btn b { font-weight: 600; }
+.btn small { font-size: 15px; color: var(--parchment); }
+.btn:hover { background: var(--stone); color: var(--bone); }
+.cta:active, .btn:active { transform: translateY(1px); }
+.second { font-weight: 600; padding: 10px 0; white-space: nowrap; }
+.crop { position: relative; overflow: hidden; container-type: size; background: var(--ink-2); }
+.crop { aspect-ratio: var(--w) / var(--h); }
+.crop > * {
+--full: max(100cqw, 100cqh * 16 / 9, min(100cqw * 1280 / var(--w), 100cqh * 1280 / var(--h)));
+position: absolute; max-width: none; width: var(--full); height: calc(var(--full) * 0.5625);
+left: clamp(100cqw - var(--full), 50cqw - var(--full) * (var(--x) + var(--w) / 2) / 1280, 0px);
+top: clamp(100cqh - var(--full) * 0.5625, 50cqh - var(--full) * (var(--y) + var(--h) / 2) / 1280, 0px);
+}
+.c-lost { --x: 60; --y: 60; --w: 800; --h: 520; }
+.c-duel { --x: 330; --y: 180; --w: 700; --h: 440; }
+.c-art { --x: 20; --y: 60; --w: 1110; --h: 600; }
+.top { display: flex; align-items: center; gap: 16px; height: var(--top); padding: 0 var(--gut); }
+.brand { margin: 0 auto 0 -9px; flex: none; }
+.brand img { width: 121px; height: 34px; }
+.top-get { display: none; padding: 4px 0; font-weight: 600; font-size: 15px; }
+.suggest { font-size: 14px; line-height: 1.2; text-align: right; padding: 10px 0; }
+.suggest[hidden] { display: none; }
+.lang { position: relative; flex: none; font-size: 15px; }
+.lang summary { list-style: none; padding: 12px 0; }
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary::after { content: ""; display: inline-block; margin-left: 8px; border: 5px solid transparent; border-top-color: currentColor; transform: translateY(3px); }
+.lang ul { position: absolute; right: 0; z-index: 11; columns: 2; column-gap: 28px; width: max-content; max-width: calc(100vw - 2 * var(--gut)); padding: 10px 18px; background: var(--ink-3); box-shadow: 0 0 0 1px var(--stone), 0 12px 24px rgb(0 0 0 / 0.5); }
+.lang li a { display: block; padding: 9px 0; text-decoration: none; }
+.lang [aria-current] { color: var(--muted); }
+.top-link { font-size: 15px; text-decoration: none; text-shadow: 0 1px 6px var(--ink); }
+.top-link:hover { text-decoration: underline; }
+[data-page=""] .top { position: absolute; z-index: 5; inset: 0 0 auto; justify-content: flex-end; gap: 24px; height: auto; padding: 10px var(--edge) 0; }
+:root { --edge: clamp(40px, 5vw, 110px); }
+.open { position: relative; height: 100vh; height: 100svh; min-height: 600px; overflow: hidden; isolation: isolate; background: #08040B; }
+.open .art, .open canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.open .art img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.open canvas { opacity: 0; }
+.open canvas.on { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) { .open canvas { transition: opacity 0.9s; } }
+.over { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: flex-start; padding: clamp(44px, 7.4vh, 96px) var(--edge) clamp(30px, 5.2vh, 62px); background: radial-gradient(58% 40% at 24% 12%, rgb(8 4 11 / 0.5), transparent), linear-gradient(transparent 76%, rgb(8 4 11 / 0.88) 92%); }
+.over h1 { --logo: min(54vw, 1040px, 90vh); width: var(--logo); margin-bottom: calc(var(--logo) * -0.055); transform: translateX(-7.8%); }
+.over h1 img { width: 100%; filter: drop-shadow(0 6px 26px rgb(8 4 11 / 0.75)); }
+.kind { font: 600 clamp(25px, 2vw, 36px)/1.2 var(--title); color: #F0D8A6; text-shadow: 0 1px 8px #08040B; }
+.base { margin-top: auto; width: 100%; display: flex; align-items: center; justify-content: space-between; gap: clamp(28px, 3.2vw, 60px); }
+.pitch { font: 600 clamp(22px, 2.3vw, 40px)/1.18 var(--title); color: #F7EAD0; text-shadow: 0 2px 14px rgb(8 4 11 / 0.9), 0 0 2px rgb(8 4 11 / 0.8); text-wrap: balance; }
+.pitch span { display: inline-block; }
+.open .get { flex: none; max-width: 100%; display: grid; grid-auto-flow: column; justify-content: start; align-items: center; gap: 10px 26px; }
+.open .get .cta { width: auto; min-width: 0; }
+.open .cta { padding: 11px 34px 13px; }
+.open .second, .open .steps, .open .ios, .open .how { text-shadow: 0 1px 8px #08040B; }
+.open .hows { grid-column: 1 / -1; }
+.halt { position: absolute; z-index: 4; right: calc(var(--edge) - 12px); bottom: 10px; width: 44px; height: 44px; display: grid; place-items: center; opacity: 0.62; }
+.halt[hidden] { display: none; }
+.halt:hover, .halt:focus-visible { opacity: 1; }
+.halt::before { content: ""; width: 12px; height: 14px; border: solid var(--bone); border-width: 0 4px; filter: drop-shadow(0 0 3px #08040B); }
+.halt.is-paused::before { width: 0; height: 0; border-width: 7px 0 7px 12px; border-color: transparent transparent transparent var(--bone); }
+@media (max-width: 760px) and (min-height: 521px), (max-aspect-ratio: 1/1) {
+:root { --edge: 20px; }
+.open { min-height: 680px; }
+[data-page=""] .top { gap: 18px; padding-top: 4px; }
+.top-link.wide { display: none; }
+.over { align-items: center; padding: 44px var(--edge) 22px; text-align: center; background: linear-gradient(rgb(8 4 11 / 0.55), transparent 26%), linear-gradient(transparent 56%, rgb(8 4 11 / 0.82) 76%, rgb(8 4 11 / 0.97)); }
+.over h1 { width: 100%; max-width: max(440px, 62vw); margin-bottom: -12px; transform: none; }
+.kind { font-size: max(19px, min(2.7vw, 26px)); line-height: 1.3; }
+.base { flex-direction: column; gap: 14px; }
+.pitch { font-size: max(min(6.1vw, 26px), min(3.6vw, 36px)); }
+.open .get { grid-auto-flow: row; justify-content: stretch; gap: 9px; width: 100%; max-width: 440px; }
+.act .get { flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 9px; width: 100%; }
+.act .get .cta { width: 100%; min-width: 0; }
+:is(.open, .act) .get .btn { min-height: 44px; padding: 6px 0; background: none; box-shadow: none; text-shadow: 0 1px 8px #08040B; }
+:is(.open, .act) .get .btn b { text-decoration: underline; text-underline-offset: 4px; }
+:is(.open, .act) .get .btn small { display: none; }
+.open .get .cta { width: 100%; padding: 10px 10px 12px; }
+.halt { right: auto; left: 8px; top: 2px; bottom: auto; }
+}
+@media (max-height: 520px) and (min-aspect-ratio: 1/1) {
+.open { min-height: 300px; }
+.over { justify-content: center; padding: 26px var(--edge) 12px; background: linear-gradient(90deg, rgb(8 4 11 / 0.78), rgb(8 4 11 / 0.5) 34%, transparent 56%), linear-gradient(transparent 84%, rgb(8 4 11 / 0.6)); }
+.over h1 { --logo: min(44vw, 96vh); }
+.kind { font-size: 19px; }
+.base { margin-top: 12px; flex-direction: column; align-items: flex-start; gap: 12px; }
+.pitch { font-size: 21px; }
+.pitch span { display: block; }
+.open .get { gap: 4px 20px; }
+.open .get .cta { padding: 7px 24px 8px; }
+.open .cta b { font-size: 22px; }
+:is(.open, .act) .get .btn { min-height: 0; padding: 6px 0; background: none; box-shadow: none; text-decoration: underline; }
+:is(.open, .act) .get .btn small { display: none; }
+}
+.act { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); min-height: 100vh; min-height: 100svh; overflow: hidden; isolation: isolate; background: #08040B; }
+.act > * { grid-area: 1 / 1; }
+.set, .set > * { position: absolute; inset: 0; }
+.set > * { width: 100%; height: 100%; max-width: none; }
+.land { object-fit: cover; object-position: var(--x, 50%) 60%; }
+.set > .body { --size: min(112vh, 74vw); inset: auto calc(var(--size) * -0.05) calc(var(--size) * -0.045) auto; width: var(--size); height: var(--size); opacity: 0; }
+.set > .body.big { --size: min(116vh, 78vw); right: calc(var(--size) * -0.09); }
+.set > .body.on { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) { .body, #film, #end { transition: opacity 0.35s, transform 0.6s; } }
+.sky { pointer-events: none; }
+.shade { --side: 0.62; background: linear-gradient(#08040B, transparent 11%), linear-gradient(transparent 66%, rgb(8 4 11 / 0.72) 88%, #08040B), linear-gradient(90deg, rgb(8 4 11 / var(--side)), transparent 52%); }
+.say { position: relative; z-index: 3; align-self: center; width: min(46vw, 800px); margin: 0 var(--edge); padding: 60px 0 80px; }
+.say h2, .line { font: 600 clamp(38px, min(4.3vw, 7.6vh), 82px)/1.06 var(--title); color: #F7EAD0; text-shadow: 0 2px 20px rgb(8 4 11 / 0.9), 0 0 3px rgb(8 4 11 / 0.8); text-wrap: balance; }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) .say h2 { font-size: clamp(32px, min(3.6vw, 6.4vh), 66px); line-height: 1.28; }
+.line { font-size: clamp(28px, min(2.9vw, 5.2vh), 56px); line-height: 1.16; }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) .line { font-size: clamp(26px, min(2.6vw, 4.6vh), 50px); line-height: 1.34; }
+.line q { quotes: auto; }
+@media (min-width: 761px) and (min-height: 521px) and (min-aspect-ratio: 1/1) { .line { max-width: 13em; } } 
+.say h3 { font-size: clamp(23px, 1.9vw, 34px); line-height: 1.3; color: #F0D8A6; text-shadow: 0 1px 10px #08040B; }
+.line + h3 { margin-top: 0.7em; }
+.note { margin-top: 0.8em; font-size: clamp(17px, 1.35vw, 22px); line-height: 1.42; color: #EBDDC0; text-shadow: 0 1px 10px #08040B, 0 0 2px #08040B; text-wrap: balance; }
+.note.small { font-size: clamp(16px, 1.15vw, 19px); }
+.line ~ .note { font-size: clamp(17px, 1.4vw, 23px); }
+h3 + .note { margin-top: 0; }
+.do { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: clamp(16px, 2.8vh, 32px); }
+.act-btn { padding: 12px 34px 15px; border-radius: 3px; font: 600 clamp(22px, 1.75vw, 29px)/1.15 var(--title); text-align: center; color: #F7EAD0; background: linear-gradient(#B8433F, #8E2C2E 55%, #701F24); box-shadow: inset 0 1px 0 rgb(255 214 190 / 0.45), inset 0 -2px 0 #4A1218, 0 0 0 1px #2A0C10, 0 10px 34px rgb(8 4 11 / 0.6); }
+.act-btn.quiet { background: rgb(14 8 18 / 0.66); box-shadow: inset 0 0 0 1.5px #D9B778, 0 10px 34px rgb(8 4 11 / 0.5); }
+.act-btn:hover { filter: brightness(1.14); }
+.act-btn:active { transform: translateY(1px); }
+.sides { margin-top: clamp(12px, 2.2vh, 24px); display: grid; gap: clamp(10px, 1.8vh, 18px); color: #EBDDC0; text-shadow: 0 1px 8px #08040B, 0 0 2px #08040B; }
+.side { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 2px 22px; }
+.side h3 { font-size: clamp(21px, 1.6vw, 27px); }
+.stats { display: flex; flex-wrap: wrap; gap: 0 18px; font-size: clamp(16px, 1.2vw, 20px); }
+.side b { font-weight: 600; color: #FFF4DC; }
+.gear { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; }
+.gear li { display: flex; align-items: center; gap: 12px; min-width: 0; font-size: clamp(16px, 1.25vw, 21px); line-height: 1.22; }
+.gear b, .gear small { display: block; }
+.gear small, .swap small { font-size: 0.94em; color: #EBDDC0; }
+.gear img, .swap img { flex: none; width: clamp(44px, 6vh, 58px); height: auto; filter: brightness(1.18) drop-shadow(0 0 1px #F0D8A6) drop-shadow(0 2px 6px #08040B); }
+[data-on] { visibility: hidden; }
+[data-state="ask"] [data-on~="ask"], [data-state="run"] [data-on~="run"], [data-state="loss"] [data-on~="loss"], [data-state="win"] [data-on~="win"], [data-state="paid"] [data-on~="paid"] { visibility: visible; }
+.set > :is(#film, #end) { object-fit: cover; object-position: 50% 55%; }
+.filmed .set > .body { opacity: 0; }
+#film { opacity: 0; }
+#film.on { opacity: 1; }
+#fight .land { transform: scale(1.32); transform-origin: 50% 100%; }
+#fight .shade { background: linear-gradient(#08040B, transparent 11%), linear-gradient(transparent 66%, rgb(8 4 11 / 0.72) 88%, #08040B), linear-gradient(90deg, rgb(8 4 11 / 0.92), rgb(8 4 11 / 0.82) 34%, transparent 62%); }
+#fight:is([data-state="run"], [data-state="loss"], [data-state="win"]) .shade { background: linear-gradient(#08040B, rgb(8 4 11 / 0.5) 12%, transparent 24%), linear-gradient(transparent 76%, #08040B); }
+#fight:is([data-state="loss"], [data-state="win"]) .shade { background: linear-gradient(#08040B, rgb(8 4 11 / 0.5) 12%, transparent 24%), linear-gradient(transparent 54%, rgb(8 4 11 / 0.84) 74%, #08040B); }
+@media (min-width: 761px) and (min-aspect-ratio: 1/1) { #fight:is([data-state="loss"], [data-state="win"]) :is(#film, #end) { transform: translateY(-9%); } }
+.say.low { align-self: end; justify-self: center; width: auto; max-width: 1500px; padding: 0 0 clamp(40px, 5.5vh, 64px); text-align: center; }
+.low .do { justify-content: center; }
+.low h2 span { display: inline-block; }
+.bars { position: relative; z-index: 3; align-self: start; display: grid; grid-template-columns: minmax(0, 470px) auto minmax(0, 470px); justify-content: space-between; gap: 24px; margin: clamp(30px, 6.5vh, 70px) var(--edge) 0; font: 600 clamp(20px, 1.6vw, 27px)/1.2 var(--title); color: #F7EAD0; text-shadow: 0 1px 10px #08040B; }
+.bar { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; }
+.bar:last-child { grid-template-columns: auto 1fr; text-align: right; }
+.bar:last-child b { order: -1; text-align: left; }
+.bar b { font-weight: 600; font-variant-numeric: tabular-nums; }
+.bar i { grid-column: 1 / -1; position: relative; height: 18px; margin-top: 8px; border-radius: 3px; overflow: hidden; background: rgb(16 8 18 / 0.88); box-shadow: 0 0 0 1.5px rgb(247 234 208 / 0.55), 0 4px 18px #08040B; }
+.bar i::before { content: ""; position: absolute; inset: 0; background: #E2503E; transform: scaleX(var(--v, 1)); transform-origin: 0 0; transition: transform 0.25s ease-out; }
+.bar:last-child i::before { transform-origin: 100% 0; }
+.swap { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 22px; margin-top: 12px; font-size: clamp(17px, 1.4vw, 22px); line-height: 1.25; color: #EBDDC0; text-shadow: 0 1px 8px #08040B; }
+.swap > span { display: flex; align-items: center; gap: 10px; text-align: left; }
+.swap small, .swap b { display: block; }
+.swap b { color: #FFF4DC; font-weight: 600; }
+.swap i { font-style: normal; font-size: 1.3em; color: #F5BE58; }
+.js:not(.stuck) .nojs, html:is(:not(.js), .stuck) :is(#fight .do, #fight .note.small, .places) { display: none; }
+.lands { position: relative; }
+.rail { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.rail::-webkit-scrollbar { display: none; }
+.rail:focus-visible { outline-offset: -6px; }
+.rail > .act { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; }
+.places { position: absolute; z-index: 4; inset: auto 70px clamp(14px, 3vh, 36px); display: flex; flex-wrap: wrap; justify-content: center; gap: 0 clamp(14px, 2.4vw, 44px); }
+.places button { padding: 12px 2px; font: 600 clamp(17px, 1.4vw, 23px)/1 var(--title); color: #CDBB98; text-shadow: 0 1px 8px #08040B, 0 0 2px #08040B; }
+.places span { display: block; padding-bottom: 7px; border-bottom: 2px solid transparent; }
+.places button:hover { color: #F7EAD0; }
+.places [aria-current] { color: #FFE09A; }
+.places [aria-current] span { border-color: #F5BE58; }
+#risen .set > .body { inset: auto 7vw 5vh auto; width: min(52vw, 100vh); height: 86vh; background: radial-gradient(closest-side, rgb(150 210 205 / 0.32), transparent); object-fit: contain; }
+#risen .shade { background: linear-gradient(#08040B, transparent 11%), linear-gradient(transparent 86%, #08040B), linear-gradient(90deg, rgb(8 4 11 / 0.55), transparent 48%); }
+#last .land { height: 94%; object-position: 50% 30%; }
+#last .shade { background: linear-gradient(#08040B, transparent 13%), linear-gradient(transparent 40%, rgb(8 4 11 / 0.8) 70%, #08040B); }
+.low .get { max-width: none; justify-content: center; margin-top: clamp(16px, 2.6vh, 28px); }
+.more { margin-top: 14px; }
+.more a { display: inline-block; padding: 8px 0; font: 600 21px/1.2 var(--title); }
+[data-page=""] .foot { background: #08040B; padding-inline: var(--edge); }
+.version { margin-top: 6px; font-size: 15px; color: #CDBB98; }
+.act .second, .act :is(.steps, .ios, .how), .act .version, .more { text-shadow: 0 1px 8px #08040B; }
+@media (max-width: 760px) and (min-height: 521px), (max-aspect-ratio: 1/1) {
+.set > .body { --size: min(132vw, 74vh); inset: auto auto calc(var(--size) * 0.02) calc(50% - var(--size) * 0.5); }
+.set > .body.big { --size: min(146vw, 78vh); right: auto; left: calc(50% - var(--size) * 0.46); }
+.act:not(#last) .land { top: 22%; height: 78%; -webkit-mask: linear-gradient(transparent, #000 34%); mask: linear-gradient(transparent, #000 34%); }
+.shade, #fight .shade { background: linear-gradient(rgb(8 4 11 / 0.7), transparent 44%), linear-gradient(transparent 76%, #08040B); }
+.say { align-self: start; width: auto; padding: clamp(40px, 7.4vh, 90px) 0 70px; text-align: center; }
+.say h2 { font-size: clamp(29px, 8.4vw, 62px); }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) .say h2 { font-size: clamp(26px, 7vw, 52px); }
+.line { font-size: clamp(20px, 5.9vw, 46px); }
+:root:is(:lang(ja), :lang(ko), :lang(zh)) .line { font-size: clamp(17px, 5.2vw, 42px); }
+.say h3 { font-size: max(21px, 3vw); }
+.line + h3 { margin-top: 0.5em; }
+.note { font-size: max(16px, 2.2vw); margin-top: 0.6em; }
+.note.small { font-size: max(15px, 2vw); }
+.do { justify-content: center; gap: 10px; }
+.act-btn { padding: 12px 24px 14px; font-size: max(21px, 2.8vw); }
+.say:is([data-on="ask"], [data-on="paid"]) { align-self: stretch; display: flex; flex-direction: column; padding-bottom: 20px; }
+.say:is([data-on="ask"], [data-on="paid"]) .do { margin-top: 0; }
+.say[data-on="paid"] .do { padding-top: max(52vh, 310px); }
+.say[data-on="ask"] .sides { position: relative; margin-top: max(29vh, 190px); gap: 10px; text-align: left; }
+.say[data-on="ask"] .sides::before { content: ""; position: absolute; z-index: -1; inset: -56px -20px -400px; background: linear-gradient(transparent, rgb(8 4 11 / 0.84) 56px, #08040B 130px); }
+.say[data-on="ask"] .do { padding-top: 16px; }
+#fight .set > .body { bottom: auto; top: max(16vh, 118px); --size: min(122vw, 62vh); }
+#fight .land { transform: none; top: 12%; height: 62%; -webkit-mask: linear-gradient(transparent, #000 34%, #000 70%, transparent); mask: linear-gradient(transparent, #000 34%, #000 70%, transparent); }
+.stats { font-size: 16px; }
+.gear li { gap: 8px; font-size: max(14px, 2vw); }
+.gear img { width: 40px; }
+.say[data-on="ask"] .do { flex-wrap: nowrap; }
+.say[data-on="ask"] .act-btn { flex: 1 1 0; padding-inline: 8px; }
+#fight:not([data-state="ask"], [data-state="paid"]) .land { opacity: 0; }
+#fight { --u: min(100vw / 227, 100svh / 372); --feet: 72svh; --words: calc(max(12.5svh, 104px) + min(96vw, 44svh)); --fade: linear-gradient(transparent, #000 10%, #000 80%, transparent), linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
+.set > :is(#film, #end) { top: calc(var(--feet) - 266 * var(--u)); left: calc(50% - 150 * var(--u)); width: calc(300 * var(--u)); max-width: none; height: calc(360 * var(--u)); -webkit-mask: var(--fade); -webkit-mask-composite: source-in; mask: var(--fade); mask-composite: intersect; }
+#fight:is([data-state="loss"], [data-state="win"]) :is(#film, #end) { transform: translateY(calc(var(--words) - 6px - var(--feet))); }
+#fight[data-state="win"] :is(#film, #end) { transform-origin: 50% calc(266 * var(--u)); transform: translate(clamp(0px, (280 * var(--u) - 100vw) / 2, 15 * var(--u)), calc(var(--words) - 6px - var(--feet))) scale(0.935); }
+#fight[data-state="run"] .shade { background: linear-gradient(#08040B, rgb(8 4 11 / 0.6) 14%, transparent 26%); }
+#fight:is([data-state="loss"], [data-state="win"]) .shade { background: linear-gradient(#08040B, rgb(8 4 11 / 0.6) 14%, transparent 26%), linear-gradient(transparent calc(var(--words) - 24px), rgb(8 4 11 / 0.86) calc(var(--words) + 26px), #08040B calc(var(--words) + 110px)); }
+.say.low { align-self: end; justify-self: stretch; width: auto; padding: 0 0 26px; }
+.low:not([data-on="run"]) .act-btn { width: 100%; max-width: 440px; }
+#fight .say.low { align-self: start; padding-top: var(--words); }
+#fight .say.low[data-on="run"] { padding-top: calc(100svh - 118px); } 
+.bars { grid-template-columns: 1fr 1fr; gap: 0 18px; margin-top: 48px; font-size: 19px; }
+.bar, .bar:last-child { grid-template-columns: 1fr; align-content: start; }
+.bar b, .bar:last-child b { order: 1; margin-top: 3px; text-align: inherit; font-size: 17px; }
+#round { grid-area: 1 / 1 / auto / span 2; justify-self: center; align-self: end; font-size: 17px; }
+.swap { flex-wrap: nowrap; align-items: start; gap: 14px; font-size: 16px; line-height: 1.2; }
+.swap > span { flex: 0 1 11em; flex-direction: column; gap: 4px; text-align: center; }
+.swap i { margin-top: 10px; }
+.places { gap: 0; inset-inline: 0; bottom: 10px; }
+.places button { width: 40px; height: 44px; padding: 0; display: grid; place-items: center; }
+.places span { width: 9px; height: 9px; padding: 0; border: 0; border-radius: 9px; background: #9b8a72; overflow: hidden; text-indent: 60px; white-space: nowrap; }
+.places [aria-current] span { width: 26px; background: #F5BE58; }
+#risen .shade { background: linear-gradient(rgb(8 4 11 / 0.7), transparent 40%), linear-gradient(transparent 88%, #08040B); }
+#risen .set > .body { inset: auto 0 5vh; width: 100%; height: min(64vh, 150vw); }
+#last .land { height: 64%; object-position: 50% 0; -webkit-mask: linear-gradient(#000 74%, transparent); mask: linear-gradient(#000 74%, transparent); }
+.low .get { margin-inline: auto; max-width: 440px; }
+}
+@media (max-height: 520px) and (min-aspect-ratio: 1/1) {
+.act { min-height: 380px; }
+.say { width: min(58vw, 800px); padding: 24px 0 34px; }
+.rail .say { padding-bottom: 64px; }
+.say h2, :root:is(:lang(ja), :lang(ko), :lang(zh)) .say h2 { font-size: clamp(24px, 3.6vw, 34px); }
+.line, :root:is(:lang(ja), :lang(ko), :lang(zh)) .line { font-size: clamp(19px, 2.6vw, 25px); }
+.note, .note.small { font-size: 15px; margin-top: 0.5em; }
+.gear li { font-size: 13px; }
+.gear img, .swap img { width: 34px; }
+.act-btn { padding: 8px 22px 10px; font-size: 20px; }
+.say.low { width: 94vw; padding-bottom: 14px; }
+.bars { margin-top: 12px; }
+}
+.on-win, .on-mac, .on-linux, .on-ios, .on-droid, .on-phone { display: none; }
+.on-any { display: flex; }
+.known .on-any { display: none; }
+.is-win .on-win, .is-mac .on-mac, .is-linux .on-linux, .is-ios .on-ios, .is-droid .on-droid, .is-phone .on-phone { display: flex; }
+p.on-any, .is-droid p.on-droid, .is-ios p.on-ios { display: block; }
+.known p.on-any:not(.on-droid), .is-pc p.on-any, .is-ios p.on-any { display: none; }
+.get { display: flex; flex-direction: column; gap: 9px; }
+.get .second { justify-content: center; }
+.get .cta, .get .btn { width: 100%; }
+.steps { margin-top: -3px; font-size: 14px; line-height: 1.35; text-align: center; color: var(--parchment); }
+.ios { font-size: 15px; text-align: center; }
+.hows:not(:has(.how:not([hidden]))) { display: none; }
+.how { font-size: 15px; color: var(--bone); max-width: 68em; }
+.yes { margin-top: 56px; background: var(--ink-3); padding: 40px var(--gut) 34px; }
+.yes h2 { font-size: 36px; }
+.yes > p { font-size: 18px; margin-top: 6px; }
+.yes .get { margin-top: 18px; max-width: 480px; }
+main > .wrap:last-child { padding-bottom: 48px; }
+.foot { padding: 26px var(--gut) 34px; font-size: 15px; color: var(--muted); }
+.foot ul { display: flex; flex-wrap: wrap; gap: 0 22px; margin-bottom: 8px; }
+.foot li a { display: block; padding: 8px 0; }
+.foot p { margin-top: 6px; }
+.wrap { max-width: calc(1160px + 2 * var(--gut)); margin: 0 auto; padding: 44px var(--gut) 0; }
+.first-text { padding: 10px var(--gut) 0; }
+h1 { font-size: 34px; }
+.wrap h2 { font-size: 28px; }
+.wrap h3 { font-size: 23px; }
+.lead { margin-top: 10px; font-size: 18px; color: var(--bone); max-width: 36em; }
+.fine { margin-top: 14px; font-size: 15px; }
+.first .get, .first .solo { margin-top: 18px; }
+.solo .btn { display: inline-flex; }
+.first > .crop { margin-top: 32px; }
+.wrap p + p, .two p, .two .with-qr { margin-top: 12px; }
+.two > div > p:first-child { margin-top: 10px; }
+.measure { max-width: 44em; margin-top: 10px; }
+.files { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; margin-top: 10px; }
+.files .btn { margin: 0; padding-inline: 4px; }
+.files small { font-size: 14px; }
+.is-win .file-win, .is-mac .file-mac, .is-linux .file-linux { display: none; }
+.list { display: grid; gap: 12px; margin-top: 14px; }
+.list li { position: relative; padding-left: 22px; }
+.list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 9px; height: 9px; background: var(--muted); transform: rotate(45deg) scale(0.75); }
+.opens { padding-top: 36px; }
+.opens details { border-top: 1px solid var(--stone); }
+.opens details:last-of-type { border-bottom: 1px solid var(--stone); }
+.opens summary { padding: 14px 0; font: 600 21px/1.25 var(--title); color: var(--bone); }
+.opens summary:hover { color: var(--glow); }
+.opens details p { max-width: 46em; margin: 0 0 14px; }
+.two .opens { padding-top: 0; }
+.two .opens details { margin-top: 16px; }
+.two .opens details + details { margin-top: 0; }
+.guide { padding-top: 10px; }
+.must { font-size: 15px; font-weight: 600; color: var(--bone); }
+.guide .lead { font-size: 17px; }
+.here-qr { display: none; }
+.steps3 { counter-reset: step; display: grid; gap: 16px; margin-top: 18px; }
+.steps3 > li { counter-increment: step; position: relative; padding-left: 46px; }
+.steps3 > li::before { content: counter(step); position: absolute; left: 0; top: -4px; font: 600 46px/1 var(--title); color: var(--bone); }
+.steps3 h2, .steps3 h3 { font-size: 23px; }
+.steps3 li > p { margin-top: 2px; line-height: 1.4; }
+.steps3 .with-qr { display: flex; align-items: center; margin-top: 8px; }
+.steps3 :is(.cta, .btn) { flex: 1; }
+.steps3 b { font-size: 17px; }
+.steps4 { gap: 26px; }
+.shots { display: grid; gap: 24px; margin-top: 20px; }
+.shots img { width: auto; max-height: 560px; }
+.shots figcaption { display: flex; gap: 12px; margin-top: 10px; font-size: 15px; max-width: 36em; }
+.shots figcaption b { font: 600 28px/0.9 var(--title); color: var(--bone); }
+.full .shots { margin-top: 36px; }
+.full { margin-top: 56px; background: var(--stone); padding: 44px 0; }
+.full .wrap { padding-top: 0; }
+.full .btn { background: var(--ink-3); }
+.full .btn:hover { background: var(--ink); }
+.pay-note { margin-top: 24px; padding: 18px 18px 20px; background: var(--ink); }
+.pay-note p { margin-top: 8px; }
+.changelog, .prose { padding-top: 10px; }
+.release { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--stone); }
+.release h2 a { text-decoration: none; }
+.release h2 { font-size: 34px; }
+.release header p { margin-top: 2px; font-size: 15px; color: var(--muted); }
+.prose { max-width: calc(44em + 2 * var(--gut)); }
+.prose h2 { margin-top: 1.5em; }
+.prose h3 { margin-top: 1.3em; }
+.prose p, .prose ul, .prose ol { margin-top: 0.8em; }
+.prose article :is(ul, ol) { padding-left: 1.3em; list-style: revert; }
+.prose hr { border: 0; border-top: 1px solid var(--stone); margin: 48px 0; }
+.prose table { border-collapse: collapse; }
+.prose article { overflow-wrap: anywhere; }
+.duel-code {
+display: block; width: 100%; min-height: 8rem; max-height: 20rem; resize: vertical; overflow: auto;
+margin: 16px 0; padding: 12px 14px; color: var(--bone); background: var(--ink-2); border: 1px solid var(--muted); border-radius: 0;
+font: 16px/1.5 ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace; overflow-wrap: anywhere; word-break: break-all;
+}
+.duel-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.also { margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--stone); }
+.also h2 { margin: 0 0 14px; }
+.facts { width: 100%; border-collapse: collapse; margin-top: 14px; }
+.facts th, .facts td { text-align: left; vertical-align: top; padding: 10px 0; border-bottom: 1px solid var(--stone); }
+.facts th, .facts td { overflow-wrap: anywhere; }
+.facts th { color: var(--muted); font-weight: normal; width: 8.5em; padding-right: 16px; }
+.downloads { display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 14px 0; }
+.downloads a { display: block; padding: 8px 0; }
+.thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 16px 0 36px; }
+.thumbs img { width: 100%; }
+.clip { width: 100%; margin-top: 14px; background: var(--ink-2); }
+.langs { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 22px; }
+.langs a { display: block; padding: 8px 0; }
+.qr { display: none; }
+@media (hover: hover) and (pointer: fine) {
+.qr { display: inline-block; position: relative; flex: none; margin-left: 8px; }
+}
+.with-qr { display: flex; align-items: center; }
+.qr-btn { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; color: var(--bone); background: var(--ink-3); box-shadow: var(--raised); }
+.qr-btn:hover, .qr-btn:focus-visible, .qr.pin .qr-btn, .qr.peek .qr-btn { background: var(--stone-lit); color: var(--glow); }
+.qr-icon { display: block; width: 20px; height: 20px; }
+.qr-pop {
+position: absolute; z-index: 12; left: calc(100% + 8px); top: 50%;
+display: flex; flex-direction: column; align-items: center; gap: 8px; width: min-content; padding: 12px;
+background: var(--ink-3); box-shadow: 0 0 0 1px var(--muted), 0 12px 24px rgb(0 0 0 / 0.6);
+transform-origin: 0 50%; transform: translateY(-50%) scale(0.2); opacity: 0; visibility: hidden;
+transition: transform 0.16s ease-out, opacity 0.12s ease-out, visibility 0s linear 0.16s;
+}
+.qr-flip .qr-pop { left: auto; right: calc(100% + 8px); transform-origin: 100% 50%; }
+.qr:not(.shut):hover .qr-pop, .qr.peek .qr-pop, .qr.pin .qr-pop { transform: translateY(-50%) scale(1); opacity: 1; visibility: visible; transition-delay: 0s; }
+.qr-code { display: block; }
+.qr-cap { color: var(--bone); font-size: 15px; line-height: 1.3; text-align: center; }
+@media (min-width: 600px) {
+:root { --gut: 32px; }
+.top-get { display: block; }
+.shots { grid-template-columns: 1fr 1fr; }
+.first .get { max-width: 480px; }
+.files { max-width: 560px; }
+}
+@media (min-width: 1000px) {
+:root { --gut: 40px; --top: 64px; }
+.brand { margin-left: -13px; }
+.brand img { width: 164px; height: 46px; }
+.top { gap: 28px; }
+.suggest { font-size: 15px; }
+.get { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
+.get .cta { width: auto; min-width: 380px; padding: 12px 28px 16px; }
+.get .cta b { font-size: 22px; }
+.get .cta small { font-size: 16px; }
+.get .btn { width: auto; }
+.hows { flex-basis: 100%; }
+.yes { padding: 64px max(var(--gut), calc((100vw - 1160px) / 2)) 56px; }
+.yes h2 { font-size: 48px; }
+.yes .get { max-width: none; }
+.foot { display: grid; grid-template-columns: 1fr auto; gap: 0 40px; align-items: baseline; padding-top: 32px; }
+.foot ul { margin: 0; }
+.foot p:nth-of-type(even) { text-align: right; }
+h1 { font-size: 56px; }
+.wrap { padding-top: 64px; }
+.wrap h2 { font-size: 36px; }
+.first { display: grid; grid-template-columns: 1fr 1fr; background: var(--ink-3); min-height: 480px; }
+.first-text { padding: 48px 56px 48px max(var(--gut), calc((100vw - 1160px) / 2)); align-self: center; }
+.first > .crop { margin: 0; aspect-ratio: auto; -webkit-mask: linear-gradient(90deg, transparent, #000 34%); mask: linear-gradient(90deg, transparent, #000 34%); }
+.lead { font-size: 20px; }
+.two { display: grid; grid-template-columns: 1fr 2fr; gap: 0 56px; }
+.two > :nth-child(2) { margin-top: 6px; }
+.two > div > p:first-child { margin-top: 0; }
+.guide, .changelog, .prose { padding-top: 32px; }
+.guide-head { display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
+.steps3 { grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 36px; }
+.steps3 > li { display: grid; grid-row: span 3; grid-template-rows: subgrid; gap: 0; padding-left: 58px; }
+.steps3 > li::before { font-size: 64px; top: -10px; }
+.steps3 li > .with-qr { margin-top: 14px; }
+.steps4 { grid-template-columns: 1fr 1fr; column-gap: 56px; }
+.guide .lead { font-size: 20px; }
+.must { font-size: 17px; }
+.full-head { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+.full { padding-block: 72px 64px; }
+.full .wrap { padding-top: 0; }
+.full h2 { font-size: 44px; }
+.pay-note { margin: 0; padding: 24px 28px 28px; }
+.shots { gap: 40px; }
+.tests > :nth-child(2) { grid-area: 1 / 2 / span 3; }
+.release { display: grid; grid-template-columns: 1fr 3fr; gap: 0 48px; margin-top: 44px; padding-top: 32px; }
+.release .list { margin-top: 6px; }
+.release h2 { font-size: 44px; }
+.thumbs { grid-template-columns: repeat(4, 1fr); gap: 14px; }
+}
+@media (min-width: 1000px) and (hover: hover) and (pointer: fine) {
+.here-qr { display: grid; justify-items: center; gap: 10px; font-size: 15px; color: var(--bone); max-width: 200px; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { .bar i::before, .qr-pop { transition: none !important; } }
+</style>
 <script src="/assets/site.js" defer></script>
 </head>
-<meta property="og:image:alt" content="金色 Dawnbringer 标志下方，身披铠甲手提灯笼的猎人立于淹没废墟前的岩石上，在破碎日食下面对巨大的石质巨兽。">
 <body data-page="">
 <a class="skip" href="#main">跳至正文</a>
 <header class="top">
-<a class="brand" href="/zh-cn/"><img src="/assets/img/logo.png" width="128" height="36" alt="Dawnbringer"></a>
-<nav class="sections"><ul><li><a href="/zh-cn/download/">电脑试玩版</a></li><li><a href="/zh-cn/beta/">Android 测试</a></li><li><a href="/zh-cn/presskit/">媒体资料包</a></li></ul></nav>
+<a class="top-link" href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a><a class="top-link wide" href="/zh-cn/presskit/">媒体资料包</a><a class="suggest" id="suggest" hidden></a>
 <details class="lang">
 <summary><span class="sr">语言: </span>简体中文</summary>
 <ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN" aria-current="true">简体中文</a></li><li><a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a></li></ul>
 </details>
 </header>
-<div class="suggest" id="suggest" hidden></div>
 <main id="main">
-<section class="hero">
-<picture class="hero-art">
-<source media="(min-width: 1280px)" srcset="/assets/img/hero-3x.webp" width="1920" height="1080">
-<source media="(min-width: 720px)" srcset="/assets/img/hero-2x.webp" width="1280" height="720">
-<img src="/assets/img/hero-narrow.webp" width="864" height="640" alt="身披红斗篷与铠甲的猎人在淹没的哥特废墟岩石上高举灯笼，在破碎日食下直面巨大的石质巨兽。" fetchpriority="high">
-</picture>
-<div class="hero-text">
-<h1 class="logo"><img src="/assets/img/logo.png" width="1280" height="360" alt="Dawnbringer"></h1>
-<p class="pitch">一款没有骰子的暗黑奇幻 Roguelike 自走棋。每次出征历时三周。在自动战斗前查看每个敌人的真实装备，向每周首领缴税或迎战，过关后再决定回家把钱袋存进钱庄，还是押上一切闯入更险的一周。战死会带走你身上携带的一切。</p>
-<ul class="stores"><li id="download"><a class="btn store" href="/zh-cn/download/">下载免费试玩版<small>Windows, macOS, Linux</small></a></li><li id="beta"><a class="btn store" href="/zh-cn/beta/">加入 Android 测试<small>Google Play，测试员免费</small></a><span class="qr"><button type="button" class="qr-btn" aria-expanded="false" aria-label="显示二维码: 加入 Android 测试"><svg class="qr-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path fill="currentColor" fill-rule="evenodd" d="M3 3h8v8H3zm2 2v4h4V5zm1 1h2v2H6zm7-3h8v8h-8zm2 2v4h4V5zm1 1h2v2h-2zM3 13h8v8H3zm2 2v4h4v-4zm1 1h2v2H6zm7-3h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-6 2h2v2h-2zm4 0h2v2h-2zm2 2h2v2h-2zm-4 0h2v2h-2z"/></svg></button><span class="qr-pop"><svg class="qr-code" width="205" height="205" viewBox="0 0 41 41" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><rect width="41" height="41" fill="#fff"/><path d="M4 4h7v1h-7zM12 4h1v1h-1zM20 4h1v1h-1zM22 4h6v1h-6zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM16 5h1v1h-1zM18 5h1v1h-1zM21 5h1v1h-1zM26 5h2v1h-2zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM13 6h1v1h-1zM16 6h5v1h-5zM22 6h2v1h-2zM26 6h2v1h-2zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM15 7h2v1h-2zM22 7h1v1h-1zM26 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM14 8h2v1h-2zM17 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM28 8h1v1h-1zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM19 9h2v1h-2zM22 9h1v1h-1zM25 9h2v1h-2zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h1v1h-1zM14 11h1v1h-1zM18 11h6v1h-6zM27 11h1v1h-1zM4 12h1v1h-1zM6 12h2v1h-2zM9 12h3v1h-3zM13 12h2v1h-2zM19 12h1v1h-1zM21 12h2v1h-2zM25 12h1v1h-1zM27 12h1v1h-1zM30 12h1v1h-1zM33 12h1v1h-1zM35 12h2v1h-2zM4 13h2v1h-2zM8 13h2v1h-2zM15 13h3v1h-3zM20 13h6v1h-6zM27 13h1v1h-1zM30 13h2v1h-2zM33 13h2v1h-2zM36 13h1v1h-1zM5 14h1v1h-1zM10 14h1v1h-1zM15 14h3v1h-3zM20 14h1v1h-1zM22 14h1v1h-1zM26 14h2v1h-2zM29 14h1v1h-1zM31 14h3v1h-3zM36 14h1v1h-1zM4 15h2v1h-2zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h4v1h-4zM16 15h1v1h-1zM19 15h1v1h-1zM21 15h1v1h-1zM24 15h1v1h-1zM27 15h2v1h-2zM30 15h2v1h-2zM33 15h1v1h-1zM35 15h2v1h-2zM6 16h1v1h-1zM8 16h1v1h-1zM10 16h2v1h-2zM14 16h3v1h-3zM18 16h1v1h-1zM20 16h1v1h-1zM27 16h2v1h-2zM31 16h3v1h-3zM35 16h2v1h-2zM5 17h1v1h-1zM13 17h3v1h-3zM18 17h1v1h-1zM21 17h1v1h-1zM24 17h2v1h-2zM28 17h2v1h-2zM34 17h2v1h-2zM6 18h1v1h-1zM9 18h2v1h-2zM12 18h2v1h-2zM16 18h1v1h-1zM22 18h2v1h-2zM26 18h1v1h-1zM28 18h1v1h-1zM30 18h5v1h-5zM4 19h1v1h-1zM6 19h4v1h-4zM12 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM18 19h2v1h-2zM23 19h1v1h-1zM25 19h7v1h-7zM33 19h2v1h-2zM6 20h1v1h-1zM10 20h1v1h-1zM13 20h1v1h-1zM16 20h3v1h-3zM24 20h4v1h-4zM29 20h2v1h-2zM32 20h3v1h-3zM11 21h3v1h-3zM15 21h1v1h-1zM19 21h2v1h-2zM24 21h1v1h-1zM26 21h5v1h-5zM32 21h2v1h-2zM35 21h2v1h-2zM4 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM10 22h6v1h-6zM17 22h4v1h-4zM22 22h1v1h-1zM26 22h1v1h-1zM29 22h4v1h-4zM34 22h2v1h-2zM4 23h3v1h-3zM12 23h1v1h-1zM15 23h1v1h-1zM18 23h1v1h-1zM20 23h5v1h-5zM28 23h2v1h-2zM32 23h1v1h-1zM35 23h1v1h-1zM5 24h2v1h-2zM10 24h1v1h-1zM13 24h2v1h-2zM18 24h3v1h-3zM23 24h3v1h-3zM28 24h1v1h-1zM33 24h3v1h-3zM4 25h1v1h-1zM7 25h3v1h-3zM11 25h2v1h-2zM15 25h1v1h-1zM19 25h3v1h-3zM23 25h2v1h-2zM27 25h1v1h-1zM29 25h2v1h-2zM34 25h1v1h-1zM36 25h1v1h-1zM7 26h2v1h-2zM10 26h1v1h-1zM13 26h2v1h-2zM16 26h4v1h-4zM22 26h1v1h-1zM25 26h6v1h-6zM33 26h4v1h-4zM5 27h1v1h-1zM8 27h2v1h-2zM11 27h1v1h-1zM13 27h2v1h-2zM16 27h2v1h-2zM19 27h1v1h-1zM23 27h1v1h-1zM26 27h1v1h-1zM28 27h2v1h-2zM31 27h3v1h-3zM36 27h1v1h-1zM4 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM13 28h4v1h-4zM21 28h1v1h-1zM24 28h1v1h-1zM26 28h7v1h-7zM12 29h1v1h-1zM14 29h1v1h-1zM16 29h1v1h-1zM18 29h3v1h-3zM23 29h1v1h-1zM25 29h1v1h-1zM28 29h1v1h-1zM32 29h2v1h-2zM4 30h7v1h-7zM12 30h4v1h-4zM17 30h1v1h-1zM21 30h4v1h-4zM27 30h2v1h-2zM30 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h5v1h-5zM20 31h3v1h-3zM24 31h5v1h-5zM32 31h4v1h-4zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM14 32h1v1h-1zM19 32h4v1h-4zM25 32h1v1h-1zM27 32h6v1h-6zM34 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h3v1h-3zM16 33h1v1h-1zM20 33h1v1h-1zM24 33h1v1h-1zM27 33h1v1h-1zM31 33h1v1h-1zM33 33h1v1h-1zM36 33h1v1h-1zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h3v1h-3zM16 34h1v1h-1zM18 34h5v1h-5zM24 34h1v1h-1zM26 34h1v1h-1zM28 34h1v1h-1zM30 34h2v1h-2zM33 34h2v1h-2zM4 35h1v1h-1zM10 35h1v1h-1zM14 35h1v1h-1zM16 35h2v1h-2zM21 35h2v1h-2zM26 35h1v1h-1zM28 35h1v1h-1zM30 35h3v1h-3zM36 35h1v1h-1zM4 36h7v1h-7zM12 36h2v1h-2zM15 36h1v1h-1zM17 36h1v1h-1zM20 36h3v1h-3zM25 36h1v1h-1zM30 36h1v1h-1zM32 36h3v1h-3z" fill="#000"/></svg><span class="qr-cap">用手机扫码</span></span></span></li></ul>
+<section class="open" id="open">
+<picture class="art"><source media="(max-width: 760px) and (min-height: 521px), (max-aspect-ratio: 1/1)" srcset="/assets/scene/still-tall.webp"><source media="(max-height: 520px)" srcset="/assets/scene/still-low.webp"><img src="/assets/scene/still.webp" width="1440" height="900" alt="身披红斗篷与铠甲的猎人在淹没的哥特废墟岩石上高举灯笼，在破碎日食下直面巨大的石质巨兽。" fetchpriority="high"></picture>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="over">
+<h1><img src="/assets/img/logo-large.webp" srcset="/assets/img/logo-medium.webp 760w, /assets/img/logo-large.webp 1268w" sizes="(max-width: 760px) 96vw, 54vw" width="1268" height="352" alt="Dawnbringer" fetchpriority="high"></h1>
+<p class="kind">暗黑奇幻 Roguelike 自走棋</p>
+<div class="base">
+<p class="pitch"><span>每一战由你选择。</span> <span>一旦战死，身上携带的一切都会失去。</span></p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>下载免费试玩版</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>下载免费试玩版</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>下载免费试玩版</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/zh-cn/download/"><b>下载免费试玩版</b><small>Windows、macOS、Linux</small></a>
+<a class="second on-win" href="/zh-cn/download/">macOS, Linux, Android</a><a class="second on-mac" href="/zh-cn/download/">Windows, Linux, Android</a><a class="second on-linux" href="/zh-cn/download/">Windows, macOS, Android</a>
+<a class="cta on-droid on-any" href="/zh-cn/beta/"><b>在 Android 上免费玩</b><small>Google Play 测试，共3步</small></a>
+<p class="steps on-droid on-any">1 加入群组 · 2 接受测试 · 3 安装</p>
+<button class="cta on-ios" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>获取电脑试玩版链接</b><small>分享或复制链接</small></button>
+<button class="btn on-droid" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>获取电脑试玩版链接</b><small>分享或复制链接</small></button>
+<p class="ios on-ios">iPhone 与 iPad 版本正在计划中，暂未推出。</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 或 11，64位。下载 .zip 压缩包解压后直接运行 DawnbringerDemo.exe，无需安装。由于文件尚未进行代码签名，Windows SmartScreen 可能会提示一次。点击「更多信息」，再点击「仍要运行」。</p><p class="how" data-os="mac" hidden>支持 Apple silicon 与 Intel Mac 的通用应用。解压后将 Dawnbringer 拖入「应用程序」。 Apple 尚未对该应用进行公证，因此 macOS 会拦截首次启动。请右键或按住 Control 点击应用并选择「打开」。若未看到「打开」，请前往系统设置 &gt; 隐私与安全性，点击「仍要打开」。</p><p class="how" data-os="linux" hidden>x86_64 压缩包。解压并运行 DawnbringerDemo.x86_64。需要支持 OpenGL 3.3 的显卡驱动。</p></div>
 </div>
-</section>
-<section class="clip wrap" aria-labelledby="clip-title">
-<h2 id="clip-title" class="sr">实机画面</h2>
-<div class="panel video">
-<video controls muted loop playsinline preload="none" width="1280" height="720" poster="/assets/video/clip-poster.webp" aria-label="展示全副武装的猎人与一群怪物自动战斗的实机片段。">
-<source src="/assets/video/clip.webm" type="video/webm">
-<source src="/assets/video/clip.mp4" type="video/mp4">
-你的浏览器无法播放此视频。
-</video>
 </div>
-<p class="state-note">主视觉展示的是 0.9 计划采用的视觉风格。0.8.3 版本使用矢量角色、装备和坐骑，带天气的分层战斗背景，玄武岩界面面板，以及像素风地图地砖，手柄支持目前为部分支持。</p>
+</div>
+<button class="halt" type="button" data-pause="暂停动画" data-play="播放动画" aria-label="暂停动画" hidden></button>
 </section>
-<section id="loop" class="wrap" aria-labelledby="loop-title">
-<h2 id="loop-title">一次出征如何进行</h2>
-<ol class="cards">
-<li class="card"><h3>1. 从钱庄押注金币出发</h3><p>太阳碎裂，发光碎片成了货币，宅子是你在出征之间的永久基地。出发前创建猎人，挑选初始加成和武器，并在钱袋上限内从安全钱庄取出金币放进钱袋。钱袋里的金币用于在途中购买装备、消耗品、铁匠铺强化和神龛祝福，带得越多前期越强，但战死时的损失也更大。战死只会失去钱袋，绝不会动到钱庄。</p></li>
-<li class="card"><h3>2. 探索三周并读懂每场战斗</h3><p>在迷雾笼罩的格子地图上度过白昼与危险黑夜。每个敌人携带的装备与属性全部可见。战斗自动结算且没有骰子，开战前你可以把对手构筑与自己逐项对比。</p></li>
-<li class="card"><h3>3. 向地主缴税或开战，再决定去留</h3><p>每周结束时，统治该地区的首领地主会前来收税。第1周和第2周你可以开战赢取赏金，或缴纳供奉，数额为钱袋的30%与该周最低额中的较高者。第3周不收供奉。撑过地主后，你决定回家把钱袋存进钱庄，还是带着全部家当进入下一周。</p></li>
-<li class="card"><h3>4. 培养猎人并解锁宅子</h3><p>第1周后学习初阶职业，第2周后学习进阶职业，在单张技能树地图上分配点数，凑齐物品系列套装并在铁匠铺强化装备。出征之间，用钱庄金币解锁宅子的22个永久房间。</p></li>
-</ol>
+<section class="act" id="fight" data-state="ask" data-weather="dust">
+<div class="set"><img class="land" src="/assets/lands/dustfall.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body" data-landlord="hollow_king" aria-hidden="true"></canvas><noscript><img class="body on" src="/assets/landlords/hollow_king-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><img id="end" alt="" hidden><video id="film" muted playsinline preload="none" aria-hidden="true"></video><div class="shade"></div></div>
+<div class="bars" data-on="run loss win" aria-hidden="true"><p class="bar"><span>你的猎人</span><b></b><i></i></p><p id="round" data-text="第{n}回合"></p><p class="bar"><span>地主</span><b></b><i></i></p></div>
+<div class="say" data-on="ask"><h2>你有60金币，地主要收走18。</h2>
+<p class="note">地主就是地区首领。每周结束时，都会有一个来收钱。</p>
+<div class="sides"><div class="side"><h3>你的猎人</h3><p class="stats"><span><b>47</b> 生命</span> <span><b>6</b> 攻击</span></p>
+<ul class="gear"><li><img src="/assets/items/emberbrand.webp" width="192" height="192" alt="" loading="lazy"><span><b>黑剑</b> <small>每次攻击都会灼烧</small></span></li><li><img src="/assets/items/hangmans_hood.webp" width="192" height="192" alt="" loading="lazy"><span><b>暗色兜帽</b> <small>每第四次攻击会命中两次</small></span></li><li><img src="/assets/items/ashen_lung.webp" width="192" height="192" alt="" loading="lazy"><span><b>烟面具</b> <small>灼烧还会附带中毒</small></span></li><li><img src="/assets/items/riveted_gauntlet.webp" width="192" height="192" alt="" loading="lazy"><span><b>生锈护手</b> <small>每第三次攻击获得2点盾牌</small></span></li></ul></div><div class="side"><h3>地主</h3><p class="stats"><span><b>185</b> 生命</span> <span><b>9</b> 攻击</span></p>
+<ul class="gear"><li><img src="/assets/items/grave_iron_mace.webp" width="192" height="192" alt="" loading="lazy"><span><b>铁棍</b> <small>每第三次攻击伤害更高</small></span></li></ul></div></div>
+<div class="do"><button type="button" class="act-btn" data-go="loss">战斗</button><button type="button" class="act-btn quiet" data-go="paid">交出18金币</button></div>
+<p class="note small">战斗自动进行，胜负不靠运气。</p>
+<p class="note nojs">就这样开打，你会在第9回合输掉。把生锈护手换成棺盖，你就能赢。交钱的话，你会带着42金币继续赶路。</p></div>
+<div class="say low" data-on="run"><div class="do"><button type="button" class="act-btn quiet" data-go="skip">直接看结局</button></div></div>
+<div class="say low" data-on="loss"><h2>你输了。地主只剩4点生命。</h2>
+<p class="swap"><span><img src="/assets/items/riveted_gauntlet.webp" width="192" height="192" alt="" loading="lazy">生锈护手</span><i aria-hidden="true">→</i><span><img src="/assets/items/ashen_warplate.webp" width="192" height="192" alt="" loading="lazy"><span><b>棺盖</b> <small>开战时有7点盾牌</small></span></span></p>
+<div class="do"><button type="button" class="act-btn" data-go="win">换一件装备再战</button><button type="button" class="act-btn quiet" data-go="paid">交出18金币</button></div></div>
+<div class="say low" data-on="win"><h2><span>只换了一件装备。</span> <span>你赢了，还剩1点生命。</span></h2>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>下载免费试玩版</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>下载免费试玩版</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>下载免费试玩版</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/zh-cn/download/"><b>下载免费试玩版</b><small>Windows、macOS、Linux</small></a>
+<a class="second on-win" href="/zh-cn/download/">macOS, Linux, Android</a><a class="second on-mac" href="/zh-cn/download/">Windows, Linux, Android</a><a class="second on-linux" href="/zh-cn/download/">Windows, macOS, Android</a>
+<a class="cta on-droid on-any" href="/zh-cn/beta/"><b>在 Android 上免费玩</b><small>Google Play 测试，共3步</small></a>
+<p class="steps on-droid on-any">1 加入群组 · 2 接受测试 · 3 安装</p>
+<button class="cta on-ios" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>获取电脑试玩版链接</b><small>分享或复制链接</small></button>
+<button class="btn on-droid" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>获取电脑试玩版链接</b><small>分享或复制链接</small></button>
+<p class="ios on-ios">iPhone 与 iPad 版本正在计划中，暂未推出。</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 或 11，64位。下载 .zip 压缩包解压后直接运行 DawnbringerDemo.exe，无需安装。由于文件尚未进行代码签名，Windows SmartScreen 可能会提示一次。点击「更多信息」，再点击「仍要运行」。</p><p class="how" data-os="mac" hidden>支持 Apple silicon 与 Intel Mac 的通用应用。解压后将 Dawnbringer 拖入「应用程序」。 Apple 尚未对该应用进行公证，因此 macOS 会拦截首次启动。请右键或按住 Control 点击应用并选择「打开」。若未看到「打开」，请前往系统设置 &gt; 隐私与安全性，点击「仍要打开」。</p><p class="how" data-os="linux" hidden>x86_64 压缩包。解压并运行 DawnbringerDemo.x86_64。需要支持 OpenGL 3.3 的显卡驱动。</p></div>
+</div></div>
+<div class="say" data-on="paid"><h2>交了钱，带着42金币继续赶路。</h2><p class="note">前两周可以交钱。到了第三周，就只能打。</p><div class="do"><button type="button" class="act-btn" data-go="loss">还是开打</button></div></div>
+<p class="sr" id="fight-status" role="status"></p>
+<script type="application/json" id="fight-data">{"max":[62,185],"scenes":{"loss":{"verdict":7.3,"beats":[[0,1,47,184],[0.1,1,47,175],[0.68,1,47,172],[1.7,1,39,172],[2.2,8,14,40],[2.3,8,14,34],[2.9,8,14,29],[3.9,8,7,29],[4.27,9,7,15],[4.38,9,7,9],[5.06,9,7,4],[6.2,9,0,4]]},"win":{"verdict":6.77,"beats":[[0,1,47,185],[0.16,1,47,184],[0.62,1,47,175],[1.2,1,47,172],[2.22,1,46,172],[2.63,9,8,15],[2.75,9,8,9],[3.41,9,8,4],[4.54,9,1,4],[5.37,9,1,1],[5.58,10,1,1],[5.67,10,1,0]]}}}</script>
+<button class="halt" type="button" data-pause="暂停动画" data-play="播放动画" aria-label="暂停动画" hidden></button>
 </section>
-<section id="why" class="wrap" aria-labelledby="why-title">
-<h2 id="why-title">独特之处</h2>
-<ul class="why">
-<li class="why-item"><img src="/assets/shots/stone.webp" width="640" height="360" loading="lazy" decoding="async" alt="地图上一群敌人上方亮起的绝望之石暗色警告标记。"><h3>读懂敌人，而非看骰子</h3><p>战斗自动进行且零运气成分。每个敌人在开战前都展示真实装备，你的致命预警绝望之石只会在该场战斗会杀死你时才变暗。</p></li>
-<li class="why-item"><img src="/assets/news/classes.webp" width="640" height="360" loading="lazy" decoding="async" alt="职业大师阿贝尔·塔罗提供剑士与弓箭手两个初阶职业。"><h3>每局都有深度构筑</h3><p>选择初始加成与武器，在每位周首领后晋升两阶职业，在技能地图规划主动技能，并将10个套装系列的105件物品与零失败铁匠铺和怪物卡自由组合。</p></li>
-<li class="why-item"><img src="/assets/news/risen.webp" width="640" height="360" loading="lazy" decoding="async" alt="地图上一名自过往出征复起、带着部分失落金币的阵亡猎人卡牌。"><h3>过往出征会回来追猎你</h3><p>战死的猎人会在未来出征中带着旧装备复起，其中一人甚至可能以异端身份坐上地主之位。加入可选每周排行榜后，其他玩家经验证的猎人还会在巢穴作为对手等待你。</p></li>
-</ul>
+<section class="lands" aria-labelledby="lands-title">
+<h2 class="sr" id="lands-title">地主们</h2>
+<div class="rail" tabindex="0" role="group" aria-labelledby="lands-title">
+<article class="act" data-weather="ember"><div class="set"><img class="land" src="/assets/lands/crucible.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body big" data-landlord="scalding_colossus" aria-hidden="true"></canvas><noscript><img class="body big on" src="/assets/landlords/scalding_colossus-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><p class="line"><q>我怕别人偷，就把自己的金属吞了。现在它要把我活活煮熟，可你的我还是想要。</q></p><h3>沸腾巨像</h3><p class="note small">地主 · 坩埚</p></div></article>
+<article class="act" data-weather="dust"><div class="set"><img class="land" src="/assets/lands/hanging-wood.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async" style="--x:40%"><canvas class="body" data-landlord="crowmother" aria-hidden="true"></canvas><noscript><img class="body on" src="/assets/landlords/crowmother-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><p class="line"><q>这山上吊死的人，我都剖开过了，可孩子们还饿着。你钱袋里有什么？</q></p><h3>鸦母</h3><p class="note small">地主 · 绞刑林</p></div></article>
+<article class="act" data-weather="rain"><div class="set"><img class="land" src="/assets/lands/vigil.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body big" data-landlord="lamplure" aria-hidden="true"></canvas><noscript><img class="body big on" src="/assets/landlords/lamplure-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><p class="line"><q>有人把一块碎片掉在这下面了，就在你脚边。弯腰捡起来就行。</q></p><h3>诱灯</h3><p class="note small">地主 · 溺亡守夜</p></div></article>
+<article class="act" data-weather="motes"><div class="set"><img class="land" src="/assets/lands/ossuary.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body big" data-landlord="charnel_maw" aria-hidden="true"></canvas><noscript><img class="body big on" src="/assets/landlords/charnel_maw-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><p class="line"><q>晚上好。这里的死者由我照看，我也给你留了个位置。</q></p><h3>骸堂巨口</h3><p class="note small">地主 · 骸骨阶梯</p></div></article>
+<article class="act" data-weather="dust"><div class="set"><img class="land" src="/assets/lands/dustfall.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async" style="--x:18%"><canvas class="body" data-landlord="soot_shroud" aria-hidden="true"></canvas><noscript><img class="body on" src="/assets/landlords/soot_shroud-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><p class="line"><q>小声点。飞蛾刚刚落下，只有我身上还暖的时候，它们才肯留下。</q></p><h3>飞蛾裹尸布</h3><p class="note small">地主 · 落尘原</p></div></article>
+<article class="act" data-weather="motes"><div class="set"><img class="land" src="/assets/lands/gate.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async" style="--x:30%"><canvas class="body" data-landlord="thrice_born" aria-hidden="true"></canvas><noscript><img class="body on" src="/assets/landlords/thrice_born-still.webp" alt=""></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><p class="line"><q>我们的父亲欠了城里的债，所以我们得守着这扇门。求你了，回家吧。</q></p><h3>典当兄弟</h3><p class="note small">地主 · 残光关隘</p></div></article>
+</div>
+<div class="places"><button type="button"><span>坩埚</span></button><button type="button"><span>绞刑林</span></button><button type="button"><span>溺亡守夜</span></button><button type="button"><span>骸骨阶梯</span></button><button type="button"><span>落尘原</span></button><button type="button"><span>残光关隘</span></button></div>
+<button class="halt" type="button" data-pause="暂停动画" data-play="播放动画" aria-label="暂停动画" hidden></button>
 </section>
-<section id="new" class="wrap" aria-labelledby="new-title">
-<h2 id="new-title">0.8 新内容</h2>
-<ul class="features panel">
-<li>猎人、怪物、地主、坐骑与已穿戴装备采用 SVG 矢量美术，战斗背景为带天气的分层画面。0.8.3 中的地图地砖仍为像素风，战斗特效混合矢量与像素，0.9 计划将其统一为矢量美术。</li>
-<li>每周挑战与在线排行榜。所有玩家游玩相同地图布局，服务器重放每局以验证分数。你可以选择共享城市、仅共享国家或不公开地点（不登上公开榜单），其他玩家的猎人也可能在巢穴作为对手现身。</li>
-<li>离线决斗。与好友交换猎人代码，或在同一设备上让两名已保存的猎人对战。</li>
-<li>技能树新增8个按回合充能的主动技能与18个改变规则的节点，并按装备栏位细分专卖商店。</li>
-<li>匹配所选性别的猎人配音、解说出征的旁白「页边」，以及完整的巴西葡萄牙语配音。</li>
-<li>辅助功能升级，包括红盲、绿盲与蓝盲配色、每处颜色提示附带形状标记、Android 本地语音控制与实时选项图解。</li>
-<li>在 Google Play 封闭测试中推出独立的免费 Android 试玩应用。</li>
-</ul>
-<p><a href="/zh-cn/changelog/">查看完整更新日志</a></p>
+<section class="act" id="risen" data-weather="mist">
+<div class="set"><img class="land" src="/assets/lands/hanging-wood-night.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="body" role="img" aria-label="死去的猎人身穿生锈的盔甲、头戴兜帽，提着剑从黑暗中走来。金币从腰间的钱袋里掉落。"></canvas><noscript><img class="body on" src="/assets/risen-still.webp" alt="死去的猎人身穿生锈的盔甲、头戴兜帽，提着剑从黑暗中走来。金币从腰间的钱袋里掉落。"></noscript><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say"><h2>你战死的猎人回来了。带着你的金币。</h2><p class="note">你失去的猎人会在之后的某一局中回来，穿着死时的那身装备。</p></div>
+<button class="halt" type="button" data-pause="暂停动画" data-play="播放动画" aria-label="暂停动画" hidden></button>
 </section>
-<section id="community" class="wrap" aria-labelledby="community-title">
-<h2 id="community-title">媒体与社区</h2>
-<p><a class="btn" href="/zh-cn/presskit/">媒体资料包</a> 用于报道与视频的标志、主视觉、1920x1080 截图与资料表。</p>
-<p>关注 Dawnbringer:</p>
-<ul class="socials">
-<li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li>
-<li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li>
-<li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li>
-<li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li>
-<li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li>
-<li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li>
-<li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li>
-</ul>
+<section class="act" id="last" data-weather="motes">
+<div class="set"><img class="land" src="/assets/lands/gate-dawn.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
+<div class="say low"><h2>完整一局，免费玩。</h2>
+<p class="note">迷雾中的三周。看清每个敌人带着什么，战斗或撤退，把金币带回家。</p>
+<div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>下载免费试玩版</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>下载免费试玩版</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>下载免费试玩版</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/zh-cn/download/"><b>下载免费试玩版</b><small>Windows、macOS、Linux</small></a>
+<a class="second on-win" href="/zh-cn/download/">macOS, Linux, Android</a><a class="second on-mac" href="/zh-cn/download/">Windows, Linux, Android</a><a class="second on-linux" href="/zh-cn/download/">Windows, macOS, Android</a>
+<a class="cta on-droid on-any" href="/zh-cn/beta/"><b>在 Android 上免费玩</b><small>Google Play 测试，共3步</small></a>
+<p class="steps on-droid on-any">1 加入群组 · 2 接受测试 · 3 安装</p>
+<button class="cta on-ios" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>获取电脑试玩版链接</b><small>分享或复制链接</small></button>
+<button class="btn on-droid" type="button" data-send="/zh-cn/download/" data-title="免费电脑试玩版 · Dawnbringer" data-copied="链接已复制"><b>获取电脑试玩版链接</b><small>分享或复制链接</small></button>
+<p class="ios on-ios">iPhone 与 iPad 版本正在计划中，暂未推出。</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 或 11，64位。下载 .zip 压缩包解压后直接运行 DawnbringerDemo.exe，无需安装。由于文件尚未进行代码签名，Windows SmartScreen 可能会提示一次。点击「更多信息」，再点击「仍要运行」。</p><p class="how" data-os="mac" hidden>支持 Apple silicon 与 Intel Mac 的通用应用。解压后将 Dawnbringer 拖入「应用程序」。 Apple 尚未对该应用进行公证，因此 macOS 会拦截首次启动。请右键或按住 Control 点击应用并选择「打开」。若未看到「打开」，请前往系统设置 &gt; 隐私与安全性，点击「仍要打开」。</p><p class="how" data-os="linux" hidden>x86_64 压缩包。解压并运行 DawnbringerDemo.x86_64。需要支持 OpenGL 3.3 的显卡驱动。</p></div>
+</div>
+<p class="more"><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">加入 Discord</a></p>
+<p class="version">当前版本 0.8.3。 <time datetime="2026-12-08">2026年12月8日</time> · <a href="/zh-cn/changelog/">查看完整更新日志</a></p></div>
+<button class="halt" type="button" data-pause="暂停动画" data-play="播放动画" aria-label="暂停动画" hidden></button>
 </section>
+<script type="module" src="/assets/home.js"></script>
 </main>
 <footer class="foot">
-<ul>
-<li><a href="/privacy.html">隐私政策</a></li>
-<li><a href="/zh-cn/presskit/">媒体资料包</a></li>
-<li><a href="/zh-cn/changelog/">更新日志</a></li>
-</ul>
-<p>发现问题？请在游戏内使用报告错误、按 F8，或发邮件至 <a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
-
-<p>由巴西 <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a> 的 gmunaro 制作。 © 2026 gmunaro.</p>
+<ul><li><a href="/zh-cn/download/">电脑试玩版</a></li><li><a href="/zh-cn/beta/">Android</a></li><li><a href="/zh-cn/presskit/">媒体资料包</a></li><li><a href="/zh-cn/changelog/">更新日志</a></li><li><a href="/privacy.html">隐私政策</a></li></ul>
+<ul><li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li><li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li><li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li><li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li><li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li><li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li><li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li></ul>
+<p><a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
+<p>由巴西 <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a> 的 gmunaro 制作。 © 2026 gmunaro.</p>
 </footer>
 </body>
 </html>

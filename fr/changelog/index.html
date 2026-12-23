@@ -31,35 +31,36 @@
 <meta property="og:image" content="https://dawnbringergame.com/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le logo doré Dawnbringer au-dessus d'un chasseur en armure tenant une lanterne sur un rocher face à des ruines inondées et une immense créature de pierre sous une éclipse solaire brisée.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/assets/fonts/kenney-pixel.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/jacquarda-logo.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d,n){var u=n.userAgent,o=/Android/.test(u)?"droid":/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&n.maxTouchPoints>1?"ios":/CrOS/.test(u)?"":/Windows/.test(u)?"win":/Macintosh/.test(u)?"mac":/Linux/.test(u)?"linux":"";d.className="js"+(o?" known is-"+o+(/droid|ios/.test(o)?" is-phone":" is-pc"):"")})(document.documentElement,navigator)</script>
+<link rel="preload" href="/assets/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 </head>
-<meta property="og:image:alt" content="Le logo doré Dawnbringer au-dessus d'un chasseur en armure tenant une lanterne sur un rocher face à des ruines inondées et une immense créature de pierre sous une éclipse solaire brisée.">
 <body data-page="changelog/">
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="top">
-<a class="brand" href="/fr/"><img src="/assets/img/logo.png" width="128" height="36" alt="Dawnbringer"></a>
-<nav class="sections"><ul><li><a href="/fr/">Accueil</a></li><li><a href="/fr/download/">Démo PC</a></li><li><a href="/fr/beta/">Test Android</a></li><li><a href="/fr/presskit/">Presse</a></li></ul></nav>
+<a class="brand" href="/fr/"><img src="/assets/img/logo.webp" width="640" height="180" alt="Dawnbringer"></a>
+<a class="top-get" href="/fr/download/">Télécharger la démo gratuite</a><a class="suggest" id="suggest" hidden></a>
 <details class="lang">
 <summary><span class="sr">Langue: </span>Français</summary>
 <ul><li><a href="/changelog/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/pt-br/changelog/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-BR">Português (Brasil)</a></li><li><a href="/es/changelog/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/changelog/" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a></li><li><a href="/de/changelog/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/changelog/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ru/changelog/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/changelog/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/pl/changelog/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/tr/changelog/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/changelog/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/changelog/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh-cn/changelog/" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li><li><a href="/zh-tw/changelog/" hreflang="zh-TW" lang="zh-TW" data-lang="zh-TW">繁體中文</a></li></ul>
 </details>
 </header>
-<div class="suggest" id="suggest" hidden></div>
-<main id="main" class="wrap prose changelog">
+<main id="main">
+<div class="wrap changelog">
 <h1>Notes de version</h1>
 <p class="lead">Chaque mise à jour de Dawnbringer et ses changements.</p>
-<article class="panel release" id="v0.8.3">
-<h2>Dawnbringer 0.8.3</h2>
-<p><time datetime="2026-12-08">8 décembre 2026</time> · Android · Démo Android · Démo Windows · Démo macOS · Démo Linux</p>
-<ul>
+<article class="release" id="v0.8.3">
+<header><h2><a href="#v0.8.3">0.8.3</a></h2>
+<p><time datetime="2026-12-08">8 décembre 2026</time></p>
+<p>Android · Démo Android · Démo Windows · Démo macOS · Démo Linux</p></header>
+<ul class="list">
 <li>Quatre guildes : Guilde des guerriers, Guilde des mages, Guilde des voleurs et Confrérie noire, chacune avec quêtes et rangs</li>
 <li>Chaque partie commence désormais dans la même salle, avec Fennick, Ilse, Abel et une Écurie</li>
 <li>Montures : achetez-en une à l'Écurie pour aller plus vite</li>
@@ -68,10 +69,11 @@
 <li>Les chasseurs relevés ne s'affichent plus en rectangle vert la nuit</li>
 </ul>
 </article>
-<article class="panel release" id="v0.8.2">
-<h2>Dawnbringer 0.8.2</h2>
-<p><time datetime="2026-12-01">1 décembre 2026</time> · Android · Démo Android · Démo Windows · Démo macOS · Démo Linux</p>
-<ul>
+<article class="release" id="v0.8.2">
+<header><h2><a href="#v0.8.2">0.8.2</a></h2>
+<p><time datetime="2026-12-01">1 décembre 2026</time></p>
+<p>Android · Démo Android · Démo Windows · Démo macOS · Démo Linux</p></header>
+<ul class="list">
 <li>La démo gratuite mène désormais au test alpha Android, où le jeu complet est gratuit</li>
 <li>Nouvel écran titre avec éclipse animée et titre en or forgé</li>
 <li>Nouvelle typographie et panneaux en basalte</li>
@@ -80,10 +82,11 @@
 <li>Noms de statuts plus lisibles en combat et bannière Crépuscule compacte</li>
 </ul>
 </article>
-<article class="panel release" id="v0.8.0">
-<h2>Dawnbringer 0.8.0</h2>
-<p><time datetime="2026-11-19">19 novembre 2026</time> · Android · Démo Android · Démo Windows · Démo macOS · Démo Linux</p>
-<ul>
+<article class="release" id="v0.8.0">
+<header><h2><a href="#v0.8.0">0.8.0</a></h2>
+<p><time datetime="2026-11-19">19 novembre 2026</time></p>
+<p>Android · Démo Android · Démo Windows · Démo macOS · Démo Linux</p></header>
+<ul class="list">
 <li>Art vectoriel SVG pour les chasseurs, monstres, Seigneurs et pièces portées. Décors de combat, carte et interface restent en pixel art en 0.8.0</li>
 <li>Défi hebdomadaire et classement en ligne vérifiés par relecture serveur, classant par ville, région ou pays avec le choix de partager votre ville, le pays seul ou aucun lieu, ce qui garde vos parties hors des classements publics, plus des chasseurs d'autres joueurs attendant en tanière comme rivaux</li>
 <li>Duels hors ligne par code de chasseur ou entre deux chasseurs sauvegardés sur un seul appareil</li>
@@ -93,10 +96,11 @@
 <li>Application séparée pour la démo Android gratuite en test fermé sur Google Play</li>
 </ul>
 </article>
-<article class="panel release" id="v0.7.2">
-<h2>Dawnbringer 0.7.2</h2>
-<p><time datetime="2026-11-07">7 novembre 2026</time> · Android · Démo Windows · Démo macOS · Démo Linux</p>
-<ul>
+<article class="release" id="v0.7.2">
+<header><h2><a href="#v0.7.2">0.7.2</a></h2>
+<p><time datetime="2026-11-07">7 novembre 2026</time></p>
+<p>Android · Démo Windows · Démo macOS · Démo Linux</p></header>
+<ul class="list">
 <li>Créez votre chasseur avant chaque partie : corps, cheveux, tenue, arme</li>
 <li>Débloquez des pièces de la maison avec la banque : un maître, un artisan ou une bourse plus grosse</li>
 <li>Classes en deux étapes, après les deux premiers Seigneurs</li>
@@ -106,10 +110,11 @@
 <li>Chaque ennemi attaque à sa façon : piétinement, charge, lancer, crachat</li>
 </ul>
 </article>
-<article class="panel release" id="v0.5.0">
-<h2>Dawnbringer 0.5.0</h2>
-<p><time datetime="2026-10-21">21 octobre 2026</time> · Android · Démo Windows · Démo macOS · Démo Linux</p>
-<ul>
+<article class="release" id="v0.5.0">
+<header><h2><a href="#v0.5.0">0.5.0</a></h2>
+<p><time datetime="2026-10-21">21 octobre 2026</time></p>
+<p>Android · Démo Windows · Démo macOS · Démo Linux</p></header>
+<ul class="list">
 <li>Chaque niveau : 5 points d'attribut et 1 de compétence pour un arbre à 3 branches</li>
 <li>12 classes avancées : battez un Seigneur et le maître de classe vous fait évoluer ou changer de voie</li>
 <li>Tous parlent : légendes, PNJ et 19 monstres</li>
@@ -118,10 +123,11 @@
 <li>La Vitesse fixe le rythme de chaque combattant, et les relevés vous traquent jour et nuit</li>
 </ul>
 </article>
-<article class="panel release" id="v0.4.0">
-<h2>Dawnbringer 0.4.0</h2>
-<p><time datetime="2026-10-18">18 octobre 2026</time> · Démo Windows · Démo macOS · Démo Linux</p>
-<ul>
+<article class="release" id="v0.4.0">
+<header><h2><a href="#v0.4.0">0.4.0</a></h2>
+<p><time datetime="2026-10-18">18 octobre 2026</time></p>
+<p>Démo Windows · Démo macOS · Démo Linux</p></header>
+<ul class="list">
 <li>Plus de prévisions exactes : examinez les objets ennemis, votre Pierre du Désespoir s'assombrit devant un combat mortel</li>
 <li>19 monstres emblématiques, chacun avec l'objet de son astuce</li>
 <li>10 PNJ avec quêtes, musique propre, répliques évolutives</li>
@@ -132,10 +138,11 @@
 <li>Un bouton bug sur chaque écran</li>
 </ul>
 </article>
-<article class="panel release" id="v0.3.0">
-<h2>Dawnbringer 0.3.0</h2>
-<p><time datetime="2026-10-17">17 octobre 2026</time> · Démo Windows · Démo macOS · Démo Linux</p>
-<ul>
+<article class="release" id="v0.3.0">
+<header><h2><a href="#v0.3.0">0.3.0</a></h2>
+<p><time datetime="2026-10-17">17 octobre 2026</time></p>
+<p>Démo Windows · Démo macOS · Démo Linux</p></header>
+<ul class="list">
 <li>Deux nouvelles familles d'objets : Charogne grandit après chaque combat gagné, Voile donne Évanescence à votre héros</li>
 <li>32 nouveaux objets : les boutiques proposent plus d'équipement et plus de builds</li>
 <li>19 nouveaux événements et deux nouvelles lignées d'ennemis, pour des parties moins répétitives</li>
@@ -143,34 +150,37 @@
 <li>Une démo PC sur le site</li>
 </ul>
 </article>
-<article class="panel release" id="v0.2.0">
-<h2>Dawnbringer 0.2.0</h2>
-<p><time datetime="2026-10-16">16 octobre 2026</time> · Android</p>
-<ul>
+<article class="release" id="v0.2.0">
+<header><h2><a href="#v0.2.0">0.2.0</a></h2>
+<p><time datetime="2026-10-16">16 octobre 2026</time></p>
+<p>Android</p></header>
+<ul class="list">
 <li>L'histoire : Mère Hesper au Dernier Camp, Seigneurs et champions doublés, épitaphes et Fragments</li>
 <li>La nuit du Seigneur : lune de sang, nouvelle musique, et le Seigneur tue sur son passage</li>
 <li>Difficulté rééquilibrée ; les légendes n'apparaissent qu'à partir de la semaine 2</li>
 <li>Interface : polices cyrillique et CJK, infobulles, couleurs des prévisions</li>
 </ul>
 </article>
+</div>
+<section><div class="yes"><h2>Une partie complète, gratuite.</h2><p>La démo gratuite est une partie complète, du début à la fin, sans limite de temps.</p><div class="get">
+<a class="cta on-win" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-windows.zip" data-os="win" download><b>Télécharger la démo gratuite</b><small>Windows · 379 MB</small></a>
+<a class="cta on-mac" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-macos.zip" data-os="mac" download><b>Télécharger la démo gratuite</b><small>macOS · 411 MB</small></a>
+<a class="cta on-linux" href="https://github.com/gmunaro/dawnbringer-site/releases/download/demo-v0.8.3/DawnbringerDemo-0.8.3-linux-x86_64.tar.gz" data-os="linux" download><b>Télécharger la démo gratuite</b><small>Linux · 375 MB</small></a>
+<a class="cta on-any" href="/fr/download/"><b>Télécharger la démo gratuite</b><small>Windows, macOS, Linux</small></a>
+<a class="second on-win" href="/fr/download/">macOS, Linux, Android</a><a class="second on-mac" href="/fr/download/">Windows, Linux, Android</a><a class="second on-linux" href="/fr/download/">Windows, macOS, Android</a>
+<a class="cta on-droid on-any" href="/fr/beta/"><b>Jouer gratuitement sur Android</b><small>Test Google Play, 3 étapes</small></a>
+<p class="steps on-droid on-any">1 Rejoindre le groupe · 2 Accepter le test · 3 Installer</p>
+<button class="cta on-ios" type="button" data-send="/fr/download/" data-title="Démo PC gratuite · Dawnbringer" data-copied="Lien copié"><b>M'envoyer la démo PC</b><small>partager ou copier le lien</small></button>
+<button class="btn on-droid" type="button" data-send="/fr/download/" data-title="Démo PC gratuite · Dawnbringer" data-copied="Lien copié"><b>M'envoyer la démo PC</b><small>partager ou copier le lien</small></button>
+<p class="ios on-ios">iPhone et iPad sont prévus et ne sont pas encore disponibles.</p>
+<div class="hows" role="status"><p class="how" data-os="win" hidden>Windows 10 ou 11, 64 bits. Téléchargez l'archive .zip, extrayez-la et lancez DawnbringerDemo.exe sans installateur. Comme le fichier n'est pas encore signé numériquement, Windows SmartScreen peut afficher un avertissement une fois. Cliquez sur Informations complémentaires, puis sur Exécuter quand même.</p><p class="how" data-os="mac" hidden>Application universelle pour Mac Apple silicon et Intel. Décompressez l'archive et glissez Dawnbringer dans Applications. Apple n'a pas encore notarié l'application, donc macOS bloque le premier lancement. Faites un clic droit ou Contrôle-clic sur l'app et choisissez Ouvrir. Si Ouvrir n'apparaît pas, allez dans Réglages Système &gt; Confidentialité et sécurité et cliquez sur Ouvrir quand même.</p><p class="how" data-os="linux" hidden>Archive x86_64. Extrayez-la et lancez DawnbringerDemo.x86_64. Nécessite des pilotes graphiques compatibles OpenGL 3.3.</p></div>
+</div></div></section>
 </main>
 <footer class="foot">
-<ul>
-<li><a href="/privacy.html">Politique de confidentialité</a></li>
-<li><a href="/fr/presskit/">Presse</a></li>
-<li><a href="/fr/changelog/">Notes de version</a></li>
-</ul>
+<ul><li><a href="/fr/download/">Démo PC</a></li><li><a href="/fr/beta/">Android</a></li><li><a href="/fr/presskit/">Presse</a></li><li><a href="/fr/changelog/" aria-current="page">Notes de version</a></li><li><a href="/privacy.html">Politique de confidentialité</a></li></ul>
+<ul><li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li><li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li><li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li><li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li><li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li><li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li><li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li></ul>
 <p>Un bug ? Utilisez Signaler un bug dans le jeu, appuyez sur F8 ou écrivez à <a href="mailto:contato@dawnbringergame.com">contato@dawnbringergame.com</a></p>
-<ul class="socials">
-<li><a href="https://discord.gg/vHQMuzdb7J" rel="me noopener">Discord</a></li>
-<li><a href="https://www.youtube.com/@dawnbringergame" rel="me noopener">YouTube</a></li>
-<li><a href="https://bsky.app/profile/dawnbringergame.bsky.social" rel="me noopener">Bluesky</a></li>
-<li><a href="https://mastodon.gamedev.place/@dawnbringergame" rel="me noopener">Mastodon</a></li>
-<li><a href="https://www.instagram.com/dawnbringergame/" rel="me noopener">Instagram</a></li>
-<li><a href="https://www.threads.com/@dawnbringergame" rel="me noopener">Threads</a></li>
-<li><a href="https://www.reddit.com/r/Dawnbringer/" rel="me noopener">Reddit</a></li>
-</ul>
-<p>Créé au Brésil par gmunaro chez <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>. © 2026 gmunaro.</p>
+<p>Créé au Brésil par gmunaro chez <a href="https://praisetc.com/" rel="me noopener">PraiseTC</a>. © 2026 gmunaro.</p>
 </footer>
 </body>
 </html>

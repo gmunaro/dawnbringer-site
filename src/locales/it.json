@@ -1,58 +1,222 @@
 {
   "meta": {
     "title": "Dawnbringer · Roguelike auto-battler dark fantasy",
-    "description": "Un roguelike auto-battler dark fantasy senza dadi. Crea un cacciatore per una partita di tre settimane, esamina l'equipaggiamento reale di ogni nemico, paga il boss settimanale o combatti, poi deposita la borsa a casa o rischiala più a fondo.",
     "pressTitle": "Press kit di Dawnbringer",
     "pressDescription": "Scheda tecnica, panoramica, elenco funzioni, loghi, key art e screenshot di Dawnbringer, un roguelike auto-battler di PraiseTC e gmunaro.",
     "notFoundTitle": "Pagina non trovata",
     "ogAlt": "Il logo dorato di Dawnbringer sopra un cacciatore in armatura con lanterna su una roccia davanti a rovine allagate, di fronte a una gigantesca creatura di pietra sotto un'eclissi solare spezzata.",
-    "betaTitle": "Test chiuso Android · Dawnbringer",
-    "betaDescription": "Partecipa gratis al test chiuso di Dawnbringer su Google Play in quattro passaggi con screenshot, includendo il gioco completo e una demo gratuita separata.",
     "downloadTitle": "Demo gratis per PC · Dawnbringer",
     "downloadDescription": "Scarica la demo gratuita di Dawnbringer per Windows, macOS e Linux. Gioca una partita completa di tre settimane senza limiti di tempo.",
     "duelTitle": "Codice duello · Dawnbringer",
-    "duelDescription": "Copia il codice duello inviato da un amico e incollalo in Dawnbringer per sfidare il suo cacciatore offline."
+    "duelDescription": "Copia il codice duello inviato da un amico e incollalo in Dawnbringer per sfidare il suo cacciatore offline.",
+    "description": "Un roguelike dark fantasy. Guarda cosa porta ogni nemico, poi combatti, paga o scappa. Lo scontro si svolge da solo e la fortuna non c'entra. Demo gratis per Windows, macOS, Linux e Android.",
+    "betaTitle": "Gioca gratis su Android · Dawnbringer",
+    "betaDescription": "Installa gratis Dawnbringer Demo da Google Play in tre passaggi, oppure diventa tester e ricevi il gioco completo senza pagare."
   },
   "nav": {
     "skip": "Vai al contenuto",
-    "home": "Home",
     "demo": "Demo PC",
-    "beta": "Test Android",
     "press": "Press kit",
     "language": "Lingua"
   },
-  "hero": {
-    "pitch": "Un roguelike auto-battler dark fantasy senza dadi. Ogni partita dura tre settimane. Esamina l'equipaggiamento reale di ogni nemico prima dei combattimenti automatici, paga il boss settimanale o combatti, poi torna a casa a depositare la borsa o rischiala in una settimana più dura. La morte prende tutto ciò che porti.",
-    "artAlt": "Un cacciatore in armatura con mantello rosso solleva una lanterna su una roccia sopra rovine gotiche allagate, di fronte a una creatura gigante di pietra sotto un'eclissi solare spezzata.",
+  "play": {
+    "demo": "Scarica la demo gratis",
+    "systems": "Windows, macOS, Linux",
+    "android": "Gioca gratis su Android",
+    "androidSub": "Test su Google Play, 3 passaggi",
+    "androidSteps": "1 Iscriviti al gruppo · 2 Accetta il test · 3 Installa",
+    "send": "Ricevi il link della demo PC",
+    "copied": "Link copiato",
+    "note": "La demo gratis è una partita intera, dall'inizio alla fine, senza limiti di tempo.",
+    "sendSub": "condividi o copia il link"
+  },
+  "open": {
+    "kind": "Roguelike auto-battler dark fantasy",
+    "choose": "Scegli i tuoi combattimenti.",
+    "death": "La morte si prende tutto ciò che hai con te.",
+    "alt": "Un cacciatore in armatura con mantello rosso solleva una lanterna su una roccia sopra rovine gotiche allagate, di fronte a una creatura gigante di pietra sotto un'eclissi solare spezzata.",
+    "pause": "Metti in pausa l'animazione",
+    "resume": "Riprendi l'animazione"
+  },
+  "fight": {
+    "title": "Il Signore vuole {tithe} delle tue {purse} monete d'oro.",
+    "lossTitle": "Hai perso. Al Signore restavano {foeLeft} PV.",
+    "winTitle": "Hai vinto con {winLeft} PV.",
+    "paidTitle": "Hai pagato. Prosegui con {rest} monete d'oro.",
+    "paidText": "Nelle prime due settimane puoi pagare. Nella terza puoi solo combattere.",
+    "you": "Il tuo cacciatore",
+    "pay": "Paga {tithe} oro",
+    "fightInstead": "Meglio combattere",
+    "skip": "Vai alla fine",
+    "round": "Round {n}",
+    "noJs": "Con questa dotazione perdi al round {round}. Con {in} al posto di {out}, vinci. Se paghi, prosegui con {rest} monete d'oro.",
+    "alt": "Il tuo cacciatore, spada in pugno, davanti al Signore: un gigante di legno coperto di neve, con le braci nel petto.",
+    "items": {
+      "emberbrand": {
+        "name": "Spada Nera",
+        "does": "ogni colpo ustiona"
+      },
+      "ashen_warplate": {
+        "name": "Coperchio di Bara",
+        "does": "inizi con 7 di scudo"
+      },
+      "riveted_gauntlet": {
+        "name": "Guanto Arrugginito",
+        "does": "ogni terzo colpo dà 2 di scudo"
+      },
+      "grave_iron_mace": {
+        "name": "Clava di Ferro",
+        "does": "ogni terzo colpo fa più male"
+      },
+      "hangmans_hood": {
+        "name": "Cappuccio Scuro",
+        "does": "ogni quarto colpo si ripete"
+      },
+      "ashen_lung": {
+        "name": "Maschera di Fumo",
+        "does": "l'ustione avvelena anche"
+      }
+    },
+    "health": "Salute",
+    "attack": "Attacco",
+    "fight": "Combatti",
+    "landlordTerm": "Signore",
+    "who": "Un Signore è il boss di una regione. Alla fine di ogni settimana, uno viene a riscuotere.",
+    "auto": "Lo scontro si svolge da solo, senza elementi casuali.",
+    "oneItem": "Un solo oggetto cambiato.",
+    "swap": "Cambia un oggetto e riprova"
+  },
+  "lands": {
+    "title": "I Signori"
+  },
+  "risen": {
+    "title": "Il tuo cacciatore morto è tornato. Con il tuo oro.",
+    "text": "I cacciatori che perdi tornano nelle partite successive, con quello che avevano addosso.",
+    "alt": "Un cacciatore morto, con cappuccio e armatura, esce dal buio con una spada. Dalla borsa alla cintura cadono monete."
+  },
+  "last": {
+    "title": "Una partita intera, gratis.",
+    "text": "Tre settimane nella nebbia. Guarda cosa porta ogni nemico, combatti o ritirati e riporta a casa il tuo oro.",
+    "discord": "Entra nel Discord"
+  },
+  "demo": {
+    "title": "Scarica la demo gratis per PC",
+    "intro": "Prova Dawnbringer gratuitamente su Windows, macOS o Linux, senza limiti di tempo. Giochi la partita completa di tre settimane con una selezione iniziale per il cacciatore, mentre le 22 stanze permanenti della Casa restano chiuse.",
+    "version": "Versione {version}.",
+    "includesTitle": "Cosa include la demo",
+    "includes": [
+      "2 bonus iniziali, Riposta e Primo Sangue, e 2 armi iniziali, Clava di Ferro e Vecchia Balestra.",
+      "2 prime classi, Spadaccino e Arciere, e le loro 4 seconde classi: Crociato, Cavaliere, Cacciatore e Bardo.",
+      "La partita completa di tre settimane in tutte le regioni, con eventi di strada, botteghe per singolo slot, voti opzionali che scambiano regole più dure per oro extra e boss settimanali chiamati Signori.",
+      "Un salvataggio separato dal gioco completo. Le 22 stanze permanenti della Casa, che sbloccano altri 4 bonus, 4 armi, 4 prime classi, 6 famiglie di oggetti e borse iniziali di oro più capienti, arrivano con il gioco completo."
+    ],
+    "windowsNote": "Windows 10 o 11, 64 bit. Scarica l'archivio .zip, estrailo ed esegui DawnbringerDemo.exe senza installatore. Poiché il file non è ancora firmato digitalmente, Windows SmartScreen può mostrare un avviso una volta. Fai clic su Ulteriori informazioni, poi su Esegui comunque.",
+    "macosNote": "App universale per Mac con Apple silicon e Intel. Estrai l'archivio e trascina Dawnbringer in Applicazioni.",
+    "macosOpen": "Apple non ha ancora autenticato l'app, quindi macOS blocca il primo avvio. Fai clic con il tasto destro o Control-clic sull'app e scegli Apri. Se Apri non compare, vai in Impostazioni di Sistema > Privacy e sicurezza e fai clic su Apri comunque.",
+    "linuxNote": "Archivio x86_64. Estrailo ed esegui DawnbringerDemo.x86_64. Richiede driver grafici compatibili con OpenGL 3.3.",
+    "checksums": "Verifica i download con le somme SHA-256",
+    "android": "Vuoi giocare su Android? Sia il gioco completo, gratuito per i tester, sia un'app separata per la demo gratuita sono aperti nel nostro test chiuso su Google Play.",
+    "androidLink": "Apri la guida Android",
+    "ios": "iPhone e iPad sono previsti e non sono ancora disponibili.",
+    "openOn": "Apri la demo su {os}",
+    "phonesTitle": "Su telefono o tablet"
+  },
+  "beta": {
+    "testCardCaption": "Schermata annotata del pagamento di prova di Google Play. La X rossa cancella l'importo simulato. I riquadri verdi evidenziano \"Test card, always approves\" e la conferma di Google che non verrà addebitato nulla.",
+    "paymentNoticeTitle": "Costo zero per i tester. Verifica che il metodo di pagamento riporti \"Test card, always approves\".",
+    "paymentNoticeText": "Google Play simula un acquisto per le app a pagamento in test chiuso, quindi un prezzo fittizio, come R$9.99 nello screenshot qui sotto, compare comunque sullo schermo anche se nulla viene addebitato. Se invece vedi la tua carta reale o un altro metodo reale, fermati e NON confermare. Scrivici e abiliteremo il tuo account tester:",
+    "step1Link": "Apri il gruppo tester",
+    "step2": "Con lo stesso account Google, apri la pagina di test di Google Play e fai clic su \"Become a tester\". Attendi che la pagina mostri \"You are a tester.\"",
+    "step2Link": "Apri la pagina di test",
+    "step3": "Apri il gioco sul tuo telefono o tablet Android su Google Play, indicato come \"Dawnbringer (Early Access)\", e tocca il pulsante blu con il prezzo. Se Google Play dice che la pagina non è stata trovata, controlla di aver completato il passaggio 2 con lo stesso account e attendi qualche minuto.",
+    "step3Link": "Apri su Google Play",
+    "note": "L'accesso gratuito da tester termina al lancio pubblico. Partecipare al test chiuso non include l'acquisto della versione finale.",
+    "helpTitle": "Risoluzione problemi",
+    "accountHelp": "Usa un solo account Google in ogni passaggio, nel Gruppo Google, nella pagina di test e nell'app Google Play Store sul telefono. Controlla l'icona del profilo su ogni schermo se hai più account.",
+    "paymentTitle": "Perché Google Play mostra un prezzo se il test è gratuito?",
+    "paymentHelp": "Le app a pagamento in test chiuso su Google Play passano dalla schermata di pagamento usando \"Test card, always approves\". Con quella carta di prova selezionata, l'acquisto è simulato e non viene prelevato denaro. Se vedi un metodo reale, annulla e verifica di aver usato lo stesso account in tutti i passaggi, oppure scrivici:",
+    "unavailableTitle": "Google Play dice che l'app non è disponibile o non trovata",
+    "unavailableHelp": "Verifica di esserti unito al Gruppo Google e di aver premuto \"Become a tester\" con l'account del Play Store, attendi alcuni minuti e ricarica la pagina di test. Se l'accesso fallisce ancora, invia uno screenshot del messaggio, senza dati di pagamento, a",
+    "buttonsNote": "Usa sempre lo stesso account Google connesso al Play Store del tuo Android. Gli screenshot mostrano l'interfaccia inglese di Google, e ogni pulsante evidenziato in verde si trova nella stessa posizione in tutte le lingue.",
+    "step1Title": "Unisciti al gruppo tester",
+    "shotGroup": "Pagina del Gruppo Google. Clicca su \"Join group\", evidenziato in verde.",
+    "shotJoin": "Finestra di conferma. Clicca su \"Join group\" in basso e lascia il nome invariato.",
+    "step2Title": "Diventa tester",
+    "shotOptin": "Pagina di adesione al test. Clicca su \"Become a tester\".",
+    "shotTester": "Confermato. Ora la pagina mostra \"You are a tester.\"",
+    "step3Title": "Apri la pagina sullo store Android",
+    "shotStore": "Google Play su Android. Tocca il pulsante blu del prezzo per aprire il pagamento di prova.",
+    "step4Title": "Installa gratis con la carta di prova",
+    "step4": "Nella schermata di pagamento di Google Play, verifica che il metodo dica \"Test card, always approves\" e che Google segnali che è un ordine di prova. Tocca \"1-tap buy\" per installare senza costi.",
+    "demoTestLink": "Apri pagina di test della demo",
+    "demoInstallLink": "Installa demo Android",
+    "intro": "Installerai Dawnbringer Demo, un'app gratuita di Google Play senza schermata di pagamento. È in test chiuso, per questo ci sono tre passaggi.",
+    "sameAccount": "Usa lo stesso account Google in tutti i passaggi.",
+    "do1": "Tocca \"Iscriviti al gruppo\" (\"Join group\"), poi conferma nella finestra. Aprire la pagina non basta.",
+    "do2": "Tocca \"Diventa tester\" (\"Become a tester\") nella pagina della demo.",
+    "do3Title": "Installa Dawnbringer Demo",
+    "do3": "Se Google Play non trova l'app, aspetta qualche minuto e riprova.",
+    "newTab": "Ogni pulsante apre una nuova scheda, così questa guida resta qui.",
+    "screensTitle": "Cosa ti mostra Google",
+    "fullTitle": "Il gioco completo, gratis per i tester",
+    "fullText": "Il gioco completo per Android ha un suo test chiuso, con lo stesso gruppo di tester. Se sei già nel gruppo, parti dal passaggio 2."
+  },
+  "duel": {
+    "title": "Codice duello",
+    "lead": "Un amico ti ha sfidato a un duello offline su Dawnbringer. Copia il codice qui sotto e incollalo nel gioco.",
+    "copy": "Copia codice",
+    "copied": "Codice copiato.",
+    "copyFailed": "Copia automatica non riuscita. Il codice è selezionato così puoi copiarlo a mano.",
+    "steps": "Apri Dawnbringer, scegli Duello e incolla il codice per affrontare il suo cacciatore.",
+    "noGame": "Non hai ancora Dawnbringer?",
+    "noCodeTitle": "Nessun codice duello in questo link",
+    "noCode": "Questo link non contiene un codice duello valido. Parte dell'indirizzo potrebbe essere stata tagliata durante la copia o l'invio.",
+    "howTo": "Chiedi al tuo amico di aprire Dawnbringer, selezionare Duello, toccare Condividi e inviarti un nuovo link.",
+    "needsJs": "Attiva JavaScript nel browser per visualizzare e copiare il codice duello."
+  },
+  "press": {
+    "title": "Press kit",
+    "intro": "Scheda tecnica, loghi, key art e screenshot 1920x1080 liberi per articoli, stream e video.",
+    "factsTitle": "Scheda tecnica",
+    "developer": "Sviluppatore",
+    "developerValue": "PraiseTC, creato da gmunaro in Brasile",
+    "release": "Data di uscita",
+    "releaseValue": "Da annunciare",
+    "platforms": "Piattaforme",
+    "platformsValue": "Demo gratuita per PC disponibile ora su Windows, macOS e Linux. Gioco completo e demo gratuita separata in test chiuso Google Play su Android. Previsti Steam Early Access su Windows e Apple App Store. Se un aggiornamento rende incompatibili i salvataggi, le note di rilascio lo segnaleranno prima della pubblicazione.",
+    "price": "Prezzo",
+    "priceValue": "Demo gratuita su PC e nel test chiuso Android. Test chiuso del gioco completo gratuito per i tester. Prezzo previsto in Steam Early Access: US$ 8.99.",
+    "languages": "Lingue",
+    "languagesValue": "14 lingue per interfaccia e sottotitoli: inglese, portoghese (Brasile), spagnolo, francese, tedesco, italiano, russo, ucraino, polacco, turco, giapponese, coreano, cinese semplificato, cinese tradizionale. Audio vocale sintetico in inglese e portoghese (Brasile).",
+    "engine": "Motore",
+    "website": "Sito web",
+    "contact": "Contatti",
+    "social": "Social",
+    "descriptionTitle": "Informazioni su Dawnbringer",
+    "mediaTitle": "Logo, key art e screenshot",
+    "zip": "Scarica il press kit completo (.zip, {size})",
+    "logo": "Logo (PNG, trasparente)",
+    "icon": "Icona (PNG, 512x512)",
+    "keyart": "Key art con logo (PNG, 1920x1080)",
+    "keyartNoLogo": "Key art senza logo (PNG, 1920x1080)",
+    "screensNote": "Tutti gli screenshot sono file PNG in 1920x1080 dalla versione 0.8.3.",
+    "creditsTitle": "Crediti",
+    "credits": [
+      "Design, codice e direzione: gmunaro, PraiseTC",
+      "Grafica: personaggi, dotazione, capelli, abiti, effetti e quattro elementi UI vettoriali disegnati in codice SVG con Anthropic Claude sotto la direzione di gmunaro; corpi base del cacciatore tracciati da Google Gemini 3 Pro Image; 18 sfondi di battaglia, 16 icone di Stranezze e 17 marcatori di mappa creati con OpenAI GPT Image e ridotti alla tavolozza del gioco; tile della mappa e pixel art restante generati da script scritti con assistenti di codice IA.",
+      "Musica: Juhani Junkala (CC0); la musica notturna del Signore e i temi dei PNG sono composti in codice con Anthropic Claude e renderizzati da campioni VSCO 2 Community Edition (CC0).",
+      "Effetti sonori: Kenney, StarNinjas, Oiboo (CC0) e suoni sintetizzati originali.",
+      "Audio ambientale e creature: registrazioni sul campo da freesound.org (CC0).",
+      "Voci: sintesi vocale ElevenLabs Eleven v4 e Google Gemini 3.8 Flash TTS. Nessuna voce umana è stata registrata o clonata.",
+      "Font: Kenney Pixel e Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans e Noto Sans CJK (SIL Open Font License 1.1).",
+      "Testo e traduzioni: testo inglese redatto con modelli linguistici IA e curato da gmunaro; 13 traduzioni prodotte con modelli linguistici IA, verificate con test automatici e non ancora revisionate da madrelingua."
+    ],
+    "contactTitle": "Contatti",
+    "contactText": "Per stampa, chiavi recensione o creator, scrivi a",
     "clipTitle": "Gameplay",
     "clipAlt": "Video di gameplay che mostra un cacciatore equipaggiato mentre combatte automaticamente contro un gruppo di mostri.",
     "clipFallback": "Il tuo browser non può riprodurre questo video.",
-    "stateNote": "La key art mostra lo stile visivo previsto per la 0.9. La versione 0.8.3 usa personaggi, dotazione e cavalcature vettoriali, sfondi di battaglia a strati con meteo, pannelli di basalto e tile della mappa in pixel art, con supporto parziale al controller.",
-    "play": "Partecipa al test Android",
-    "playSub": "Google Play, gratis per i tester",
-    "demo": "Scarica la demo gratis",
-    "demoSub": "Windows, macOS, Linux"
-  },
-  "loop": {
-    "title": "Come funziona una partita",
-    "steps": [
-      {
-        "title": "1. Scommetti oro dalla tua banca",
-        "text": "Il sole si è spezzato, i suoi frammenti luminosi sono diventati denaro e la Casa è la tua base permanente tra una partita e l'altra. Prima di partire, crea un cacciatore, scegli bonus iniziale e arma e sposta oro dalla banca sicura nella tua borsa entro il limite consentito. L'oro nella borsa compra dotazione, consumabili, potenziamenti alla forgia e benedizioni lungo la strada, così portare di più ti rafforza presto e aumenta ciò che perdi se muori. La morte ti toglie la borsa, mai la banca."
-      },
-      {
-        "title": "2. Esplora tre settimane e leggi ogni scontro",
-        "text": "Attraversa una mappa coperta di nebbia tra giorni e notti pericolose. Ogni nemico mostra equipaggiamento e statistiche reali. Gli scontri si risolvono da soli senza dadi, così esamini ogni avversario e confronti la sua build con la tua prima di impegnarti."
-      },
-      {
-        "title": "3. Paga il Signore o combatti, poi rientra",
-        "text": "Alla fine di ogni settimana arriva il boss della regione, chiamato Signore, a riscuotere le tasse. Nelle settimane 1 e 2 puoi combattere per la taglia oppure pagare la decima, pari al 30% della borsa o al minimo settimanale, a seconda di quale sia maggiore. Nella settimana 3 non esiste decima. Dopo essere sopravvissuto a un Signore, torna a casa a depositare la borsa o porta tutto nella settimana seguente."
-      },
-      {
-        "title": "4. Potenzia il cacciatore e sblocca la Casa",
-        "text": "Impara una prima classe dopo la settimana 1 e una seconda dopo la settimana 2, spendi punti su una mappa abilità unica, componi set di famiglie di oggetti e migliora i pezzi alla forgia. Tra una partita e l'altra, l'oro in banca sblocca 22 stanze permanenti della Casa."
-      }
-    ]
+    "description": "Dawnbringer è un roguelike auto-battler dark fantasy in cui la fortuna non ha alcun peso negli scontri. Il sole si è spezzato e il mondo è congelato, lasciando schegge luminose di metallo solare come unico calore e moneta. Ogni settimana un boss regionale chiamato Signore arriva per riscuotere le tasse.\n\nOgni partita dura tre settimane attraverso regioni coperte di nebbia. Gli scontri si svolgono automaticamente, l'esito dipende da ciò che ciascuno indossa e il gioco non mostra mai probabilità di vittoria. Ogni nemico porta equipaggiamento reale e visibile che esamini prima di entrare. Il tuo unico avviso è la Pietra della Disperazione, una scheggia solare sotto vetro che si oscura solo davanti a uno scontro mortale e tace contro i Signori. Alla fine delle settimane 1 e 2 puoi combattere per la taglia oppure pagare la decima, pari al 30% della borsa o al minimo settimanale, a seconda di quale sia maggiore. La settimana 3 non ammette decima.\n\nPrima di lasciare la Casa, sposti oro dalla banca sicura nella borsa per pagare equipaggiamento, potenziamenti e servizi lungo la strada. La morte prende la borsa, mai la banca, e dopo ogni Signore decidi se tornare a casa a depositare l'oro o proseguire in una settimana più dura. Anche le partite passate lasciano il segno nel mondo: i cacciatori caduti risorgono con le loro vecchie build per darti la caccia, un cacciatore perso nella settimana 2 o 3 può occupare il seggio di un Signore come eretico, e le classifiche online opzionali portano i cacciatori di altri giocatori nelle tane come rivali accanto ai duelli offline tramite codice."
   },
   "screens": {
     "items": {
@@ -118,127 +282,16 @@
       "35 tipi di nemici fra pattuglie, branchi, imboscati, guardiani e mimic, 31 eventi fissi, 4 gilde con contratti e 9 voti opzionali, svantaggi che aggiungono il 10% di oro alla vittoria ciascuno.",
       "I cacciatori caduti risorgono e ti danno la caccia nelle partite successive, un cacciatore perso nella settimana 2 o 3 può prendere il posto di un Signore come eretico, e puoi affrontare o uccidere 11 PNG mortali.",
       "Sfida settimanale identica per tutti verificata tramite replay sul server con classifica online opzionale per città, regione o nazione, rivali online nelle tane e duelli offline per codice o su un solo dispositivo.",
-      "Grafica vettoriale SVG per cacciatori, mostri, Signori, cavalcature e dotazione indossata nella 0.8.3, con sfondi di battaglia a strati e meteo. Le tile della mappa usano ancora pixel art, gli effetti uniscono vettori e pixel, e la 0.9 prevede di unificarli in grafica vettoriale.",
-      "Voci sintetiche per ogni personaggio e mostro più la voce narrante Il Margine, in inglese e portoghese del Brasile, insieme a tavolozze per daltonismo, simboli di forma, controllo vocale locale su Android, durata del testo regolabile e diagrammi dal vivo.",
+      "Voci sintetiche per i Signori e i personaggi, in inglese e portoghese del Brasile, insieme a tavolozze per daltonismo, simboli di forma, controllo vocale locale su Android, durata del testo regolabile e diagrammi dal vivo.",
       "Erbario e bestiario con 12 piante e animali, 24 Stranezze che modificano le regole della partita e 15 imprese su PC, più 1 impresa cartolina esclusiva Android per 16 in totale.",
       "Gioca con mouse, tastiera, touch o supporto parziale al controller, con supporto completo previsto per la 0.9. Interfaccia e sottotitoli coprono 14 lingue."
     ]
   },
-  "demo": {
-    "title": "Scarica la demo gratis per PC",
-    "intro": "Prova Dawnbringer gratuitamente su Windows, macOS o Linux, senza limiti di tempo. Giochi la partita completa di tre settimane con una selezione iniziale per il cacciatore, mentre le 22 stanze permanenti della Casa restano chiuse.",
-    "version": "Versione {version}.",
-    "includesTitle": "Cosa include la demo",
-    "includes": [
-      "Personalizzazione completa del cacciatore prima di ogni partita, inclusi sesso, pelle, occhi, capelli, abiti e nome.",
-      "2 bonus iniziali, Riposta e Primo Sangue, e 2 armi iniziali, Clava di Ferro e Vecchia Balestra.",
-      "2 prime classi, Spadaccino e Arciere, e le loro 4 seconde classi: Crociato, Cavaliere, Cacciatore e Bardo.",
-      "La partita completa di tre settimane in tutte le regioni, con eventi di strada, botteghe per singolo slot, voti opzionali che scambiano regole più dure per oro extra e boss settimanali chiamati Signori.",
-      "Le 4 famiglie iniziali di oggetti, gruppi tematici di dotazione che attivano bonus di set a 2, 4 o 6 pezzi.",
-      "Un salvataggio separato dal gioco completo. Le 22 stanze permanenti della Casa, che sbloccano altri 4 bonus, 4 armi, 4 prime classi, 6 famiglie di oggetti e borse iniziali di oro più capienti, arrivano con il gioco completo."
-    ],
-    "windows": "Windows",
-    "windowsNote": "Windows 10 o 11, 64 bit. Scarica l'archivio .zip, estrailo ed esegui DawnbringerDemo.exe senza installatore. Poiché il file non è ancora firmato digitalmente, Windows SmartScreen può mostrare un avviso una volta. Fai clic su Ulteriori informazioni, poi su Esegui comunque.",
-    "macos": "macOS",
-    "macosNote": "App universale per Mac con Apple silicon e Intel. Estrai l'archivio e trascina Dawnbringer in Applicazioni.",
-    "macosOpen": "Apple non ha ancora autenticato l'app, quindi macOS blocca il primo avvio. Fai clic con il tasto destro o Control-clic sull'app e scegli Apri. Se Apri non compare, vai in Impostazioni di Sistema > Privacy e sicurezza e fai clic su Apri comunque.",
-    "linux": "Linux",
-    "linuxNote": "Archivio x86_64. Estrailo ed esegui DawnbringerDemo.x86_64. Richiede driver grafici compatibili con OpenGL 3.3.",
-    "download": "Scarica ({size})",
-    "checksums": "Verifica i download con le somme SHA-256",
-    "android": "Vuoi giocare su Android? Sia il gioco completo, gratuito per i tester, sia un'app separata per la demo gratuita sono aperti nel nostro test chiuso su Google Play.",
-    "androidLink": "Apri la guida Android",
-    "ios": "iPhone e iPad sono previsti e non sono ancora disponibili."
-  },
-  "beta": {
-    "title": "Partecipa al test chiuso Android",
-    "testCardCaption": "Schermata annotata del pagamento di prova di Google Play. La X rossa cancella l'importo simulato. I riquadri verdi evidenziano \"Test card, always approves\" e la conferma di Google che non verrà addebitato nulla.",
-    "paymentNoticeTitle": "Costo zero per i tester. Verifica che il metodo di pagamento riporti \"Test card, always approves\".",
-    "paymentNoticeText": "Google Play simula un acquisto per le app a pagamento in test chiuso, quindi un prezzo fittizio, come R$9.99 nello screenshot qui sotto, compare comunque sullo schermo anche se nulla viene addebitato. Se invece vedi la tua carta reale o un altro metodo reale, fermati e NON confermare. Scrivici e abiliteremo il tuo account tester:",
-    "intro": "Gioca gratis alla versione completa per Android prima del lancio. L'iscrizione richiede quattro rapidi passaggi, oppure puoi installare qui sotto la demo gratuita Android separata senza schermata di pagamento.",
-    "step1": "Apri il Gruppo Google dei tester e fai clic su \"Join group\" per unirti. Nella finestra che si apre, clicca di nuovo su \"Join group\" in basso finché la pagina dice \"Successfully joined the group\". Aprire soltanto la pagina non ti aggiunge.",
-    "step1Link": "Apri il gruppo tester",
-    "step2": "Con lo stesso account Google, apri la pagina di test di Google Play e fai clic su \"Become a tester\". Attendi che la pagina mostri \"You are a tester.\"",
-    "step2Link": "Apri la pagina di test",
-    "step3": "Apri il gioco sul tuo telefono o tablet Android su Google Play, indicato come \"Dawnbringer (Early Access)\", e tocca il pulsante blu con il prezzo. Se Google Play dice che la pagina non è stata trovata, controlla di aver completato il passaggio 2 con lo stesso account e attendi qualche minuto.",
-    "step3Link": "Apri su Google Play",
-    "note": "L'accesso gratuito da tester termina al lancio pubblico. Partecipare al test chiuso non include l'acquisto della versione finale.",
-    "helpTitle": "Risoluzione problemi",
-    "accountHelp": "Usa un solo account Google in ogni passaggio, nel Gruppo Google, nella pagina di test e nell'app Google Play Store sul telefono. Controlla l'icona del profilo su ogni schermo se hai più account.",
-    "paymentTitle": "Perché Google Play mostra un prezzo se il test è gratuito?",
-    "paymentHelp": "Le app a pagamento in test chiuso su Google Play passano dalla schermata di pagamento usando \"Test card, always approves\". Con quella carta di prova selezionata, l'acquisto è simulato e non viene prelevato denaro. Se vedi un metodo reale, annulla e verifica di aver usato lo stesso account in tutti i passaggi, oppure scrivici:",
-    "unavailableTitle": "Google Play dice che l'app non è disponibile o non trovata",
-    "unavailableHelp": "Verifica di esserti unito al Gruppo Google e di aver premuto \"Become a tester\" con l'account del Play Store, attendi alcuni minuti e ricarica la pagina di test. Se l'accesso fallisce ancora, invia uno screenshot del messaggio, senza dati di pagamento, a",
-    "buttonsNote": "Usa sempre lo stesso account Google connesso al Play Store del tuo Android. Gli screenshot mostrano l'interfaccia inglese di Google, e ogni pulsante evidenziato in verde si trova nella stessa posizione in tutte le lingue.",
-    "step1Title": "Unisciti al gruppo tester",
-    "shotGroup": "Pagina del Gruppo Google. Clicca su \"Join group\", evidenziato in verde.",
-    "shotJoin": "Finestra di conferma. Clicca su \"Join group\" in basso e lascia il nome invariato.",
-    "step2Title": "Diventa tester",
-    "shotOptin": "Pagina di adesione al test. Clicca su \"Become a tester\".",
-    "shotTester": "Confermato. Ora la pagina mostra \"You are a tester.\"",
-    "step3Title": "Apri la pagina sullo store Android",
-    "shotStore": "Google Play su Android. Tocca il pulsante blu del prezzo per aprire il pagamento di prova.",
-    "step4Title": "Installa gratis con la carta di prova",
-    "step4": "Nella schermata di pagamento di Google Play, verifica che il metodo dica \"Test card, always approves\" e che Google segnali che è un ordine di prova. Tocca \"1-tap buy\" per installare senza costi.",
-    "demoTitle": "Preferisci la demo Android gratuita senza schermata di pagamento?",
-    "demoText": "Dawnbringer Demo è un'app gratuita separata senza alcun passaggio di pagamento di prova. Dopo aver completato il passaggio 1 qui sopra, iscriviti alla pagina di test della demo con lo stesso account Google e installala da Google Play.",
-    "demoTestLink": "Apri pagina di test della demo",
-    "demoInstallLink": "Installa demo Android"
-  },
-  "duel": {
-    "title": "Codice duello",
-    "lead": "Un amico ti ha sfidato a un duello offline su Dawnbringer. Copia il codice qui sotto e incollalo nel gioco.",
-    "copy": "Copia codice",
-    "copied": "Codice copiato.",
-    "copyFailed": "Copia automatica non riuscita. Il codice è selezionato così puoi copiarlo a mano.",
-    "steps": "Apri Dawnbringer, scegli Duello e incolla il codice per affrontare il suo cacciatore.",
-    "noGame": "Non hai ancora Dawnbringer?",
-    "get": "Scarica la demo gratis",
-    "noCodeTitle": "Nessun codice duello in questo link",
-    "noCode": "Questo link non contiene un codice duello valido. Parte dell'indirizzo potrebbe essere stata tagliata durante la copia o l'invio.",
-    "howTo": "Chiedi al tuo amico di aprire Dawnbringer, selezionare Duello, toccare Condividi e inviarti un nuovo link.",
-    "needsJs": "Attiva JavaScript nel browser per visualizzare e copiare il codice duello."
-  },
-  "press": {
-    "title": "Press kit",
-    "intro": "Scheda tecnica, loghi, key art e screenshot 1920x1080 liberi per articoli, stream e video.",
-    "factsTitle": "Scheda tecnica",
-    "developer": "Sviluppatore",
-    "developerValue": "PraiseTC, creato da gmunaro in Brasile",
-    "release": "Data di uscita",
-    "releaseValue": "Da annunciare",
-    "platforms": "Piattaforme",
-    "platformsValue": "Demo gratuita per PC disponibile ora su Windows, macOS e Linux. Gioco completo e demo gratuita separata in test chiuso Google Play su Android. Previsti Steam Early Access su Windows e Apple App Store. Se un aggiornamento rende incompatibili i salvataggi, le note di rilascio lo segnaleranno prima della pubblicazione.",
-    "price": "Prezzo",
-    "priceValue": "Demo gratuita su PC e nel test chiuso Android. Test chiuso del gioco completo gratuito per i tester. Prezzo previsto in Steam Early Access: US$ 8.99.",
-    "languages": "Lingue",
-    "languagesValue": "14 lingue per interfaccia e sottotitoli: inglese, portoghese (Brasile), spagnolo, francese, tedesco, italiano, russo, ucraino, polacco, turco, giapponese, coreano, cinese semplificato, cinese tradizionale. Audio vocale sintetico in inglese e portoghese (Brasile).",
-    "engine": "Motore",
-    "website": "Sito web",
-    "contact": "Contatti",
-    "social": "Social",
-    "descriptionTitle": "Informazioni su Dawnbringer",
-    "description": "Dawnbringer è un roguelike auto-battler dark fantasy senza casualità. Il sole si è spezzato e il mondo è congelato, lasciando schegge luminose di metallo solare come unico calore e moneta. Ogni settimana un boss regionale chiamato Signore arriva per riscuotere le tasse.\n\nOgni partita dura tre settimane attraverso regioni coperte di nebbia. Il combattimento si svolge automaticamente senza dadi e il gioco non mostra mai probabilità di vittoria. Ogni nemico porta equipaggiamento reale e visibile che esamini prima di entrare. Il tuo unico avviso è la Pietra della Disperazione, una scheggia solare sotto vetro che si oscura solo davanti a uno scontro mortale e tace contro i Signori. Alla fine delle settimane 1 e 2 puoi combattere per la taglia oppure pagare la decima, pari al 30% della borsa o al minimo settimanale, a seconda di quale sia maggiore. La settimana 3 non ammette decima.\n\nPrima di lasciare la Casa, sposti oro dalla banca sicura nella borsa per pagare equipaggiamento, potenziamenti e servizi lungo la strada. La morte prende la borsa, mai la banca, e dopo ogni Signore decidi se tornare a casa a depositare l'oro o proseguire in una settimana più dura. Anche le partite passate lasciano il segno nel mondo: i cacciatori caduti risorgono con le loro vecchie build per darti la caccia, un cacciatore perso nella settimana 2 o 3 può occupare il seggio di un Signore come eretico, e le classifiche online opzionali portano i cacciatori di altri giocatori nelle tane come rivali accanto ai duelli offline tramite codice.",
-    "mediaTitle": "Logo, key art e screenshot",
-    "zip": "Scarica il press kit completo (.zip, {size})",
-    "logo": "Logo (PNG, trasparente)",
-    "icon": "Icona (PNG, 512x512)",
-    "keyart": "Key art con logo (PNG, 1920x1080)",
-    "keyartNoLogo": "Key art senza logo (PNG, 1920x1080)",
-    "screensNote": "Tutti gli screenshot sono file PNG in 1920x1080 dalla versione 0.8.3.",
-    "creditsTitle": "Crediti",
-    "credits": [
-      "Design, codice e direzione: gmunaro, PraiseTC",
-      "Grafica: personaggi, dotazione, capelli, abiti, effetti e quattro elementi UI vettoriali disegnati in codice SVG con Anthropic Claude sotto la direzione di gmunaro; corpi base del cacciatore tracciati da Google Gemini 3 Pro Image; 18 sfondi di battaglia, 16 icone di Stranezze e 17 marcatori di mappa creati con OpenAI GPT Image e ridotti alla tavolozza del gioco; tile della mappa e pixel art restante generati da script scritti con assistenti di codice IA.",
-      "Musica: Juhani Junkala (CC0); la musica notturna del Signore e i temi dei PNG sono composti in codice con Anthropic Claude e renderizzati da campioni VSCO 2 Community Edition (CC0).",
-      "Effetti sonori: Kenney, StarNinjas, Oiboo (CC0) e suoni sintetizzati originali.",
-      "Audio ambientale e creature: registrazioni sul campo da freesound.org (CC0).",
-      "Voci: sintesi vocale ElevenLabs Eleven v4 e Google Gemini 3.8 Flash TTS per la voce narrante. Nessuna voce umana è stata registrata o clonata.",
-      "Font: Kenney Pixel e Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, GNU Unifont, Noto Sans e Noto Sans CJK (SIL Open Font License 1.1).",
-      "Testo e traduzioni: testo inglese redatto con modelli linguistici IA e curato da gmunaro; 13 traduzioni prodotte con modelli linguistici IA, verificate con test automatici e non ancora revisionate da madrelingua."
-    ],
-    "contactTitle": "Contatti",
-    "contactText": "Per stampa, chiavi recensione o creator, scrivi a"
+  "changelog": {
+    "title": "Cronologia aggiornamenti",
+    "description": "Ogni aggiornamento di Dawnbringer e le novità di ogni versione.",
+    "demoSuffix": "Demo {os}",
+    "more": "Vedi tutta la cronologia"
   },
   "footer": {
     "privacy": "Informativa sulla privacy",
@@ -247,59 +300,14 @@
     "changelog": "Cronologia"
   },
   "suggest": {
-    "text": "Questa pagina è disponibile anche in italiano.",
-    "go": "Leggi in italiano",
-    "dismiss": "Chiudi"
-  },
-  "notFound": {
-    "text": "Questa pagina non esiste.",
-    "back": "Torna alla home"
-  },
-  "changelog": {
-    "title": "Cronologia aggiornamenti",
-    "description": "Ogni aggiornamento di Dawnbringer e le novità di ogni versione.",
-    "demoSuffix": "Demo {os}"
-  },
-  "why": {
-    "title": "Cosa lo distingue",
-    "items": {
-      "read": {
-        "title": "Leggi il nemico, non i dadi",
-        "text": "Il combattimento procede da solo senza fortuna. Ogni nemico mostra la sua vera dotazione prima dello scontro, e la Pietra della Disperazione, il tuo avviso di battaglia mortale, si oscura solo se quel combattimento ti ucciderebbe.",
-        "alt": "Il segno scuro della Pietra della Disperazione sopra un gruppo di nemici sulla mappa."
-      },
-      "build": {
-        "title": "Build profonde a ogni partita",
-        "text": "Scegli bonus iniziale e arma, avanza lungo due livelli di classe dopo ogni boss settimanale, traccia abilità attive sulla mappa e combina 105 oggetti di 10 famiglie di set con forgia senza fallimenti e carte mostro.",
-        "alt": "Il maestro di classe Abel Tarrow offre le prime due classi, Spadaccino e Arciere."
-      },
-      "return": {
-        "title": "Le partite passate tornano a cercarti",
-        "text": "I cacciatori caduti risorgono nelle partite future con il loro vecchio equipaggiamento, e uno di loro può persino prendere il posto di un Signore come eretico. Unisciti alla classifica settimanale opzionale e i cacciatori verificati di altri giocatori possono aspettarti nelle tane come rivali.",
-        "alt": "Sulla mappa, la carta di un cacciatore caduto risorto da una partita precedente, con parte dell'oro che aveva perso."
-      }
-    }
-  },
-  "whatsnew": {
-    "title": "Novità nella 0.8",
-    "items": [
-      "Grafica vettoriale SVG per cacciatori, mostri, Signori, cavalcature e dotazione indossata, con sfondi di battaglia a strati e meteo. Le tile della mappa usano ancora pixel art nella 0.8.3, gli effetti uniscono vettori e pixel, e la 0.9 prevede di unificarli in grafica vettoriale.",
-      "Sfida settimanale e classifica online. Tutti giocano la stessa mappa e un server riproduce le partite per verificare i punteggi. Scegli se condividere la tua città, solo il tuo paese o nessun luogo, tenendo le tue partite fuori dalle classifiche pubbliche, e i cacciatori di altri giocatori possono apparire nelle tane come rivali.",
-      "Duelli offline. Scambia il codice di un cacciatore con un amico o fai scontrare due cacciatori salvati sullo stesso dispositivo.",
-      "8 abilità attive con ricarica a round e 18 nodi che cambiano le regole nell'albero delle abilità, più botteghe specializzate per slot di equipaggiamento.",
-      "Voci del cacciatore coerenti con il sesso scelto, una voce narrante chiamata Il Margine che commenta la partita e doppiaggio completo in portoghese del Brasile.",
-      "Miglioramenti all'accessibilità con tavolozze per protanopia, deuteranopia e tritanopia, simboli di forma su ogni segnale cromatico, controllo vocale locale su Android e diagrammi dal vivo.",
-      "Un'app separata per la demo gratuita su Android nel test chiuso di Google Play."
-    ],
-    "more": "Vedi tutta la cronologia"
-  },
-  "community": {
-    "title": "Stampa e comunità",
-    "press": "Loghi, key art, screenshot 1920x1080 e scheda tecnica per articoli e video.",
-    "follow": "Segui Dawnbringer"
+    "go": "Leggi in italiano"
   },
   "qr": {
     "show": "Mostra il codice QR",
     "scan": "Inquadralo con il telefono"
+  },
+  "notFound": {
+    "text": "Questa pagina non esiste.",
+    "back": "Torna alla home"
   }
 }
