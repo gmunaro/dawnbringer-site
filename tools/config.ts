@@ -78,6 +78,11 @@ export const BETA: { group: string; test: string; install: string; demoTest: str
  */
 export const SHOTS = ["night", "landlord", "battle", "stone", "risen", "rival", "board", "camp", "shop", "build", "a11y", "event"] as const;
 export type ShotId = (typeof SHOTS)[number];
+/**
+ * Shots left out of the press kit, with their pictures deleted; the others keep their numbers. "landlord" shows a
+ * line the game is rewriting: once a release has the new one, make the pictures again (README) and empty this list.
+ */
+export const HELD_SHOTS: readonly ShotId[] = ["landlord"];
 
 /**
  * Where every "Play free on Android" button leads: a page of this site ("beta/", in the visitor's

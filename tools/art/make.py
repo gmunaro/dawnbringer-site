@@ -4,7 +4,8 @@
     python tools/art/make.py --game <checkout of the game> --takes <recordings> [lands landlords items risen words fight]
 
 --game is a checkout of the game's repo at the release the site describes. --takes holds what only the running
-game can give, recorded from its fight scene and its walk: loss.mp4, loss.json, win.mp4, win.json and risen/walk_NN.png. With no step
+game can give, recorded from its fight scene and its walk: loss and win, each .mp4 and .json, the same four as
+*-tall (the Landlord nearer, for phones) and risen/walk_NN.png. With no step
 named it does all six; then `bun run build`. The opening's painting (src/assets/scene) is not made here.
 
   lands      src/assets/lands/<name>.webp         the backdrops of LANDS and GATE_DAWN

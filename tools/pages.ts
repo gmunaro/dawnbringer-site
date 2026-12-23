@@ -1,7 +1,7 @@
 // HTML of every page but the home (tools/home.ts), as plain template strings over the shared parts
 // (tools/parts.ts): the demo download, the Android guide, the press kit, the changelog, the duel code,
 // the privacy policy and the 404.
-import { BASE, BETA, CONTACT, LOCALES, SHOTS, SITE, SOCIALS } from "./config.ts";
+import { BASE, BETA, CONTACT, HELD_SHOTS, LOCALES, SHOTS, SITE, SOCIALS } from "./config.ts";
 import { asset, dateOf, esc, fill, footer, frame, getBlock, head, howTo, hrefOf, androidHref, pathOf, qrButton, SYSTEMS, topBar, type Ctx, type Demo, type Page, type ReleaseEntry } from "./parts.ts";
 import { qrSvg, qrUrl } from "./qr.ts";
 
@@ -196,9 +196,10 @@ export function pressPage(c: Ctx): Page {
   ].join("\n");
   const dl = (key: keyof typeof PRESS_FILES, label: string) => `<li><a href="${files}${PRESS_FILES[key]}" download>${esc(label)}</a></li>`;
   const thumbs = SHOTS.map((id, i) => {
+    if (HELD_SHOTS.includes(id)) return "";
     const s = t.screens.items[id];
     return `<li><a href="${files}screenshots/${String(i + 1).padStart(2, "0")}_${id}.png" title="${esc(s.caption)}" download><img src="${asset(`shots/${id}.webp`)}" width="640" height="360" loading="lazy" decoding="async" alt="${esc(s.alt)}"></a></li>`;
-  }).join("\n");
+  }).filter(Boolean).join("\n");
   const main = `<section class="first">
 <div class="first-text">
 <h1>${esc(t.press.title)}</h1>

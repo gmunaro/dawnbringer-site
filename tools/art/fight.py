@@ -1,11 +1,12 @@
 """Cuts the two recordings of the home page's fight into its clips and writes src/fight.json.
 
-    python tools/art/fight.py <folder with loss.mp4, loss.json, win.mp4, win.json>
+    python tools/art/fight.py <folder with loss.mp4, loss.json, win.mp4, win.json and the same four as *-tall>
 
 The recordings are 1920x1080 at 30 frames a second, made in the game with a fixed seed; the JSON beside each
 one is its timeline: [second, round, hunter's health, hunter's shield, Landlord's health, event]. CUTS says
 which seconds go in and how fast. Every number on the page comes from here, so a new recording only needs new
-CUTS. Needs ffmpeg and Pillow.
+CUTS. The -tall recordings are the same fights, blow by blow, with the Landlord standing nearer to the hunter,
+so both fill a phone held upright. Needs ffmpeg and Pillow.
 """
 import json, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -20,8 +21,9 @@ CUTS = {  # (from, to, speed)
     "win": [(2.4, 5.7, 1.25), (36.2, 41.67, 1.12)],
 }
 STANDOFF = 1.6  # the second of loss.mp4 with both standing still, for the pages that show one picture
-# The wide picture for windows that lie, and the part of it where the fight happens for the ones that stand.
-SHAPES = {"": "scale=1600:900:flags=lanczos", "-tall": "crop=1060:1080:440:0,scale=784:800:flags=lanczos"}
+# The wide picture for windows that lie, and the fight's part of the nearer one for the ones that stand: 300 x 360
+# of the game's 640 x 360 units, which src/site.css counts on to place the fighters' feet.
+SHAPES = {"": "scale=1600:900:flags=lanczos", "-tall": "crop=900:1080:417:0"}
 
 
 def ffmpeg(*args) -> None:
@@ -31,7 +33,7 @@ def ffmpeg(*args) -> None:
 def clip(name: str, shape: str) -> None:
     inputs, graph = [], ""
     for i, (a, b, speed) in enumerate(CUTS[name]):
-        inputs += ["-ss", a, "-t", round(b - a, 3), "-i", SRC / f"{name}.mp4"]
+        inputs += ["-ss", a, "-t", round(b - a, 3), "-i", SRC / f"{name}{shape}.mp4"]
         graph += f"[{i}:v]setpts=(PTS-STARTPTS)/{speed},fps=30,{SHAPES[shape]},setsar=1[v{i}];"
     graph += "".join(f"[v{i}]" for i in range(len(CUTS[name]))) + f"concat=n={len(CUTS[name])}:v=1[v]"
     video, last = OUT / f"{name}{shape}.mp4", OUT / f"{name}{shape}.png"
