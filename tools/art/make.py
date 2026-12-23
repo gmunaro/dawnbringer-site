@@ -256,9 +256,11 @@ def words() -> None:
     out = []
     for name, look in LANDLORDS.items():
         boss = bosses[f"the_{name}"]
+        # A Landlord with variants goes by the name of the one whose rig is on the page.
+        shown = next((v for v in boss.get("variants", []) if v["key"] == f"the_{look.get('rig', name)}"), boss)
         out.append({
             "id": name, "land": look["land"], "weather": look["weather"], "big": look.get("big", False), "x": look.get("x", 50),
-            "name": said(boss["name"]), "region": said(regions[boss["biome"]]["name"]), "line": said(lore[f"the_{name}_approach"]["text"]),
+            "name": said(shown["name"]), "region": said(regions[boss["biome"]]["name"]), "line": said(lore[f"the_{name}_approach"]["text"]),
         })
     (ROOT / "src/landlords.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", "utf-8", newline="\n")
 
