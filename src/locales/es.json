@@ -187,7 +187,7 @@
     "price": "Precio",
     "priceValue": "Demo gratuita en PC y en la prueba cerrada de Android. Prueba cerrada del juego completo gratis para testers. Precio previsto en Steam Early Access: US$ 8.99.",
     "languages": "Idiomas",
-    "languagesValue": "14 idiomas de interfaz y subtítulos: inglés, portugués (Brasil), español, francés, alemán, italiano, ruso, ucraniano, polaco, turco, japonés, coreano, chino simplificado, chino tradicional. Voces sintéticas en inglés y portugués (Brasil).",
+    "languagesValue": "14 idiomas de interfaz y subtítulos: inglés, portugués (Brasil), español, francés, alemán, italiano, ruso, ucraniano, polaco, turco, japonés, coreano, chino simplificado, chino tradicional.",
     "engine": "Motor",
     "website": "Sitio web",
     "contact": "Contacto",
@@ -207,7 +207,7 @@
       "Música: Juhani Junkala (CC0); la música nocturna del Terrateniente y los temas de PNJ están compuestos en código con Anthropic Claude y renderizados con muestras de VSCO 2 Community Edition (CC0).",
       "Efectos de sonido: Kenney, StarNinjas, Oiboo (CC0) y sonidos sintetizados originales.",
       "Ambiente y sonidos de criaturas: grabaciones de campo de freesound.org (CC0).",
-      "Voces: habla sintética de ElevenLabs Eleven v4 y Google Gemini 3.8 Flash TTS. No se grabó ni clonó ninguna voz humana.",
+      "Toses y suspiros del cazador: 22 sonidos generados con ElevenLabs Eleven v4. No se clonó ninguna voz.",
       "Fuentes: Kenney Pixel y Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans y Noto Sans CJK (SIL Open Font License 1.1).",
       "Texto y traducciones: texto en inglés redactado con modelos de lenguaje de IA y editado por gmunaro; 13 traducciones producidas con modelos de lenguaje de IA, revisadas mediante pruebas automáticas y aún sin revisión de hablantes nativos."
     ],
@@ -282,7 +282,7 @@
       "35 tipos de enemigos con patrullas, hordas, emboscadores, guardianes y mímicos, además de 31 eventos fijos, 4 gremios con contratos y 9 votos opcionales, desventajas que suman 10% de oro por victoria cada una.",
       "Los cazadores caídos resurgen y te cazan en partidas futuras, un cazador caído en la semana 2 o 3 puede ocupar el asiento de un Terrateniente como hereje y puedes enfrentar o matar a 11 PNJ mortales.",
       "Desafío semanal idéntico para todos verificado por repetición en servidor con tablero en línea opcional por ciudad, región o país, rivales en línea en guaridas y duelos sin conexión por código o en un dispositivo.",
-      "Voces sintéticas para Terratenientes y personajes, en inglés y portugués de Brasil, junto a paletas para daltonismo, marcas de forma en cada señal de color, control por voz local en Android, duración de texto ajustable y diagramas en vivo.",
+      "Paletas para daltonismo, marcas de forma en cada señal de color, control por voz local en Android, duración de texto ajustable y diagramas en vivo.",
       "Herbario y bestiario con 12 plantas y animales, 24 Curiosidades que cambian reglas de la partida y 15 logros en PC, más 1 logro de postal exclusivo de Android para 16 en total.",
       "Juega con ratón, teclado, pantalla táctil o soporte parcial para mando, con soporte completo planeado para la 0.9. La interfaz y los subtítulos cubren 14 idiomas."
     ]
