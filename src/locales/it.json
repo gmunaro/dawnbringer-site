@@ -187,7 +187,7 @@
     "price": "Prezzo",
     "priceValue": "Demo gratuita su PC e nel test chiuso Android. Test chiuso del gioco completo gratuito per i tester. Prezzo previsto in Steam Early Access: US$ 8.99.",
     "languages": "Lingue",
-    "languagesValue": "14 lingue per interfaccia e sottotitoli: inglese, portoghese (Brasile), spagnolo, francese, tedesco, italiano, russo, ucraino, polacco, turco, giapponese, coreano, cinese semplificato, cinese tradizionale. Audio vocale sintetico in inglese e portoghese (Brasile).",
+    "languagesValue": "14 lingue per interfaccia e sottotitoli: inglese, portoghese (Brasile), spagnolo, francese, tedesco, italiano, russo, ucraino, polacco, turco, giapponese, coreano, cinese semplificato, cinese tradizionale.",
     "engine": "Motore",
     "website": "Sito web",
     "contact": "Contatti",
@@ -207,7 +207,7 @@
       "Musica: Juhani Junkala (CC0); la musica notturna del Signore e i temi dei PNG sono composti in codice con Anthropic Claude e renderizzati da campioni VSCO 2 Community Edition (CC0).",
       "Effetti sonori: Kenney, StarNinjas, Oiboo (CC0) e suoni sintetizzati originali.",
       "Audio ambientale e creature: registrazioni sul campo da freesound.org (CC0).",
-      "Voci: sintesi vocale ElevenLabs Eleven v4 e Google Gemini 3.8 Flash TTS. Nessuna voce umana è stata registrata o clonata.",
+      "Tosse e sospiri del cacciatore: 22 suoni generati con ElevenLabs Eleven v4. Nessuna voce è stata clonata.",
       "Font: Kenney Pixel e Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans e Noto Sans CJK (SIL Open Font License 1.1).",
       "Testo e traduzioni: testo inglese redatto con modelli linguistici IA e curato da gmunaro; 13 traduzioni prodotte con modelli linguistici IA, verificate con test automatici e non ancora revisionate da madrelingua."
     ],
@@ -282,7 +282,7 @@
       "35 tipi di nemici fra pattuglie, branchi, imboscati, guardiani e mimic, 31 eventi fissi, 4 gilde con contratti e 9 voti opzionali, svantaggi che aggiungono il 10% di oro alla vittoria ciascuno.",
       "I cacciatori caduti risorgono e ti danno la caccia nelle partite successive, un cacciatore perso nella settimana 2 o 3 può prendere il posto di un Signore come eretico, e puoi affrontare o uccidere 11 PNG mortali.",
       "Sfida settimanale identica per tutti verificata tramite replay sul server con classifica online opzionale per città, regione o nazione, rivali online nelle tane e duelli offline per codice o su un solo dispositivo.",
-      "Voci sintetiche per i Signori e i personaggi, in inglese e portoghese del Brasile, insieme a tavolozze per daltonismo, simboli di forma, controllo vocale locale su Android, durata del testo regolabile e diagrammi dal vivo.",
+      "Tavolozze per daltonismo, simboli di forma, controllo vocale locale su Android, durata del testo regolabile e diagrammi dal vivo.",
       "Erbario e bestiario con 12 piante e animali, 24 Stranezze che modificano le regole della partita e 15 imprese su PC, più 1 impresa cartolina esclusiva Android per 16 in totale.",
       "Gioca con mouse, tastiera, touch o supporto parziale al controller, con supporto completo previsto per la 0.9. Interfaccia e sottotitoli coprono 14 lingue."
     ]

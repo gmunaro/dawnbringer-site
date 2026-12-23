@@ -187,7 +187,7 @@
     "price": "Fiyat",
     "priceValue": "PC'de ve Android kapalı testinde ücretsiz demo. Tam oyunun Android kapalı testi testçilere ücretsiz. Planlanan Steam Early Access fiyatı: US$ 8.99.",
     "languages": "Diller",
-    "languagesValue": "14 arayüz ve altyazı dili: İngilizce, Portekizce (Brezilya), İspanyolca, Fransızca, Almanca, İtalyanca, Rusça, Ukraynaca, Lehçe, Türkçe, Japonca, Korece, Basitleştirilmiş Çince, Geleneksel Çince. İngilizce ve Portekizce (Brezilya) sentetik seslendirme.",
+    "languagesValue": "14 arayüz ve altyazı dili: İngilizce, Portekizce (Brezilya), İspanyolca, Fransızca, Almanca, İtalyanca, Rusça, Ukraynaca, Lehçe, Türkçe, Japonca, Korece, Basitleştirilmiş Çince, Geleneksel Çince.",
     "engine": "Motor",
     "website": "Web sitesi",
     "contact": "İletişim",
@@ -207,7 +207,7 @@
       "Müzik: Juhani Junkala (CC0); Ev sahibi gece müziği ve NPC temaları Anthropic Claude ile kod olarak bestelenip VSCO 2 Community Edition örnekleriyle (CC0) işlendi.",
       "Ses efektleri: Kenney, StarNinjas, Oiboo (CC0) ve özgün sentezlenmiş sesler.",
       "Ortam ve yaratık sesleri: freesound.org saha kayıtları (CC0).",
-      "Seslendirmeler: ElevenLabs Eleven v4 ve Google Gemini 3.8 Flash TTS ile üretilen sentetik konuşma. Hiçbir insan sesi kaydedilmedi ya da klonlanmadı.",
+      "Avcının öksürük ve iç çekişleri: ElevenLabs Eleven v4 ile üretilmiş 22 ses. Hiç kimsenin sesi klonlanmadı.",
       "Yazı tipleri: Kenney Pixel ve Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans ve Noto Sans CJK (SIL Open Font License 1.1).",
       "Metin ve çeviriler: İngilizce metinler yapay zekâ dil modelleriyle taslaklanıp gmunaro tarafından düzenlendi; 13 çeviri yapay zekâ dil modelleriyle üretildi, otomatik testlerle denetlendi ve henüz ana dili konuşanlarca gözden geçirilmedi."
     ],
@@ -282,7 +282,7 @@
       "Devriyeler, sürüler, pusucular, muhafızlar ve mimikler dahil 35 düşman türü, 31 sabit yol olayı, sözleşmeli 4 lonca ve her biri zafer altınını %10 artıran zorluklar sunan 9 isteğe bağlı adak.",
       "Düşen avcılar sonraki koşularda dirilip seni avlar, 2. ya da 3. haftada düşen bir avcı sapkın olarak bir Ev sahibinin yerini alabilir ve 11 ölümlü NPC ile savaşıp onları öldürebilirsin.",
       "Sunucu tekrarıyla doğrulanan ortak haftalık meydan okuma, şehir, bölge ya da ülkeye göre isteğe bağlı çevrim içi sıralama, inlerde çevrim içi rakipler ve kodla ya da tek cihazda çevrim dışı düellolar.",
-      "Ev sahipleri ve karakterler için İngilizce ve Brezilya Portekizcesiyle sentetik sesler; ayrıca renk körlüğü paletleri, her renk ipucunda şekil işaretleri, Android'de cihaz içi sesle kontrol, ayarlanabilir metin süresi ve canlı seçenek şemaları.",
+      "Renk körlüğü paletleri, her renk ipucunda şekil işaretleri, Android'de cihaz içi sesle kontrol, ayarlanabilir metin süresi ve canlı seçenek şemaları.",
       "12 bitki ve hayvandan oluşan katalog, koşu kurallarını büken 24 Tuhaf nesne ve PC'de 15 oyun içi başarım, Android'de özel kartpostal başarımıyla birlikte 16.",
       "Fare, klavye, dokunmatik veya kısmi kontrolcü desteğiyle oyna, tam kontrolcü desteği 0.9 için planlandı. Arayüz ve altyazılar 14 dili kapsar."
     ]

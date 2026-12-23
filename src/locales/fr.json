@@ -187,7 +187,7 @@
     "price": "Prix",
     "priceValue": "Démo gratuite sur PC et en test fermé Android. Test fermé du jeu complet gratuit pour les testeurs. Prix prévu en Steam Early Access : US$ 8.99.",
     "languages": "Langues",
-    "languagesValue": "14 langues pour l'interface et les sous-titres : anglais, portugais (Brésil), espagnol, français, allemand, italien, russe, ukrainien, polonais, turc, japonais, coréen, chinois simplifié, chinois traditionnel. Voix synthétiques en anglais et en portugais (Brésil).",
+    "languagesValue": "14 langues pour l'interface et les sous-titres : anglais, portugais (Brésil), espagnol, français, allemand, italien, russe, ukrainien, polonais, turc, japonais, coréen, chinois simplifié, chinois traditionnel.",
     "engine": "Moteur",
     "website": "Site web",
     "contact": "Contact",
@@ -207,7 +207,7 @@
       "Musique : Juhani Junkala (CC0) ; la partition nocturne du Seigneur et les thèmes des PNJ sont composés en code avec Anthropic Claude et rendus à partir d'échantillons VSCO 2 Community Edition (CC0).",
       "Effets sonores : Kenney, StarNinjas, Oiboo (CC0) et sons synthétisés originaux.",
       "Ambiances et cris de créatures : enregistrements de terrain de freesound.org (CC0).",
-      "Voix : synthèse vocale ElevenLabs Eleven v4 et Google Gemini 3.8 Flash TTS. Aucune voix humaine n'a été enregistrée ni clonée.",
+      "Toux et soupirs du chasseur : 22 sons générés avec ElevenLabs Eleven v4. Aucune voix n'a été clonée.",
       "Polices : Kenney Pixel et Kenney Mini (CC0) ; Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans et Noto Sans CJK (SIL Open Font License 1.1).",
       "Texte et traductions : texte anglais rédigé avec des modèles de langage IA et édité par gmunaro ; 13 traductions produites avec des modèles de langage IA, vérifiées par tests automatisés et pas encore relues par des locuteurs natifs."
     ],
@@ -282,7 +282,7 @@
       "35 types d'ennemis dont patrouilles, meutes, embusqués, gardiens et mimiques, 31 événements fixes, 4 guildes avec contrats et 9 vœux optionnels, des handicaps ajoutant 10% d'or de victoire chacun.",
       "Vos chasseurs tombés se relèvent et vous traquent dans les parties suivantes, un chasseur perdu en semaine 2 ou 3 peut prendre le siège d'un Seigneur en hérétique, et vous pouvez combattre ou tuer 11 PNJ mortels.",
       "Un défi hebdomadaire identique pour tous vérifié par relecture serveur avec classement en ligne optionnel par ville, région ou pays, rivaux en ligne en tanière et duels hors ligne par code ou sur un appareil.",
-      "Voix synthétiques pour les Seigneurs et les personnages, en anglais et en portugais du Brésil, avec palettes pour daltoniens, repères de forme, commande vocale locale sur Android, durée du texte réglable et schémas en direct.",
+      "Palettes pour daltoniens, repères de forme, commande vocale locale sur Android, durée du texte réglable et schémas en direct.",
       "Herbier et bestiaire de 12 plantes et animaux, 24 Curiosités qui plient les règles d'une partie et 15 exploits sur PC, plus 1 exploit de carte postale exclusif sur Android pour 16 au total.",
       "Jouez à la souris, au clavier, au tactile ou avec prise en charge partielle de la manette, la prise en charge complète étant prévue pour la 0.9. Interface et sous-titres couvrent 14 langues."
     ]

@@ -187,7 +187,7 @@
     "price": "Cena",
     "priceValue": "Darmowe demo na PC i w zamkniętych testach Android. Zamknięte testy pełnej gry są bezpłatne dla testerów. Planowana cena w Steam Early Access: US$ 8.99.",
     "languages": "Języki",
-    "languagesValue": "14 języków interfejsu i napisów: angielski, portugalski (Brazylia), hiszpański, francuski, niemiecki, włoski, rosyjski, ukraiński, polski, turecki, japoński, koreański, chiński uproszczony, chiński tradycyjny. Syntetyczne głosy po angielsku i portugalsku (Brazylia).",
+    "languagesValue": "14 języków interfejsu i napisów: angielski, portugalski (Brazylia), hiszpański, francuski, niemiecki, włoski, rosyjski, ukraiński, polski, turecki, japoński, koreański, chiński uproszczony, chiński tradycyjny.",
     "engine": "Silnik",
     "website": "Strona",
     "contact": "Kontakt",
@@ -207,7 +207,7 @@
       "Muzyka: Juhani Junkala (CC0); nocna muzyka Właściciela i motywy NPC skomponowane jako kod z pomocą Anthropic Claude i zrenderowane z próbek VSCO 2 Community Edition (CC0).",
       "Efekty dźwiękowe: Kenney, StarNinjas, Oiboo (CC0) oraz autorskie dźwięki syntetyzowane.",
       "Dźwięki otoczenia i stworzeń: nagrania terenowe z freesound.org (CC0).",
-      "Głosy: syntetyczna mowa ElevenLabs Eleven v4 i Google Gemini 3.8 Flash TTS. Nie nagrano ani nie sklonowano żadnego ludzkiego głosu.",
+      "Kaszel i westchnienia łowcy: 22 dźwięki wygenerowane w ElevenLabs Eleven v4. Żaden głos nie został sklonowany.",
       "Czcionki: Kenney Pixel i Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans i Noto Sans CJK (SIL Open Font License 1.1).",
       "Tekst i tłumaczenia: angielski tekst naszkicowany przy użyciu modeli językowych AI i zredagowany przez gmunaro; 13 tłumaczeń przygotowanych przez modele językowe AI, sprawdzonych testami automatycznymi i jeszcze nieprzejrzanych przez native speakerów."
     ],
@@ -282,7 +282,7 @@
       "35 typów wrogów, w tym patrole, watahy, zasadzki, strażnicy i mimiki, 31 stałych zdarzeń drogowych, 4 gildie z kontraktami i 9 opcjonalnych ślubów, utrudnień dających po +10% złota za wygraną.",
       "Polegli łowcy powstają i polują na ciebie w kolejnych wyprawach, łowca stracony w tygodniu 2 lub 3 może zasiąść na tronie Właściciela jako heretyk, a 11 śmiertelnych NPC możesz wyzwać lub zabić.",
       "Wspólne wyzwanie tygodnia weryfikowane przez odtworzenie na serwerze z opcjonalną tablicą online dla miasta, regionu lub kraju, rywalami online w legowiskach oraz pojedynkami offline przez kod albo na jednym urządzeniu.",
-      "Syntetyczne głosy Właścicieli i postaci po angielsku i w portugalskim brazylijskim, a także palety dla daltonistów, znaki kształtu przy każdym sygnale barwnym, lokalne sterowanie głosem na Androidzie, regulowany czas tekstu i schematy opcji na żywo.",
+      "Palety dla daltonistów, znaki kształtu przy każdym sygnale barwnym, lokalne sterowanie głosem na Androidzie, regulowany czas tekstu i schematy opcji na żywo.",
       "Zielnik i bestiariusz z 12 roślinami i zwierzętami, 24 Osobliwości zmieniające zasady wyprawy i 15 wyczynów na PC plus 1 wyczyn pocztówkowy wyłącznie na Androidzie, razem 16.",
       "Graj myszą, klawiaturą, dotykiem lub z częściową obsługą kontrolera, z pełną obsługą kontrolera planowaną na 0.9. Interfejs i napisy obejmują 14 języków."
     ]

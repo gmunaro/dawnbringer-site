@@ -187,7 +187,7 @@
     "price": "Price",
     "priceValue": "Free demo on PC and in Android closed testing. Android closed test of the full game is free for testers. Planned Steam Early Access price: US$ 8.99.",
     "languages": "Languages",
-    "languagesValue": "14 UI and subtitle languages: English, Portuguese (Brazil), Spanish, French, German, Italian, Russian, Ukrainian, Polish, Turkish, Japanese, Korean, Simplified Chinese, Traditional Chinese. Synthetic voice audio in English and Portuguese (Brazil).",
+    "languagesValue": "14 UI and subtitle languages: English, Portuguese (Brazil), Spanish, French, German, Italian, Russian, Ukrainian, Polish, Turkish, Japanese, Korean, Simplified Chinese, Traditional Chinese.",
     "engine": "Engine",
     "website": "Website",
     "contact": "Contact",
@@ -207,7 +207,7 @@
       "Music: Juhani Junkala (CC0); Landlord night score and NPC themes composed as code with Anthropic Claude, rendered from VSCO 2 Community Edition samples (CC0).",
       "Sound effects: Kenney, StarNinjas, Oiboo (CC0), and original synthesized sounds.",
       "Ambient and creature audio: field recordings from freesound.org (CC0).",
-      "Voices: synthetic speech from ElevenLabs Eleven v4 and Google Gemini 3.8 Flash TTS. No human voice was recorded or cloned.",
+      "Hunter coughs and sighs: 22 sounds generated with ElevenLabs Eleven v4. No voice was cloned.",
       "Fonts: Kenney Pixel and Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans, and Noto Sans CJK (SIL Open Font License 1.1).",
       "Text and translations: English text drafted with AI language models and edited by gmunaro; 13 translations produced with AI language models, checked by automated tests, and not yet reviewed by native speakers."
     ],
@@ -282,7 +282,7 @@
       "35 enemy types including patrols, packs, ambushers, guardians, and mimics, plus 31 fixed road events, 4 guilds with contracts, and 9 optional Vows, handicaps that add 10% victory gold each.",
       "Fallen hunters rise and hunt you in later runs, a hunter lost in week 2 or 3 can claim a Landlord's seat as a heretic, and you can fight or kill 11 mortal NPCs.",
       "A shared weekly challenge verified by server replay with an optional online board by city, region, or country, online lair rivals, and offline duels by code or on one device.",
-      "Synthetic voices for Landlords and characters, in English and Portuguese (Brazil), alongside colorblind palettes, shape marks on every color cue, on-device Android voice control, adjustable text duration, and live option diagrams.",
+      "Colorblind palettes, shape marks on every color cue, on-device Android voice control, adjustable text duration, and live option diagrams.",
       "A 12-entry herbarium and bestiary, 24 rule-bending Oddities, and 15 in-game feats on PC, plus 1 Android-only postcard feat for 16 on Android.",
       "Play with mouse, keyboard, touch, or partial controller support, with full controller support planned for 0.9. Interface and subtitles cover 14 languages."
     ]
