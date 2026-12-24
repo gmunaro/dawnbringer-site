@@ -204,8 +204,8 @@
     "credits": [
       "Design, código e direção: gmunaro, PraiseTC",
       "Arte: personagens, equipamentos, cabelos, trajes, efeitos e quatro peças de interface em vetor desenhados em código SVG com Anthropic Claude sob direção de gmunaro; corpos base do caçador traçados do Google Gemini 3 Pro Image; 18 fundos de batalha, 16 ícones de Achados e 17 marcadores de mapa feitos com OpenAI GPT Image reduzidos à paleta do jogo; mapa e pixel art restante gerados por scripts escritos com assistentes de código de IA.",
-      "Música: faixas principais geradas com Google Lyria; trilha noturna dos Senhorios, temas de NPC e camadas de percussão dos itens compostos em código com Anthropic Claude e renderizados com amostras do VSCO 2 Community Edition (CC0).",
-      "Efeitos sonoros: Kenney, StarNinjas, Oiboo (CC0), sons sintetizados originais e alguns efeitos recortados de gravações geradas com Google Lyria.",
+      "Música: faixas de título, mapa, batalha, chefe, vitória e derrota geradas com Google Lyria; trilha noturna dos Senhorios, temas de NPC e camadas de percussão dos itens compostos em código com Anthropic Claude e renderizados com amostras do VSCO 2 Community Edition (CC0).",
+      "Efeitos sonoros: Kenney, StarNinjas, Oiboo (CC0), sons sintetizados originais, além de oito sons de interface e de luta gerados com Google Lyria.",
       "Ambiente e sons de criaturas: gravações de campo do freesound.org (CC0).",
       "Vozes: fala sintética do ElevenLabs Eleven v4 e do Google Gemini 3.8 Flash TTS. Nenhuma voz humana foi gravada ou clonada.",
       "Fontes: Kenney Pixel e Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans e Noto Sans CJK (SIL Open Font License 1.1).",
