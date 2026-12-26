@@ -204,8 +204,8 @@
     "credits": [
       "デザイン、プログラム、ディレクション：gmunaro、PraiseTC",
       "アート：ベクターのキャラクター、装備、髪、衣装、エフェクト、UIパーツ4点は gmunaro のディレクションのもと Anthropic Claude で SVG コードとして描画。操作キャラクターの基礎素体は Google Gemini 3 Pro Image からベクター化。戦闘背景18点、奇物アイコン16点、マップマーカー17点は OpenAI GPT Image で生成しゲーム配色へ減色。マップタイルと残りのピクセルアートは AI コーディング支援で書いたスクリプトで生成。",
-      "音楽：Juhani Junkala (CC0)。地主の夜曲および NPC テーマ曲は Anthropic Claude でコード作曲し、VSCO 2 Community Edition サンプル (CC0) からレンダリング。",
-      "効果音：Kenney、StarNinjas、Oiboo (CC0) およびオリジナル合成音。",
+      "音楽：タイトル、マップ、戦闘、ボス、勝利、敗北の各曲は Google Lyria で生成。地主の夜曲、NPC テーマ曲、アイテムのパーカッションレイヤーは Anthropic Claude でコード作曲し、VSCO 2 Community Edition サンプル (CC0) からレンダリング。",
+      "効果音：Kenney、StarNinjas、Oiboo、Freesound、VSCO 2 Community Edition (CC0)、オリジナル合成音、および Google Lyria で生成した一部のインターフェースと戦闘の効果音。",
       "環境音・生物音：freesound.org のフィールド録音 (CC0)。",
       "音声：ElevenLabs Eleven v4 と Google Gemini 3.8 Flash TTS による合成音声。人間の声の録音や複製はありません。",
       "フォント：Kenney Pixel および Kenney Mini (CC0)。Jacquarda Bastarda 9、Fusion Pixel Font、EB Garamond, GNU Unifont、Noto Sans、Noto Sans CJK (SIL Open Font License 1.1)。",
