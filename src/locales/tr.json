@@ -203,7 +203,7 @@
     "creditsTitle": "Emeği geçenler",
     "credits": [
       "Tasarım, kod ve yönetim: gmunaro, PraiseTC",
-      "Dawnbringer'ın görselleri, geliştiricinin yönetiminde yapay zekâ ile yapıldı: savaş arka planları, simgeler, harita işaretleri ve avcının gövdesinin ilk başta üzerinden çizildiği görseller dahil olmak üzere bir bölümünde görüntü modelleri (OpenAI GPT Image ve Google Gemini) kullanıldı; geri kalanın çoğu yapay zekâ dil modelleriyle kod olarak çizildi.",
+      "Dawnbringer'ın görselleri, geliştiricinin yönetiminde yapay zekâ ile yapıldı: savaş arka planları, simgeler, harita işaretleri ve başlık görseli ile avcının gövdesi için kullanılan referans görseller dahil olmak üzere bir bölümünde görüntü modelleri (OpenAI GPT Image ve Google Gemini) kullanıldı; geri kalanın çoğu yapay zekâ dil modelleriyle kod olarak çizildi.",
       "Müzik: Juhani Junkala (CC0); Ev sahibi gece müziği ve NPC temaları Anthropic Claude ile kod olarak bestelenip VSCO 2 Community Edition örnekleriyle (CC0) işlendi.",
       "Ses efektleri: Kenney, StarNinjas, Oiboo (CC0) ve özgün sentezlenmiş sesler.",
       "Ortam ve yaratık sesleri: freesound.org saha kayıtları (CC0).",

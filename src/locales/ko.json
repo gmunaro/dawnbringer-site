@@ -203,7 +203,7 @@
     "creditsTitle": "크레딧",
     "credits": [
       "디자인, 코드 및 디렉팅: gmunaro, PraiseTC",
-      "Dawnbringer의 아트는 개발자의 디렉팅 아래 AI로 제작했습니다. 전투 배경, 아이콘, 지도 표식, 사냥꾼의 몸을 처음 트레이싱할 때 쓴 원본 이미지 등 일부에는 이미지 모델(OpenAI GPT Image와 Google Gemini)을 사용했고, 나머지 대부분은 AI 언어 모델을 이용해 코드로 그렸습니다.",
+      "Dawnbringer의 아트는 개발자의 디렉팅 아래 AI로 제작했습니다. 전투 배경, 아이콘, 지도 표식, 타이틀 아트와 사냥꾼의 몸을 위한 참고 이미지 등 일부에는 이미지 모델(OpenAI GPT Image와 Google Gemini)을 사용했고, 나머지 대부분은 AI 언어 모델을 이용해 코드로 그렸습니다.",
       "음악: Juhani Junkala (CC0); 지주의 밤 음악과 NPC 테마는 Anthropic Claude로 코드 작곡 후 VSCO 2 Community Edition 샘플(CC0)로 렌더링.",
       "효과음: Kenney, StarNinjas, Oiboo (CC0) 및 오리지널 합성음.",
       "환경음 및 생물음: freesound.org 필드 녹음 (CC0).",

@@ -203,7 +203,7 @@
     "creditsTitle": "製作名單",
     "credits": [
       "設計、程式與導演：gmunaro、PraiseTC",
-      "Dawnbringer 的美術在開發者指導下使用 AI 製作：其中一部分使用了圖像模型（OpenAI GPT Image 和 Google Gemini），包括戰鬥背景、圖示、地圖標記，以及最初用來描摹獵人身體的圖像；其餘大部分使用 AI 語言模型以程式碼繪製。",
+      "Dawnbringer 的美術在開發者指導下使用 AI 製作：其中一部分使用了圖像模型（OpenAI GPT Image 和 Google Gemini），包括戰鬥背景、圖示、地圖標記，以及標題美術圖和獵人身體的參考圖像；其餘大部分使用 AI 語言模型以程式碼繪製。",
       "音樂：Juhani Junkala (CC0)；地主之夜配樂與 NPC 主題曲使用 Anthropic Claude 以程式碼作曲，並由 VSCO 2 Community Edition 取樣 (CC0) 算繪。",
       "音效：Kenney、StarNinjas、Oiboo (CC0) 及原創合成音效。",
       "環境與生物音：freesound.org 實地錄音 (CC0)。",
