@@ -209,8 +209,8 @@ them.
 **Used only to rank the weekly challenge's runs and to bring other players' hunters into your game
 as rivals. Nothing is sold or shared, and no name or text you type is sent.**
 
-Duels with a friend by code work without the internet and send nothing to us. The online weekly
-board is optional: your runs and your id are sent only after you join it.
+Duels with a friend by code work without the internet. They send nothing to us, except the short duel
+record described above if you turned run records on. The online weekly board is optional: your runs and your id are sent only after you join it.
 
 When you open the weekly board before joining, the game asks our server which place your connection
 seems to come from. Cloudflare estimates it from your IP address; it is often only the nearest large
@@ -226,8 +226,8 @@ still show on some players' copy of the board for up to 5 minutes.
 
 When you join, the game creates a random code on your device for the challenge. It is separate from
 the ids of bug reports and run records, and it is not linked to your Google account or to your
-device's identifiers. The game sends it with each run and each question about your own runs; the
-server stores only a one-way fingerprint of it (SHA-256), which is your id on the board. The board
+device's identifiers. The game sends it with each run, with each question about your own runs and when you change the
+place or delete your data; the server stores only a one-way fingerprint of it (SHA-256), which is your id on the board. The board
 never shows the id: each run there shows a name the server makes up for that week.
 
 When a challenge run ends and you have joined, the game sends:
@@ -238,6 +238,9 @@ When a challenge run ends and you have joined, the game sends:
   server takes the score and the hunter you ended with (champion, gear, level and build), which
   other players may meet as a rival in their own runs and see on the board under the made-up name;
 - the place you chose: city, region and country, the country only, or none.
+
+A run that could not be sent waits on your device, and the game tries again when you open the House
+or the weekly board. The server keeps each run with the time it arrived.
 
 To show the board, the game asks for the week's ranking of your place (the country, region and city
 you chose, without your code). To fetch a rival, it sends only the version of the fight rules.
@@ -254,7 +257,9 @@ a refused run is emptied after 7 days.
 
 "Transfer code" on the board shows your random code, so that you can use the same id on another
 device: "Copy code" puts it on the clipboard, and on the other device "Paste code" or "Use code"
-takes it, after which you choose the place again for that device. Anyone who has the code can send
+takes it, after which you choose the place again for that device. All the runs of a week share one
+place: if the two devices choose different ones, the runs of that week may keep only the country, or
+no place. Anyone who has the code can send
 runs and delete your data as you, so keep it to yourself. The code leaves your device only to our
 server, and when you copy or share it yourself. Taking a code makes the device stop using its
 previous id: the runs sent with that id stay on the server until they are deleted with their week,
@@ -537,8 +542,8 @@ registros já enviados ficam até passarem os 12 meses ou até você apagá-los.
 para o seu jogo como rivais. Nada é vendido nem compartilhado, e não vai nome nem texto digitado por
 você.**
 
-Duelos com um amigo por código funcionam sem internet e não nos enviam nada. O placar da semana
-online é opcional: suas partidas e o seu id só são enviados depois que você entra.
+Duelos com um amigo por código funcionam sem internet. Eles não nos enviam nada, a não ser o registro
+curto de duelo descrito acima, se você ativou os registros de partida. O placar da semana online é opcional: suas partidas e o seu id só são enviados depois que você entra.
 
 Quando você abre o placar da semana antes de entrar, o jogo pergunta ao nosso servidor de que local
 sua conexão parece vir. A Cloudflare estima a partir do seu endereço IP; muitas vezes é só a cidade
@@ -555,8 +560,8 @@ de alguns jogadores por até 5 minutos.
 
 Quando você entra, o jogo cria um código aleatório no seu aparelho para o desafio. Ele é separado
 dos ids dos relatórios de bug e dos registros de partida, e não tem ligação com a sua conta Google
-nem com os identificadores do seu aparelho. O jogo o envia com cada partida e com cada pergunta
-sobre as suas partidas; o servidor guarda só uma impressão digital dele, de mão única (SHA-256), que
+nem com os identificadores do seu aparelho. O jogo o envia com cada partida, com cada pergunta
+sobre as suas partidas e quando você muda o local ou apaga os seus dados; o servidor guarda só uma impressão digital dele, de mão única (SHA-256), que
 é o seu id no placar. O placar nunca mostra o id: cada partida ali aparece com um nome que o
 servidor inventa para aquela semana.
 
@@ -569,6 +574,9 @@ Quando uma partida do desafio termina e você já entrou, o jogo envia:
   nível e build), que outros jogadores podem encontrar como rival nas partidas deles e ver no placar
   com o nome inventado;
 - o local que você escolheu: cidade, estado e país, só o país, ou nenhum.
+
+Uma partida que não pôde ser enviada espera no seu aparelho, e o jogo tenta de novo quando você abre a
+Casa ou o placar da semana. O servidor guarda cada partida com a hora em que ela chegou.
 
 Para mostrar o placar, o jogo pede a classificação da semana do seu local (o país, o estado e a
 cidade que você escolheu, sem o seu código). Para buscar um rival, envia só a versão das regras de
@@ -586,7 +594,9 @@ começo da semana. O código de uma partida recusada é esvaziado depois de 7 di
 
 "Transferir", no placar, mostra o seu código aleatório, para você usar o mesmo id em outro aparelho:
 "Copiar código" o coloca na área de transferência, e no outro aparelho "Colar código" ou "Usar
-código" o recebe, e depois você escolhe o local de novo para aquele aparelho. Quem tiver o código
+código" o recebe, e depois você escolhe o local de novo para aquele aparelho. Todas as partidas de uma
+semana têm o mesmo local: se os dois aparelhos escolherem locais diferentes, as partidas daquela
+semana podem ficar só com o país, ou sem local. Quem tiver o código
 pode enviar partidas e apagar os seus dados como se fosse você, então guarde-o só para você. O
 código só sai do seu aparelho para o nosso servidor, e quando você mesmo o copia ou compartilha.
 Usar um código faz o aparelho deixar o id que tinha: as partidas enviadas com esse id ficam no
