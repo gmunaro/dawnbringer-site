@@ -203,7 +203,7 @@
     "creditsTitle": "Crédits",
     "credits": [
       "Conception, code et direction : gmunaro, PraiseTC",
-      "Art : personnages, équipement, cheveux, tenues, effets et quatre éléments d'interface vectoriels dessinés en code SVG avec Anthropic Claude sous la direction de gmunaro ; corps de base du chasseur tracés depuis Google Gemini 3 Pro Image ; 18 décors de combat, 16 icônes de Curiosités et 17 marqueurs de carte produits avec OpenAI GPT Image et ramenés à la palette du jeu ; tuiles de carte et reste du pixel art générés par des scripts écrits avec des assistants de code IA.",
+      "Les graphismes de Dawnbringer ont été réalisés avec l'IA sous la direction de la personne qui développe le jeu : des modèles d'image (OpenAI GPT Image et Google Gemini) ont servi pour une partie, dont des décors de combat, des icônes, des marqueurs de carte et les images à partir desquelles le corps du chasseur a d'abord été tracé, et la plus grande partie du reste a été dessinée sous forme de code avec des modèles de langage IA.",
       "Musique : Juhani Junkala (CC0) ; la partition nocturne du Seigneur et les thèmes des PNJ sont composés en code avec Anthropic Claude et rendus à partir d'échantillons VSCO 2 Community Edition (CC0).",
       "Effets sonores : Kenney, StarNinjas, Oiboo (CC0) et sons synthétisés originaux.",
       "Ambiances et cris de créatures : enregistrements de terrain de freesound.org (CC0).",

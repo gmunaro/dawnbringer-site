@@ -203,7 +203,7 @@
     "creditsTitle": "クレジット",
     "credits": [
       "デザイン、プログラム、ディレクション：gmunaro、PraiseTC",
-      "アート：ベクターのキャラクター、装備、髪、衣装、エフェクト、UIパーツ4点は gmunaro のディレクションのもと Anthropic Claude で SVG コードとして描画。操作キャラクターの基礎素体は Google Gemini 3 Pro Image からベクター化。戦闘背景18点、奇物アイコン16点、マップマーカー17点は OpenAI GPT Image で生成しゲーム配色へ減色。マップタイルと残りのピクセルアートは AI コーディング支援で書いたスクリプトで生成。",
+      "Dawnbringer のアートは、開発者のディレクションのもと AI を使って制作しました。戦闘背景、アイコン、マップマーカー、狩人の体を最初にトレースした元画像など、一部には画像モデル（OpenAI GPT Image と Google Gemini）を使用し、残りの大部分は AI 言語モデルを使ってコードとして描画しています。",
       "音楽：Juhani Junkala (CC0)。地主の夜曲および NPC テーマ曲は Anthropic Claude でコード作曲し、VSCO 2 Community Edition サンプル (CC0) からレンダリング。",
       "効果音：Kenney、StarNinjas、Oiboo (CC0) およびオリジナル合成音。",
       "環境音・生物音：freesound.org のフィールド録音 (CC0)。",
