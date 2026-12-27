@@ -40,6 +40,8 @@ export const SOURCE: { repo: string; rights: string } | null = null;
 /**
  * Donations, shown beside the text about the public code (so not before SOURCE is filled in). The Pix key works only
  * in Brazilian banks, so only the page in Portuguese shows it. PATREON is the page's address; null shows nothing.
+ * The text beside it (source.patreonText) says that every paid tier includes the full game for Windows, macOS, Linux and
+ * Android, and the Pix line says that a donation does not: check both against the page before filling this in.
  */
 export const PIX = { key: "contato@praisetc.com", locale: "pt-BR" };
 export const PATREON: string | null = null;

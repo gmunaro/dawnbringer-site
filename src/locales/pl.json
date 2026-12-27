@@ -100,9 +100,10 @@
     "discord": "Dołącz do Discorda"
   },
   "source": {
-    "text": "Kod gry jest publiczny. Gdy pełna gra trafi do sprzedaży, jej zakup będzie sposobem na wsparcie osób, które ją tworzą.",
+    "text": "Kod gry jest publiczny. Gdy pełna gra trafi do sklepów, jej zakup będzie sposobem na wsparcie osób, które ją tworzą.",
     "see": "Zobacz kod",
     "rights": "Zasady korzystania",
+    "patreonText": "Na Patreonie każdy płatny poziom obejmuje pełną grę na Windows, macOS, Linux i Androida.",
     "patreon": "Wesprzyj na Patreonie"
   },
   "demo": {

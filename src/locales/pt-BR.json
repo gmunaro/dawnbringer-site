@@ -100,9 +100,10 @@
     "discord": "Entrar no Discord"
   },
   "source": {
-    "text": "O código do jogo é público. Quando o jogo completo estiver à venda, comprar será um jeito de apoiar quem faz.",
+    "text": "O código do jogo é público. Quando o jogo completo chegar às lojas, comprar será um jeito de apoiar quem faz.",
     "see": "Ver o código",
     "rights": "Direitos de uso",
+    "patreonText": "No Patreon, todo nível pago inclui o jogo completo para Windows, macOS, Linux e Android.",
     "patreon": "Apoiar no Patreon"
   },
   "demo": {

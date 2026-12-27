@@ -100,9 +100,10 @@
     "discord": "Join the Discord"
   },
   "source": {
-    "text": "The game's code is public. Once the full game goes on sale, buying it is a way to support the people who make it.",
+    "text": "The game's code is public. Once the full game reaches stores, buying it is a way to support the people who make it.",
     "see": "See the code",
     "rights": "Usage rights",
+    "patreonText": "On Patreon, every paid tier includes the full game for Windows, macOS, Linux and Android.",
     "patreon": "Support on Patreon"
   },
   "demo": {

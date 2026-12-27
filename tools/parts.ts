@@ -242,8 +242,8 @@ const PIX_COPY = `<script>(function(b){var k=document.getElementById("pix-key"),
 export function donate({ t, loc }: Ctx, cls = ""): string {
   if (!SOURCE) return "";
   const p = cls ? `<p class="${cls}">` : "<p>";
-  const pix = loc.code === PIX.locale ? `${p}Para apoiar agora, doe por Pix: <b id="pix-key">${esc(PIX.key)}</b> <button type="button" id="pix-copy" class="btn" style="display:inline-flex;min-height:44px;padding:6px 16px" data-copied="Chave copiada." data-failed="Não deu para copiar. A chave está selecionada." hidden><b>Copiar chave</b></button> <span id="pix-status" role="status"></span></p>${PIX_COPY}` : "";
-  const patreon = PATREON ? `${p}<a href="${esc(PATREON)}" rel="noopener">${esc(t.source.patreon)}</a></p>` : "";
+  const pix = loc.code === PIX.locale ? `${p}Para apoiar agora, doe por Pix. É uma doação e não inclui o jogo. Chave: <b id="pix-key">${esc(PIX.key)}</b> <button type="button" id="pix-copy" class="btn" style="display:inline-flex;min-height:44px;padding:6px 16px" data-copied="Chave copiada." data-failed="Não deu para copiar. A chave está selecionada." hidden><b>Copiar chave</b></button> <span id="pix-status" role="status"></span></p>${PIX_COPY}` : "";
+  const patreon = PATREON ? `${p}${esc(t.source.patreonText)} <a href="${esc(PATREON)}" rel="noopener">${esc(t.source.patreon)}</a></p>` : "";
   return [pix, patreon].filter(Boolean).join("\n");
 }
 

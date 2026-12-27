@@ -100,9 +100,10 @@
     "discord": "加入 Discord"
   },
   "source": {
-    "text": "遊戲程式碼是公開的。完整版發售後，購買就是支持製作者的一種方式。",
+    "text": "遊戲程式碼是公開的。完整版在商店發售後，購買就是支持製作者的一種方式。",
     "see": "查看程式碼",
     "rights": "使用條款",
+    "patreonText": "在 Patreon 上，任何付費等級都包含適用於 Windows、macOS、Linux 和 Android 的完整版。",
     "patreon": "在 Patreon 上支持"
   },
   "demo": {

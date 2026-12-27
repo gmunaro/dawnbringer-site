@@ -100,9 +100,10 @@
     "discord": "Discord'a katıl"
   },
   "source": {
-    "text": "Oyunun kodu yayımlandı. Tam oyun satışa çıktığında onu satın almak, yapanlara destek olmanın bir yolu olacak.",
+    "text": "Oyunun kodu yayımlandı. Tam oyun mağazalara geldiğinde onu satın almak, yapanlara destek olmanın bir yolu olacak.",
     "see": "Kodu gör",
     "rights": "Kullanım hakları",
+    "patreonText": "Patreon'da her ücretli üyelik seviyesi Windows, macOS, Linux ve Android için tam oyunu içerir.",
     "patreon": "Patreon'da destekle"
   },
   "demo": {

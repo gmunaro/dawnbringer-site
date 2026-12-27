@@ -100,9 +100,10 @@
     "discord": "Discord beitreten"
   },
   "source": {
-    "text": "Der Code des Spiels ist öffentlich. Sobald das Vollspiel erhältlich ist, unterstützt du mit dem Kauf die Menschen, die es machen.",
+    "text": "Der Code des Spiels ist öffentlich. Sobald das Vollspiel in den Stores erhältlich ist, unterstützt du mit dem Kauf die Menschen, die es machen.",
     "see": "Code ansehen",
     "rights": "Nutzungsrechte",
+    "patreonText": "Auf Patreon enthält jede kostenpflichtige Stufe das Vollspiel für Windows, macOS, Linux und Android.",
     "patreon": "Auf Patreon unterstützen"
   },
   "demo": {
