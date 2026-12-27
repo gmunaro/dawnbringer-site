@@ -29,13 +29,13 @@ export const STUDIO = { name: "PraiseTC", url: "https://praisetc.com/" };
 export type Script = "latin" | "cyrillic" | "cjk";
 
 /**
- * The game's public code: the repository's address, and the license's name and the page with its text. Null until
- * the repository is public and has a license; while null, no page mentions the code. Fill it in, build,
+ * The game's public code: where it is, and the page that says what others may do with it (`rights`). Null until
+ * both are online; while null, no page mentions the code. Fill it in, build,
  * and the home page and the press kit say it in every language (source.* and press.source* in src/locales).
  * Those texts say that anyone may read and study the code and that only PraiseTC may sell the game. All rights are
- * reserved: never call the code open, free or open source. Compare the texts with the license before filling this in.
+ * reserved: never call the code open, free or open source. Compare the texts with that page before filling this in.
  */
-export const SOURCE: { repo: string; license: { name: string; url: string } } | null = null;
+export const SOURCE: { repo: string; rights: string } | null = null;
 
 export interface Locale {
   /** File name in src/locales and the html lang / hreflang value. */

@@ -32,7 +32,7 @@ bun run typecheck
 | `src/fonts/` | The title font, already cut, its source and its licence (see "Title font"). |
 | `src/presskit/` | Press kit files (logo, icon, key art, 1920x1080 screenshots), zipped by the build. |
 | `src/releases.json`, `latest.json` | Every release and the game's update feed, written by the game repo's release tool (see below). |
-| `tools/config.ts` | Base URL, contact e-mail, social links, languages, the Android tests (`BETA`), the public code and its license (`SOURCE`; while null, no page mentions them), where the Android button leads (`ANDROID_PLAY`), the press kit screenshots (`SHOTS`). |
+| `tools/config.ts` | Base URL, contact e-mail, social links, languages, the Android tests (`BETA`), the public code and its usage rights (`SOURCE`; while null, no page mentions them), where the Android button leads (`ANDROID_PLAY`), the press kit screenshots (`SHOTS`). |
 | `tools/parts.ts` | What the pages share: head, top bar, footer, and the buttons that get the game. |
 | `tools/home.ts`, `tools/fight.ts` | The home page, and the fight's data with its checks. |
 | `tools/pages.ts`, `tools/build.ts` | Every other page, and the build. |
