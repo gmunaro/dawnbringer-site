@@ -1,6 +1,6 @@
 # Dawnbringer: Privacy Policy
 
-Effective date: 2026-11-26
+Effective date: YYYY-MM-DD
 
 Developer: PraiseTC (gmunaro, individual developer), contact: contato@dawnbringergame.com
 
@@ -9,7 +9,7 @@ Developer: PraiseTC (gmunaro, individual developer), contact: contato@dawnbringe
 ## Summary
 
 Dawnbringer does not have accounts, ads, tracking or in-app purchases, and it has no third-party
-analytics. Your game progress stays on your device. The game sends data over the internet when you
+analytics. Your saved game is never sent to us. The game sends data over the internet when you
 choose to send a bug report and, only if you turn them on, a record of each run when the run ends.
 In the Google Play version for Android it also checks that your Google account owns the game, and
 every version asks this website once a day at most whether a newer version exists. Voice notes for
@@ -22,9 +22,19 @@ chose for the weekly board.
 The game saves your progress (the gold you keep between runs, what you unlocked in the House, the
 hunter you made, the hunters that fell or won in earlier runs, your quests, your collection and
 your totals) and your settings (language, volume, display options) in the app's private storage on
-your device. This save is not sent to us or to anyone else, and it is not included in Android cloud
-backups. On Android, uninstalling the game deletes it; on PC it stays in your user data folder
-until you delete it. If a bug report you sent could not be delivered (for example, you were
+your device. This save is not sent to us. On Android, uninstalling the game deletes it from the
+device; on PC it stays in your user data folder until you delete it.
+
+If the backup of your Google account is on, Android keeps a copy of the save there, and the save
+comes back when you reinstall the game. Android can also copy the save when you move your data from
+one device to another. We have no access to these copies. They hold everything described above and
+also the name and the random id of the bug reporter, your answer about run records with its random
+id, and the heroes you keep for duels. If a yes or a no about run
+records comes back this way, the game does not ask again, and a yes keeps sending records; you can
+turn them off at any time in Options. Reports and records that were not sent yet, and the random code of the weekly challenge, are not copied. You
+manage the backup in your phone's settings.
+
+If a bug report you sent could not be delivered (for example, you were
 offline), the game keeps it in the same storage and tries again the next times you open the game,
 then deletes it. The name you typed in the bug reporter and its random id are kept in the game's
 settings. If you turn on run records, the game also keeps your answer and the random id described
@@ -288,14 +298,14 @@ contato@dawnbringergame.com
 
 # Dawnbringer: Política de Privacidade
 
-Data de vigência: 2026-11-26
+Data de vigência: AAAA-MM-DD
 
 Desenvolvedor: PraiseTC (gmunaro, desenvolvedor individual), contato: contato@dawnbringergame.com
 
 ## Resumo
 
 Dawnbringer não tem contas, anúncios, rastreamento nem compras no app, e não usa analytics de
-terceiros. Seu progresso fica no seu aparelho. O jogo envia dados pela internet quando você decide
+terceiros. O seu save nunca é enviado para nós. O jogo envia dados pela internet quando você decide
 mandar um relatório de bug e, só se você ativar, um registro de cada partida quando ela termina.
 Na versão do Google Play para Android, ele também confere se a sua conta Google tem o jogo, e todas
 as versões perguntam a este site, no máximo uma vez por dia, se existe uma versão mais nova. A nota
@@ -308,9 +318,20 @@ que você escolheu para o placar da semana.
 O jogo salva seu progresso (o ouro que você guarda entre as partidas, o que você desbloqueou na
 Casa, o caçador que você criou, os caçadores que caíram ou venceram em partidas anteriores, suas
 missões, sua coleção e seus totais) e suas configurações (idioma, volume, opções de tela) no
-armazenamento privado do app no seu aparelho. Esse save não é enviado para nós nem para ninguém e
-não entra no backup em nuvem do Android. No Android, desinstalar o jogo apaga esses dados; no PC
-eles ficam na sua pasta de dados de usuário até você apagá-la. Se um relatório de bug que você
+armazenamento privado do app no seu aparelho. Esse save não é enviado para nós. No Android,
+desinstalar o jogo apaga esses dados do aparelho; no PC eles ficam na sua pasta de dados de usuário
+até você apagá-la.
+
+Se o backup da sua Conta do Google estiver ligado, o Android guarda lá uma cópia do save, e ele
+volta quando você reinstala o jogo. O Android também pode copiar o save quando você passa seus dados
+de um aparelho para outro. Nós não temos acesso a essas cópias. Elas levam tudo o que está descrito
+acima e também o nome e o id aleatório do relator de bugs, a sua resposta sobre os registros de
+partida com o id aleatório deles e os heróis que você guarda para
+duelos. Se um sim ou um não sobre os registros de partida voltar desse jeito, o jogo não pergunta de
+novo, e um sim continua enviando os registros; você pode desligá-los quando quiser nas Opções. Relatórios e registros ainda não enviados e o código aleatório
+do desafio da semana não são copiados. Você controla o backup nas configurações do celular.
+
+Se um relatório de bug que você
 enviou não puder ser entregue (por exemplo, sem internet), o jogo o guarda nesse mesmo
 armazenamento e tenta de novo nas próximas vezes que você abrir o jogo; depois o apaga. O nome que
 você digitou no relator de bugs e o id aleatório dele ficam nas configurações do jogo. Se você
