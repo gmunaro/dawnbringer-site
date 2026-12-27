@@ -209,7 +209,7 @@
       "Окружение и голоса существ: полевые записи с freesound.org (CC0).",
       "Голоса: синтетическая речь ElevenLabs Eleven v4 и Google Gemini 3.8 Flash TTS. Ни один живой голос не записывался и не клонировался.",
       "Шрифты: Kenney Pixel и Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans и Noto Sans CJK (SIL Open Font License 1.1).",
-      "Голосовое управление на Android: Vosk (vosk-android 0.3.75) от Alpha Cephei с моделями vosk-model-small-en-us-0.15 и vosk-model-small-pt-0.3 (Apache License 2.0); Java Native Access, JNA 5.19.1 (LGPL 2.1 или новее либо Apache License 2.0).",
+      "Голосовое управление на Android: Vosk (vosk-android 0.3.75) от Alpha Cephei с моделями vosk-model-small-en-us-0.15 и vosk-model-small-pt-0.3, а также Java Native Access (JNA) 5.19.1 (Apache License 2.0).",
       "Текст и переводы: английский текст подготовлен с помощью языковых моделей ИИ и отредактирован gmunaro; 13 переводов выполнены языковыми моделями ИИ, проверены автоматическими тестами и пока не вычитаны носителями языка."
     ],
     "contactTitle": "Контакты",

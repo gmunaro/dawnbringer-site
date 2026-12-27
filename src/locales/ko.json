@@ -209,7 +209,7 @@
       "환경음 및 생물음: freesound.org 필드 녹음 (CC0).",
       "음성: ElevenLabs Eleven v4 및 Google Gemini 3.8 Flash TTS 합성 음성. 실제 사람 목소리는 녹음하거나 복제하지 않았습니다.",
       "글꼴: Kenney Pixel 및 Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans, Noto Sans CJK (SIL Open Font License 1.1).",
-      "Android 음성 조작: Alpha Cephei의 Vosk (vosk-android 0.3.75)와 모델 vosk-model-small-en-us-0.15, vosk-model-small-pt-0.3 (Apache License 2.0); Java Native Access, JNA 5.19.1 (LGPL 2.1 이상 또는 Apache License 2.0).",
+      "Android 음성 조작: Alpha Cephei의 Vosk (vosk-android 0.3.75), 모델 vosk-model-small-en-us-0.15 및 vosk-model-small-pt-0.3, 그리고 Java Native Access (JNA) 5.19.1 (Apache License 2.0).",
       "텍스트 및 번역: 영어 텍스트는 AI 언어 모델로 초안을 작성해 gmunaro가 편집; 13개 언어 번역은 AI 언어 모델로 제작하고 자동 테스트로 검증했으며 아직 원어민 검수는 거치지 않았습니다."
     ],
     "contactTitle": "문의",

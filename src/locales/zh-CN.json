@@ -209,7 +209,7 @@
       "环境与生物音：freesound.org 实地录音 (CC0)。",
       "语音：ElevenLabs Eleven v4 与 Google Gemini 3.8 Flash TTS 合成语音。未录制或克隆任何真人声音。",
       "字体：Kenney Pixel 与 Kenney Mini (CC0)；Jacquarda Bastarda 9、Fusion Pixel Font、EB Garamond, GNU Unifont、Noto Sans 与 Noto Sans CJK (SIL Open Font License 1.1)。",
-      "Android 语音控制：Alpha Cephei 的 Vosk (vosk-android 0.3.75) 及模型 vosk-model-small-en-us-0.15、vosk-model-small-pt-0.3 (Apache License 2.0)；Java Native Access，JNA 5.19.1 (LGPL 2.1 或更高版本，或 Apache License 2.0)。",
+      "Android 语音控制：Alpha Cephei 的 Vosk (vosk-android 0.3.75)、模型 vosk-model-small-en-us-0.15 与 vosk-model-small-pt-0.3，以及 Java Native Access (JNA) 5.19.1 (Apache License 2.0)。",
       "文本与翻译：英文文本由 AI 语言模型起草并经 gmunaro 编辑；13种语言翻译由 AI 语言模型完成并通过自动化测试校验，尚未经母语者审校。"
     ],
     "contactTitle": "联系方式",
