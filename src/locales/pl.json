@@ -99,6 +99,13 @@
     "text": "Trzy tygodnie we mgle. Sprawdź, co niesie każdy wróg, walcz albo się wycofaj i donieś złoto do domu.",
     "discord": "Dołącz do Discorda"
   },
+  "source": {
+    "text": "Kod gry jest publiczny. Gdy pełna gra trafi do sklepów, jej zakup będzie sposobem na wsparcie osób, które ją tworzą.",
+    "see": "Zobacz kod",
+    "rights": "Zasady korzystania",
+    "patreonText": "Na Patreonie każdy płatny poziom obejmuje pełną grę na Windows, macOS, Linux i Androida.",
+    "patreon": "Wesprzyj na Patreonie"
+  },
   "demo": {
     "title": "Pobierz darmowe demo na komputer",
     "intro": "Wypróbuj Dawnbringer za darmo na Windows, macOS lub Linux bez limitu czasu. Rozgrywasz pełną trzytygodniową wyprawę ze startowym zestawem opcji łowcy, podczas gdy 22 stałe izby twojego Domu pozostają zamknięte.",
@@ -189,10 +196,13 @@
     "languages": "Języki",
     "languagesValue": "14 języków interfejsu i napisów: angielski, portugalski (Brazylia), hiszpański, francuski, niemiecki, włoski, rosyjski, ukraiński, polski, turecki, japoński, koreański, chiński uproszczony, chiński tradycyjny. Syntetyczne głosy po angielsku i portugalsku (Brazylia).",
     "engine": "Silnik",
+    "source": "Kod źródłowy",
     "website": "Strona",
     "contact": "Kontakt",
     "social": "Media społecznościowe",
     "descriptionTitle": "O grze Dawnbringer",
+    "sourceTitle": "Kod jest publiczny",
+    "sourceText": "Kod i grafika Dawnbringera są publiczne. Każdy może je przeglądać i analizować. Tylko gmunaro z PraiseTC może sprzedawać grę. Pełna wersja będzie sprzedawana w sklepach, a jej zakup to sposób na wsparcie osób, które ją tworzą.",
     "mediaTitle": "Logo, główna grafika i zrzuty ekranu",
     "zip": "Pobierz cały zestaw prasowy (.zip, {size})",
     "logo": "Logo (PNG, przezroczyste)",

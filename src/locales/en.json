@@ -99,6 +99,13 @@
     "text": "Three weeks in the fog. See what every enemy carries, fight or walk away, and get your gold home.",
     "discord": "Join the Discord"
   },
+  "source": {
+    "text": "The game's code is public. Once the full game reaches stores, buying it is a way to support the people who make it.",
+    "see": "See the code",
+    "rights": "Usage rights",
+    "patreonText": "On Patreon, every paid tier includes the full game for Windows, macOS, Linux and Android.",
+    "patreon": "Support on Patreon"
+  },
   "demo": {
     "title": "Download the free desktop demo",
     "intro": "Try Dawnbringer free on Windows, macOS, or Linux, with no time limit. You play the full three-week run with a starter selection of hunter options, while the 22 permanent upgrade rooms of your House stay closed.",
@@ -189,10 +196,13 @@
     "languages": "Languages",
     "languagesValue": "14 UI and subtitle languages: English, Portuguese (Brazil), Spanish, French, German, Italian, Russian, Ukrainian, Polish, Turkish, Japanese, Korean, Simplified Chinese, Traditional Chinese. Synthetic voice audio in English and Portuguese (Brazil).",
     "engine": "Engine",
+    "source": "Source code",
     "website": "Website",
     "contact": "Contact",
     "social": "Social media",
     "descriptionTitle": "About Dawnbringer",
+    "sourceTitle": "The code is public",
+    "sourceText": "Dawnbringer's code and art are public. Anyone can read and study them. Only gmunaro, of PraiseTC, may sell the game. The full version will be sold in stores, and buying it is a way to support the people who make it.",
     "mediaTitle": "Logo, key art, and screenshots",
     "zip": "Download full press kit (.zip, {size})",
     "logo": "Logo (PNG, transparent)",

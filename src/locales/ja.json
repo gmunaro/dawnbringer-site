@@ -99,6 +99,13 @@
     "text": "霧の中の3週間。敵の持ち物を見て、戦うか退くかを決め、ゴールドを家へ持ち帰れ。",
     "discord": "Discord に参加"
   },
+  "source": {
+    "text": "このゲームのコードは公開されています。製品版がストアで発売された後は、購入が作り手への応援になります。",
+    "see": "コードを見る",
+    "rights": "利用条件",
+    "patreonText": "Patreon では、どの有料プランでも Windows、macOS、Linux、Android の製品版を受け取れます。",
+    "patreon": "Patreon で支援する"
+  },
   "demo": {
     "title": "無料PC体験版をダウンロード",
     "intro": "Windows、macOS、Linux で Dawnbringer を無料で、時間制限なしで遊べます。狩人の選択肢は初期のものに限られますが、3週間の挑戦を最初から最後まで通せます。家にある22の恒久強化の部屋は閉じたままです。",
@@ -189,10 +196,13 @@
     "languages": "対応言語",
     "languagesValue": "UI・字幕は14言語に対応（英語、ポルトガル語（ブラジル）、スペイン語、フランス語、ドイツ語、イタリア語、ロシア語、ウクライナ語、ポーランド語、トルコ語、日本語、韓国語、簡体字中国語、繁体字中国語）。英語とブラジル・ポルトガル語の合成音声を収録。",
     "engine": "エンジン",
+    "source": "ソースコード",
     "website": "公式サイト",
     "contact": "連絡先",
     "social": "SNS",
     "descriptionTitle": "Dawnbringer について",
+    "sourceTitle": "コードは公開",
+    "sourceText": "Dawnbringer のコードとアートは公開されています。誰でも見て学べます。ゲームを販売できるのは PraiseTC の gmunaro だけです。製品版はストアで販売予定で、購入は作り手への応援になります。",
     "mediaTitle": "ロゴ、キーアート、スクリーンショット",
     "zip": "プレスキット一式をダウンロード (.zip, {size})",
     "logo": "ロゴ (PNG、透過)",

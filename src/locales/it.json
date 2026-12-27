@@ -99,6 +99,13 @@
     "text": "Tre settimane nella nebbia. Guarda cosa porta ogni nemico, combatti o ritirati e riporta a casa il tuo oro.",
     "discord": "Entra nel Discord"
   },
+  "source": {
+    "text": "Il codice del gioco è pubblico. Quando il gioco completo arriverà negli store, comprarlo sarà un modo per sostenere chi lo fa.",
+    "see": "Vedi il codice",
+    "rights": "Diritti d'uso",
+    "patreonText": "Su Patreon, ogni livello a pagamento include il gioco completo per Windows, macOS, Linux e Android.",
+    "patreon": "Sostieni su Patreon"
+  },
   "demo": {
     "title": "Scarica la demo gratis per PC",
     "intro": "Prova Dawnbringer gratuitamente su Windows, macOS o Linux, senza limiti di tempo. Giochi la partita completa di tre settimane con una selezione iniziale per il cacciatore, mentre le 22 stanze permanenti della Casa restano chiuse.",
@@ -189,10 +196,13 @@
     "languages": "Lingue",
     "languagesValue": "14 lingue per interfaccia e sottotitoli: inglese, portoghese (Brasile), spagnolo, francese, tedesco, italiano, russo, ucraino, polacco, turco, giapponese, coreano, cinese semplificato, cinese tradizionale. Audio vocale sintetico in inglese e portoghese (Brasile).",
     "engine": "Motore",
+    "source": "Codice sorgente",
     "website": "Sito web",
     "contact": "Contatti",
     "social": "Social",
     "descriptionTitle": "Informazioni su Dawnbringer",
+    "sourceTitle": "Il codice è pubblico",
+    "sourceText": "Il codice e la grafica di Dawnbringer sono pubblici. Chiunque può consultarli e studiarli. Solo gmunaro, di PraiseTC, può vendere il gioco. La versione completa sarà venduta negli store, e comprarla è un modo per sostenere chi fa il gioco.",
     "mediaTitle": "Logo, key art e screenshot",
     "zip": "Scarica il press kit completo (.zip, {size})",
     "logo": "Logo (PNG, trasparente)",

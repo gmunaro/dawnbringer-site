@@ -28,6 +28,24 @@ export const STUDIO = { name: "PraiseTC", url: "https://praisetc.com/" };
  * for Latin and Cyrillic; Chinese, Japanese and Korean use the system's serif (src/site.css). */
 export type Script = "latin" | "cyrillic" | "cjk";
 
+/**
+ * The game's public code: where it is, and the page that says what others may do with it (`rights`). Null until
+ * both are online; while null, no page mentions the code. Fill it in, build,
+ * and the home page and the press kit say it in every language (source.* and press.source* in src/locales).
+ * Those texts say that anyone may read and study the code and the art and that only gmunaro may sell the game. All rights are
+ * reserved: never call the code open, free or open source. Compare the texts with that page before filling this in.
+ */
+export const SOURCE: { repo: string; rights: string } | null = null;
+
+/**
+ * Donations, shown beside the text about the public code (so not before SOURCE is filled in). The Pix key works only
+ * in Brazilian banks, so only the page in Portuguese shows it. PATREON is the page's address; null shows nothing.
+ * The text beside it (source.patreonText) says that every paid tier includes the full game for Windows, macOS, Linux and
+ * Android, and the Pix line says that a donation does not: check both against the page before filling this in.
+ */
+export const PIX = { key: "contato@praisetc.com", locale: "pt-BR" };
+export const PATREON: string | null = null;
+
 export interface Locale {
   /** File name in src/locales and the html lang / hreflang value. */
   code: string;

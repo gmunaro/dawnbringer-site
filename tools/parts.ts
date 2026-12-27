@@ -1,9 +1,9 @@
 // What every page shares: the escaping and link helpers, <head>, the top bar, the footer, the page frame,
-// the QR button and the "get the game" buttons. Every text comes from a locale's JSON and goes through
-// esc(); every link starts with BASE so the site also works under a sub-path.
+// the QR button and the "get the game" buttons. Every text comes from a locale's JSON (but the Pix
+// line's, in donate) and goes through esc(); every link starts with BASE so the site also works under a sub-path.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { ANDROID_PLAY, BASE, BETA, CONTACT, LOCALES, SITE, SOCIALS, STUDIO, type Locale } from "./config.ts";
+import { ANDROID_PLAY, BASE, BETA, CONTACT, LOCALES, PATREON, PIX, SITE, SOCIALS, SOURCE, STUDIO, type Locale } from "./config.ts";
 import type en from "../src/locales/en.json";
 import { qrSvg, qrUrl } from "./qr.ts";
 
@@ -218,6 +218,33 @@ export function qrButton(t: Strings, href: string, label: string): string {
 export function androidHref(loc: Locale): string | null {
   if (/^https:/.test(ANDROID_PLAY)) return ANDROID_PLAY;
   return BETA ? BASE + loc.dir + ANDROID_PLAY : null;
+}
+
+/**
+ * Links to the game's public code and its usage rights, or "" while there is none (SOURCE in tools/config.ts).
+ * No rel="license": it would put this page's own text and pictures under terms that cover only the code.
+ */
+export function sourceLinks(t: Strings): string {
+  if (!SOURCE) return "";
+  return `<a href="${esc(SOURCE.repo)}" rel="noopener">${esc(t.source.see)}</a> · <a href="${esc(SOURCE.rights)}" rel="noopener">${esc(t.source.rights)}</a>`;
+}
+
+/**
+ * Copies the Pix key: the clipboard, then the old way, and if both fail the key stays selected. The status is emptied
+ * first, so a second click is announced too. The button shows only where this runs.
+ */
+const PIX_COPY = `<script>(function(b){var k=document.getElementById("pix-key"),s=document.getElementById("pix-status");b.hidden=false;b.addEventListener("click",function(){var say=function(m){setTimeout(function(){s.textContent=m},60)},yes=function(){say(b.dataset.copied)},no=function(){var ok=false;getSelection().selectAllChildren(k);try{ok=document.execCommand("copy")}catch(e){}ok?yes():say(b.dataset.failed)};s.textContent="";try{navigator.clipboard.writeText(k.textContent).then(yes,no)}catch(e){no()}})})(document.getElementById("pix-copy"))</script>`;
+
+/**
+ * How to donate, for beside sourceLinks: the Pix key with its copy button, then Patreon; "" when there is nothing to
+ * show. The Pix texts are here, not in the locales, because only the page in Portuguese has them. `cls` is the paragraphs' class.
+ */
+export function donate({ t, loc }: Ctx, cls = ""): string {
+  if (!SOURCE) return "";
+  const p = cls ? `<p class="${cls}">` : "<p>";
+  const pix = loc.code === PIX.locale ? `${p}Para apoiar agora, doe por Pix. É uma doação e não inclui o jogo. Chave: <b id="pix-key">${esc(PIX.key)}</b> <button type="button" id="pix-copy" class="btn" style="display:inline-flex;min-height:44px;padding:6px 16px" data-copied="Chave copiada." data-failed="Não deu para copiar. A chave está selecionada." hidden><b>Copiar chave</b></button> <span id="pix-status" role="status"></span></p>${PIX_COPY}` : "";
+  const patreon = PATREON ? `${p}${esc(t.source.patreonText)} <a href="${esc(PATREON)}" rel="noopener">${esc(t.source.patreon)}</a></p>` : "";
+  return [pix, patreon].filter(Boolean).join("\n");
 }
 
 /**

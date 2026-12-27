@@ -99,6 +99,13 @@
     "text": "Trois semaines dans le brouillard. Voyez ce que porte chaque ennemi, combattez ou fuyez, et rapportez votre or chez vous.",
     "discord": "Rejoindre le Discord"
   },
+  "source": {
+    "text": "Le code du jeu est public. Quand le jeu complet sera disponible sur les boutiques en ligne, l'acheter sera une façon de soutenir celles et ceux qui le font.",
+    "see": "Voir le code",
+    "rights": "Droits d'utilisation",
+    "patreonText": "Sur Patreon, tous les niveaux payants incluent le jeu complet pour Windows, macOS, Linux et Android.",
+    "patreon": "Soutenir sur Patreon"
+  },
   "demo": {
     "title": "Télécharger la démo PC gratuite",
     "intro": "Essayez Dawnbringer gratuitement sur Windows, macOS ou Linux, sans limite de temps. Vous jouez la partie complète de trois semaines avec un choix de départ pour le chasseur, tandis que les 22 pièces permanentes de la Maison restent fermées.",
@@ -189,10 +196,13 @@
     "languages": "Langues",
     "languagesValue": "14 langues pour l'interface et les sous-titres : anglais, portugais (Brésil), espagnol, français, allemand, italien, russe, ukrainien, polonais, turc, japonais, coréen, chinois simplifié, chinois traditionnel. Voix synthétiques en anglais et en portugais (Brésil).",
     "engine": "Moteur",
+    "source": "Code source",
     "website": "Site web",
     "contact": "Contact",
     "social": "Réseaux sociaux",
     "descriptionTitle": "À propos de Dawnbringer",
+    "sourceTitle": "Le code est public",
+    "sourceText": "Le code et les graphismes de Dawnbringer sont publics. Tout le monde peut les consulter et les étudier. gmunaro, de PraiseTC, est la seule personne autorisée à vendre le jeu. La version complète sera vendue sur les boutiques en ligne, et l'acheter est une façon de soutenir celles et ceux qui font le jeu.",
     "mediaTitle": "Logo, illustration principale et captures d'écran",
     "zip": "Télécharger le dossier de presse complet (.zip, {size})",
     "logo": "Logo (PNG, transparent)",

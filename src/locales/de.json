@@ -99,6 +99,13 @@
     "text": "Drei Wochen im Nebel. Sieh, was jeder Gegner trägt, kämpfe oder zieh dich zurück und bring dein Gold nach Hause.",
     "discord": "Discord beitreten"
   },
+  "source": {
+    "text": "Der Code des Spiels ist öffentlich. Sobald das Vollspiel in den Stores erhältlich ist, unterstützt du mit dem Kauf die Menschen, die es machen.",
+    "see": "Code ansehen",
+    "rights": "Nutzungsrechte",
+    "patreonText": "Auf Patreon enthält jede kostenpflichtige Stufe das Vollspiel für Windows, macOS, Linux und Android.",
+    "patreon": "Auf Patreon unterstützen"
+  },
   "demo": {
     "title": "Kostenlose PC-Demo herunterladen",
     "intro": "Teste Dawnbringer kostenlos auf Windows, macOS oder Linux, ohne Zeitbegrenzung. Du spielst den kompletten Drei-Wochen-Lauf mit einer Startauswahl für deinen Jäger, während die 22 dauerhaften Räume deines Hauses geschlossen bleiben.",
@@ -189,10 +196,13 @@
     "languages": "Sprachen",
     "languagesValue": "14 Oberflächen- und Untertitelsprachen: Englisch, Portugiesisch (Brasilien), Spanisch, Französisch, Deutsch, Italienisch, Russisch, Ukrainisch, Polnisch, Türkisch, Japanisch, Koreanisch, Chinesisch (vereinfacht), Chinesisch (traditionell). Synthetische Sprachausgabe auf Englisch und Portugiesisch (Brasilien).",
     "engine": "Engine",
+    "source": "Quellcode",
     "website": "Website",
     "contact": "Kontakt",
     "social": "Soziale Medien",
     "descriptionTitle": "Über Dawnbringer",
+    "sourceTitle": "Der Code ist öffentlich",
+    "sourceText": "Code und Grafiken von Dawnbringer sind öffentlich. Alle können sie ansehen und studieren. Nur gmunaro von PraiseTC darf das Spiel verkaufen. Die Vollversion wird in Stores verkauft, und mit dem Kauf unterstützt man die Menschen, die das Spiel machen.",
     "mediaTitle": "Logo, Key-Art und Screenshots",
     "zip": "Komplettes Pressekit herunterladen (.zip, {size})",
     "logo": "Logo (PNG, transparent)",

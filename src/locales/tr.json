@@ -99,6 +99,13 @@
     "text": "Siste üç hafta. Her düşmanın ne taşıdığını gör, savaş ya da geri çekil ve altınını eve götür.",
     "discord": "Discord'a katıl"
   },
+  "source": {
+    "text": "Oyunun kodu yayımlandı. Tam oyun mağazalara geldiğinde onu satın almak, yapanlara destek olmanın bir yolu olacak.",
+    "see": "Kodu gör",
+    "rights": "Kullanım hakları",
+    "patreonText": "Patreon'da her ücretli üyelik seviyesi Windows, macOS, Linux ve Android için tam oyunu içerir.",
+    "patreon": "Patreon'da destekle"
+  },
   "demo": {
     "title": "Ücretsiz masaüstü demosunu indir",
     "intro": "Dawnbringer'ı Windows, macOS veya Linux'ta süre sınırı olmadan ücretsiz dene. Başlangıç avcı seçenekleriyle tam üç haftalık koşuyu oynarsın, Hane'nin 22 kalıcı geliştirme odası ise kapalı kalır.",
@@ -189,10 +196,13 @@
     "languages": "Diller",
     "languagesValue": "14 arayüz ve altyazı dili: İngilizce, Portekizce (Brezilya), İspanyolca, Fransızca, Almanca, İtalyanca, Rusça, Ukraynaca, Lehçe, Türkçe, Japonca, Korece, Basitleştirilmiş Çince, Geleneksel Çince. İngilizce ve Portekizce (Brezilya) sentetik seslendirme.",
     "engine": "Motor",
+    "source": "Kaynak kodu",
     "website": "Web sitesi",
     "contact": "İletişim",
     "social": "Sosyal medya",
     "descriptionTitle": "Dawnbringer hakkında",
+    "sourceTitle": "Kod yayımlandı",
+    "sourceText": "Dawnbringer'ın kodu ve görselleri yayımlandı. İsteyen herkes bunları görüntüleyip inceleyebilir. Oyunu yalnızca PraiseTC'den gmunaro satabilir. Tam sürüm mağazalarda satılacak; satın almak, yapanlara destek olmanın bir yolu.",
     "mediaTitle": "Logo, ana görsel ve ekran görüntüleri",
     "zip": "Tüm basın kitini indir (.zip, {size})",
     "logo": "Logo (PNG, şeffaf)",
