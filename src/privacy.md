@@ -75,7 +75,8 @@ contains:
 The report is sent over an encrypted connection (HTTPS) to a server run by the developer on
 Cloudflare Workers (Cloudflare, Inc.), which files it as an issue in a private GitHub repository
 and stores the screenshot in the same repository (GitHub, Inc. hosts it as our service provider).
-We use reports only to find and fix bugs. We do not sell them, share them with third parties for
+We use reports to find and fix bugs, and to count how many arrive and from which platforms and
+regions. We may publish totals, such as how many reports arrived, never a single report or an id. We do not sell them, share them with third parties for
 their own use, or use them for advertising.
 
 Like any internet connection, the server sees your IP address while receiving the report. From it,
@@ -138,14 +139,16 @@ taken in those seconds: the picture shows them.
 
 ## Run records (only if you turn them on)
 
-Used only to tune Dawnbringer's difficulty and balance. Nothing is sold or shared, and no name,
-text or photo is sent.
+Used to tune Dawnbringer's difficulty and balance, and to count how many people play and come back.
+Nothing is sold or shared, and no name, text or photo is sent.
 
 When you first open the game, it asks whether it may send a record of each run when the run ends.
 If you choose "Later", it asks once more when your next run ends, and a yes there also sends that
-run. If you answer "No, thanks", it does not ask again. We use the records only to tune the game's
+run. If you answer "No, thanks", it does not ask again. We use the records to tune the game's
 difficulty and balance: to learn in which run players win for the first time, where runs end and
-which choices lead there. Nothing is sent unless you answer yes, and you can turn this on or off at
+which choices lead there. We also use them to count how many people play, how many come back on
+later days, and on which versions and platforms.
+We may publish totals, such as how many people played, never a single record or an id. Nothing is sent unless you answer yes, and you can turn this on or off at
 any time in Options.
 
 A record is sent only when a run ends, never while you play it. If you are offline when the run
@@ -206,8 +209,9 @@ them.
 
 ## Online weekly challenge (only if you join)
 
-**Used only to rank the weekly challenge's runs and to bring other players' hunters into your game
-as rivals. Nothing is sold or shared, and no name or text you type is sent.**
+**Used to rank the weekly challenge's runs, to bring other players' hunters into your game as
+rivals, and to count how many people take part and from which regions. Nothing is sold or shared, and no name or text you type is sent.**
+Apart from the board, we may publish totals, such as how many people took part, never a single run or an id.
 
 Duels with a friend by code work without the internet. They send nothing to us, except the short duel
 record described above if you turned run records on. The online weekly board is optional: your runs and your id are sent only after you join it.
@@ -215,7 +219,7 @@ record described above if you turned run records on. The online weekly board is 
 When you open the weekly board before joining, the game asks our server which place your connection
 seems to come from. Cloudflare estimates it from your IP address; it is often only the nearest large
 city. The game shows that place and you choose: "Confirm city", "Country only" or "No place". With
-no place your runs are still checked, but you are on no public board. "Change place" on the board
+no place your runs are still checked, but you are on no public board and in no count by region. "Change place" on the board
 gives the same choice again at any time. A new city counts at once for a week in which you have not
 sent a run yet; the weeks in which you already sent one keep the city they were sent with until the
 next week. "No place", and "Country only" in the same country, apply at once, also to the runs you
@@ -405,7 +409,8 @@ relatório contém:
 O relatório vai por conexão criptografada (HTTPS) para um servidor do desenvolvedor no Cloudflare
 Workers (Cloudflare, Inc.), que o registra como uma issue num repositório privado no GitHub e
 guarda a captura de tela nesse mesmo repositório (o GitHub, Inc. hospeda como nosso prestador de
-serviço). Usamos os relatórios só para achar e corrigir bugs. Não vendemos, não compartilhamos com
+serviço). Usamos os relatórios para achar e corrigir bugs e para contar quantos chegam e de que
+plataformas e regiões. Podemos publicar totais, como quantos relatórios chegaram, nunca um relatório ou um id. Não vendemos, não compartilhamos com
 terceiros para uso próprio deles e não usamos para publicidade.
 
 Como em qualquer conexão à internet, o servidor vê seu endereço IP ao receber o relatório. A
@@ -467,15 +472,17 @@ uma captura de tela feita nesses segundos: a imagem mostra as palavras.
 
 ## Registros de partida (só se você ativar)
 
-Usado só para ajustar a dificuldade e o equilíbrio do Dawnbringer. Nada é vendido nem
-compartilhado, e não vai nome, texto nem foto.
+Usado para ajustar a dificuldade e o equilíbrio do Dawnbringer e para contar quantas pessoas jogam
+e voltam a jogar. Nada é vendido nem compartilhado, e nenhum nome, texto ou foto é enviado.
 
 Na primeira vez que você abre o jogo, ele pergunta se pode enviar um registro de cada partida
 quando ela termina. Se você escolher "Depois", ele pergunta mais uma vez quando a sua próxima
 partida terminar, e um sim ali também envia essa partida. Se você responder "Não, obrigado", ele
-não pergunta de novo. Usamos os registros só para ajustar a dificuldade e o equilíbrio do jogo:
+não pergunta de novo. Usamos os registros para ajustar a dificuldade e o equilíbrio do jogo:
 saber em que partida os jogadores vencem pela primeira vez, onde as partidas terminam e que
-escolhas levam até lá. Nada é enviado a menos que você responda sim, e você pode ativar ou
+escolhas levam até lá. Também os usamos para contar quantas pessoas jogam, quantas voltam em outros
+dias e em que versões e plataformas.
+Podemos publicar totais, como quantas pessoas jogaram, nunca um registro ou um id. Nada é enviado a menos que você responda sim, e você pode ativar ou
 desativar isso quando quiser nas Opções.
 
 Um registro só é enviado quando a partida termina, nunca enquanto você joga. Se você estiver sem
@@ -539,9 +546,10 @@ registros já enviados ficam até passarem os 12 meses ou até você apagá-los.
 
 ## Desafio da semana online (só se você entrar)
 
-**Usado só para classificar as partidas do desafio da semana e trazer caçadores de outros jogadores
-para o seu jogo como rivais. Nada é vendido nem compartilhado, e não vai nome nem texto digitado por
+**Usado para classificar as partidas do desafio da semana, trazer caçadores de outros jogadores para
+o seu jogo como rivais e contar quantas pessoas participam e de que regiões. Nada é vendido nem compartilhado, e não vai nome nem texto digitado por
 você.**
+Fora o placar, podemos publicar totais, como quantas pessoas participaram, nunca uma partida ou um id.
 
 Duelos com um amigo por código funcionam sem internet. Eles não nos enviam nada, a não ser o registro
 curto de duelo descrito acima, se você ativou os registros de partida. O placar da semana online é opcional: suas partidas e o seu id só são enviados depois que você entra.
@@ -550,7 +558,7 @@ Quando você abre o placar da semana antes de entrar, o jogo pergunta ao nosso s
 sua conexão parece vir. A Cloudflare estima a partir do seu endereço IP; muitas vezes é só a cidade
 grande mais próxima. O jogo mostra esse local e você escolhe: "Confirmar cidade", "Só o país" ou
 "Sem local". Sem local, suas partidas ainda são conferidas, mas você não aparece em nenhum placar
-público. "Mudar local", no placar, dá a mesma escolha de novo quando você quiser. Uma cidade nova
+público nem na contagem por região. "Mudar local", no placar, dá a mesma escolha de novo quando você quiser. Uma cidade nova
 vale na hora numa semana em que você ainda não enviou partida; as semanas em que você já enviou uma
 ficam com a cidade com que foram enviadas até a semana seguinte. "Sem local", e "Só o país" no mesmo
 país, valem na hora, inclusive para as partidas que você já enviou nesta semana e na anterior: o
