@@ -102,7 +102,7 @@
   "source": {
     "text": "このゲームのコードは公開されています。製品版の発売後は、購入が作り手への応援になります。",
     "see": "コードを見る",
-    "rights": "利用権"
+    "rights": "利用条件"
   },
   "demo": {
     "title": "無料PC体験版をダウンロード",
@@ -200,7 +200,7 @@
     "social": "SNS",
     "descriptionTitle": "Dawnbringer について",
     "sourceTitle": "コードは公開",
-    "sourceText": "Dawnbringer のコードは公開されています。誰でも読んで学べます。ゲームを販売できるのは PraiseTC だけです。製品版はストアで販売予定で、購入は作り手への応援になります。",
+    "sourceText": "Dawnbringer のコードとアートは公開されています。誰でも見て学べます。ゲームを販売できるのは PraiseTC の gmunaro だけです。製品版はストアで販売予定で、購入は作り手への応援になります。",
     "mediaTitle": "ロゴ、キーアート、スクリーンショット",
     "zip": "プレスキット一式をダウンロード (.zip, {size})",
     "logo": "ロゴ (PNG、透過)",

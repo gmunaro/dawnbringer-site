@@ -32,7 +32,7 @@ export type Script = "latin" | "cyrillic" | "cjk";
  * The game's public code: where it is, and the page that says what others may do with it (`rights`). Null until
  * both are online; while null, no page mentions the code. Fill it in, build,
  * and the home page and the press kit say it in every language (source.* and press.source* in src/locales).
- * Those texts say that anyone may read and study the code and that only PraiseTC may sell the game. All rights are
+ * Those texts say that anyone may read and study the code and the art and that only gmunaro may sell the game. All rights are
  * reserved: never call the code open, free or open source. Compare the texts with that page before filling this in.
  */
 export const SOURCE: { repo: string; rights: string } | null = null;

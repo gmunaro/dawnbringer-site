@@ -102,7 +102,7 @@
   "source": {
     "text": "游戏代码是公开的。完整版发售后，购买就是支持制作者的一种方式。",
     "see": "查看代码",
-    "rights": "使用权"
+    "rights": "使用条款"
   },
   "demo": {
     "title": "下载免费电脑试玩版",
@@ -200,7 +200,7 @@
     "social": "社交媒体",
     "descriptionTitle": "关于 Dawnbringer",
     "sourceTitle": "代码公开",
-    "sourceText": "Dawnbringer 的代码是公开的。任何人都可以阅读和研究。只有 PraiseTC 可以销售本游戏。完整版将在商店发售，购买是支持制作者的一种方式。",
+    "sourceText": "Dawnbringer 的代码和美术资源是公开的。任何人都可以查看和研究。只有 PraiseTC 的 gmunaro 可以销售本游戏。完整版将在商店发售，购买是支持制作者的一种方式。",
     "mediaTitle": "标志、主视觉与截图",
     "zip": "下载完整媒体资料包 (.zip, {size})",
     "logo": "标志 (PNG，透明)",

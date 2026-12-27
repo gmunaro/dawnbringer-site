@@ -102,7 +102,7 @@
   "source": {
     "text": "이 게임의 코드는 공개되어 있습니다. 정식판이 출시되면 게임을 구매해 제작자를 응원할 수 있습니다.",
     "see": "코드 보기",
-    "rights": "사용 권리"
+    "rights": "이용 조건"
   },
   "demo": {
     "title": "무료 PC 데모 다운로드",
@@ -200,7 +200,7 @@
     "social": "소셜 미디어",
     "descriptionTitle": "Dawnbringer 소개",
     "sourceTitle": "코드 공개",
-    "sourceText": "Dawnbringer의 코드는 공개되어 있습니다. 누구나 읽고 연구할 수 있습니다. 게임 판매는 PraiseTC만 할 수 있습니다. 정식판은 스토어에서 판매될 예정이며, 게임을 구매하는 것도 제작자를 응원하는 한 방법입니다.",
+    "sourceText": "Dawnbringer의 코드와 아트는 공개되어 있습니다. 누구나 보고 연구할 수 있습니다. 게임 판매는 PraiseTC의 gmunaro만 할 수 있습니다. 정식판은 스토어에서 판매될 예정이며, 게임을 구매하는 것도 제작자를 응원하는 한 방법입니다.",
     "mediaTitle": "로고, 키 아트 및 스크린샷",
     "zip": "전체 프레스 키트 다운로드 (.zip, {size})",
     "logo": "로고 (PNG, 투명)",
