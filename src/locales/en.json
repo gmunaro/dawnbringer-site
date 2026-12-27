@@ -284,7 +284,7 @@
       "A shared weekly challenge verified by server replay with an optional online board by city, region, or country, online lair rivals, and offline duels by code or on one device.",
       "Colorblind palettes, shape marks on every color cue, on-device Android voice control, adjustable text duration, and live option diagrams.",
       "A 12-entry herbarium and bestiary, 24 rule-bending Oddities, and 15 in-game feats on PC, plus 1 Android-only postcard feat for 16 on Android.",
-      "Play with mouse, keyboard, touch, or partial controller support, with full controller support planned for 0.9. Interface and subtitles cover 14 languages."
+      "Play with mouse, keyboard, or touch. Controller support is still partial: map and item tooltips need a mouse. Interface and subtitles cover 14 languages."
     ]
   },
   "changelog": {
