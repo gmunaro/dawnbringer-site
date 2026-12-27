@@ -37,6 +37,13 @@ export type Script = "latin" | "cyrillic" | "cjk";
  */
 export const SOURCE: { repo: string; rights: string } | null = null;
 
+/**
+ * Donations, shown beside the text about the public code (so not before SOURCE is filled in). The Pix key works only
+ * in Brazilian banks, so only the page in Portuguese shows it. PATREON is the page's address; null shows nothing.
+ */
+export const PIX = { key: "contato@praisetc.com", locale: "pt-BR" };
+export const PATREON: string | null = null;
+
 export interface Locale {
   /** File name in src/locales and the html lang / hreflang value. */
   code: string;

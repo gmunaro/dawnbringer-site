@@ -4,7 +4,7 @@
 import landlords from "../src/landlords.json";
 import { SOCIALS, type Locale } from "./config.ts";
 import { facts, FIGHT, type Fighter } from "./fight.ts";
-import { asset, dateOf, esc, fill, frame, getBlock, hrefOf, sourceLinks, type Ctx, type Page, type Strings } from "./parts.ts";
+import { asset, dateOf, donate, esc, fill, frame, getBlock, hrefOf, sourceLinks, type Ctx, type Page, type Strings } from "./parts.ts";
 
 /** An item's name and what it does; a missing one fails the build. */
 function item(t: Strings, id: string): { name: string; does: string } {
@@ -105,7 +105,9 @@ export function homePage(c: Ctx): Page {
   const { t, loc } = c;
   const discord = SOCIALS.find((s) => s.name === "Discord");
   const version = c.demo ? `<p class="version">${fill(t.demo.version, { version: c.demo.version })} ${dateOf(loc, c.demo.date)}${c.changelog ? ` · <a href="${hrefOf(loc, "changelog/")}">${esc(t.changelog.more)}</a>` : ""}</p>` : "";
-  const source = sourceLinks(t);
+  const source = sourceLinks(t), give = donate(c, "note small");
+  // Each donation line makes the last scene taller, so its title stays on the dark ground, below the lit gate.
+  const taller = give ? ` style="min-height:calc(100svh + ${110 * (give.split("<p ").length - 1)}px)"` : "";
   const main = `${openSection(c)}
 ${fightSection(c)}
 ${landsSection(c)}
@@ -114,13 +116,13 @@ ${landsSection(c)}
 <div class="say"><h2>${esc(t.risen.title)}</h2><p class="note">${esc(t.risen.text)}</p></div>
 ${halt(t)}
 </section>
-<section class="act" id="last" data-weather="motes">
+<section class="act" id="last" data-weather="motes"${taller}>
 <div class="set">${land("gate-dawn")}<canvas class="sky" aria-hidden="true"></canvas><div class="shade"></div></div>
 <div class="say low"><h2>${esc(t.last.title)}</h2>
 <p class="note">${esc(t.last.text)}</p>
 ${getBlock(c)}
 ${discord ? `<p class="more"><a href="${discord.url}" rel="me noopener">${esc(t.last.discord)}</a></p>` : ""}
-${source ? `<p class="note small">${esc(t.source.text)} ${source}</p>\n` : ""}${version}</div>
+${source ? `<p class="note small">${esc(t.source.text)} ${source}</p>\n${give ? `${give}\n` : ""}` : ""}${version}</div>
 ${halt(t)}
 </section>
 <script type="module" src="${asset("home.js")}"></script>`;

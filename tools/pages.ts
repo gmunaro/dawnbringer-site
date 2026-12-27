@@ -2,7 +2,7 @@
 // (tools/parts.ts): the demo download, the Android guide, the press kit, the changelog, the duel code,
 // the privacy policy and the 404.
 import { BASE, BETA, CONTACT, HELD_SHOTS, LOCALES, SHOTS, SITE, SOCIALS } from "./config.ts";
-import { asset, dateOf, esc, fill, footer, frame, getBlock, head, howTo, hrefOf, androidHref, pathOf, qrButton, sourceLinks, SYSTEMS, topBar, type Ctx, type Demo, type Page, type ReleaseEntry } from "./parts.ts";
+import { asset, dateOf, donate, esc, fill, footer, frame, getBlock, head, howTo, hrefOf, androidHref, pathOf, qrButton, sourceLinks, SYSTEMS, topBar, type Ctx, type Demo, type Page, type ReleaseEntry } from "./parts.ts";
 import { qrSvg, qrUrl } from "./qr.ts";
 
 const mail = `<a href="mailto:${CONTACT}">${CONTACT}</a>`;
@@ -182,7 +182,7 @@ export const ZIP_NAME = "dawnbringer-presskit.zip";
 export function pressPage(c: Ctx): Page {
   const { t, loc } = c;
   const files = `${BASE}presskit/files/`;
-  const source = sourceLinks(t);
+  const source = sourceLinks(t), give = donate(c);
   const row = (k: string, v: string) => `<tr><th scope="row">${esc(k)}</th><td>${v}</td></tr>`;
   const facts = [
     row(t.press.developer, esc(t.press.developerValue)),
@@ -226,7 +226,8 @@ ${source ? `<section class="wrap two">
 <h2>${esc(t.press.sourceTitle)}</h2>
 <div>
 <p>${esc(t.press.sourceText)}</p>
-<p>${source}</p>
+<p>${source}</p>${give ? `
+${give}` : ""}
 </div>
 </section>
 ` : ""}<section class="wrap two">
