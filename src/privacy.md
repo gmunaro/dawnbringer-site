@@ -130,7 +130,7 @@ contains:
 - every choice you made in the run, in order: where you went on the map, the events and the option
   you picked, the items you were offered, bought, sold, forged and refined, the cards, the Oddities
   you took, the classes offered and taken, the skills and attribute points, resetting your build,
-  guild contracts and posts, being expelled from or leaving a guild, and whether you went home or
+  guild posts, being expelled from or leaving a guild, and whether you went home or
   went on after each Landlord;
 - every fight: the enemies, whether you won, and your health before and after; and the people of
   the world you met or killed on the way;
@@ -419,7 +419,7 @@ e descarta os mais antigos além disso. Um registro contém:
 - cada escolha que você fez na partida, em ordem: por onde você andou no mapa, os eventos e a opção
   escolhida, os itens que lhe foram oferecidos, comprados, vendidos, forjados e refinados, as
   cartas, os Achados que você pegou, as classes oferecidas e escolhidas, as habilidades e os
-  pontos de atributo, o reinício da sua build, os contratos e os postos nas guildas, a expulsão de
+  pontos de atributo, o reinício da sua build, os postos nas guildas, a expulsão de
   uma guilda ou a saída dela, e se você voltou para casa ou seguiu depois de cada Senhorio;
 - cada luta: os inimigos, se você venceu e a sua vida antes e depois; e as pessoas do mundo que
   você encontrou ou matou pelo caminho;
