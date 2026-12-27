@@ -203,7 +203,7 @@
     "creditsTitle": "Emeği geçenler",
     "credits": [
       "Tasarım, kod ve yönetim: gmunaro, PraiseTC",
-      "Görsel: vektör karakterler, ekipman, saçlar, kıyafetler, efektler ve dört arayüz parçası gmunaro yönetiminde Anthropic Claude ile SVG kodu olarak çizildi; oynanabilir avcı temel gövdeleri Google Gemini 3 Pro Image üzerinden vektörleştirildi; 18 savaş arka planı, 16 Tuhaf nesne simgesi ve 17 harita işareti OpenAI GPT Image ile üretilip oyun paletine indirildi; harita karoları ve kalan piksel sanat yapay zekâ kod asistanlarıyla yazılan betiklerle oluşturuldu.",
+      "Dawnbringer'ın görselleri, geliştiricinin yönetiminde yapay zekâ ile yapıldı: savaş arka planları, simgeler, harita işaretleri ve başlık görseli ile avcının gövdesi için kullanılan referans görseller dahil olmak üzere bir bölümünde görüntü modelleri (OpenAI GPT Image ve Google Gemini) kullanıldı; geri kalanın çoğu yapay zekâ dil modelleriyle kod olarak çizildi.",
       "Müzik: Juhani Junkala (CC0); Ev sahibi gece müziği ve NPC temaları Anthropic Claude ile kod olarak bestelenip VSCO 2 Community Edition örnekleriyle (CC0) işlendi.",
       "Ses efektleri: Kenney, StarNinjas, Oiboo (CC0) ve özgün sentezlenmiş sesler.",
       "Ortam ve yaratık sesleri: freesound.org saha kayıtları (CC0).",
@@ -271,7 +271,7 @@
     }
   },
   "features": {
-    "title": "Özellikler",
+    "title": "Tam oyunun özellikleri",
     "items": [
       "Sıfır zarlı belirleyici otomatik savaş. Kavgaya girmeden önce her düşmanın gerçek ekipmanını incele; Umutsuzluk Taşı yalnızca seni öldürecek dövüşte uyarır ve Ev sahiplerine karşı sessiz kalır.",
       "19 Ev sahibine karşı beşer bölgeli 6 diyarda üç haftalık koşular. 1. ve 2. haftalarda ödül için savaş ya da kesenin %30'u ile haftalık alt sınırdan hangisi yüksekse o tutarda onda bir öde. 3. haftada onda bir yok.",
@@ -279,12 +279,12 @@
       "Sınıf ustası Abel Tarrow'un öğrettiği iki aşamalı sınıf ilerlemesi: 1. hafta sonrası 6 ilk sınıf ve 2. hafta sonrası 12 ikinci sınıf.",
       "Her seviyede nitelik puanları ve tek bir yakınlaştırılabilir yetenek haritasında bir beceri puanı; turla dolan 8 aktif yetenek ve kural değiştiren 18 düğüm.",
       "10 ailede 105 eşya, 1 silah ve 8 ekipman yuvasında toplam 9 parça halinde kuşanılır; 2, 4 ve 6 parçada set bonusları açılır. Demirhanede sıfır başarısızlık riskiyle her eşyayı III. seviyeye kadar sertleştir, silah ve zırhları +4'e kadar tekrar ısıt ve 19 canavar kartı tak. Tılsımlar tavlanabilir, ancak yeniden ısıtılamaz.",
-      "Devriyeler, sürüler, pusucular, muhafızlar ve mimikler dahil 35 düşman türü, 31 sabit yol olayı, sözleşmeli 4 lonca ve her biri zafer altınını %10 artıran zorluklar sunan 9 isteğe bağlı adak.",
+      "Devriyeler, sürüler, pusucular, muhafızlar ve mimikler dahil 35 düşman türü, 33 sabit yol olayı, görevleri olan 4 lonca ve her biri zafer altınını %10 artıran zorluklar sunan 9 isteğe bağlı adak.",
       "Düşen avcılar sonraki koşularda dirilip seni avlar, 2. ya da 3. haftada düşen bir avcı sapkın olarak bir Ev sahibinin yerini alabilir ve 11 ölümlü NPC ile savaşıp onları öldürebilirsin.",
       "Sunucu tekrarıyla doğrulanan ortak haftalık meydan okuma, şehir, bölge ya da ülkeye göre isteğe bağlı çevrim içi sıralama, inlerde çevrim içi rakipler ve kodla ya da tek cihazda çevrim dışı düellolar.",
       "Renk körlüğü paletleri, her renk ipucunda şekil işaretleri, Android'de cihaz içi sesle kontrol, ayarlanabilir metin süresi ve canlı seçenek şemaları.",
       "12 bitki ve hayvandan oluşan katalog, koşu kurallarını büken 24 Tuhaf nesne ve PC'de 15 oyun içi başarım, Android'de özel kartpostal başarımıyla birlikte 16.",
-      "Fare, klavye, dokunmatik veya kısmi kontrolcü desteğiyle oyna, tam kontrolcü desteği 0.9 için planlandı. Arayüz ve altyazılar 14 dili kapsar."
+      "Fare, klavye veya dokunmatik ekranla oyna. Kontrolcü desteği henüz kısmi: harita ve eşya ipuçları için fare gerekir. Arayüz ve altyazılar 14 dili kapsar."
     ]
   },
   "changelog": {
