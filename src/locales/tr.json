@@ -100,7 +100,7 @@
     "discord": "Discord'a katıl"
   },
   "source": {
-    "text": "Oyunun kodu açık. Tam oyun satışa çıktığında onu satın almak, yapanlara destek olmanın bir yolu olacak.",
+    "text": "Oyunun kodu herkese açık. Tam oyun satışa çıktığında onu satın almak, yapanlara destek olmanın bir yolu olacak.",
     "see": "Kodu gör",
     "license": "Lisans: {license}"
   },
@@ -199,8 +199,8 @@
     "contact": "İletişim",
     "social": "Sosyal medya",
     "descriptionTitle": "Dawnbringer hakkında",
-    "sourceTitle": "Kod açık",
-    "sourceText": "Dawnbringer'ın kodu herkese açık ve isteyen herkes okuyabilir. Tam oyun mağazalarda satılacak; satın almak, yapanlara destek olmanın bir yolu.",
+    "sourceTitle": "Kod herkese açık",
+    "sourceText": "Dawnbringer'ın kodu herkese açık. İsteyen herkes okuyabilir ve inceleyebilir. Oyunu yalnızca PraiseTC satabilir. Tam sürüm mağazalarda satılacak; satın almak, yapanlara destek olmanın bir yolu.",
     "mediaTitle": "Logo, ana görsel ve ekran görüntüleri",
     "zip": "Tüm basın kitini indir (.zip, {size})",
     "logo": "Logo (PNG, şeffaf)",

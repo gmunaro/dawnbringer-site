@@ -30,9 +30,10 @@ export type Script = "latin" | "cyrillic" | "cjk";
 
 /**
  * The game's public code: the repository's address, and the license's name and the page with its text. Null until
- * the repository is public and has a license; while null, no page says that the code is open. Fill it in, build,
+ * the repository is public and has a license; while null, no page mentions the code. Fill it in, build,
  * and the home page and the press kit say it in every language (source.* and press.source* in src/locales).
- * Those texts say "open", which holds for an open source license; with a stricter one, change them to "public".
+ * Those texts say that anyone may read and study the code and that only PraiseTC may sell the game. All rights are
+ * reserved: never call the code open, free or open source. Compare the texts with the license before filling this in.
  */
 export const SOURCE: { repo: string; license: { name: string; url: string } } | null = null;
 

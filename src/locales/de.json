@@ -100,7 +100,7 @@
     "discord": "Discord beitreten"
   },
   "source": {
-    "text": "Der Code des Spiels ist offen. Sobald das Vollspiel erhältlich ist, unterstützt du mit dem Kauf die Menschen, die es machen.",
+    "text": "Der Code des Spiels ist öffentlich. Sobald das Vollspiel erhältlich ist, unterstützt du mit dem Kauf die Menschen, die es machen.",
     "see": "Code ansehen",
     "license": "Lizenz: {license}"
   },
@@ -199,8 +199,8 @@
     "contact": "Kontakt",
     "social": "Soziale Medien",
     "descriptionTitle": "Über Dawnbringer",
-    "sourceTitle": "Der Code ist offen",
-    "sourceText": "Der Code von Dawnbringer ist öffentlich, und alle können ihn lesen. Das Vollspiel wird in Stores verkauft, und mit dem Kauf unterstützt man die Menschen, die es machen.",
+    "sourceTitle": "Der Code ist öffentlich",
+    "sourceText": "Der Code von Dawnbringer ist öffentlich. Alle können ihn lesen und studieren. Nur PraiseTC darf das Spiel verkaufen. Die Vollversion wird in Stores verkauft, und mit dem Kauf unterstützt man die Menschen, die das Spiel machen.",
     "mediaTitle": "Logo, Key-Art und Screenshots",
     "zip": "Komplettes Pressekit herunterladen (.zip, {size})",
     "logo": "Logo (PNG, transparent)",
