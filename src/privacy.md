@@ -30,9 +30,9 @@ If the backup of your Google account is on, Android keeps a copy of the save the
 comes back when you reinstall the game. Android can also copy the save when you move your data from
 one device to another. We have no access to these copies. They hold everything described above and
 also the name and the random id of the bug reporter, your answer about run records with its random
-id, and the heroes you keep for duels. If your answer comes back this way, the game does not ask
-again, and a yes keeps sending records; you can turn them off at any time in Options. Reports and
-records that were not sent yet, and the random code of the weekly challenge, are not copied. You
+id, whether voice control is on, and the heroes you keep for duels. If a yes or a no about run
+records comes back this way, the game does not ask again, and a yes keeps sending records; you can
+turn them off at any time in Options. Reports and records that were not sent yet, and the random code of the weekly challenge, are not copied. You
 manage the backup in your phone's settings.
 
 If a bug report you sent could not be delivered (for example, you were
@@ -120,15 +120,16 @@ either one, voice control stays off.
 
 While it is on, the game listens the whole time it is on your screen, menus included, and shows a
 "Listening" tag. It stops listening when you leave the game and starts again when you come back or
-open it another time. It also stops while you use a voice note. You can turn it off at any time in
+open it another time. If the game no longer has permission to use the microphone, voice control turns
+off. It also stops while you use a voice note. You can turn it off at any time in
 the same place.
 
 The speech is turned into text on your phone. On Android 12 or later, the game uses the recognizer
-built into Android, if the phone has the one that works on the device itself. That recognizer is a
+built into Android, if the phone has one that works on the phone itself. That recognizer is a
 service of your phone, not a part of the game. On other phones, or when that recognizer does not know
 your language, the game uses Vosk, a recognizer that comes inside the game and knows only English and
-Portuguese. Where neither one works for the language, voice control cannot be turned on or turns
-itself off. The game does not use an online recognizer, and it does not record, store or send the
+Portuguese. If neither one knows the voice language you chose, the game goes back to listening in its
+own language; if neither knows that one, voice control stays off. The game does not use an online recognizer, and it does not record, store or send the
 sound.
 
 The game uses the words only to find the command you said. They show on the screen for a few seconds,
@@ -353,9 +354,9 @@ Se o backup da sua Conta do Google estiver ligado, o Android guarda lá uma cóp
 volta quando você reinstala o jogo. O Android também pode copiar o save quando você passa seus dados
 de um aparelho para outro. Nós não temos acesso a essas cópias. Elas levam tudo o que está descrito
 acima e também o nome e o id aleatório do relator de bugs, a sua resposta sobre os registros de
-partida com o id aleatório deles e os heróis que você guarda para duelos. Se a sua resposta voltar
-desse jeito, o jogo não pergunta de novo, e um sim continua enviando os registros; você pode
-desligá-los quando quiser nas Opções. Relatórios e registros ainda não enviados e o código aleatório
+partida com o id aleatório deles, se o controle por voz está ligado e os heróis que você guarda para
+duelos. Se um sim ou um não sobre os registros de partida voltar desse jeito, o jogo não pergunta de
+novo, e um sim continua enviando os registros; você pode desligá-los quando quiser nas Opções. Relatórios e registros ainda não enviados e o código aleatório
 do desafio da semana não são copiados. Você controla o backup nas configurações do celular.
 
 Se um relatório de bug que você
@@ -445,15 +446,16 @@ qualquer um dos dois, o controle por voz continua desligado.
 
 Enquanto ele está ligado, o jogo escuta o tempo todo em que está na sua tela, também nos menus, e
 mostra o aviso "Ouvindo". Ele para de escutar quando você sai do jogo e recomeça quando você volta
-ou abre o jogo de novo. Também para enquanto você usa a nota de voz. Você pode desligá-lo quando
+ou abre o jogo de novo. Se o jogo não tiver mais permissão para usar o microfone, o controle por voz
+se desliga. Ele também para enquanto você usa a nota de voz. Você pode desligá-lo quando
 quiser, no mesmo lugar.
 
 A fala vira texto no seu celular. No Android 12 ou mais novo, o jogo usa o reconhecedor embutido no
-Android, se o celular tiver o que funciona no próprio aparelho. Esse reconhecedor é um serviço do
+Android, se o celular tiver um que funcione no próprio aparelho. Esse reconhecedor é um serviço do
 seu celular, não uma parte do jogo. Nos outros celulares, ou quando esse reconhecedor não conhece o
 seu idioma, o jogo usa o Vosk, um reconhecedor que vem dentro do jogo e só conhece inglês e
-português. Onde nenhum dos dois serve para o idioma, o controle por voz não pode ser ligado ou se
-desliga sozinho. O jogo não usa reconhecedor online e não grava, não guarda nem envia o som.
+português. Se nenhum dos dois conhece o idioma da voz que você escolheu, o jogo volta a escutar no
+idioma do próprio jogo; se nenhum conhece esse também, o controle por voz fica desligado. O jogo não usa reconhecedor online e não grava, não guarda nem envia o som.
 
 O jogo usa as palavras só para achar o comando que você disse. Elas aparecem na tela por alguns
 segundos, e o jogo não as guarda nem envia. A única exceção é um relatório de bug que você envia com
