@@ -209,6 +209,7 @@
       "Umgebungs- und Kreaturenaudio: Feldaufnahmen von freesound.org (CC0).",
       "Stimmen: synthetische Sprachausgabe über ElevenLabs Eleven v4 und Google Gemini 3.8 Flash TTS. Keine menschliche Stimme wurde aufgenommen oder geklont.",
       "Schriften: Kenney Pixel und Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans und Noto Sans CJK (SIL Open Font License 1.1).",
+      "Sprachsteuerung auf Android: Vosk (vosk-android 0.3.75) von Alpha Cephei mit den Modellen vosk-model-small-en-us-0.15 und vosk-model-small-pt-0.3 (Apache License 2.0); Java Native Access, JNA 5.19.1 (LGPL 2.1 oder neuer oder Apache License 2.0).",
       "Text und Übersetzungen: englische Texte mit KI-Sprachmodellen entworfen und von gmunaro redigiert; 13 Übersetzungen mit KI-Sprachmodellen erstellt, durch automatisierte Tests geprüft und noch nicht von Muttersprachlern gegengelesen."
     ],
     "contactTitle": "Kontakt",
