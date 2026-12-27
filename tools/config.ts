@@ -28,6 +28,13 @@ export const STUDIO = { name: "PraiseTC", url: "https://praisetc.com/" };
  * for Latin and Cyrillic; Chinese, Japanese and Korean use the system's serif (src/site.css). */
 export type Script = "latin" | "cyrillic" | "cjk";
 
+/**
+ * The game's public code: the repository's address, and the license's name and the page with its text. Null until
+ * the repository is public and has a license; while null, no page says that the code is open. Fill it in, build,
+ * and the home page and the press kit say it in every language (source.* and press.source* in src/locales).
+ */
+export const SOURCE: { repo: string; license: { name: string; url: string } } | null = null;
+
 export interface Locale {
   /** File name in src/locales and the html lang / hreflang value. */
   code: string;

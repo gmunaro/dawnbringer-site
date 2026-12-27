@@ -99,6 +99,11 @@
     "text": "Tres semanas en la niebla. Mira qué lleva cada enemigo, lucha o retírate y lleva tu oro a casa.",
     "discord": "Entrar al Discord"
   },
+  "source": {
+    "text": "El código del juego es abierto. Cuando el juego completo salga a la venta, comprarlo será una forma de apoyar a quienes lo hacen.",
+    "see": "Ver el código",
+    "license": "Licencia: {license}"
+  },
   "demo": {
     "title": "Descarga la demo gratis para PC",
     "intro": "Prueba Dawnbringer gratis en Windows, macOS o Linux, sin límite de tiempo. Juegas la partida completa de tres semanas con opciones iniciales de cazador, mientras las 22 estancias permanentes de tu Casa permanecen cerradas.",
@@ -188,11 +193,14 @@
     "priceValue": "Demo gratuita en PC y en la prueba cerrada de Android. Prueba cerrada del juego completo gratis para testers. Precio previsto en Steam Early Access: US$ 8.99.",
     "languages": "Idiomas",
     "languagesValue": "14 idiomas de interfaz y subtítulos: inglés, portugués (Brasil), español, francés, alemán, italiano, ruso, ucraniano, polaco, turco, japonés, coreano, chino simplificado, chino tradicional. Voces sintéticas en inglés y portugués (Brasil).",
+    "source": "Código fuente",
     "engine": "Motor",
     "website": "Sitio web",
     "contact": "Contacto",
     "social": "Redes sociales",
     "descriptionTitle": "Sobre Dawnbringer",
+    "sourceTitle": "El código es abierto",
+    "sourceText": "El código de Dawnbringer es público y cualquiera puede leerlo. El juego completo se venderá en tiendas, y comprarlo es una forma de apoyar a quienes lo hacen.",
     "mediaTitle": "Logo, arte principal y capturas de pantalla",
     "zip": "Descargar kit de prensa completo (.zip, {size})",
     "logo": "Logo (PNG, transparente)",

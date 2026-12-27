@@ -3,7 +3,7 @@
 // esc(); every link starts with BASE so the site also works under a sub-path.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { ANDROID_PLAY, BASE, BETA, CONTACT, LOCALES, SITE, SOCIALS, STUDIO, type Locale } from "./config.ts";
+import { ANDROID_PLAY, BASE, BETA, CONTACT, LOCALES, SITE, SOCIALS, SOURCE, STUDIO, type Locale } from "./config.ts";
 import type en from "../src/locales/en.json";
 import { qrSvg, qrUrl } from "./qr.ts";
 
@@ -218,6 +218,12 @@ export function qrButton(t: Strings, href: string, label: string): string {
 export function androidHref(loc: Locale): string | null {
   if (/^https:/.test(ANDROID_PLAY)) return ANDROID_PLAY;
   return BETA ? BASE + loc.dir + ANDROID_PLAY : null;
+}
+
+/** Links to the game's public code and its license, or "" while there is none (SOURCE in tools/config.ts). */
+export function sourceLinks(t: Strings): string {
+  if (!SOURCE) return "";
+  return `<a href="${SOURCE.repo}" rel="noopener">${esc(t.source.see)}</a> · <a href="${SOURCE.license.url}" rel="license noopener">${fill(t.source.license, { license: SOURCE.license.name })}</a>`;
 }
 
 /**

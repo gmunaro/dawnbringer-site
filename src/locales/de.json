@@ -99,6 +99,11 @@
     "text": "Drei Wochen im Nebel. Sieh, was jeder Gegner trägt, kämpfe oder zieh dich zurück und bring dein Gold nach Hause.",
     "discord": "Discord beitreten"
   },
+  "source": {
+    "text": "Der Code des Spiels ist offen. Sobald das Vollspiel erhältlich ist, unterstützt du mit dem Kauf die Menschen, die es machen.",
+    "see": "Code ansehen",
+    "license": "Lizenz: {license}"
+  },
   "demo": {
     "title": "Kostenlose PC-Demo herunterladen",
     "intro": "Teste Dawnbringer kostenlos auf Windows, macOS oder Linux, ohne Zeitbegrenzung. Du spielst den kompletten Drei-Wochen-Lauf mit einer Startauswahl für deinen Jäger, während die 22 dauerhaften Räume deines Hauses geschlossen bleiben.",
@@ -188,11 +193,14 @@
     "priceValue": "Kostenlose Demo auf PC und im geschlossenen Android-Test. Geschlossener Android-Test des Vollspiels kostenlos für Tester. Geplanter Steam-Early-Access-Preis: US$ 8.99.",
     "languages": "Sprachen",
     "languagesValue": "14 Oberflächen- und Untertitelsprachen: Englisch, Portugiesisch (Brasilien), Spanisch, Französisch, Deutsch, Italienisch, Russisch, Ukrainisch, Polnisch, Türkisch, Japanisch, Koreanisch, Chinesisch (vereinfacht), Chinesisch (traditionell). Synthetische Sprachausgabe auf Englisch und Portugiesisch (Brasilien).",
+    "source": "Quellcode",
     "engine": "Engine",
     "website": "Website",
     "contact": "Kontakt",
     "social": "Soziale Medien",
     "descriptionTitle": "Über Dawnbringer",
+    "sourceTitle": "Der Code ist offen",
+    "sourceText": "Der Code von Dawnbringer ist öffentlich, und alle können ihn lesen. Das Vollspiel wird in Stores verkauft, und mit dem Kauf unterstützt man die Menschen, die es machen.",
     "mediaTitle": "Logo, Key-Art und Screenshots",
     "zip": "Komplettes Pressekit herunterladen (.zip, {size})",
     "logo": "Logo (PNG, transparent)",

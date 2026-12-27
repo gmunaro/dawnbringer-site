@@ -99,6 +99,11 @@
     "text": "Siste üç hafta. Her düşmanın ne taşıdığını gör, savaş ya da geri çekil ve altınını eve götür.",
     "discord": "Discord'a katıl"
   },
+  "source": {
+    "text": "Oyunun kodu açık. Tam oyun satışa çıktığında onu satın almak, yapanlara destek olmanın bir yolu olacak.",
+    "see": "Kodu gör",
+    "license": "Lisans: {license}"
+  },
   "demo": {
     "title": "Ücretsiz masaüstü demosunu indir",
     "intro": "Dawnbringer'ı Windows, macOS veya Linux'ta süre sınırı olmadan ücretsiz dene. Başlangıç avcı seçenekleriyle tam üç haftalık koşuyu oynarsın, Hane'nin 22 kalıcı geliştirme odası ise kapalı kalır.",
@@ -188,11 +193,14 @@
     "priceValue": "PC'de ve Android kapalı testinde ücretsiz demo. Tam oyunun Android kapalı testi testçilere ücretsiz. Planlanan Steam Early Access fiyatı: US$ 8.99.",
     "languages": "Diller",
     "languagesValue": "14 arayüz ve altyazı dili: İngilizce, Portekizce (Brezilya), İspanyolca, Fransızca, Almanca, İtalyanca, Rusça, Ukraynaca, Lehçe, Türkçe, Japonca, Korece, Basitleştirilmiş Çince, Geleneksel Çince. İngilizce ve Portekizce (Brezilya) sentetik seslendirme.",
+    "source": "Kaynak kodu",
     "engine": "Motor",
     "website": "Web sitesi",
     "contact": "İletişim",
     "social": "Sosyal medya",
     "descriptionTitle": "Dawnbringer hakkında",
+    "sourceTitle": "Kod açık",
+    "sourceText": "Dawnbringer'ın kodu herkese açık ve isteyen herkes okuyabilir. Tam oyun mağazalarda satılacak; satın almak, yapanlara destek olmanın bir yolu.",
     "mediaTitle": "Logo, ana görsel ve ekran görüntüleri",
     "zip": "Tüm basın kitini indir (.zip, {size})",
     "logo": "Logo (PNG, şeffaf)",

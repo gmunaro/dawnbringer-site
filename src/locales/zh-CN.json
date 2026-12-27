@@ -99,6 +99,11 @@
     "text": "迷雾中的三周。看清每个敌人带着什么，战斗或撤退，把金币带回家。",
     "discord": "加入 Discord"
   },
+  "source": {
+    "text": "游戏代码是公开的。完整版发售后，购买就是支持制作者的一种方式。",
+    "see": "查看代码",
+    "license": "许可证：{license}"
+  },
   "demo": {
     "title": "下载免费电脑试玩版",
     "intro": "在 Windows、macOS 或 Linux 上无时间限制免费试玩 Dawnbringer。你可以用初始猎人选项玩完整个三周出征，宅子的22个永久升级房间保持关闭。",
@@ -188,11 +193,14 @@
     "priceValue": "电脑端与 Android 封闭测试试玩版免费。完整版 Android 封闭测试对测试员免费。Steam Early Access 计划定价：US$ 8.99。",
     "languages": "语言",
     "languagesValue": "14种界面与字幕语言：英语、葡萄牙语（巴西）、西班牙语、法语、德语、意大利语、俄语、乌克兰语、波兰语、土耳其语、日语、韩语、简体中文、繁体中文。英语及葡萄牙语（巴西）合成语音。",
+    "source": "源代码",
     "engine": "引擎",
     "website": "官网",
     "contact": "联系",
     "social": "社交媒体",
     "descriptionTitle": "关于 Dawnbringer",
+    "sourceTitle": "代码公开",
+    "sourceText": "Dawnbringer 的代码是公开的，任何人都可以阅读。完整版将在商店发售，购买是支持制作者的一种方式。",
     "mediaTitle": "标志、主视觉与截图",
     "zip": "下载完整媒体资料包 (.zip, {size})",
     "logo": "标志 (PNG，透明)",

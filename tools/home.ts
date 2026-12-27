@@ -4,7 +4,7 @@
 import landlords from "../src/landlords.json";
 import { SOCIALS, type Locale } from "./config.ts";
 import { facts, FIGHT, type Fighter } from "./fight.ts";
-import { asset, dateOf, esc, fill, frame, getBlock, hrefOf, type Ctx, type Page, type Strings } from "./parts.ts";
+import { asset, dateOf, esc, fill, frame, getBlock, hrefOf, sourceLinks, type Ctx, type Page, type Strings } from "./parts.ts";
 
 /** An item's name and what it does; a missing one fails the build. */
 function item(t: Strings, id: string): { name: string; does: string } {
@@ -105,6 +105,7 @@ export function homePage(c: Ctx): Page {
   const { t, loc } = c;
   const discord = SOCIALS.find((s) => s.name === "Discord");
   const version = c.demo ? `<p class="version">${fill(t.demo.version, { version: c.demo.version })} ${dateOf(loc, c.demo.date)}${c.changelog ? ` · <a href="${hrefOf(loc, "changelog/")}">${esc(t.changelog.more)}</a>` : ""}</p>` : "";
+  const source = sourceLinks(t);
   const main = `${openSection(c)}
 ${fightSection(c)}
 ${landsSection(c)}
@@ -119,7 +120,7 @@ ${halt(t)}
 <p class="note">${esc(t.last.text)}</p>
 ${getBlock(c)}
 ${discord ? `<p class="more"><a href="${discord.url}" rel="me noopener">${esc(t.last.discord)}</a></p>` : ""}
-${version}</div>
+${source ? `<p class="note small">${esc(t.source.text)} ${source}</p>\n` : ""}${version}</div>
 ${halt(t)}
 </section>
 <script type="module" src="${asset("home.js")}"></script>`;

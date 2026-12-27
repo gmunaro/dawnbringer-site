@@ -99,6 +99,11 @@
     "text": "안개 속의 3주. 적이 무엇을 지녔는지 보고, 싸울지 물러날지 정해 골드를 집으로 가져가라.",
     "discord": "Discord 참여하기"
   },
+  "source": {
+    "text": "이 게임의 코드는 공개되어 있습니다. 정식판이 출시되면 게임을 구매해 제작자를 응원할 수 있습니다.",
+    "see": "코드 보기",
+    "license": "라이선스: {license}"
+  },
   "demo": {
     "title": "무료 PC 데모 다운로드",
     "intro": "Windows, macOS, Linux에서 시간 제한 없이 Dawnbringer를 무료로 즐겨 보세요. 기본 사냥꾼 구성으로 3주 전체 런을 플레이하며, 집에 있는 영구 강화 방 22개는 닫혀 있습니다.",
@@ -188,11 +193,14 @@
     "priceValue": "PC 및 Android 비공개 테스트 데모 무료. 정식판 Android 비공개 테스트는 테스터 무료. Steam Early Access 예정 가격: US$ 8.99.",
     "languages": "언어",
     "languagesValue": "UI 및 자막 14개 언어: 영어, 포르투갈어(브라질), 스페인어, 프랑스어, 독일어, 이탈리아어, 러시아어, 우크라이나어, 폴란드어, 튀르키예어, 일본어, 한국어, 중국어 간체, 중국어 번체. 영어 및 포르투갈어(브라질) 합성 음성 지원.",
+    "source": "소스 코드",
     "engine": "엔진",
     "website": "웹사이트",
     "contact": "문의",
     "social": "소셜 미디어",
     "descriptionTitle": "Dawnbringer 소개",
+    "sourceTitle": "코드 공개",
+    "sourceText": "Dawnbringer의 코드는 공개되어 있어 누구나 읽을 수 있습니다. 정식판은 스토어에서 판매될 예정이며, 게임을 구매하는 것도 제작자를 응원하는 한 방법입니다.",
     "mediaTitle": "로고, 키 아트 및 스크린샷",
     "zip": "전체 프레스 키트 다운로드 (.zip, {size})",
     "logo": "로고 (PNG, 투명)",

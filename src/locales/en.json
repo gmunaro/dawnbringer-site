@@ -99,6 +99,11 @@
     "text": "Three weeks in the fog. See what every enemy carries, fight or walk away, and get your gold home.",
     "discord": "Join the Discord"
   },
+  "source": {
+    "text": "The game's code is open. Once the full game goes on sale, buying it is a way to support the people who make it.",
+    "see": "See the code",
+    "license": "License: {license}"
+  },
   "demo": {
     "title": "Download the free desktop demo",
     "intro": "Try Dawnbringer free on Windows, macOS, or Linux, with no time limit. You play the full three-week run with a starter selection of hunter options, while the 22 permanent upgrade rooms of your House stay closed.",
@@ -188,11 +193,14 @@
     "priceValue": "Free demo on PC and in Android closed testing. Android closed test of the full game is free for testers. Planned Steam Early Access price: US$ 8.99.",
     "languages": "Languages",
     "languagesValue": "14 UI and subtitle languages: English, Portuguese (Brazil), Spanish, French, German, Italian, Russian, Ukrainian, Polish, Turkish, Japanese, Korean, Simplified Chinese, Traditional Chinese. Synthetic voice audio in English and Portuguese (Brazil).",
+    "source": "Source code",
     "engine": "Engine",
     "website": "Website",
     "contact": "Contact",
     "social": "Social media",
     "descriptionTitle": "About Dawnbringer",
+    "sourceTitle": "The code is open",
+    "sourceText": "Dawnbringer's code is public, and anyone can read it. The full game will be sold in stores, and buying it is a way to support the people who make it.",
     "mediaTitle": "Logo, key art, and screenshots",
     "zip": "Download full press kit (.zip, {size})",
     "logo": "Logo (PNG, transparent)",
