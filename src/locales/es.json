@@ -270,7 +270,7 @@
     }
   },
   "features": {
-    "title": "Características",
+    "title": "Características del juego completo",
     "items": [
       "Combate automático determinista sin dados. Inspecciona el equipo real de cada enemigo antes de pelear, con la Piedra de la Desesperación avisando solo cuando una batalla te mataría y callada frente a los Terratenientes.",
       "Partidas de tres semanas por 6 regiones de cinco zonas cada una frente a 19 Terratenientes. En las semanas 1 y 2 lucha por la recompensa o paga el diezmo, que es el 30% de tu bolsa o el mínimo semanal, lo que sea mayor. La semana 3 no tiene diezmo.",
