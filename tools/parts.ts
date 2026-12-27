@@ -220,10 +220,13 @@ export function androidHref(loc: Locale): string | null {
   return BETA ? BASE + loc.dir + ANDROID_PLAY : null;
 }
 
-/** Links to the game's public code and its license, or "" while there is none (SOURCE in tools/config.ts). */
+/**
+ * Links to the game's public code and its license, or "" while there is none (SOURCE in tools/config.ts). No
+ * rel="license": it would put this page's own text and pictures under the license, which covers only the code.
+ */
 export function sourceLinks(t: Strings): string {
   if (!SOURCE) return "";
-  return `<a href="${SOURCE.repo}" rel="noopener">${esc(t.source.see)}</a> · <a href="${SOURCE.license.url}" rel="license noopener">${fill(t.source.license, { license: SOURCE.license.name })}</a>`;
+  return `<a href="${esc(SOURCE.repo)}" rel="noopener">${esc(t.source.see)}</a> · <a href="${esc(SOURCE.license.url)}" rel="noopener">${fill(t.source.license, { license: SOURCE.license.name })}</a>`;
 }
 
 /**

@@ -32,6 +32,7 @@ export type Script = "latin" | "cyrillic" | "cjk";
  * The game's public code: the repository's address, and the license's name and the page with its text. Null until
  * the repository is public and has a license; while null, no page says that the code is open. Fill it in, build,
  * and the home page and the press kit say it in every language (source.* and press.source* in src/locales).
+ * Those texts say "open", which holds for an open source license; with a stricter one, change them to "public".
  */
 export const SOURCE: { repo: string; license: { name: string; url: string } } | null = null;
 
