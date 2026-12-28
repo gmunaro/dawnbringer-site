@@ -208,7 +208,6 @@
       "Efekty dźwiękowe: Kenney, StarNinjas, Oiboo, Freesound, VSCO 2 Community Edition (CC0), autorskie dźwięki syntetyzowane oraz niektóre dźwięki interfejsu i walki wygenerowane w Google Lyria.",
       "Dźwięki otoczenia i stworzeń: nagrania terenowe z freesound.org (CC0).",
       "Czcionki: Kenney Pixel i Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans i Noto Sans CJK (SIL Open Font License 1.1).",
-      "Sterowanie głosem na Androidzie: Vosk (vosk-android 0.3.75) firmy Alpha Cephei z modelami vosk-model-small-en-us-0.15 i vosk-model-small-pt-0.3 oraz Java Native Access (JNA) 5.19.1 (Apache License 2.0).",
       "Tekst i tłumaczenia: angielski tekst naszkicowany przy użyciu modeli językowych AI i zredagowany przez gmunaro; 13 tłumaczeń przygotowanych przez modele językowe AI, sprawdzonych testami automatycznymi i jeszcze nieprzejrzanych przez native speakerów."
     ],
     "contactTitle": "Kontakt",
@@ -261,8 +260,8 @@
         "alt": "Karta buildu łowcy ze statystykami, założonym ekwipunkiem, przedmiotami na pasie, umiejętnościami i aktywnymi zestawami Piec, Żelazo, Szubienica i Zaraza."
       },
       "a11y": {
-        "caption": "Palety dla daltonistów, znaki kształtu przy każdym sygnale barwnym oraz lokalne sterowanie głosem na Androidzie.",
-        "alt": "Menu ułatwień dostępu z paletami kolorów, znakami kształtu, sterowaniem głosem, językiem mowy i czasem wyświetlania tekstu obok podglądu na żywo sygnałów barwnych gry."
+        "caption": "Palety dla daltonistów i znaki kształtu przy każdym sygnale barwnym.",
+        "alt": "Menu ułatwień dostępu z paletami kolorów, znakami kształtu i czasem wyświetlania tekstu obok podglądu na żywo sygnałów barwnych gry."
       },
       "event": {
         "caption": "Zdarzenia na drodze dają stałe wybory bez losowań, wymieniając złoto, zdrowie albo wyższe zagrożenie wrogów zwane Grozą.",
@@ -282,7 +281,7 @@
       "35 typów wrogów, w tym patrole, watahy, zasadzki, strażnicy i mimiki, 33 stałe zdarzenia drogowe, 4 gildie z zadaniami i 9 opcjonalnych ślubów, utrudnień dających po +10% złota za wygraną.",
       "Polegli łowcy powstają i polują na ciebie w kolejnych wyprawach, łowca stracony w tygodniu 2 lub 3 może zasiąść na tronie Właściciela jako heretyk, a 11 śmiertelnych NPC możesz wyzwać lub zabić.",
       "Wspólne wyzwanie tygodnia weryfikowane przez odtworzenie na serwerze z opcjonalną tablicą online dla miasta, regionu lub kraju, rywalami online w legowiskach oraz pojedynkami offline przez kod albo na jednym urządzeniu.",
-      "Palety dla daltonistów, znaki kształtu przy każdym sygnale barwnym, lokalne sterowanie głosem na Androidzie, regulowany czas tekstu i schematy opcji na żywo.",
+      "Palety dla daltonistów, znaki kształtu przy każdym sygnale barwnym, regulowany czas tekstu i schematy opcji na żywo.",
       "Zielnik i bestiariusz z 12 roślinami i zwierzętami, 24 Osobliwości zmieniające zasady wyprawy i 15 wyczynów na PC plus 1 wyczyn pocztówkowy wyłącznie na Androidzie, razem 16.",
       "Graj myszą, klawiaturą lub dotykiem. Obsługa kontrolera jest na razie częściowa: podpowiedzi mapy i przedmiotów wymagają myszy. Interfejs i napisy obejmują 14 języków."
     ]

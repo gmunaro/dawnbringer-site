@@ -80,9 +80,10 @@ export const SHOTS = ["night", "landlord", "battle", "stone", "risen", "rival", 
 export type ShotId = (typeof SHOTS)[number];
 /**
  * Shots left out of the press kit, with their pictures deleted; the others keep their numbers. "landlord" shows a
- * line the game is rewriting: once a release has the new one, make the pictures again (README) and empty this list.
+ * line the game is rewriting, and "a11y" an Accessibility menu that 0.9.0 changed: once a release has the new ones,
+ * make the pictures again (README) and empty this list.
  */
-export const HELD_SHOTS: readonly ShotId[] = ["landlord"];
+export const HELD_SHOTS: readonly ShotId[] = ["landlord", "a11y"];
 
 /**
  * Where every "Play free on Android" button leads: a page of this site ("beta/", in the visitor's

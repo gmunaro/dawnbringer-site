@@ -12,9 +12,10 @@ Dawnbringer does not have accounts, ads, tracking or in-app purchases, and it ha
 analytics. Your saved game is never sent to us. The game sends data over the internet when you
 choose to send a bug report and, only if you turn them on, a record of each run when the run ends.
 On Android, the full game from Google Play also checks that your Google account owns it, and most
-versions ask this website once a day at most whether a newer version exists. On Android, voice
-notes for bug reports and voice control, which is off until you turn it on, use the microphone. Your
-speech is turned into text on your phone, and the game does not record or send the sound.
+versions ask this website once a day at most whether a newer version exists. From version 0.9.0 on,
+the game does not use the microphone or ask for it. On Android, versions up to 0.8.3 can use it for
+voice notes in bug reports and for voice control, only if you choose to: your speech is turned into
+text on your phone, and the game does not record or send the sound.
 If you join the online weekly challenge, the game also sends your challenge runs and the place you
 chose for the weekly board.
 
@@ -30,7 +31,7 @@ If the backup of your Google account is on, Android keeps a copy of the save the
 comes back when you reinstall the game. Android can also copy the save when you move your data from
 one device to another. We have no access to these copies. They hold everything described above and
 also the name and the random id of the bug reporter, your answer about run records with its random
-id, whether voice control is on, and the heroes you keep for duels. If a yes or a no about run
+id, and the heroes you keep for duels. If a yes or a no about run
 records comes back this way, the game does not ask again, and a yes keeps sending records; you can
 turn them off at any time in Options. Reports and records that were not sent yet, and the random code of the weekly challenge, are not copied. You
 manage the backup in your phone's settings.
@@ -54,7 +55,7 @@ sent only if you join.
 The game has an in-game bug reporter. Nothing is sent unless you open it and press Send. A report
 contains:
 
-- the description you type, or dictate with Voice note (see "Voice notes" below);
+- the description you type (or dictate, in versions up to 0.8.3 on Android);
 - the name you type in "Your name (optional)", if you type one. Without it the report is anonymous.
   The game keeps the name on your device for your next reports;
 - a random id the game creates on your device for bug reports, so that the reports of one install
@@ -98,44 +99,6 @@ is being worked on and then may be kept as part of the project's issue history, 
 the database. "Delete my data" does not delete reports already sent. To have a report deleted,
 email contato@dawnbringergame.com with the date you sent it and a few words of its description, and
 we will delete it.
-
-## Voice notes (Android only, only when you use them)
-
-The bug button has a Voice note option. It works only on an Android phone that can recognize speech
-on the device itself (Android 12 or later); anywhere else the option is turned off. The first time
-you use it, Android asks for permission to use the microphone, if you have not given it yet. The game listens only after you tap
-Voice note, until you tap it again or for 60 seconds at most.
-
-The speech is recognized by the recognizer built into Android, on your phone. The game does not use
-an online recognizer, and it does not record, store or send the sound. Only the words it
-recognized are added to the description of your bug report, as if you had typed them. They show
-beside the button and in the report panel, where you can edit them before you send the report.
-The only other thing the game uses the microphone for is voice control, described below.
-
-## Voice control (Android only, only if you turn it on)
-
-Voice control lets you walk the map and pick choices by speaking. It is off by default. When you
-turn it on, in the Accessibility panel in Options, the game first tells you why it will listen. Then
-Android asks for permission to use the microphone, if you have not given it yet. If you say no to
-either one, voice control stays off.
-
-While it is on, the game listens the whole time it is on your screen, menus included, and shows a
-"Listening" tag. It stops listening when you leave the game and starts again when you come back or
-open it another time. If the game no longer has permission to use the microphone, voice control turns
-off. It also stops while you use a voice note. You can turn it off at any time in
-the same place.
-
-The speech is turned into text on your phone. On Android 12 or later, the game uses the recognizer
-built into Android, if the phone has one that works on the phone itself. That recognizer is a
-service of your phone, not a part of the game. On other phones, or when that recognizer does not know
-your language, the game uses Vosk, a recognizer that comes inside the game and knows only English and
-Portuguese. If neither one knows the voice language you chose, the game goes back to listening in its
-own language; if neither knows that one, voice control stays off. The game does not use an online recognizer, and it does not record, store or send the
-sound.
-
-The game uses the words only to find the command you said. They show on the screen for a few seconds,
-and the game does not save or send them. The one exception is a bug report you send with a screenshot
-taken in those seconds: the picture shows them.
 
 ## Run records (only if you turn them on)
 
@@ -344,8 +307,9 @@ terceiros. O seu save nunca é enviado para nós. O jogo envia dados pela intern
 mandar um relatório de bug e, só se você ativar, um registro de cada partida quando ela termina.
 No Android, o jogo completo do Google Play também confere se a sua conta Google tem o jogo, e a
 maioria das versões pergunta a este site, no máximo uma vez por dia, se existe uma versão mais nova.
-No Android, a nota de voz dos relatórios de bug e o controle por voz, que fica desligado até você
-ligar, usam o microfone. A sua fala vira texto no seu celular, e o jogo não grava nem envia o som.
+A partir da versão 0.9.0, o jogo não usa nem pede o microfone. No Android, as versões até a 0.8.3
+podem usá-lo na nota de voz dos relatórios de bug e no controle por voz, só se você quiser: a sua
+fala vira texto no seu celular, e o jogo não grava nem envia o som.
 Se você entrar no desafio da semana online, o jogo também envia suas partidas do desafio e o local
 que você escolheu para o placar da semana.
 
@@ -362,8 +326,7 @@ Se o backup da sua Conta do Google estiver ligado, o Android guarda lá uma cóp
 volta quando você reinstala o jogo. O Android também pode copiar o save quando você passa seus dados
 de um aparelho para outro. Nós não temos acesso a essas cópias. Elas levam tudo o que está descrito
 acima e também o nome e o id aleatório do relator de bugs, a sua resposta sobre os registros de
-partida com o id aleatório deles, se o controle por voz está ligado e os heróis que você guarda para
-duelos. Se um sim ou um não sobre os registros de partida voltar desse jeito, o jogo não pergunta de
+partida com o id aleatório deles e os heróis que você guarda para duelos. Se um sim ou um não sobre os registros de partida voltar desse jeito, o jogo não pergunta de
 novo, e um sim continua enviando os registros; você pode desligá-los quando quiser nas Opções. Relatórios e registros ainda não enviados e o código aleatório
 do desafio da semana não são copiados. Você controla o backup nas configurações do celular.
 
@@ -387,7 +350,7 @@ de você entrar espera ali e só é enviada se você entrar.
 O jogo tem um relator de bugs. Nada é enviado a menos que você o abra e toque em Enviar. Um
 relatório contém:
 
-- a descrição que você digitar, ou ditar com a Nota de voz (veja "Notas de voz" abaixo);
+- a descrição que você digitar (ou ditar, nas versões até a 0.8.3 no Android);
 - o nome que você digitar em "Seu nome (opcional)", se digitar. Sem ele o relatório é anônimo. O
   jogo guarda o nome no seu aparelho para os próximos relatórios;
 - um id aleatório que o jogo cria no seu aparelho para os relatórios de bug, para que os
@@ -431,44 +394,6 @@ primeiro nome ou apelido basta. Os relatórios ficam guardados enquanto o bug é
 continuar no histórico de issues do projeto, com a linha deles no banco de dados. "Apagar meus
 dados" não apaga os relatórios já enviados. Para apagar um relatório, mande um e-mail para
 contato@dawnbringergame.com com a data do envio e algumas palavras da descrição, e nós o apagaremos.
-
-## Notas de voz (só Android, só quando você usa)
-
-O botão de bug tem a opção Nota de voz. Ela só funciona num celular Android que reconhece fala no
-próprio aparelho (Android 12 ou mais novo); em qualquer outro lugar a opção fica desligada. Na
-primeira vez que você a usa, o Android pede permissão para usar o microfone, se você ainda não tiver
-dado. O jogo só escuta
-depois que você toca em Nota de voz, até você tocar de novo ou por 60 segundos no máximo.
-
-A fala é reconhecida pelo reconhecedor embutido no Android, no seu celular. O jogo não usa
-reconhecedor online e não grava, não guarda nem envia o som. Só as palavras reconhecidas entram na
-descrição do seu relatório de bug, como se você as tivesse digitado. Elas aparecem ao lado do botão
-e no painel do relatório, onde você pode editá-las antes de enviar. Fora isso, o jogo só usa o
-microfone para o controle por voz, descrito abaixo.
-
-## Controle por voz (só no Android, só se você ativar)
-
-Com o controle por voz, você anda pelo mapa e faz escolhas falando. Ele vem desligado. Quando você o
-liga, no painel de Acessibilidade das Opções, o jogo primeiro diz por que vai escutar. Depois, o
-Android pede permissão para usar o microfone, se você ainda não tiver dado. Se você disser não a
-qualquer um dos dois, o controle por voz continua desligado.
-
-Enquanto ele está ligado, o jogo escuta o tempo todo em que está na sua tela, também nos menus, e
-mostra o aviso "Ouvindo". Ele para de escutar quando você sai do jogo e recomeça quando você volta
-ou abre o jogo de novo. Se o jogo não tiver mais permissão para usar o microfone, o controle por voz
-se desliga. Ele também para enquanto você usa a nota de voz. Você pode desligá-lo quando
-quiser, no mesmo lugar.
-
-A fala vira texto no seu celular. No Android 12 ou mais novo, o jogo usa o reconhecedor embutido no
-Android, se o celular tiver um que funcione no próprio aparelho. Esse reconhecedor é um serviço do
-seu celular, não uma parte do jogo. Nos outros celulares, ou quando esse reconhecedor não conhece o
-seu idioma, o jogo usa o Vosk, um reconhecedor que vem dentro do jogo e só conhece inglês e
-português. Se nenhum dos dois conhece o idioma da voz que você escolheu, o jogo volta a escutar no
-idioma do próprio jogo; se nenhum conhece esse também, o controle por voz fica desligado. O jogo não usa reconhecedor online e não grava, não guarda nem envia o som.
-
-O jogo usa as palavras só para achar o comando que você disse. Elas aparecem na tela por alguns
-segundos, e o jogo não as guarda nem envia. A única exceção é um relatório de bug que você envia com
-uma captura de tela feita nesses segundos: a imagem mostra as palavras.
 
 ## Registros de partida (só se você ativar)
 

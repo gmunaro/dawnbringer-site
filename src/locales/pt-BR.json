@@ -208,7 +208,6 @@
       "Efeitos sonoros: Kenney, StarNinjas, Oiboo, Freesound, VSCO 2 Community Edition (CC0), sons sintetizados originais, além de alguns sons de interface e de luta gerados com Google Lyria.",
       "Ambiente e sons de criaturas: gravações de campo do freesound.org (CC0).",
       "Fontes: Kenney Pixel e Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans e Noto Sans CJK (SIL Open Font License 1.1).",
-      "Controle por voz no Android: Vosk (vosk-android 0.3.75), da Alpha Cephei, com os modelos vosk-model-small-en-us-0.15 e vosk-model-small-pt-0.3, e Java Native Access (JNA) 5.19.1 (Apache License 2.0).",
       "Texto e traduções: texto em inglês rascunhado com modelos de linguagem de IA e editado por gmunaro; 13 traduções feitas com modelos de linguagem de IA, conferidas por testes automatizados e ainda não revisadas por falantes nativos."
     ],
     "contactTitle": "Contato",
@@ -261,8 +260,8 @@
         "alt": "Ficha de build do caçador mostrando atributos, equipamento vestido, consumíveis no cinto, habilidades e conjuntos ativos de Fornalha, Ferro, Forca e Peste."
       },
       "a11y": {
-        "caption": "Paletas para daltonismo, marcas de forma em cada pista de cor e controle por voz local no Android.",
-        "alt": "Menu de Acessibilidade mostrando paletas de cor, marcas de forma, controle por voz, idioma da voz e tempo do texto ao lado de um diagrama ao vivo das pistas de cor do jogo."
+        "caption": "Paletas para daltonismo e marcas de forma em cada pista de cor.",
+        "alt": "Menu de Acessibilidade mostrando paletas de cor, marcas de forma e tempo do texto ao lado de um diagrama ao vivo das pistas de cor do jogo."
       },
       "event": {
         "caption": "Eventos de estrada oferecem escolhas fixas sem sorteio, trocando ouro, vida ou mais perigo dos inimigos chamado Pavor.",
@@ -282,7 +281,7 @@
       "35 tipos de inimigos incluindo patrulhas, bandos, emboscadores, guardiões e mímicos, além de 33 eventos de estrada fixos, 4 guildas com missões e 9 Votos opcionais, desvantagens que somam 10% de ouro na vitória cada.",
       "Caçadores caídos se reerguem e caçam você em partidas futuras, um caçador perdido na semana 2 ou 3 pode tomar o lugar de um Senhorio como herege, e você pode enfrentar ou matar 11 NPCs mortais.",
       "Desafio semanal idêntico para todos conferido por replay no servidor com placar online opcional por cidade, estado ou país, rivais online em covis e duelos offline por código ou no mesmo aparelho.",
-      "Paletas para daltonismo, marcas de forma em cada pista de cor, controle por voz local no Android, tempo de texto ajustável e diagramas ao vivo.",
+      "Paletas para daltonismo, marcas de forma em cada pista de cor, tempo de texto ajustável e diagramas ao vivo.",
       "Herbário e bestiário com 12 plantas e animais, 24 Achados que mudam regras da partida e 15 conquistas no PC, mais 1 conquista de cartão-postal no Android, totalizando 16.",
       "Jogue com mouse, teclado ou toque. O suporte a controle ainda é parcial: as dicas do mapa e dos itens precisam do mouse. Interface e legendas cobrem 14 idiomas."
     ]

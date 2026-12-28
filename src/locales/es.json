@@ -208,7 +208,6 @@
       "Efectos de sonido: Kenney, StarNinjas, Oiboo, Freesound, VSCO 2 Community Edition (CC0), sonidos sintetizados originales, además de algunos sonidos de interfaz y de combate generados con Google Lyria.",
       "Ambiente y sonidos de criaturas: grabaciones de campo de freesound.org (CC0).",
       "Fuentes: Kenney Pixel y Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans y Noto Sans CJK (SIL Open Font License 1.1).",
-      "Control por voz en Android: Vosk (vosk-android 0.3.75), de Alpha Cephei, con los modelos vosk-model-small-en-us-0.15 y vosk-model-small-pt-0.3, y Java Native Access (JNA) 5.19.1 (Apache License 2.0).",
       "Texto y traducciones: texto en inglés redactado con modelos de lenguaje de IA y editado por gmunaro; 13 traducciones producidas con modelos de lenguaje de IA, revisadas mediante pruebas automáticas y aún sin revisión de hablantes nativos."
     ],
     "contactTitle": "Contacto",
@@ -261,8 +260,8 @@
         "alt": "Ficha de build del cazador con estadísticas, equipo puesto, consumibles del cinturón, habilidades y conjuntos activos de Horno, Hierro, Horca y Peste."
       },
       "a11y": {
-        "caption": "Paletas para daltonismo, marcas de forma en cada señal de color y control por voz local en Android.",
-        "alt": "Menú de Accesibilidad con paletas de color, marcas de forma, control por voz, idioma de voz y duración del texto junto a un diagrama en vivo de las señales de color del juego."
+        "caption": "Paletas para daltonismo y marcas de forma en cada señal de color.",
+        "alt": "Menú de Accesibilidad con paletas de color, marcas de forma y duración del texto junto a un diagrama en vivo de las señales de color del juego."
       },
       "event": {
         "caption": "Los eventos del camino ofrecen decisiones fijas sin tiradas al azar, cambiando oro, salud o más peligro enemigo llamado Pavor.",
@@ -282,7 +281,7 @@
       "35 tipos de enemigos con patrullas, hordas, emboscadores, guardianes y mímicos, además de 33 eventos fijos, 4 gremios con misiones y 9 votos opcionales, desventajas que suman 10% de oro por victoria cada una.",
       "Los cazadores caídos resurgen y te cazan en partidas futuras, un cazador caído en la semana 2 o 3 puede ocupar el asiento de un Terrateniente como hereje y puedes enfrentar o matar a 11 PNJ mortales.",
       "Desafío semanal idéntico para todos verificado por repetición en servidor con tablero en línea opcional por ciudad, región o país, rivales en línea en guaridas y duelos sin conexión por código o en un dispositivo.",
-      "Paletas para daltonismo, marcas de forma en cada señal de color, control por voz local en Android, duración de texto ajustable y diagramas en vivo.",
+      "Paletas para daltonismo, marcas de forma en cada señal de color, duración de texto ajustable y diagramas en vivo.",
       "Herbario y bestiario con 12 plantas y animales, 24 Curiosidades que cambian reglas de la partida y 15 logros en PC, más 1 logro de postal exclusivo de Android para 16 en total.",
       "Juega con ratón, teclado o pantalla táctil. El soporte para mando aún es parcial: las descripciones emergentes del mapa y de los objetos necesitan ratón. La interfaz y los subtítulos cubren 14 idiomas."
     ]

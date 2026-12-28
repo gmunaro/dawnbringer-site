@@ -208,7 +208,6 @@
       "Effetti sonori: Kenney, StarNinjas, Oiboo, Freesound, VSCO 2 Community Edition (CC0), suoni sintetizzati originali, oltre ad alcuni suoni di interfaccia e di combattimento generati con Google Lyria.",
       "Audio ambientale e creature: registrazioni sul campo da freesound.org (CC0).",
       "Font: Kenney Pixel e Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans e Noto Sans CJK (SIL Open Font License 1.1).",
-      "Controllo vocale su Android: Vosk (vosk-android 0.3.75) di Alpha Cephei, con i modelli vosk-model-small-en-us-0.15 e vosk-model-small-pt-0.3, e Java Native Access (JNA) 5.19.1 (Apache License 2.0).",
       "Testo e traduzioni: testo inglese redatto con modelli linguistici IA e curato da gmunaro; 13 traduzioni prodotte con modelli linguistici IA, verificate con test automatici e non ancora revisionate da madrelingua."
     ],
     "contactTitle": "Contatti",
@@ -261,8 +260,8 @@
         "alt": "Scheda build del cacciatore con statistiche, dotazione indossata, consumabili nella cintura, abilità e set attivi di Fornace, Ferro, Forca e Peste."
       },
       "a11y": {
-        "caption": "Tavolozze per daltonismo, simboli di forma su ogni segnale cromatico e controllo vocale locale su Android.",
-        "alt": "Menu Accessibilità con tavolozze di colori, segni di forma, controllo vocale, lingua vocale e durata del testo accanto a un diagramma dal vivo dei segnali di colore del gioco."
+        "caption": "Tavolozze per daltonismo e simboli di forma su ogni segnale cromatico.",
+        "alt": "Menu Accessibilità con tavolozze di colori, segni di forma e durata del testo accanto a un diagramma dal vivo dei segnali di colore del gioco."
       },
       "event": {
         "caption": "Gli eventi di strada offrono scelte fisse senza tiri casuali, scambiando oro, salute o maggior pericolo nemico chiamato Terrore.",
@@ -282,7 +281,7 @@
       "35 tipi di nemici fra pattuglie, branchi, imboscati, guardiani e mimic, 33 eventi fissi, 4 gilde con missioni e 9 voti opzionali, svantaggi che aggiungono il 10% di oro alla vittoria ciascuno.",
       "I cacciatori caduti risorgono e ti danno la caccia nelle partite successive, un cacciatore perso nella settimana 2 o 3 può prendere il posto di un Signore come eretico, e puoi affrontare o uccidere 11 PNG mortali.",
       "Sfida settimanale identica per tutti verificata tramite replay sul server con classifica online opzionale per città, regione o nazione, rivali online nelle tane e duelli offline per codice o su un solo dispositivo.",
-      "Tavolozze per daltonismo, simboli di forma, controllo vocale locale su Android, durata del testo regolabile e diagrammi dal vivo.",
+      "Tavolozze per daltonismo, simboli di forma, durata del testo regolabile e diagrammi dal vivo.",
       "Erbario e bestiario con 12 piante e animali, 24 Stranezze che modificano le regole della partita e 15 imprese su PC, più 1 impresa cartolina esclusiva Android per 16 in totale.",
       "Gioca con mouse, tastiera o touch. Il supporto al controller è ancora parziale: i tooltip della mappa e degli oggetti richiedono il mouse. Interfaccia e sottotitoli coprono 14 lingue."
     ]

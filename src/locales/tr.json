@@ -208,7 +208,6 @@
       "Ses efektleri: Kenney, StarNinjas, Oiboo, Freesound, VSCO 2 Community Edition (CC0), özgün sentezlenmiş sesler; ayrıca Google Lyria ile üretilmiş bazı arayüz ve savaş sesleri.",
       "Ortam ve yaratık sesleri: freesound.org saha kayıtları (CC0).",
       "Yazı tipleri: Kenney Pixel ve Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans ve Noto Sans CJK (SIL Open Font License 1.1).",
-      "Android'de sesle kontrol: Alpha Cephei'nin Vosk (vosk-android 0.3.75) yazılımı, vosk-model-small-en-us-0.15 ve vosk-model-small-pt-0.3 modelleri ve Java Native Access (JNA) 5.19.1 (Apache License 2.0).",
       "Metin ve çeviriler: İngilizce metinler yapay zekâ dil modelleriyle taslaklanıp gmunaro tarafından düzenlendi; 13 çeviri yapay zekâ dil modelleriyle üretildi, otomatik testlerle denetlendi ve henüz ana dili konuşanlarca gözden geçirilmedi."
     ],
     "contactTitle": "İletişim",
@@ -261,8 +260,8 @@
         "alt": "Avcının düzen sayfası: nitelikler, kuşanılan ekipman, kemer sarf malzemeleri, yetenekler ve aktif Fırın, Demir, Darağacı ile Veba set bonusları."
       },
       "a11y": {
-        "caption": "Renk körlüğü paletleri, her renk ipucunda şekil işaretleri ve Android'de cihaz içi sesle kontrol.",
-        "alt": "Erişilebilirlik menüsü: renk paletleri, şekil işaretleri, sesle kontrol, ses dili ve metin süresi seçenekleri, yanında oyunun renk ipuçlarını canlı gösteren şema."
+        "caption": "Renk körlüğü paletleri ve her renk ipucunda şekil işaretleri.",
+        "alt": "Erişilebilirlik menüsü: renk paletleri, şekil işaretleri ve metin süresi seçenekleri, yanında oyunun renk ipuçlarını canlı gösteren şema."
       },
       "event": {
         "caption": "Yol olayları rastgele zar olmadan sabit seçimler sunar; altın, can ya da Dehşet denen ek düşman tehlikesi takas edersin.",
@@ -282,7 +281,7 @@
       "Devriyeler, sürüler, pusucular, muhafızlar ve mimikler dahil 35 düşman türü, 33 sabit yol olayı, görevleri olan 4 lonca ve her biri zafer altınını %10 artıran zorluklar sunan 9 isteğe bağlı adak.",
       "Düşen avcılar sonraki koşularda dirilip seni avlar, 2. ya da 3. haftada düşen bir avcı sapkın olarak bir Derebeyinin yerini alabilir ve 11 ölümlü NPC ile savaşıp onları öldürebilirsin.",
       "Sunucu tekrarıyla doğrulanan ortak haftalık meydan okuma, şehir, bölge ya da ülkeye göre isteğe bağlı çevrim içi sıralama, inlerde çevrim içi rakipler ve kodla ya da tek cihazda çevrim dışı düellolar.",
-      "Renk körlüğü paletleri, her renk ipucunda şekil işaretleri, Android'de cihaz içi sesle kontrol, ayarlanabilir metin süresi ve canlı seçenek şemaları.",
+      "Renk körlüğü paletleri, her renk ipucunda şekil işaretleri, ayarlanabilir metin süresi ve canlı seçenek şemaları.",
       "12 bitki ve hayvandan oluşan katalog, koşu kurallarını büken 24 Tuhaf nesne ve PC'de 15 oyun içi başarım, Android'de özel kartpostal başarımıyla birlikte 16.",
       "Fare, klavye veya dokunmatik ekranla oyna. Kontrolcü desteği henüz kısmi: harita ve eşya ipuçları için fare gerekir. Arayüz ve altyazılar 14 dili kapsar."
     ]

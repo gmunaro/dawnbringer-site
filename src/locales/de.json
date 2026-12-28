@@ -208,7 +208,6 @@
       "Soundeffekte: Kenney, StarNinjas, Oiboo, Freesound, VSCO 2 Community Edition (CC0), eigene synthetisierte Klänge und einige mit Google Lyria generierte Klänge für Oberfläche und Kampf.",
       "Umgebungs- und Kreaturenaudio: Feldaufnahmen von freesound.org (CC0).",
       "Schriften: Kenney Pixel und Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans und Noto Sans CJK (SIL Open Font License 1.1).",
-      "Sprachsteuerung auf Android: Vosk (vosk-android 0.3.75) von Alpha Cephei mit den Modellen vosk-model-small-en-us-0.15 und vosk-model-small-pt-0.3 sowie Java Native Access (JNA) 5.19.1 (Apache License 2.0).",
       "Text und Übersetzungen: englische Texte mit KI-Sprachmodellen entworfen und von gmunaro redigiert; 13 Übersetzungen mit KI-Sprachmodellen erstellt, durch automatisierte Tests geprüft und noch nicht von Muttersprachlern gegengelesen."
     ],
     "contactTitle": "Kontakt",
@@ -261,8 +260,8 @@
         "alt": "Build-Übersicht eines Jägers mit Werten, getragener Ausrüstung, Gürtel-Verbrauchsgegenständen, Fertigkeiten und aktiven Sets für Glutofen, Eisen, Galgen und Pest."
       },
       "a11y": {
-        "caption": "Paletten für Farbenfehlsichtigkeit, Formmarkierungen auf jedem Farbhinweis und lokale Sprachsteuerung auf Android.",
-        "alt": "Barrierefreiheit-Menü mit Farbpaletten, Formmarkierungen, Sprachsteuerung, Sprachauswahl und Textdauer neben einem Live-Diagramm der Farbsignale im Spiel."
+        "caption": "Paletten für Farbenfehlsichtigkeit und Formmarkierungen auf jedem Farbhinweis.",
+        "alt": "Barrierefreiheit-Menü mit Farbpaletten, Formmarkierungen und Textdauer neben einem Live-Diagramm der Farbsignale im Spiel."
       },
       "event": {
         "caption": "Weg-Ereignisse bieten feste Entscheidungen ohne Zufallswürfe, im Tausch gegen Gold, Gesundheit oder erhöhte Gegnergefahr namens Grauen.",
@@ -282,7 +281,7 @@
       "35 Gegnertypen samt Patrouillen, Rudeln, Hinterhalten, Wächtern und Mimiks, 33 feste Weg-Ereignisse, 4 Gilden mit Aufträgen und 9 optionale Gelübde, Nachteile mit je 10% mehr Siegesgold.",
       "Gefallene Jäger stehen in späteren Läufen auf und jagen dich, ein in Woche 2 oder 3 gefallener Jäger kann als Ketzer den Sitz eines Grundherrn einnehmen, und du kannst 11 sterbliche NPCs bekämpfen oder töten.",
       "Eine gemeinsame Wochen-Challenge mit servergeprüfter Online-Bestenliste nach Stadt, Region oder Land, Online-Rivalen in Höhlen und Offline-Duellen per Code oder an einem Gerät.",
-      "Farbenblind-Paletten, Formmarkierungen auf jedem Farbhinweis, lokale Android-Sprachsteuerung, einstellbare Textdauer und Live-Diagramme der Optionen.",
+      "Farbenblind-Paletten, Formmarkierungen auf jedem Farbhinweis, einstellbare Textdauer und Live-Diagramme der Optionen.",
       "Herbarium und Bestiarium mit 12 Pflanzen und Tieren, 24 regeländernde Kuriosa und 15 Erfolge auf PC sowie 1 exklusiver Postkarten-Erfolg auf Android für insgesamt 16.",
       "Spiele mit Maus, Tastatur oder Touch. Controller werden noch nicht vollständig unterstützt: Die Tooltips der Karte und der Gegenstände brauchen eine Maus. Oberfläche und Untertitel decken 14 Sprachen ab."
     ]
