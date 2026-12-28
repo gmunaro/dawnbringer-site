@@ -1,6 +1,6 @@
 # Dawnbringer: Privacy Policy
 
-Effective date: 2026-11-26
+Effective date: 2026-12-28
 
 Developer: PraiseTC (gmunaro, individual developer), contact: contato@dawnbringergame.com
 
@@ -296,7 +296,7 @@ contato@dawnbringergame.com
 
 # Dawnbringer: Política de Privacidade
 
-Data de vigência: 2026-11-26
+Data de vigência: 2026-12-28
 
 Desenvolvedor: PraiseTC (gmunaro, desenvolvedor individual), contato: contato@dawnbringergame.com
 
