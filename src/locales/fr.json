@@ -187,7 +187,7 @@
     "price": "Prix",
     "priceValue": "Démo gratuite sur PC et en test fermé Android. Test fermé du jeu complet gratuit pour les testeurs. Prix prévu en Steam Early Access : US$ 8.99.",
     "languages": "Langues",
-    "languagesValue": "14 langues pour l'interface et les sous-titres : anglais, portugais (Brésil), espagnol, français, allemand, italien, russe, ukrainien, polonais, turc, japonais, coréen, chinois simplifié, chinois traditionnel. Voix synthétiques en anglais et en portugais (Brésil).",
+    "languagesValue": "14 langues pour l'interface et les sous-titres : anglais, portugais (Brésil), espagnol, français, allemand, italien, russe, ukrainien, polonais, turc, japonais, coréen, chinois simplifié, chinois traditionnel.",
     "engine": "Moteur",
     "website": "Site web",
     "contact": "Contact",
@@ -203,11 +203,10 @@
     "creditsTitle": "Crédits",
     "credits": [
       "Conception, code et direction : gmunaro, PraiseTC",
-      "Art : personnages, équipement, cheveux, tenues, effets et quatre éléments d'interface vectoriels dessinés en code SVG avec Anthropic Claude sous la direction de gmunaro ; corps de base du chasseur tracés depuis Google Gemini 3 Pro Image ; 18 décors de combat, 16 icônes de Curiosités et 17 marqueurs de carte produits avec OpenAI GPT Image et ramenés à la palette du jeu ; tuiles de carte et reste du pixel art générés par des scripts écrits avec des assistants de code IA.",
-      "Musique : Juhani Junkala (CC0) ; la partition nocturne du Seigneur et les thèmes des PNJ sont composés en code avec Anthropic Claude et rendus à partir d'échantillons VSCO 2 Community Edition (CC0).",
-      "Effets sonores : Kenney, StarNinjas, Oiboo (CC0) et sons synthétisés originaux.",
+      "Les graphismes de Dawnbringer ont été réalisés avec l'IA sous la direction de la personne qui développe le jeu : des modèles d'image (OpenAI GPT Image et Google Gemini) ont servi pour une partie, dont des décors de combat, des icônes, des marqueurs de carte et les images de référence pour l'illustration du titre et pour le corps du chasseur, et la plus grande partie du reste a été dessinée sous forme de code avec des modèles de langage IA.",
+      "Musique : chanson-titre « Come and Collect », paroles écrites avec Anthropic Claude, musique et voix générées avec Google Lyria ; pistes du camp, de la carte, du combat, du boss, de la victoire et de la défaite générées avec Google Lyria ; la partition nocturne du Seigneur, les thèmes des PNJ et les couches de percussions des objets sont composés en code avec Anthropic Claude et rendus à partir d'échantillons VSCO 2 Community Edition (CC0).",
+      "Effets sonores : Kenney, StarNinjas, Oiboo, Freesound, VSCO 2 Community Edition (CC0), sons synthétisés originaux, ainsi que quelques sons d'interface et de combat générés avec Google Lyria.",
       "Ambiances et cris de créatures : enregistrements de terrain de freesound.org (CC0).",
-      "Voix : synthèse vocale ElevenLabs Eleven v4 et Google Gemini 3.8 Flash TTS. Aucune voix humaine n'a été enregistrée ni clonée.",
       "Polices : Kenney Pixel et Kenney Mini (CC0) ; Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans et Noto Sans CJK (SIL Open Font License 1.1).",
       "Texte et traductions : texte anglais rédigé avec des modèles de langage IA et édité par gmunaro ; 13 traductions produites avec des modèles de langage IA, vérifiées par tests automatisés et pas encore relues par des locuteurs natifs."
     ],
@@ -261,8 +260,8 @@
         "alt": "Fiche d'équipement du chasseur indiquant ses statistiques, pièces portées, consommables en ceinture, compétences et ensembles actifs Fournaise, Fer, Gibet et Peste."
       },
       "a11y": {
-        "caption": "Palettes pour daltoniens, symboles de forme sur chaque repère de couleur et commande vocale locale sur Android.",
-        "alt": "Menu Accessibilité présentant les palettes de couleurs, repères de forme, commande vocale, langue vocale et durée du texte à côté d'un schéma en direct des repères visuels du jeu."
+        "caption": "Palettes pour daltoniens et symboles de forme sur chaque repère de couleur.",
+        "alt": "Menu Accessibilité présentant les palettes de couleurs, repères de forme et durée du texte à côté d'un schéma en direct des repères visuels du jeu."
       },
       "event": {
         "caption": "Les événements sur la route proposent des choix fixes sans tirage aléatoire, échangeant or, vie ou danger supplémentaire appelé Effroi.",
@@ -271,7 +270,7 @@
     }
   },
   "features": {
-    "title": "Fonctionnalités",
+    "title": "Fonctionnalités du jeu complet",
     "items": [
       "Combat automatique déterministe sans aucun dé. Inspectez l'équipement réel de chaque ennemi avant d'engager, avec la Pierre du Désespoir qui avertit uniquement d'une mort certaine et reste muette face aux Seigneurs.",
       "Parties de trois semaines à travers 6 régions de cinq zones chacune, face à 19 Seigneurs. Aux semaines 1 et 2, combattez pour la prime ou payez la dîme, égale à 30% de votre bourse ou au minimum hebdomadaire selon le montant le plus élevé. Aucune dîme en semaine 3.",
@@ -279,12 +278,12 @@
       "Progression de classe en deux paliers enseignée par le maître Abel Tarrow, avec 6 premières classes après la semaine 1 et 12 secondes classes après la semaine 2.",
       "Points d'attribut et un point de compétence par niveau sur une carte unique zoomable, avec 8 compétences actives à recharge en manches et 18 nœuds qui changent les règles.",
       "105 objets répartis en 10 familles portés dans 1 emplacement d'arme et 8 emplacements d'équipement pour 9 pièces à la fois, avec bonus d'ensemble à 2, 4 et 6 pièces. Trempez n'importe quel objet jusqu'au niveau III et réchauffez armes et armures jusqu'à +4 à la forge sans risque d'échec, puis sertissez 19 cartes de monstre. Les talismans peuvent être trempés, mais pas réchauffés.",
-      "35 types d'ennemis dont patrouilles, meutes, embusqués, gardiens et mimiques, 31 événements fixes, 4 guildes avec contrats et 9 vœux optionnels, des handicaps ajoutant 10% d'or de victoire chacun.",
+      "35 types d'ennemis dont patrouilles, meutes, embusqués, gardiens et mimiques, 33 événements fixes, 4 guildes avec quêtes et 9 vœux optionnels, des handicaps ajoutant 10% d'or de victoire chacun.",
       "Vos chasseurs tombés se relèvent et vous traquent dans les parties suivantes, un chasseur perdu en semaine 2 ou 3 peut prendre le siège d'un Seigneur en hérétique, et vous pouvez combattre ou tuer 11 PNJ mortels.",
       "Un défi hebdomadaire identique pour tous vérifié par relecture serveur avec classement en ligne optionnel par ville, région ou pays, rivaux en ligne en tanière et duels hors ligne par code ou sur un appareil.",
-      "Voix synthétiques pour les Seigneurs et les personnages, en anglais et en portugais du Brésil, avec palettes pour daltoniens, repères de forme, commande vocale locale sur Android, durée du texte réglable et schémas en direct.",
+      "Palettes pour daltoniens, repères de forme, durée du texte réglable et schémas en direct.",
       "Herbier et bestiaire de 12 plantes et animaux, 24 Curiosités qui plient les règles d'une partie et 15 exploits sur PC, plus 1 exploit de carte postale exclusif sur Android pour 16 au total.",
-      "Jouez à la souris, au clavier, au tactile ou avec prise en charge partielle de la manette, la prise en charge complète étant prévue pour la 0.9. Interface et sous-titres couvrent 14 langues."
+      "Jouez à la souris, au clavier ou au tactile. La prise en charge de la manette est encore partielle : les infobulles de la carte et des objets nécessitent une souris. Interface et sous-titres couvrent 14 langues."
     ]
   },
   "changelog": {

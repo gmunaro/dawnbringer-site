@@ -9,11 +9,13 @@ Developer: PraiseTC (gmunaro, individual developer), contact: contato@dawnbringe
 ## Summary
 
 Dawnbringer does not have accounts, ads, tracking or in-app purchases, and it has no third-party
-analytics. Your game progress stays on your device. The game sends data over the internet when you
+analytics. Your saved game is never sent to us. The game sends data over the internet when you
 choose to send a bug report and, only if you turn them on, a record of each run when the run ends.
-In the Google Play version for Android it also checks that your Google account owns the game, and
-every version asks this website once a day at most whether a newer version exists. Voice notes for
-bug reports are turned into text on your phone: no sound is sent.
+On Android, the full game from Google Play also checks that your Google account owns it, and most
+versions ask this website once a day at most whether a newer version exists. From version 0.9.0 on,
+the game does not use the microphone or ask for it. On Android, versions up to 0.8.3 can use it for
+voice notes in bug reports and for voice control, only if you choose to: your speech is turned into
+text on your phone, and the game does not record or send the sound.
 If you join the online weekly challenge, the game also sends your challenge runs and the place you
 chose for the weekly board.
 
@@ -22,9 +24,19 @@ chose for the weekly board.
 The game saves your progress (the gold you keep between runs, what you unlocked in the House, the
 hunter you made, the hunters that fell or won in earlier runs, your quests, your collection and
 your totals) and your settings (language, volume, display options) in the app's private storage on
-your device. This save is not sent to us or to anyone else, and it is not included in Android cloud
-backups. On Android, uninstalling the game deletes it; on PC it stays in your user data folder
-until you delete it. If a bug report you sent could not be delivered (for example, you were
+your device. This save is not sent to us. On Android, uninstalling the game deletes it from the
+device; on PC it stays in your user data folder until you delete it.
+
+If the backup of your Google account is on, Android keeps a copy of the save there, and the save
+comes back when you reinstall the game. Android can also copy the save when you move your data from
+one device to another. We have no access to these copies. They hold everything described above and
+also the name and the random id of the bug reporter, your answer about run records with its random
+id, and the heroes you keep for duels. If a yes or a no about run
+records comes back this way, the game does not ask again, and a yes keeps sending records; you can
+turn them off at any time in Options. Reports and records that were not sent yet, and the random code of the weekly challenge, are not copied. You
+manage the backup in your phone's settings.
+
+If a bug report you sent could not be delivered (for example, you were
 offline), the game keeps it in the same storage and tries again the next times you open the game,
 then deletes it. The name you typed in the bug reporter and its random id are kept in the game's
 settings. If you turn on run records, the game also keeps your answer and the random id described
@@ -43,7 +55,7 @@ sent only if you join.
 The game has an in-game bug reporter. Nothing is sent unless you open it and press Send. A report
 contains:
 
-- the description you type, or dictate with Voice note (see "Voice notes" below);
+- the description you type (or dictate, in versions up to 0.8.3 on Android);
 - the name you type in "Your name (optional)", if you type one. Without it the report is anonymous.
   The game keeps the name on your device for your next reports;
 - a random id the game creates on your device for bug reports, so that the reports of one install
@@ -64,7 +76,8 @@ contains:
 The report is sent over an encrypted connection (HTTPS) to a server run by the developer on
 Cloudflare Workers (Cloudflare, Inc.), which files it as an issue in a private GitHub repository
 and stores the screenshot in the same repository (GitHub, Inc. hosts it as our service provider).
-We use reports only to find and fix bugs. We do not sell them, share them with third parties for
+We use reports to find and fix bugs, and to count how many arrive and from which platforms and
+regions. We may publish totals, such as how many reports arrived, never a single report or an id. We do not sell them, share them with third parties for
 their own use, or use them for advertising.
 
 Like any internet connection, the server sees your IP address while receiving the report. From it,
@@ -87,29 +100,18 @@ the database. "Delete my data" does not delete reports already sent. To have a r
 email contato@dawnbringergame.com with the date you sent it and a few words of its description, and
 we will delete it.
 
-## Voice notes (Android only, only when you use them)
-
-The bug button has a Voice note option. It works only on an Android phone that can recognize speech
-on the device itself (Android 12 or later); anywhere else the option is turned off. The first time
-you use it, Android asks for permission to use the microphone. The game listens only after you tap
-Voice note, until you tap it again or for 60 seconds at most.
-
-The speech is recognized by the recognizer built into Android, on your phone. The game does not use
-an online recognizer, and it does not record, store or send the sound. Only the words it
-recognized are added to the description of your bug report, as if you had typed them. They show
-beside the button and in the report panel, where you can edit them before you send the report.
-The game uses the microphone for nothing else.
-
 ## Run records (only if you turn them on)
 
-Used only to tune Dawnbringer's difficulty and balance. Nothing is sold or shared, and no name,
-text or photo is sent.
+Used to tune Dawnbringer's difficulty and balance, and to count how many people play and come back.
+Nothing is sold or shared, and no name, text or photo is sent.
 
 When you first open the game, it asks whether it may send a record of each run when the run ends.
 If you choose "Later", it asks once more when your next run ends, and a yes there also sends that
-run. If you answer "No, thanks", it does not ask again. We use the records only to tune the game's
+run. If you answer "No, thanks", it does not ask again. We use the records to tune the game's
 difficulty and balance: to learn in which run players win for the first time, where runs end and
-which choices lead there. Nothing is sent unless you answer yes, and you can turn this on or off at
+which choices lead there. We also use them to count how many people play, how many come back on
+later days, and on which versions and platforms.
+We may publish totals, such as how many people played, never a single record or an id. Nothing is sent unless you answer yes, and you can turn this on or off at
 any time in Options.
 
 A record is sent only when a run ends, never while you play it. If you are offline when the run
@@ -130,8 +132,8 @@ contains:
 - every choice you made in the run, in order: where you went on the map, the events and the option
   you picked, the items you were offered, bought, sold, forged and refined, the cards, the Oddities
   you took, the classes offered and taken, the skills and attribute points, resetting your build,
-  guild contracts and posts, being expelled from or leaving a guild, and whether you went home or
-  went on after each Landlord;
+  guild posts (and guild contracts, up to version 0.8.2), being expelled from or leaving a guild,
+  and whether you went home or went on after each Landlord;
 - every fight: the enemies, whether you won, and your health before and after; and the people of
   the world you met or killed on the way;
 - how your hunter was built as the run went on: gold, health, level, attributes, gear and build,
@@ -170,16 +172,17 @@ them.
 
 ## Online weekly challenge (only if you join)
 
-**Used only to rank the weekly challenge's runs and to bring other players' hunters into your game
-as rivals. Nothing is sold or shared, and no name or text you type is sent.**
+**Used to rank the weekly challenge's runs, to bring other players' hunters into your game as
+rivals, and to count how many people take part and from which regions. Nothing is sold or shared, and no name or text you type is sent.**
+Apart from the board, we may publish totals, such as how many people took part, never a single run or an id.
 
-Duels with a friend by code work without the internet and send nothing to us. The online weekly
-board is optional: your runs and your id are sent only after you join it.
+Duels with a friend by code work without the internet. They send nothing to us, except the short duel
+record described above if you turned run records on. The online weekly board is optional: your runs and your id are sent only after you join it.
 
 When you open the weekly board before joining, the game asks our server which place your connection
 seems to come from. Cloudflare estimates it from your IP address; it is often only the nearest large
 city. The game shows that place and you choose: "Confirm city", "Country only" or "No place". With
-no place your runs are still checked, but you are on no public board. "Change place" on the board
+no place your runs are still checked, but you are on no public board and in no count by region. "Change place" on the board
 gives the same choice again at any time. A new city counts at once for a week in which you have not
 sent a run yet; the weeks in which you already sent one keep the city they were sent with until the
 next week. "No place", and "Country only" in the same country, apply at once, also to the runs you
@@ -190,8 +193,8 @@ still show on some players' copy of the board for up to 5 minutes.
 
 When you join, the game creates a random code on your device for the challenge. It is separate from
 the ids of bug reports and run records, and it is not linked to your Google account or to your
-device's identifiers. The game sends it with each run and each question about your own runs; the
-server stores only a one-way fingerprint of it (SHA-256), which is your id on the board. The board
+device's identifiers. The game sends it with each run, with each question about your own runs and when you change the
+place or delete your data; the server stores only a one-way fingerprint of it (SHA-256), which is your id on the board. The board
 never shows the id: each run there shows a name the server makes up for that week.
 
 When a challenge run ends and you have joined, the game sends:
@@ -202,6 +205,9 @@ When a challenge run ends and you have joined, the game sends:
   server takes the score and the hunter you ended with (champion, gear, level and build), which
   other players may meet as a rival in their own runs and see on the board under the made-up name;
 - the place you chose: city, region and country, the country only, or none.
+
+A run that could not be sent waits on your device, and the game tries again when you open the House
+or the weekly board. The server keeps each run with the time it arrived.
 
 To show the board, the game asks for the week's ranking of your place (the country, region and city
 you chose, without your code). To fetch a rival, it sends only the version of the fight rules.
@@ -218,7 +224,9 @@ a refused run is emptied after 7 days.
 
 "Transfer code" on the board shows your random code, so that you can use the same id on another
 device: "Copy code" puts it on the clipboard, and on the other device "Paste code" or "Use code"
-takes it, after which you choose the place again for that device. Anyone who has the code can send
+takes it, after which you choose the place again for that device. All the runs of a week share one
+place: if the two devices choose different ones, the runs of that week may keep only the country, or
+no place. Anyone who has the code can send
 runs and delete your data as you, so keep it to yourself. The code leaves your device only to our
 server, and when you copy or share it yourself. Taking a code makes the device stop using its
 previous id: the runs sent with that id stay on the server until they are deleted with their week,
@@ -242,20 +250,20 @@ time, and the withdrawal reaches what was already sent to our server: "No place"
 you already sent, and "Delete my data" deletes every run sent with your id (LGPD art. 8, §5; GDPR art.
 7(3)); a rival another player already fetched stays in their game, as said above. Withdrawing does not make unlawful what was done with your consent before it.
 
-## Google Play license check (Android, Google Play version only)
+## Google Play license check (Android, only the full game from Google Play)
 
-When you open the game, it sends a one-time token from Google Play and a random number to the same
+When you open the full game from Google Play, it sends a one-time token from Google Play and a random number to the same
 server as bug reports, which asks Google whether your Google account owns the game and answers only
 yes or no. The game keeps that answer on your device; the server keeps nothing about the check
 beyond a short-lived count of requests per IP address to stop abuse and the technical logs described
-above. Other versions of the game do not
-make this check.
+above. The free demo and the other versions of the game do not make this check.
 
 ## Update check
 
 On the title screen, the game downloads the file latest.json from this website
 (dawnbringergame.com) to see whether a newer version exists. It asks once a day at
-most and keeps the answer on your device. The request has no id, no cookie and nothing about you.
+most and keeps the answer on your device. Some versions of the full game do not make this check,
+because the service you got them from updates the game or tells you about updates. The request has no id, no cookie and nothing about you.
 Like any web request, it shows your IP address to the server that hosts this website (GitHub
 Pages, GitHub, Inc.).
 
@@ -295,11 +303,13 @@ Desenvolvedor: PraiseTC (gmunaro, desenvolvedor individual), contato: contato@da
 ## Resumo
 
 Dawnbringer não tem contas, anúncios, rastreamento nem compras no app, e não usa analytics de
-terceiros. Seu progresso fica no seu aparelho. O jogo envia dados pela internet quando você decide
+terceiros. O seu save nunca é enviado para nós. O jogo envia dados pela internet quando você decide
 mandar um relatório de bug e, só se você ativar, um registro de cada partida quando ela termina.
-Na versão do Google Play para Android, ele também confere se a sua conta Google tem o jogo, e todas
-as versões perguntam a este site, no máximo uma vez por dia, se existe uma versão mais nova. A nota
-de voz dos relatórios de bug vira texto no seu celular: nenhum som é enviado.
+No Android, o jogo completo do Google Play também confere se a sua conta Google tem o jogo, e a
+maioria das versões pergunta a este site, no máximo uma vez por dia, se existe uma versão mais nova.
+A partir da versão 0.9.0, o jogo não usa nem pede o microfone. No Android, as versões até a 0.8.3
+podem usá-lo na nota de voz dos relatórios de bug e no controle por voz, só se você quiser: a sua
+fala vira texto no seu celular, e o jogo não grava nem envia o som.
 Se você entrar no desafio da semana online, o jogo também envia suas partidas do desafio e o local
 que você escolheu para o placar da semana.
 
@@ -308,9 +318,19 @@ que você escolheu para o placar da semana.
 O jogo salva seu progresso (o ouro que você guarda entre as partidas, o que você desbloqueou na
 Casa, o caçador que você criou, os caçadores que caíram ou venceram em partidas anteriores, suas
 missões, sua coleção e seus totais) e suas configurações (idioma, volume, opções de tela) no
-armazenamento privado do app no seu aparelho. Esse save não é enviado para nós nem para ninguém e
-não entra no backup em nuvem do Android. No Android, desinstalar o jogo apaga esses dados; no PC
-eles ficam na sua pasta de dados de usuário até você apagá-la. Se um relatório de bug que você
+armazenamento privado do app no seu aparelho. Esse save não é enviado para nós. No Android,
+desinstalar o jogo apaga esses dados do aparelho; no PC eles ficam na sua pasta de dados de usuário
+até você apagá-la.
+
+Se o backup da sua Conta do Google estiver ligado, o Android guarda lá uma cópia do save, e ele
+volta quando você reinstala o jogo. O Android também pode copiar o save quando você passa seus dados
+de um aparelho para outro. Nós não temos acesso a essas cópias. Elas levam tudo o que está descrito
+acima e também o nome e o id aleatório do relator de bugs, a sua resposta sobre os registros de
+partida com o id aleatório deles e os heróis que você guarda para duelos. Se um sim ou um não sobre os registros de partida voltar desse jeito, o jogo não pergunta de
+novo, e um sim continua enviando os registros; você pode desligá-los quando quiser nas Opções. Relatórios e registros ainda não enviados e o código aleatório
+do desafio da semana não são copiados. Você controla o backup nas configurações do celular.
+
+Se um relatório de bug que você
 enviou não puder ser entregue (por exemplo, sem internet), o jogo o guarda nesse mesmo
 armazenamento e tenta de novo nas próximas vezes que você abrir o jogo; depois o apaga. O nome que
 você digitou no relator de bugs e o id aleatório dele ficam nas configurações do jogo. Se você
@@ -330,7 +350,7 @@ de você entrar espera ali e só é enviada se você entrar.
 O jogo tem um relator de bugs. Nada é enviado a menos que você o abra e toque em Enviar. Um
 relatório contém:
 
-- a descrição que você digitar, ou ditar com a Nota de voz (veja "Notas de voz" abaixo);
+- a descrição que você digitar (ou ditar, nas versões até a 0.8.3 no Android);
 - o nome que você digitar em "Seu nome (opcional)", se digitar. Sem ele o relatório é anônimo. O
   jogo guarda o nome no seu aparelho para os próximos relatórios;
 - um id aleatório que o jogo cria no seu aparelho para os relatórios de bug, para que os
@@ -352,7 +372,8 @@ relatório contém:
 O relatório vai por conexão criptografada (HTTPS) para um servidor do desenvolvedor no Cloudflare
 Workers (Cloudflare, Inc.), que o registra como uma issue num repositório privado no GitHub e
 guarda a captura de tela nesse mesmo repositório (o GitHub, Inc. hospeda como nosso prestador de
-serviço). Usamos os relatórios só para achar e corrigir bugs. Não vendemos, não compartilhamos com
+serviço). Usamos os relatórios para achar e corrigir bugs e para contar quantos chegam e de que
+plataformas e regiões. Podemos publicar totais, como quantos relatórios chegaram, nunca um relatório ou um id. Não vendemos, não compartilhamos com
 terceiros para uso próprio deles e não usamos para publicidade.
 
 Como em qualquer conexão à internet, o servidor vê seu endereço IP ao receber o relatório. A
@@ -374,30 +395,19 @@ continuar no histórico de issues do projeto, com a linha deles no banco de dado
 dados" não apaga os relatórios já enviados. Para apagar um relatório, mande um e-mail para
 contato@dawnbringergame.com com a data do envio e algumas palavras da descrição, e nós o apagaremos.
 
-## Notas de voz (só Android, só quando você usa)
-
-O botão de bug tem a opção Nota de voz. Ela só funciona num celular Android que reconhece fala no
-próprio aparelho (Android 12 ou mais novo); em qualquer outro lugar a opção fica desligada. Na
-primeira vez que você a usa, o Android pede permissão para usar o microfone. O jogo só escuta
-depois que você toca em Nota de voz, até você tocar de novo ou por 60 segundos no máximo.
-
-A fala é reconhecida pelo reconhecedor embutido no Android, no seu celular. O jogo não usa
-reconhecedor online e não grava, não guarda nem envia o som. Só as palavras reconhecidas entram na
-descrição do seu relatório de bug, como se você as tivesse digitado. Elas aparecem ao lado do botão
-e no painel do relatório, onde você pode editá-las antes de enviar. O jogo não usa o microfone para
-mais nada.
-
 ## Registros de partida (só se você ativar)
 
-Usado só para ajustar a dificuldade e o equilíbrio do Dawnbringer. Nada é vendido nem
-compartilhado, e não vai nome, texto nem foto.
+Usado para ajustar a dificuldade e o equilíbrio do Dawnbringer e para contar quantas pessoas jogam
+e voltam a jogar. Nada é vendido nem compartilhado, e nenhum nome, texto ou foto é enviado.
 
 Na primeira vez que você abre o jogo, ele pergunta se pode enviar um registro de cada partida
 quando ela termina. Se você escolher "Depois", ele pergunta mais uma vez quando a sua próxima
 partida terminar, e um sim ali também envia essa partida. Se você responder "Não, obrigado", ele
-não pergunta de novo. Usamos os registros só para ajustar a dificuldade e o equilíbrio do jogo:
+não pergunta de novo. Usamos os registros para ajustar a dificuldade e o equilíbrio do jogo:
 saber em que partida os jogadores vencem pela primeira vez, onde as partidas terminam e que
-escolhas levam até lá. Nada é enviado a menos que você responda sim, e você pode ativar ou
+escolhas levam até lá. Também os usamos para contar quantas pessoas jogam, quantas voltam em outros
+dias e em que versões e plataformas.
+Podemos publicar totais, como quantas pessoas jogaram, nunca um registro ou um id. Nada é enviado a menos que você responda sim, e você pode ativar ou
 desativar isso quando quiser nas Opções.
 
 Um registro só é enviado quando a partida termina, nunca enquanto você joga. Se você estiver sem
@@ -419,8 +429,9 @@ e descarta os mais antigos além disso. Um registro contém:
 - cada escolha que você fez na partida, em ordem: por onde você andou no mapa, os eventos e a opção
   escolhida, os itens que lhe foram oferecidos, comprados, vendidos, forjados e refinados, as
   cartas, os Achados que você pegou, as classes oferecidas e escolhidas, as habilidades e os
-  pontos de atributo, o reinício da sua build, os contratos e os postos nas guildas, a expulsão de
-  uma guilda ou a saída dela, e se você voltou para casa ou seguiu depois de cada Senhorio;
+  pontos de atributo, o reinício da sua build, os postos nas guildas (e os
+  contratos das guildas, até a versão 0.8.2), a expulsão de uma guilda ou a saída dela, e se você
+  voltou para casa ou seguiu depois de cada Senhorio;
 - cada luta: os inimigos, se você venceu e a sua vida antes e depois; e as pessoas do mundo que
   você encontrou ou matou pelo caminho;
 - como o seu caçador estava montado ao longo da partida: ouro, vida, nível, atributos, equipamento
@@ -460,18 +471,19 @@ registros já enviados ficam até passarem os 12 meses ou até você apagá-los.
 
 ## Desafio da semana online (só se você entrar)
 
-**Usado só para classificar as partidas do desafio da semana e trazer caçadores de outros jogadores
-para o seu jogo como rivais. Nada é vendido nem compartilhado, e não vai nome nem texto digitado por
+**Usado para classificar as partidas do desafio da semana, trazer caçadores de outros jogadores para
+o seu jogo como rivais e contar quantas pessoas participam e de que regiões. Nada é vendido nem compartilhado, e não vai nome nem texto digitado por
 você.**
+Fora o placar, podemos publicar totais, como quantas pessoas participaram, nunca uma partida ou um id.
 
-Duelos com um amigo por código funcionam sem internet e não nos enviam nada. O placar da semana
-online é opcional: suas partidas e o seu id só são enviados depois que você entra.
+Duelos com um amigo por código funcionam sem internet. Eles não nos enviam nada, a não ser o registro
+curto de duelo descrito acima, se você ativou os registros de partida. O placar da semana online é opcional: suas partidas e o seu id só são enviados depois que você entra.
 
 Quando você abre o placar da semana antes de entrar, o jogo pergunta ao nosso servidor de que local
 sua conexão parece vir. A Cloudflare estima a partir do seu endereço IP; muitas vezes é só a cidade
 grande mais próxima. O jogo mostra esse local e você escolhe: "Confirmar cidade", "Só o país" ou
 "Sem local". Sem local, suas partidas ainda são conferidas, mas você não aparece em nenhum placar
-público. "Mudar local", no placar, dá a mesma escolha de novo quando você quiser. Uma cidade nova
+público nem na contagem por região. "Mudar local", no placar, dá a mesma escolha de novo quando você quiser. Uma cidade nova
 vale na hora numa semana em que você ainda não enviou partida; as semanas em que você já enviou uma
 ficam com a cidade com que foram enviadas até a semana seguinte. "Sem local", e "Só o país" no mesmo
 país, valem na hora, inclusive para as partidas que você já enviou nesta semana e na anterior: o
@@ -482,8 +494,8 @@ de alguns jogadores por até 5 minutos.
 
 Quando você entra, o jogo cria um código aleatório no seu aparelho para o desafio. Ele é separado
 dos ids dos relatórios de bug e dos registros de partida, e não tem ligação com a sua conta Google
-nem com os identificadores do seu aparelho. O jogo o envia com cada partida e com cada pergunta
-sobre as suas partidas; o servidor guarda só uma impressão digital dele, de mão única (SHA-256), que
+nem com os identificadores do seu aparelho. O jogo o envia com cada partida, com cada pergunta
+sobre as suas partidas e quando você muda o local ou apaga os seus dados; o servidor guarda só uma impressão digital dele, de mão única (SHA-256), que
 é o seu id no placar. O placar nunca mostra o id: cada partida ali aparece com um nome que o
 servidor inventa para aquela semana.
 
@@ -496,6 +508,9 @@ Quando uma partida do desafio termina e você já entrou, o jogo envia:
   nível e build), que outros jogadores podem encontrar como rival nas partidas deles e ver no placar
   com o nome inventado;
 - o local que você escolheu: cidade, estado e país, só o país, ou nenhum.
+
+Uma partida que não pôde ser enviada espera no seu aparelho, e o jogo tenta de novo quando você abre a
+Casa ou o placar da semana. O servidor guarda cada partida com a hora em que ela chegou.
 
 Para mostrar o placar, o jogo pede a classificação da semana do seu local (o país, o estado e a
 cidade que você escolheu, sem o seu código). Para buscar um rival, envia só a versão das regras de
@@ -513,7 +528,9 @@ começo da semana. O código de uma partida recusada é esvaziado depois de 7 di
 
 "Transferir", no placar, mostra o seu código aleatório, para você usar o mesmo id em outro aparelho:
 "Copiar código" o coloca na área de transferência, e no outro aparelho "Colar código" ou "Usar
-código" o recebe, e depois você escolhe o local de novo para aquele aparelho. Quem tiver o código
+código" o recebe, e depois você escolhe o local de novo para aquele aparelho. Todas as partidas de uma
+semana têm o mesmo local: se os dois aparelhos escolherem locais diferentes, as partidas daquela
+semana podem ficar só com o país, ou sem local. Quem tiver o código
 pode enviar partidas e apagar os seus dados como se fosse você, então guarde-o só para você. O
 código só sai do seu aparelho para o nosso servidor, e quando você mesmo o copia ou compartilha.
 Usar um código faz o aparelho deixar o id que tinha: as partidas enviadas com esse id ficam no
@@ -539,20 +556,20 @@ você já enviou, e "Apagar meus dados" apaga todas as partidas enviadas com o s
 §5º; GDPR art. 7(3)); um rival que outro jogador já baixou fica no jogo dele, como dito acima. A
 retirada não torna ilegal o que foi feito antes dela com o seu consentimento.
 
-## Verificação de licença do Google Play (só Android, versão do Google Play)
+## Verificação de licença do Google Play (só no Android, só no jogo completo do Google Play)
 
-Quando você abre o jogo, ele envia um código de uso único do Google Play e um número aleatório ao
+Quando você abre o jogo completo do Google Play, ele envia um código de uso único do Google Play e um número aleatório ao
 mesmo servidor dos relatórios de bug, que pergunta ao Google se a sua conta Google tem o jogo e
 responde só sim ou não. O jogo guarda essa resposta no seu aparelho; o servidor não guarda nada da
 verificação além de uma contagem breve de pedidos por endereço IP, contra abuso, e dos registros
-técnicos descritos acima. As outras
-versões do jogo não fazem essa verificação.
+técnicos descritos acima. A demo grátis e as outras versões do jogo não fazem essa verificação.
 
 ## Verificação de atualização
 
 Na tela de título, o jogo baixa o arquivo latest.json deste site (dawnbringergame.com)
 para ver se existe uma versão mais nova. Ele pergunta no máximo uma vez por dia e guarda a resposta
-no seu aparelho. O pedido não leva id, cookie nem nada sobre você. Como em qualquer pedido web, ele
+no seu aparelho. Algumas versões do jogo completo não fazem essa verificação, porque o serviço de
+onde você as baixou atualiza o jogo ou avisa das atualizações. O pedido não leva id, cookie nem nada sobre você. Como em qualquer pedido web, ele
 mostra o seu endereço IP ao servidor que hospeda este site (GitHub Pages, GitHub, Inc.).
 
 ## Contadores de visita e clique do site (só em dawnbringergame.com)
@@ -584,61 +601,61 @@ contato@dawnbringergame.com
 ---
 
 <section lang="es">
-<h2>Verificación de licencia de Google Play (Android, solo versión de Google Play)</h2>
-<p>Al abrir el juego, se envían al servidor del desarrollador (el mismo que recibe los reportes de errores) un token de un solo uso de Google Play y un número aleatorio. Ese servidor le pregunta a Google si su cuenta de Google tiene el juego, y solo recibe una respuesta: sí o no. El juego guarda esa respuesta en su dispositivo. El servidor no guarda nada sobre la verificación, salvo un recuento breve de solicitudes por dirección IP para evitar abusos y algunos días de registros técnicos. Las demás versiones del juego no realizan esta verificación.</p>
+<h2>Verificación de licencia de Google Play (Android, solo el juego completo de Google Play)</h2>
+<p>Al abrir el juego, se envían al servidor del desarrollador (el mismo que recibe los reportes de errores) un token de un solo uso de Google Play y un número aleatorio. Ese servidor le pregunta a Google si su cuenta de Google tiene el juego, y solo recibe una respuesta: sí o no. El juego guarda esa respuesta en su dispositivo. El servidor no guarda nada sobre la verificación, salvo un recuento breve de solicitudes por dirección IP para evitar abusos y algunos días de registros técnicos. La demo gratuita y las demás versiones del juego no realizan esta verificación.</p>
 </section>
 
 <section lang="fr">
-<h2>Vérification de licence Google Play (Android, version Google Play uniquement)</h2>
-<p>À l&#x27;ouverture du jeu, un jeton à usage unique fourni par Google Play et un nombre aléatoire sont envoyés au serveur du développeur (celui qui reçoit aussi les rapports de bogues). Ce serveur demande à Google si votre compte Google possède le jeu, et ne reçoit qu&#x27;une réponse : oui ou non. Le jeu conserve cette réponse sur votre appareil. Le serveur ne garde aucune donnée sur cette vérification, à part un compteur bref du nombre de requêtes par adresse IP pour lutter contre les abus, et quelques jours de journaux techniques. Les autres versions du jeu n&#x27;effectuent pas cette vérification.</p>
+<h2>Vérification de licence Google Play (Android, uniquement le jeu complet de Google Play)</h2>
+<p>À l&#x27;ouverture du jeu, un jeton à usage unique fourni par Google Play et un nombre aléatoire sont envoyés au serveur du développeur (celui qui reçoit aussi les rapports de bogues). Ce serveur demande à Google si votre compte Google possède le jeu, et ne reçoit qu&#x27;une réponse : oui ou non. Le jeu conserve cette réponse sur votre appareil. Le serveur ne garde aucune donnée sur cette vérification, à part un compteur bref du nombre de requêtes par adresse IP pour lutter contre les abus, et quelques jours de journaux techniques. La démo gratuite et les autres versions du jeu n&#x27;effectuent pas cette vérification.</p>
 </section>
 
 <section lang="de">
-<h2>Lizenzprüfung über Google Play (Android, nur Google-Play-Version)</h2>
-<p>Beim Öffnen des Spiels werden ein einmalig gültiges Token von Google Play und eine Zufallszahl an den Server des Entwicklers gesendet (derselbe, der auch Fehlerberichte empfängt). Dieser Server fragt bei Google an, ob Ihr Google-Konto das Spiel besitzt, und erhält nur die Antwort ja oder nein. Das Spiel speichert diese Antwort auf Ihrem Gerät. Der Server speichert zu dieser Prüfung nichts, außer einer kurzzeitigen Zählung der Anfragen pro IP-Adresse zum Schutz vor Missbrauch sowie einigen Tagen technischer Protokolle. Andere Versionen des Spiels führen diese Prüfung nicht durch.</p>
+<h2>Lizenzprüfung über Google Play (Android, nur das Vollspiel aus Google Play)</h2>
+<p>Beim Öffnen des Spiels werden ein einmalig gültiges Token von Google Play und eine Zufallszahl an den Server des Entwicklers gesendet (derselbe, der auch Fehlerberichte empfängt). Dieser Server fragt bei Google an, ob Ihr Google-Konto das Spiel besitzt, und erhält nur die Antwort ja oder nein. Das Spiel speichert diese Antwort auf Ihrem Gerät. Der Server speichert zu dieser Prüfung nichts, außer einer kurzzeitigen Zählung der Anfragen pro IP-Adresse zum Schutz vor Missbrauch sowie einigen Tagen technischer Protokolle. Die kostenlose Demo und andere Versionen des Spiels führen diese Prüfung nicht durch.</p>
 </section>
 
 <section lang="it">
-<h2>Verifica della licenza di Google Play (Android, solo versione Google Play)</h2>
-<p>All&#x27;apertura del gioco vengono inviati al server dello sviluppatore (lo stesso che riceve le segnalazioni di bug) un token monouso di Google Play e un numero casuale. Il server chiede a Google se il suo account Google possiede il gioco e riceve solo una risposta: sì o no. Il gioco conserva la risposta sul dispositivo. Il server non conserva nulla della verifica, a parte un breve conteggio delle richieste per indirizzo IP, per contrastare gli abusi, e alcuni giorni di log tecnici. Le altre versioni del gioco non effettuano questa verifica.</p>
+<h2>Verifica della licenza di Google Play (Android, solo il gioco completo di Google Play)</h2>
+<p>All&#x27;apertura del gioco vengono inviati al server dello sviluppatore (lo stesso che riceve le segnalazioni di bug) un token monouso di Google Play e un numero casuale. Il server chiede a Google se il suo account Google possiede il gioco e riceve solo una risposta: sì o no. Il gioco conserva la risposta sul dispositivo. Il server non conserva nulla della verifica, a parte un breve conteggio delle richieste per indirizzo IP, per contrastare gli abusi, e alcuni giorni di log tecnici. La demo gratuita e le altre versioni del gioco non effettuano questa verifica.</p>
 </section>
 
 <section lang="ru">
-<h2>Проверка лицензии Google Play (Android, только версия для Google Play)</h2>
-<p>При открытии игры на сервер разработчика (тот же, что принимает отчёты об ошибках) отправляются одноразовый токен от Google Play и случайное число. Сервер спрашивает у Google, владеет ли ваш аккаунт Google этой игрой, и получает только ответ: да или нет. Игра сохраняет этот ответ на вашем устройстве. Сервер не хранит ничего о проверке, кроме краткосрочного счётчика запросов по IP-адресу для защиты от злоупотреблений и нескольких дней технических журналов. Другие версии игры эту проверку не проводят.</p>
+<h2>Проверка лицензии Google Play (Android, только полная игра из Google Play)</h2>
+<p>При открытии игры на сервер разработчика (тот же, что принимает отчёты об ошибках) отправляются одноразовый токен от Google Play и случайное число. Сервер спрашивает у Google, владеет ли ваш аккаунт Google этой игрой, и получает только ответ: да или нет. Игра сохраняет этот ответ на вашем устройстве. Сервер не хранит ничего о проверке, кроме краткосрочного счётчика запросов по IP-адресу для защиты от злоупотреблений и нескольких дней технических журналов. Бесплатное демо и другие версии игры эту проверку не проводят.</p>
 </section>
 
 <section lang="uk">
-<h2>Перевірка ліцензії Google Play (Android, лише версія для Google Play)</h2>
-<p>Під час відкриття гри на сервер розробника (той самий, що приймає звіти про помилки) надсилаються одноразовий токен від Google Play і випадкове число. Сервер запитує у Google, чи володіє ваш обліковий запис Google цією грою, і отримує лише відповідь: так або ні. Гра зберігає цю відповідь на вашому пристрої. Сервер не зберігає нічого про перевірку, окрім короткочасного лічильника запитів за IP-адресою для захисту від зловживань і кількох днів технічних журналів. Інші версії гри цієї перевірки не виконують.</p>
+<h2>Перевірка ліцензії Google Play (Android, лише повна гра з Google Play)</h2>
+<p>Під час відкриття гри на сервер розробника (той самий, що приймає звіти про помилки) надсилаються одноразовий токен від Google Play і випадкове число. Сервер запитує у Google, чи володіє ваш обліковий запис Google цією грою, і отримує лише відповідь: так або ні. Гра зберігає цю відповідь на вашому пристрої. Сервер не зберігає нічого про перевірку, окрім короткочасного лічильника запитів за IP-адресою для захисту від зловживань і кількох днів технічних журналів. Безкоштовне демо та інші версії гри цієї перевірки не виконують.</p>
 </section>
 
 <section lang="pl">
-<h2>Sprawdzenie licencji Google Play (Android, tylko wersja z Google Play)</h2>
-<p>Po otwarciu gry na serwer dewelopera (ten sam, który odbiera zgłoszenia błędów) wysyłane są: jednorazowy token z Google Play oraz losowa liczba. Serwer pyta Google, czy Twoje konto Google posiada grę, i otrzymuje tylko odpowiedź: tak lub nie. Gra zachowuje tę odpowiedź na urządzeniu. Serwer nie przechowuje nic o tym sprawdzeniu, poza krótkotrwałym licznikiem żądań na adres IP, aby przeciwdziałać nadużyciom, oraz kilkoma dniami dzienników technicznych. Inne wersje gry nie wykonują tego sprawdzenia.</p>
+<h2>Sprawdzenie licencji Google Play (Android, tylko pełna gra z Google Play)</h2>
+<p>Po otwarciu gry na serwer dewelopera (ten sam, który odbiera zgłoszenia błędów) wysyłane są: jednorazowy token z Google Play oraz losowa liczba. Serwer pyta Google, czy Twoje konto Google posiada grę, i otrzymuje tylko odpowiedź: tak lub nie. Gra zachowuje tę odpowiedź na urządzeniu. Serwer nie przechowuje nic o tym sprawdzeniu, poza krótkotrwałym licznikiem żądań na adres IP, aby przeciwdziałać nadużyciom, oraz kilkoma dniami dzienników technicznych. Darmowe demo i inne wersje gry nie wykonują tego sprawdzenia.</p>
 </section>
 
 <section lang="tr">
-<h2>Google Play lisans kontrolü (Android, yalnızca Google Play sürümü)</h2>
-<p>Oyunu açtığınızda, Google Play&#x27;den alınan tek kullanımlık bir belirteç ve rastgele bir sayı, geliştiricinin sunucusuna (hata raporlarını alan sunucuya) gönderilir. Bu sunucu Google&#x27;a Google hesabınızın oyuna sahip olup olmadığını sorar ve yalnızca evet ya da hayır yanıtını alır. Oyun bu yanıtı cihazınızda saklar. Sunucu, kontrol hakkında kötüye kullanımı önlemek için IP adresi başına kısa süreli tutulan istek sayısı ve birkaç günlük teknik kayıtlar dışında hiçbir şey saklamaz. Oyunun diğer sürümleri bu kontrolü yapmaz.</p>
+<h2>Google Play lisans kontrolü (Android, yalnızca Google Play&#x27;deki tam oyun)</h2>
+<p>Oyunu açtığınızda, Google Play&#x27;den alınan tek kullanımlık bir belirteç ve rastgele bir sayı, geliştiricinin sunucusuna (hata raporlarını alan sunucuya) gönderilir. Bu sunucu Google&#x27;a Google hesabınızın oyuna sahip olup olmadığını sorar ve yalnızca evet ya da hayır yanıtını alır. Oyun bu yanıtı cihazınızda saklar. Sunucu, kontrol hakkında kötüye kullanımı önlemek için IP adresi başına kısa süreli tutulan istek sayısı ve birkaç günlük teknik kayıtlar dışında hiçbir şey saklamaz. Ücretsiz demo ve oyunun diğer sürümleri bu kontrolü yapmaz.</p>
 </section>
 
 <section lang="ja">
-<h2>Google Play ライセンス確認（Android、Google Play 版のみ）</h2>
-<p>ゲームを起動すると、Google Play から発行された一度限りのトークンとランダムな数値が、開発者のサーバー（バグ報告も受け付けているサーバー）に送信されます。サーバーは、お使いの Google アカウントがこのゲームを所有しているかを Google に問い合わせ、「はい」か「いいえ」の回答のみを受け取ります。ゲームはその回答をお使いの端末に保存します。サーバーには、この確認に関するものとして、不正利用を防ぐための IP アドレスごとのリクエスト数の短期間の集計と、数日分の技術ログを除き、何も保存されません。ゲームの他のバージョンでは、この確認は行われません。</p>
+<h2>Google Play ライセンス確認（Android、Google Play の製品版のみ）</h2>
+<p>ゲームを起動すると、Google Play から発行された一度限りのトークンとランダムな数値が、開発者のサーバー（バグ報告も受け付けているサーバー）に送信されます。サーバーは、お使いの Google アカウントがこのゲームを所有しているかを Google に問い合わせ、「はい」か「いいえ」の回答のみを受け取ります。ゲームはその回答をお使いの端末に保存します。サーバーには、この確認に関するものとして、不正利用を防ぐための IP アドレスごとのリクエスト数の短期間の集計と、数日分の技術ログを除き、何も保存されません。無料体験版やゲームの他のバージョンでは、この確認は行われません。</p>
 </section>
 
 <section lang="ko">
-<h2>Google Play 라이선스 확인 (Android, Google Play 버전에만 해당)</h2>
-<p>게임을 실행하면 Google Play에서 발급한 일회용 토큰과 임의의 숫자가 개발자의 서버(버그 신고를 받는 서버와 동일)로 전송됩니다. 이 서버는 이용자의 Google 계정이 게임을 소유하고 있는지 Google에 문의하며, 응답은 예 또는 아니요 중 하나만 받습니다. 게임은 이 응답을 이용자의 기기에 저장합니다. 서버는 부정 사용을 막기 위한 IP 주소별 요청 횟수의 짧은 기간 집계와 며칠간의 기술 로그를 제외하고는 이 확인과 관련하여 아무것도 보관하지 않습니다. 게임의 다른 버전은 이 확인을 하지 않습니다.</p>
+<h2>Google Play 라이선스 확인 (Android, Google Play의 정식 버전에만 해당)</h2>
+<p>게임을 실행하면 Google Play에서 발급한 일회용 토큰과 임의의 숫자가 개발자의 서버(버그 신고를 받는 서버와 동일)로 전송됩니다. 이 서버는 이용자의 Google 계정이 게임을 소유하고 있는지 Google에 문의하며, 응답은 예 또는 아니요 중 하나만 받습니다. 게임은 이 응답을 이용자의 기기에 저장합니다. 서버는 부정 사용을 막기 위한 IP 주소별 요청 횟수의 짧은 기간 집계와 며칠간의 기술 로그를 제외하고는 이 확인과 관련하여 아무것도 보관하지 않습니다. 무료 데모와 게임의 다른 버전은 이 확인을 하지 않습니다.</p>
 </section>
 
 <section lang="zh-CN">
-<h2>Google Play 许可证验证（Android，仅限 Google Play 版本）</h2>
-<p>打开游戏时，Google Play 提供的一次性令牌和一个随机数会发送到开发者的服务器（即接收错误报告的同一服务器）。该服务器会向 Google 询问您的 Google 账户是否拥有此游戏，只接收“是”或“否”的答复。游戏会将该答复保存在您的设备上。除了为防止滥用而短期保存的每个 IP 地址的请求计数，以及几天的技术日志外，服务器不会保存与此验证有关的任何内容。游戏的其他版本不进行此验证。</p>
+<h2>Google Play 许可证验证（Android，仅限 Google Play 的完整版游戏）</h2>
+<p>打开游戏时，Google Play 提供的一次性令牌和一个随机数会发送到开发者的服务器（即接收错误报告的同一服务器）。该服务器会向 Google 询问您的 Google 账户是否拥有此游戏，只接收“是”或“否”的答复。游戏会将该答复保存在您的设备上。除了为防止滥用而短期保存的每个 IP 地址的请求计数，以及几天的技术日志外，服务器不会保存与此验证有关的任何内容。免费试玩版和游戏的其他版本不进行此验证。</p>
 </section>
 
 <section lang="zh-TW">
-<h2>Google Play 授權檢查（Android，僅限 Google Play 版本）</h2>
-<p>開啟遊戲時，Google Play 提供的一次性權杖和一組隨機數字會傳送到開發者的伺服器（即接收錯誤回報的同一台伺服器）。該伺服器會向 Google 查詢您的 Google 帳戶是否擁有此遊戲，並且只接收「是」或「否」的回覆。遊戲會將該回覆儲存在您的裝置上。除了為防止濫用而短期保存的每個 IP 位址請求次數，以及幾天的技術紀錄外，伺服器不會保存與此檢查有關的任何內容。遊戲的其他版本不進行此檢查。</p>
+<h2>Google Play 授權檢查（Android，僅限 Google Play 的完整版遊戲）</h2>
+<p>開啟遊戲時，Google Play 提供的一次性權杖和一組隨機數字會傳送到開發者的伺服器（即接收錯誤回報的同一台伺服器）。該伺服器會向 Google 查詢您的 Google 帳戶是否擁有此遊戲，並且只接收「是」或「否」的回覆。遊戲會將該回覆儲存在您的裝置上。除了為防止濫用而短期保存的每個 IP 位址請求次數，以及幾天的技術紀錄外，伺服器不會保存與此檢查有關的任何內容。免費試玩版和遊戲的其他版本不進行此檢查。</p>
 </section>

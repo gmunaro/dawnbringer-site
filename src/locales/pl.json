@@ -187,7 +187,7 @@
     "price": "Cena",
     "priceValue": "Darmowe demo na PC i w zamkniętych testach Android. Zamknięte testy pełnej gry są bezpłatne dla testerów. Planowana cena w Steam Early Access: US$ 8.99.",
     "languages": "Języki",
-    "languagesValue": "14 języków interfejsu i napisów: angielski, portugalski (Brazylia), hiszpański, francuski, niemiecki, włoski, rosyjski, ukraiński, polski, turecki, japoński, koreański, chiński uproszczony, chiński tradycyjny. Syntetyczne głosy po angielsku i portugalsku (Brazylia).",
+    "languagesValue": "14 języków interfejsu i napisów: angielski, portugalski (Brazylia), hiszpański, francuski, niemiecki, włoski, rosyjski, ukraiński, polski, turecki, japoński, koreański, chiński uproszczony, chiński tradycyjny.",
     "engine": "Silnik",
     "website": "Strona",
     "contact": "Kontakt",
@@ -203,11 +203,10 @@
     "creditsTitle": "Twórcy",
     "credits": [
       "Projekt, kod i reżyseria: gmunaro, PraiseTC",
-      "Grafika: wektorowe postacie, sprzęt, fryzury, stroje, efekty i cztery elementy interfejsu narysowane jako kod SVG przy pomocy Anthropic Claude pod kierunkiem gmunaro; bazowe sylwetki grywalnego łowcy odrysowane z Google Gemini 3 Pro Image; 18 teł bitew, 16 ikon Osobliwości i 17 znaczników mapy utworzonych w OpenAI GPT Image i zredukowanych do palety gry; kafelki mapy i reszta pixel artu wygenerowane skryptami napisanymi z pomocą asystentów kodu AI.",
-      "Muzyka: Juhani Junkala (CC0); nocna muzyka Właściciela i motywy NPC skomponowane jako kod z pomocą Anthropic Claude i zrenderowane z próbek VSCO 2 Community Edition (CC0).",
-      "Efekty dźwiękowe: Kenney, StarNinjas, Oiboo (CC0) oraz autorskie dźwięki syntetyzowane.",
+      "Grafika Dawnbringer powstała z użyciem AI pod kierunkiem osoby tworzącej grę: do jej części użyto modeli obrazu (OpenAI GPT Image i Google Gemini), między innymi do teł bitew, ikon, znaczników mapy i obrazów referencyjnych dla grafiki tytułowej i dla ciała łowcy, a większość pozostałej grafiki narysowano jako kod z pomocą modeli językowych AI.",
+      "Muzyka: piosenka tytułowa „Come and Collect”, tekst napisany z pomocą Anthropic Claude, muzyka i głos wygenerowane w Google Lyria; utwory obozu, mapy, walki, bossa, zwycięstwa i porażki wygenerowane w Google Lyria; nocna muzyka Właściciela, motywy NPC i warstwy perkusyjne przedmiotów skomponowane jako kod z pomocą Anthropic Claude i zrenderowane z próbek VSCO 2 Community Edition (CC0).",
+      "Efekty dźwiękowe: Kenney, StarNinjas, Oiboo, Freesound, VSCO 2 Community Edition (CC0), autorskie dźwięki syntetyzowane oraz niektóre dźwięki interfejsu i walki wygenerowane w Google Lyria.",
       "Dźwięki otoczenia i stworzeń: nagrania terenowe z freesound.org (CC0).",
-      "Głosy: syntetyczna mowa ElevenLabs Eleven v4 i Google Gemini 3.8 Flash TTS. Nie nagrano ani nie sklonowano żadnego ludzkiego głosu.",
       "Czcionki: Kenney Pixel i Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans i Noto Sans CJK (SIL Open Font License 1.1).",
       "Tekst i tłumaczenia: angielski tekst naszkicowany przy użyciu modeli językowych AI i zredagowany przez gmunaro; 13 tłumaczeń przygotowanych przez modele językowe AI, sprawdzonych testami automatycznymi i jeszcze nieprzejrzanych przez native speakerów."
     ],
@@ -261,8 +260,8 @@
         "alt": "Karta buildu łowcy ze statystykami, założonym ekwipunkiem, przedmiotami na pasie, umiejętnościami i aktywnymi zestawami Piec, Żelazo, Szubienica i Zaraza."
       },
       "a11y": {
-        "caption": "Palety dla daltonistów, znaki kształtu przy każdym sygnale barwnym oraz lokalne sterowanie głosem na Androidzie.",
-        "alt": "Menu ułatwień dostępu z paletami kolorów, znakami kształtu, sterowaniem głosem, językiem mowy i czasem wyświetlania tekstu obok podglądu na żywo sygnałów barwnych gry."
+        "caption": "Palety dla daltonistów i znaki kształtu przy każdym sygnale barwnym.",
+        "alt": "Menu ułatwień dostępu z paletami kolorów, znakami kształtu i czasem wyświetlania tekstu obok podglądu na żywo sygnałów barwnych gry."
       },
       "event": {
         "caption": "Zdarzenia na drodze dają stałe wybory bez losowań, wymieniając złoto, zdrowie albo wyższe zagrożenie wrogów zwane Grozą.",
@@ -271,7 +270,7 @@
     }
   },
   "features": {
-    "title": "Funkcje",
+    "title": "Funkcje pełnej gry",
     "items": [
       "Deterministyczna automatyczna walka bez kości. Sprawdź prawdziwy ekwipunek każdego wroga przed starciem, podczas gdy Kamień Rozpaczy ostrzega tylko przed śmiertelną walką i milczy wobec Właścicieli.",
       "Trzytygodniowe wyprawy przez 6 regionów po pięć stref przeciwko 19 Właścicielom. W tygodniu 1 i 2 walcz o nagrodę lub zapłać dziesięcinę, wynoszącą 30% sakiewki albo tygodniowe minimum, zależnie od tego, która kwota jest wyższa. W tygodniu 3 nie ma dziesięciny.",
@@ -279,12 +278,12 @@
       "Dwustopniowy rozwój klas u mistrza Abel Tarrow, z 6 pierwszymi klasami po tygodniu 1 i 12 drugimi klasami po tygodniu 2.",
       "Punkty atrybutów i punkt umiejętności na każdym poziomie na jednej przybliżanej mapie umiejętności, z 8 aktywnymi umiejętnościami na czas odnowienia i 18 węzłami zmieniającymi zasady.",
       "105 przedmiotów w 10 rodach noszonych w 1 gnieździe broni i 8 gniazdach ekwipunku, łącznie 9 sztuk naraz, z premiami zestawu za 2, 4 i 6 sztuk. Hartuj dowolny przedmiot do poziomu III i rozgrzewaj broń oraz pancerz do +4 w kuźni bez ryzyka porażki, a także osadzaj 19 kart potworów. Amulety można hartować, ale nie rozgrzewać.",
-      "35 typów wrogów, w tym patrole, watahy, zasadzki, strażnicy i mimiki, 31 stałych zdarzeń drogowych, 4 gildie z kontraktami i 9 opcjonalnych ślubów, utrudnień dających po +10% złota za wygraną.",
+      "35 typów wrogów, w tym patrole, watahy, zasadzki, strażnicy i mimiki, 33 stałe zdarzenia drogowe, 4 gildie z zadaniami i 9 opcjonalnych ślubów, utrudnień dających po +10% złota za wygraną.",
       "Polegli łowcy powstają i polują na ciebie w kolejnych wyprawach, łowca stracony w tygodniu 2 lub 3 może zasiąść na tronie Właściciela jako heretyk, a 11 śmiertelnych NPC możesz wyzwać lub zabić.",
       "Wspólne wyzwanie tygodnia weryfikowane przez odtworzenie na serwerze z opcjonalną tablicą online dla miasta, regionu lub kraju, rywalami online w legowiskach oraz pojedynkami offline przez kod albo na jednym urządzeniu.",
-      "Syntetyczne głosy Właścicieli i postaci po angielsku i w portugalskim brazylijskim, a także palety dla daltonistów, znaki kształtu przy każdym sygnale barwnym, lokalne sterowanie głosem na Androidzie, regulowany czas tekstu i schematy opcji na żywo.",
+      "Palety dla daltonistów, znaki kształtu przy każdym sygnale barwnym, regulowany czas tekstu i schematy opcji na żywo.",
       "Zielnik i bestiariusz z 12 roślinami i zwierzętami, 24 Osobliwości zmieniające zasady wyprawy i 15 wyczynów na PC plus 1 wyczyn pocztówkowy wyłącznie na Androidzie, razem 16.",
-      "Graj myszą, klawiaturą, dotykiem lub z częściową obsługą kontrolera, z pełną obsługą kontrolera planowaną na 0.9. Interfejs i napisy obejmują 14 języków."
+      "Graj myszą, klawiaturą lub dotykiem. Obsługa kontrolera jest na razie częściowa: podpowiedzi mapy i przedmiotów wymagają myszy. Interfejs i napisy obejmują 14 języków."
     ]
   },
   "changelog": {

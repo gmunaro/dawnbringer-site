@@ -187,7 +187,7 @@
     "price": "Preço",
     "priceValue": "Demo gratuita no PC e no teste fechado Android. Teste fechado do jogo completo grátis para testers. Preço previsto no Steam Early Access: US$ 8,99.",
     "languages": "Idiomas",
-    "languagesValue": "14 idiomas na interface e legendas: inglês, português (Brasil), espanhol, francês, alemão, italiano, russo, ucraniano, polonês, turco, japonês, coreano, chinês simplificado, chinês tradicional. Áudio de vozes sintéticas em inglês e português (Brasil).",
+    "languagesValue": "14 idiomas na interface e legendas: inglês, português (Brasil), espanhol, francês, alemão, italiano, russo, ucraniano, polonês, turco, japonês, coreano, chinês simplificado, chinês tradicional.",
     "engine": "Motor",
     "website": "Site",
     "contact": "Contato",
@@ -203,11 +203,10 @@
     "creditsTitle": "Créditos",
     "credits": [
       "Design, código e direção: gmunaro, PraiseTC",
-      "Arte: personagens, equipamentos, cabelos, trajes, efeitos e quatro peças de interface em vetor desenhados em código SVG com Anthropic Claude sob direção de gmunaro; corpos base do caçador traçados do Google Gemini 3 Pro Image; 18 fundos de batalha, 16 ícones de Achados e 17 marcadores de mapa feitos com OpenAI GPT Image reduzidos à paleta do jogo; mapa e pixel art restante gerados por scripts escritos com assistentes de código de IA.",
-      "Música: Juhani Junkala (CC0); trilha noturna dos Senhorios e temas de NPC compostos em código com Anthropic Claude e renderizados com amostras do VSCO 2 Community Edition (CC0).",
-      "Efeitos sonoros: Kenney, StarNinjas, Oiboo (CC0) e sons sintetizados originais.",
+      "A arte de Dawnbringer foi feita com IA sob a direção de quem desenvolve o jogo: modelos de imagem (OpenAI GPT Image e Google Gemini) foram usados em parte dela, incluindo fundos de batalha, ícones, marcadores de mapa e as imagens de referência para a arte do título e o corpo do caçador, e a maior parte do restante foi desenhada como código com modelos de linguagem de IA.",
+      "Música: canção do título “Come and Collect” com letra escrita com Anthropic Claude e música e voz geradas com Google Lyria; faixas de acampamento, mapa, batalha, chefe, vitória e derrota geradas com Google Lyria; trilha noturna dos Senhorios, temas de NPC e camadas de percussão dos itens compostos em código com Anthropic Claude e renderizados com amostras do VSCO 2 Community Edition (CC0).",
+      "Efeitos sonoros: Kenney, StarNinjas, Oiboo, Freesound, VSCO 2 Community Edition (CC0), sons sintetizados originais, além de alguns sons de interface e de luta gerados com Google Lyria.",
       "Ambiente e sons de criaturas: gravações de campo do freesound.org (CC0).",
-      "Vozes: fala sintética do ElevenLabs Eleven v4 e do Google Gemini 3.8 Flash TTS. Nenhuma voz humana foi gravada ou clonada.",
       "Fontes: Kenney Pixel e Kenney Mini (CC0); Jacquarda Bastarda 9, Fusion Pixel Font, EB Garamond, GNU Unifont, Noto Sans e Noto Sans CJK (SIL Open Font License 1.1).",
       "Texto e traduções: texto em inglês rascunhado com modelos de linguagem de IA e editado por gmunaro; 13 traduções feitas com modelos de linguagem de IA, conferidas por testes automatizados e ainda não revisadas por falantes nativos."
     ],
@@ -261,8 +260,8 @@
         "alt": "Ficha de build do caçador mostrando atributos, equipamento vestido, consumíveis no cinto, habilidades e conjuntos ativos de Fornalha, Ferro, Forca e Peste."
       },
       "a11y": {
-        "caption": "Paletas para daltonismo, marcas de forma em cada pista de cor e controle por voz local no Android.",
-        "alt": "Menu de Acessibilidade mostrando paletas de cor, marcas de forma, controle por voz, idioma da voz e tempo do texto ao lado de um diagrama ao vivo das pistas de cor do jogo."
+        "caption": "Paletas para daltonismo e marcas de forma em cada pista de cor.",
+        "alt": "Menu de Acessibilidade mostrando paletas de cor, marcas de forma e tempo do texto ao lado de um diagrama ao vivo das pistas de cor do jogo."
       },
       "event": {
         "caption": "Eventos de estrada oferecem escolhas fixas sem sorteio, trocando ouro, vida ou mais perigo dos inimigos chamado Pavor.",
@@ -271,7 +270,7 @@
     }
   },
   "features": {
-    "title": "Recursos",
+    "title": "Recursos do jogo completo",
     "items": [
       "Combate automático determinístico sem dados. Inspecione o equipamento real de cada inimigo antes de entrar na luta, com a Pedra do Desespero avisando apenas quando a batalha mataria você e calada diante dos Senhorios.",
       "Partidas de três semanas por 6 regiões de cinco zonas cada, enfrentando 19 Senhorios. Nas semanas 1 e 2, lute pela recompensa ou pague o dízimo, que é 30% da bolsa ou o mínimo semanal, o que for maior. Na semana 3 não há dízimo.",
@@ -279,12 +278,12 @@
       "Progressão de classe em duas etapas ensinada pelo mestre Abel Tarrow, com 6 primeiras classes após a semana 1 e 12 classes avançadas após a semana 2.",
       "Pontos de atributo e um ponto de habilidade por nível num mapa único com zoom, com 8 habilidades ativas que recarregam em rodadas e 18 nós que mudam regras.",
       "105 itens em 10 famílias vestidos em 1 espaço de arma e 8 de equipamento, totalizando 9 peças ao mesmo tempo, com bônus de conjunto para 2, 4 e 6 peças. Tempere qualquer item até o nível III e reaqueça armas e armaduras até +4 na forja sem risco de falha, e encaixe 19 cartas de monstro. Amuletos podem ser temperados, mas não reaquecidos.",
-      "35 tipos de inimigos incluindo patrulhas, bandos, emboscadores, guardiões e mímicos, além de 31 eventos de estrada fixos, 4 guildas com contratos e 9 Votos opcionais, desvantagens que somam 10% de ouro na vitória cada.",
+      "35 tipos de inimigos incluindo patrulhas, bandos, emboscadores, guardiões e mímicos, além de 33 eventos de estrada fixos, 4 guildas com missões e 9 Votos opcionais, desvantagens que somam 10% de ouro na vitória cada.",
       "Caçadores caídos se reerguem e caçam você em partidas futuras, um caçador perdido na semana 2 ou 3 pode tomar o lugar de um Senhorio como herege, e você pode enfrentar ou matar 11 NPCs mortais.",
       "Desafio semanal idêntico para todos conferido por replay no servidor com placar online opcional por cidade, estado ou país, rivais online em covis e duelos offline por código ou no mesmo aparelho.",
-      "Vozes sintéticas para Senhorios e personagens, em inglês e português do Brasil, junto de paletas para daltonismo, marcas de forma em cada pista de cor, controle por voz local no Android, tempo de texto ajustável e diagramas ao vivo.",
+      "Paletas para daltonismo, marcas de forma em cada pista de cor, tempo de texto ajustável e diagramas ao vivo.",
       "Herbário e bestiário com 12 plantas e animais, 24 Achados que mudam regras da partida e 15 conquistas no PC, mais 1 conquista de cartão-postal no Android, totalizando 16.",
-      "Jogue com mouse, teclado, toque ou suporte parcial a controle, com suporte completo previsto para a 0.9. Interface e legendas cobrem 14 idiomas."
+      "Jogue com mouse, teclado ou toque. O suporte a controle ainda é parcial: as dicas do mapa e dos itens precisam do mouse. Interface e legendas cobrem 14 idiomas."
     ]
   },
   "changelog": {
